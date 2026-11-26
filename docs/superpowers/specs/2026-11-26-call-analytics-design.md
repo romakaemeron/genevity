@@ -71,7 +71,7 @@ A reference exists: the Helyos call-analytics tool (screenshots in conversation)
 
 ```
 schedule (every 10 min) ─▶ poll Binotel per Genevity line (window: last sync − 2 h overlap)
-   └▶ upsert calls (dedupe on generalCallID), status=queued for answered calls ≥ 15 s
+   └▶ upsert calls (dedupe on generalCallID), status=queued for answered calls ≥ CALL_MIN_SECONDS (30 s)
 queued ─▶ fetch record url ─▶ download mp3 ─▶ store in private Blob
        ─▶ ElevenLabs Scribe (speech-to-text: Ukrainian/Russian mix, timestamps;
           per-channel if the recording is stereo, else diarization)
@@ -84,7 +84,7 @@ queued ─▶ fetch record url ─▶ download mp3 ─▶ store in private Blob
 - Each step is idempotent and retried with backoff; a call records `status` (`queued|transcribing|analyzing|done|skipped|failed`) plus last error. Admin can "re-analyse" one call or a date range (e.g. after criteria change).
 - Builder's choice how to run the steps durably: Vercel Workflow, or a cron-driven queue table with a per-run batch limit. Must fit the Vercel function time limit and survive failures.
 - Backfill: on first run, import the last 30 days.
-- Calls shorter than 15 s, or not answered, are stored as metadata only (they still count toward missed/lost-call stats) and are not transcribed.
+- Calls shorter than 30 s (`CALL_MIN_SECONDS`, default 30; Roman 2026-11-26), or not answered, are stored as metadata only (they still count toward missed/lost-call stats) and are not transcribed.
 - Schedule cadence of every 10 min assumes a plan that allows it. If not, use the tightest allowed cadence; daily is acceptable as a fallback.
 - **Where it runs (decided):** automatic polling runs **only in production** (guard on `VERCEL_ENV === "production"`; previews and local never poll on their own), because preview and production share one Neon DB and double polling would double-process calls. While building on `develop`, a manual "Синхронізувати зараз" admin action (and a local script) pulls a small date range for testing; dedupe on `generalCallID` makes repeats harmless. Since it's admin-only tooling, ship to `main` early (with Roman's per-merge confirmation) to start the backfill, and iterate after.
 
@@ -151,7 +151,7 @@ Model: a strong model through the AI gateway (my pick: `anthropic/claude-sonnet-
 
 **Booking conversion** *(builder call)* = calls with outcome `booked` ÷ graded calls where a booking was possible (inbound: booking, price, consultation; outbound: site-request callback, sales/reactivation). Reschedule, results, complaint and reminder calls are excluded. "Callback agreed" is shown as its own secondary rate, not counted as a booking. Inbound and outbound conversion are also shown separately.
 
-### 7.6 Screens (management only; role: `admin`; marketing/support see nothing, since transcripts contain medical details)
+### 7.6 Screens (roles `admin` and `callcenter` only, see §7.9; marketing/support see nothing, since transcripts contain medical details)
 
 New sidebar section **"Дзвінки"**:
 
@@ -187,8 +187,14 @@ Score and outcome are denormalised on `calls` for fast lists and aggregates.
 - Recordings stored in **private** Blob and served through an auth-checked admin route only.
 - Retention: recordings auto-deleted after 90 days (transcripts and analyses kept). Builder makes this configurable.
 - ElevenLabs: enable zero-retention if the plan allows.
-- The whole section, audio and CSV are admin-role only (no masking logic needed).
+- The whole section, audio and CSV: roles `admin` and `callcenter` only (no masking logic needed).
 - Never persist or log raw Binotel settings responses.
+
+## 7.9 Amendment 2026-11-26 (Roman): v1 scope and the call-centre role
+
+- **v1 analyses incoming calls only** (≥ 30 s). Outgoing calls are synced and stored as metadata (status `skipped`, reason "напрямок вимкнено") so they can be enabled later without re-polling Binotel.
+- **Pipeline settings live in the admin, not env**: `call_settings` (single row): `lines text[]` (default `{701}`), `min_seconds int` (default 30), `analyze_directions text[]` (default `{in}`), `auto_poll bool` (default true), `audio_retention_days int` (default 90). Env values are only seed defaults. Changes apply to newly synced calls; a "Переаналізувати за період" action re-queues past calls that now qualify.
+- **New role `callcenter` (Адміністратор колл-центру)**: may use only the Дзвінки section (all screens incl. Налаштування, server actions, audio, CSV) and log out; everything else in the admin is denied (deny-by-default, same mechanism as `frontdesk`). `admin` keeps full access. After login a `callcenter` user lands on `/admin/calls`. The role can be assigned in Super → Users.
 
 ## 8. Phase 2 (not now)
 
