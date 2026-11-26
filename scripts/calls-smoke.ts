@@ -43,10 +43,11 @@ async function main() {
   const facts = await loadClinicFacts();
   console.log(`clinic facts: ${facts.length} chars`);
 
-  if (!process.env.AI_GATEWAY_API_KEY && !process.env.VERCEL_OIDC_TOKEN) {
-    console.log("analysis: SKIPPED (AI_GATEWAY_API_KEY is empty)");
+  if (!process.env.OPENAI_API_KEY) {
+    console.log("analysis: SKIPPED (OPENAI_API_KEY is empty)");
     return;
   }
+  const t1 = Date.now();
   const a = await analyzeTranscript({
     segments: tr.segments,
     facts,
@@ -55,10 +56,21 @@ async function main() {
   });
   const r = a.result;
   const score = computeScore(r.criteria, weightsForType(DEFAULT_CRITERIA, r.callType), r.redFlags.length > 0);
-  console.log(`type=${r.callType} graded=${r.graded} outcome=${r.outcome} score=${score} tokens=${a.usage.input}/${a.usage.output}`);
+  console.log(`model=${a.model} prompt=${a.promptVersion} ${Date.now() - t1} ms tokens in=${a.usage.input} (cached ${a.usage.cachedInput}) out=${a.usage.output} cost=$${a.costUsd?.toFixed(4) ?? "?"}`);
+  console.log(`type=${r.callType} graded=${r.graded} outcome=${r.outcome} score=${score} operator=${r.operatorSpeaker} name=${r.heardOperatorName ?? "-"} introduced=${r.introducedName} admin=${r.speakerIsAdmin}`);
   console.log(`verdict: ${mask(r.verdict)}`);
-  if (r.turningPoint) console.log(`turning point #${r.turningPoint.at}: «${mask(r.turningPoint.quote)}» → ${mask(r.turningPoint.betterPhrase)}`);
-  for (const i of r.improvements) console.log(`improve (${i.impact}): ${mask(i.phrase)}`);
+  console.log(`patient: ${mask(r.patient.intent)} (${r.patient.readiness})`);
+  if (r.turningPoint) {
+    const tp = r.turningPoint;
+    console.log(`turning point #${tp.at} [${fmtTime(tr.segments[tp.at]?.start ?? 0)}]: «${mask(tp.quote)}»\n  why: ${mask(tp.whyItMattered)}\n  better: ${mask(tp.betterPhrase)}`);
+  }
+  for (const i of r.improvements) console.log(`improve (${i.impact}): ${mask(i.issue)}\n  → ${mask(i.phrase)}`);
+  for (const s of r.strengths) console.log(`strength: ${mask(s)}`);
+  for (const o of r.objections) console.log(`objection ${o.category} #${o.patientAt} handled=${o.handled} q=${o.quality}: ${mask(o.betterAnswer)}`);
+  for (const m of r.missedRevenue) console.log(`missed ${m.kind}: ${mask(m.detail)} → ${mask(m.suggestion)}`);
+  for (const c of r.criteria) console.log(`  ${c.key}: ${c.score ?? "null"} — ${mask(c.comment)}`);
+  for (const f of r.facts) console.log(`fact ${f.status}: ${mask(f.claim)} (${mask(f.note)})`);
+  for (const f of r.redFlags) console.log(`RED FLAG ${f.kind}: ${mask(f.detail)}`);
 }
 
 main().catch((e) => {

@@ -13,9 +13,9 @@ export const MISSED_REVENUE_KINDS = ["upsell", "cross_sell", "package", "slot_no
 /**
  * Two variants of one shape:
  * - strict: what we store and what the app trusts (bounds enforced);
- * - model: what the LLM is asked to fill. Provider structured-output modes reject some JSON-schema
- *   bounds (min/max, maxItems), so the limits are described in text and enforced afterwards by
- *   `normalizeAnalysis` + a strict parse.
+ * - model: what the LLM is asked to fill, shaped for OpenAI strict structured outputs: every property
+ *   required, "optional" expressed as nullable, no numeric/array bound keywords. The limits are
+ *   described in text and enforced afterwards by `normalizeAnalysis` + a strict parse.
  */
 function build(strict: boolean) {
   const score = strict ? z.number().int().min(0).max(100) : z.number();
@@ -71,7 +71,10 @@ function build(strict: boolean) {
       z.object({
         key: z.string(),
         score: score.nullable().describe("0–100 або null, якщо критерій не стосується цього дзвінка"),
-        steps: z.array(z.object({ label: z.string(), done: z.boolean().nullable() })).optional(),
+        steps: (strict
+          ? z.array(z.object({ label: z.string(), done: z.boolean().nullable() })).nullable().optional()
+          : z.array(z.object({ label: z.string(), done: z.boolean().nullable() })).nullable()
+        ).describe("Лише для checklist-критеріїв; для інших null"),
         evidence: z.array(idx).describe("Індекси сегментів"),
         comment: z.string(),
       }),

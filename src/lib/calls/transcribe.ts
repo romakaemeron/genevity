@@ -48,11 +48,22 @@ function wordsOf(json: Record<string, unknown>): { language: string; words: Scri
 const BACKCHANNEL_MAX_WORDS = 3;
 const BACKCHANNEL_MAX_S = 1.5;
 const RESUME_GAP_S = 1.0;
+/** Interjections that never carry a turn of their own (normalised: lower-case, no punctuation/hyphens, repeats collapsed). */
+const BACKCHANNEL_LEXICON = new Set(["ага", "угу", "так", "да", "а", "м", "мгм", "ну", "ок", "окей", "добре"]);
+
+const normToken = (t: string) =>
+  t.toLowerCase().replace(/[^\p{L}]/gu, "").replace(/(\p{L})\1+/gu, "$1");
+
+function isLexicalBackchannel(text: string): boolean {
+  const tokens = text.split(/\s+/).map(normToken).filter(Boolean);
+  return tokens.length > 0 && tokens.every((t) => BACKCHANNEL_LEXICON.has(t));
+}
 
 /**
  * Stereo calls interleave words by start time, so a short "ага" from the patient splits the
- * operator's sentence in two. Pattern A, b(short), A with A resuming quickly → merge the two
- * A parts and put b right after them. Keeps sentences whole for reading and quoting.
+ * operator's sentence in two. Pattern A, b, A with A resuming quickly, where b is short AND either
+ * overlaps A's speech or is a lexicon backchannel → merge the two A parts and put b right after.
+ * Output stays in chronological order of segment start.
  */
 function mergeBackchannels(segs: Segment[]): Segment[] {
   const out: Segment[] = [];
@@ -64,10 +75,14 @@ function mergeBackchannels(segs: Segment[]): Segment[] {
     while (j + 1 < segs.length) {
       const b = segs[j];
       const next = segs[j + 1];
+      // Only a real interjection may be moved: it must overlap the other speaker's speech, or be
+      // a pure backchannel word. A non-overlapping «Я подумаю.» is a turn and keeps its place.
+      const overlaps = b.start < cur.end || next.start < b.end;
       const isBackchannel =
         b.speaker !== cur.speaker &&
         b.text.split(/\s+/).length <= BACKCHANNEL_MAX_WORDS &&
-        b.end - b.start <= BACKCHANNEL_MAX_S;
+        b.end - b.start <= BACKCHANNEL_MAX_S &&
+        (overlaps || isLexicalBackchannel(b.text));
       if (!isBackchannel || next.speaker !== cur.speaker || next.start - cur.end > RESUME_GAP_S) break;
       cur = { ...cur, end: Math.max(cur.end, next.end), text: `${cur.text} ${next.text}` };
       held.push(b);
@@ -84,7 +99,8 @@ function mergeBackchannels(segs: Segment[]): Segment[] {
       joined[joined.length - 1] = { ...prev, end: Math.max(prev.end, s.end), text: `${prev.text} ${s.text}` };
     } else joined.push(s);
   }
-  return joined;
+  // Merged segments start where their first part started, so order by start still holds; sort defensively.
+  return joined.sort((a, b) => a.start - b.start);
 }
 
 export function parseScribeResponse(json: unknown): Transcription {

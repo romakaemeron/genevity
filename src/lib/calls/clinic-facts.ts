@@ -1,4 +1,5 @@
 import { sql } from "@/lib/db/client";
+import { postalAddress } from "@/lib/schema-address";
 
 /**
  * Compact text of GENEVITY's own facts (doctors, services, prices) for the analysis prompt.
@@ -7,12 +8,23 @@ import { sql } from "@/lib/db/client";
 const TTL_MS = 10 * 60_000;
 let cache: { at: number; text: string } | null = null;
 
-/** Static contacts, same values the site uses (brand guide "Contact Information"). */
+const ADDR = postalAddress("ua", { region: false });
+/**
+ * Hours as published on the live site. Source: src/components/seo/OrganizationSchema.tsx
+ * (openingHoursSpecification: every day 08:00–20:00), same as src/lib/chat/agent.md.
+ * No shared constant exists; keep these in sync if the clinic changes its hours.
+ */
+const HOURS = "щодня, Пн–Нд 08:00–20:00";
+/** Phones as on the site (agent.md / OrganizationSchema default telephone). */
+const PHONES = "+380 73 000 0150, +380 93 000 0150";
+
+/** Static contacts, only facts the live site publishes. */
 const CONTACTS = [
   "КОНТАКТИ:",
-  "- GENEVITY, центр естетичної медицини та довголіття, Дніпро, вул. Олеся Гончара, 12",
-  "- Графік: Пн–Пт 09:00–21:00, Сб 10:00–18:00, Нд за записом",
-  "- Власна лабораторія, денний стаціонар",
+  `- GENEVITY, центр довголіття та естетичної медицини, ${ADDR.addressLocality}, ${ADDR.streetAddress}`,
+  `- Графік роботи: ${HOURS}`,
+  `- Телефони: ${PHONES}`,
+  "- Є денний стаціонар (сторінка «Денний стаціонар» на сайті)",
 ].join("\n");
 
 export type ClinicFactsData = {
