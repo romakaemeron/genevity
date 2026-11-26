@@ -1,7 +1,7 @@
 import { generateText, Output, type LanguageModel } from "ai";
 import { openai } from "@ai-sdk/openai";
 import { CallAnalysisModelSchema, CallAnalysisSchema, type CallAnalysis, type CallAnalysisDraft } from "./analysis-schema";
-import type { CriterionDef } from "./criteria";
+import { JUDGED_LEVELS, type CriterionDef } from "./criteria";
 import { UNGRADED_TYPES } from "./scoring";
 import type { CallDirection, Segment } from "./types";
 
@@ -32,7 +32,7 @@ export function estimateCostUsd(
   return (uncached * p.input + usage.cachedInput * p.cachedInput + usage.output * p.output) / 1_000_000;
 }
 /** Bump whenever the system prompt, criteria rendering or schema semantics change. */
-export const PROMPT_VERSION = "2026-11-26.4";
+export const PROMPT_VERSION = "2026-11-26.8";
 
 export type AnalysisMeta = { direction: CallDirection; startedAt: Date; billsec: number; isNewCaller: boolean };
 export type AnalysisInput = { segments: Segment[]; facts: string; criteria: CriterionDef[]; meta: AnalysisMeta };
@@ -49,7 +49,14 @@ function renderCriteria(criteria: CriterionDef[]): string {
     .map((c) => {
       const lines = [`- key: ${c.key} — «${c.title}» (${c.kind})`, `  ${c.description}`];
       if (c.kind === "checklist" && c.steps.length) {
-        lines.push(`  steps (use these labels exactly): ${c.steps.map((s, i) => `${i + 1}) ${s}`).join("; ")}`);
+        lines.push("  steps (return exactly these, in this order, with these labels):");
+        c.steps.forEach((st, i) => {
+          lines.push(`    ${i + 1}) «${st.label}»`, `       true якщо: ${st.done}`, `       null якщо: ${st.na}`, "       інакше false");
+        });
+      }
+      if (c.kind === "judged" && c.rubric) {
+        lines.push(`  null якщо: ${c.rubric.na}`, "  levels (score must be exactly one of these):");
+        for (const lvl of [...JUDGED_LEVELS].reverse()) lines.push(`    ${lvl}: ${c.rubric.levels[lvl]}`);
       }
       return lines.join("\n");
     })
@@ -69,7 +76,7 @@ const SYSTEM_PROMPT = `You are the head of patient sales and the call coach at G
 - It is automatic speech-to-text of a phone call: Ukrainian, Russian and surzhyk, often mixed. Expect recognition errors in words, names and numbers. Do not base a judgement on one garbled word; when the meaning is unclear, say so or use null.
 - Each line is "#index [mm:ss] speaker: text". Speaker labels are raw: ch0/ch1 are stereo channels (one party each), speaker_0/speaker_1 are diarized voices. Decide which label is the clinic employee (she answers, names the clinic, offers times) and return it as operatorSpeaker. Diarized labels can occasionally swap; rely on meaning.
 - Speaking Russian with a Russian-speaking caller is fine. Never mark the operator down for her choice of language.
-- Moments are referenced by segment index: at, patientAt, operatorAt and evidence are the #index numbers from the transcript. In free text you may add the time as [mm:ss].
+- Moments are referenced by segment index: at, patientAt, operatorAt and evidence are the #index numbers from the transcript. In free text (verdict, comments, issues, whyItMattered) refer to moments by time as [mm:ss], never by #index: people reading the review see times, not indices.
 
 # Method (work through this before filling the fields)
 1. Understand the call: who called, what they asked, what they actually needed (stated and unstated), how ready they were to book, how it ended.
@@ -88,14 +95,12 @@ const SYSTEM_PROMPT = `You are the head of patient sales and the call coach at G
 4. turningPoint: the ONE moment that decided the call. Lost call: where it slipped (a price with no value, «я подумаю» accepted without a single question, no time offered to a warm caller, a cold or rushed answer). Won call: the move that secured it, or the moment the booking was at risk. quote is verbatim from the transcript; whyItMattered explains the effect on booking; betterPhrase is the exact words for that moment (for a won call: how to make it even stronger, or what to keep doing). null only for ungraded calls or a purely routine call with no decisive moment.
 5. objections, explicit or implicit: «дорого», «я подумаю», «я передзвоню», «треба порадитись», «немає часу», «далеко», «в іншій клініці дешевше», «а це не боляче / не небезпечно?», silence after hearing the price. For each: did the operator hear it, ask what is behind it, answer with an argument or an alternative, and move to a next step? handled = true only if it was actually worked through. quality 0–100. betterAnswer is what to say.
 6. missedRevenue: only concrete opportunities that fit this caller: a consultation not offered, a warm caller not given a time, no next step, a complementary service from CLINIC FACTS that matches the caller's stated goal, a course or package where the procedure is done in courses. Medicine first: never suggest selling something the caller does not need. Nothing missed → [].
-7. criteria: exactly one entry per criterion key listed in CRITERIA.
-   - checklist: return steps with the given labels; done = true or false, or null when the step does not fit this call (e.g. the address when nothing was booked; need-finding questions when the patient called to reschedule).
-   - judged: 0–100, or null when the criterion does not apply to this call. steps = null for judged and redflag criteria.
+7. criteria: exactly one entry per criterion key listed in CRITERIA. These scores compare operators over time, so they must be reproducible: another reviewer reading the same transcript must reach the same values. Judge only observable behaviour in the transcript, using the definitions given, never your overall impression of the call. Fill each criterion in this order: evidence first, then comment, then steps, then score.
+   - evidence: the segment indices you rely on. comment: one specific sentence about THIS call, not a definition of the criterion.
+   - checklist: return the listed steps in order with their exact labels. done = true only if the "true якщо" definition is met; null only if the "null якщо" condition is literally visible in the transcript; otherwise false. Do not credit partial or implied behaviour. The checklist score is computed from the steps; set score = null.
+   - judged: first check "null якщо"; if it holds, score = null. Otherwise score is exactly one of 0, 25, 50, 75, 100: the HIGHEST level whose description is fully satisfied by what the operator literally said (not what was implied). If you hesitate between two levels, choose the lower one. No in-between values. steps = null.
+   - redflag criterion: 100 if there is no red flag, 0 if there is one. steps = null.
    - A step or criterion that does not fit this call is null, NOT 0. 0 means it applied and was completely missed.
-   - Scale: 90–100 exemplary; 70–89 good with small gaps; 50–69 gaps that cost conversion; below 50 a serious failure.
-   - redflag criterion: 100 if there is no red flag, 0 if there is one.
-   - Read each criterion's description for when it applies. In particular next_step judges the fallback when NO booking was made: it is null when the call ended with a booking, or when a service call was fully resolved and nothing further was needed.
-   - evidence: segment indices that support the judgement. comment: one specific sentence about THIS call, not a definition of the criterion.
 8. redFlags, medical safety only: diagnosing or prescribing by phone; saying a procedure is safe or suitable for a specific medical condition without a doctor; downplaying alarming symptoms (severe pain, bleeding, allergic reaction, fever after a procedure) instead of directing the caller to a doctor urgently or to 103; disclosing another patient's data; guaranteeing a result. Not a red flag: general information from CLINIC FACTS, recommending a consultation, «лікар підбере індивідуально».
 9. facts: every concrete claim the operator made about the clinic's offer: prices, which doctor does what, services, equipment, address, hours, availability, parking, preparation, promotions. Skip non-claims: the clinic's name, the operator's own name, greetings, and anything only the caller said. correct = matches CLINIC FACTS (a price inside a listed range or above a listed «від» counts as correct); wrong = CLINIC FACTS states something different about the SAME item (a different price for the same listed service, different opening hours); unverified = CLINIC FACTS does not cover it. A fact that is missing from CLINIC FACTS is "unverified", never "wrong": an extra address or location, a doctor or service not in the list, a schedule detail may all be real (the list is incomplete, the clinic may work with partner locations or new staff). Do not penalise unverified facts.
 10. Attribution: heardOperatorName is the name the employee said about herself, in the Ukrainian nominative (e.g. «Ірина», «Софія»), correcting obvious transcription slips; null if she did not say it. introducedName = true only if she said her own name. speakerIsAdmin = false when the employee is clearly medical staff (answers clinical questions as staff, says she is a nurse, speaks about her own procedures with the patient).
@@ -151,6 +156,9 @@ export function buildAnalysisPrompt(args: AnalysisInput): { system: string; prom
 }
 
 const clampScore = (n: number) => Math.min(100, Math.max(0, Math.round(n)));
+/** Judged criteria use an anchored rubric: snap any stray value to the nearest allowed level. */
+export const snapToLevel = (n: number): number =>
+  JUDGED_LEVELS.reduce((best, l) => (Math.abs(l - n) < Math.abs(best - n) ? l : best), JUDGED_LEVELS[0] as number);
 
 /**
  * Enforce what the model schema can only describe: list limits, score bounds, valid segment
@@ -170,12 +178,17 @@ export function normalizeAnalysis(raw: CallAnalysisDraft, criteria: CriterionDef
   const outCriteria = active.map((def) => {
     const c = byKey.get(def.key);
     const evidence = [...new Set((c?.evidence ?? []).filter(isIdx))];
-    const steps = c?.steps ? c.steps.map((s) => ({ label: s.label, done: s.done })) : undefined;
+    let steps: { label: string; done: boolean | null }[] | undefined;
     let score: number | null = c?.score == null ? null : clampScore(c.score);
-    if (def.kind === "checklist" && steps && steps.length) {
+    if (def.kind === "checklist" && def.steps.length) {
+      // Positional: our labels, the model's booleans; a missing step is n/a. Score only from steps.
+      steps = def.steps.map((st, i) => ({ label: st.label, done: c?.steps?.[i]?.done ?? null }));
       const applicable = steps.filter((s) => s.done !== null);
       score = applicable.length ? clampScore((100 * applicable.filter((s) => s.done).length) / applicable.length) : null;
+    } else if (c?.steps) {
+      steps = c.steps.map((s) => ({ label: s.label, done: s.done }));
     }
+    if (def.kind === "judged" && score !== null) score = snapToLevel(score);
     if (def.kind === "redflag") score = hasRedFlag ? 0 : 100;
     if (!graded) score = null;
     return { key: def.key, score, ...(steps ? { steps } : {}), evidence, comment: c?.comment ?? "" };

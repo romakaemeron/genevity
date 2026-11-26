@@ -67,16 +67,17 @@ function build(strict: boolean) {
       3,
     ).describe("Максимум 3, від найбільшого впливу на запис/виручку"),
     strengths: upTo(z.string(), 2).describe("Максимум 2, конкретно"),
+    // Property order is generation order: evidence and comment come before the verdict (steps, score).
     criteria: z.array(
       z.object({
         key: z.string(),
-        score: score.nullable().describe("0–100 або null, якщо критерій не стосується цього дзвінка"),
+        evidence: z.array(idx).describe("Індекси сегментів, на які спирається оцінка"),
+        comment: z.string(),
         steps: (strict
           ? z.array(z.object({ label: z.string(), done: z.boolean().nullable() })).nullable().optional()
           : z.array(z.object({ label: z.string(), done: z.boolean().nullable() })).nullable()
         ).describe("Лише для checklist-критеріїв; для інших null"),
-        evidence: z.array(idx).describe("Індекси сегментів"),
-        comment: z.string(),
+        score: score.nullable().describe("judged: рівно 0, 25, 50, 75 або 100; null якщо не застосовується. checklist: null (рахується з кроків)"),
       }),
     ),
     redFlags: z.array(z.object({ kind: z.string(), at: idx, detail: z.string() })),

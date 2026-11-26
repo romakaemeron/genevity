@@ -4,7 +4,7 @@ import { MockLanguageModelV3 } from "ai/test";
 vi.mock("@/lib/db/client", () => ({ sql: vi.fn(async () => []) }));
 
 import { z } from "zod";
-import { buildAnalysisPrompt, analyzeTranscript, normalizeAnalysis, estimateCostUsd, PROMPT_VERSION, MODEL_ID } from "./analyze";
+import { buildAnalysisPrompt, analyzeTranscript, normalizeAnalysis, estimateCostUsd, snapToLevel, PROMPT_VERSION, MODEL_ID } from "./analyze";
 import { CallAnalysisSchema, CallAnalysisModelSchema, type CallAnalysis } from "./analysis-schema";
 import { DEFAULT_CRITERIA } from "./criteria";
 import type { Segment } from "./types";
@@ -43,6 +43,12 @@ describe("buildAnalysisPrompt", () => {
   it("renders [mm:ss] timestamps with segment indices", () => {
     expect(p.prompt).toContain("[00:23]");
     expect(p.prompt).toMatch(/#1 \[00:23\] ch1:/);
+  });
+  it("renders step definitions and anchored rubric levels", () => {
+    expect(p.system).toContain("true якщо:");
+    expect(p.system).toContain("null якщо:");
+    expect(p.system).toMatch(/\n    75: /);
+    expect(p.system).toContain("exactly one of 0, 25, 50, 75, 100");
   });
   it("states the null-not-zero rule and Ukrainian output", () => {
     expect(p.system).toMatch(/null/);
@@ -97,6 +103,25 @@ describe("normalizeAnalysis", () => {
     expect(n.criteria[0].score).toBe(100);
     expect(n.criteria[0].evidence).toEqual([0]);
   });
+  it("snaps judged scores to the rubric levels", () => {
+    expect([0, 12, 13, 37, 62, 70, 88, 100].map(snapToLevel)).toEqual([0, 0, 25, 25, 50, 75, 100, 100]);
+    const raw = sample();
+    raw.criteria.push({ key: "objections", score: 70, steps: null, evidence: [1], comment: "x" });
+    const n = normalizeAnalysis(raw, DEFAULT_CRITERIA, segments.length);
+    expect(n.criteria.find((c) => c.key === "objections")?.score).toBe(75);
+  });
+
+  it("derives checklist scores only from steps, positionally, with our labels", () => {
+    const raw = sample();
+    // model claims 90 but steps say 1 of 2 applicable; third step missing → n/a
+    raw.criteria.push({ key: "matching", score: 90, steps: [{ label: "?", done: true }, { label: "?", done: false }], evidence: [], comment: "x" });
+    const n = normalizeAnalysis(raw, DEFAULT_CRITERIA, segments.length);
+    const m = n.criteria.find((c) => c.key === "matching")!;
+    expect(m.score).toBe(50);
+    expect(m.steps?.map((s) => s.label)).toEqual(DEFAULT_CRITERIA.find((c) => c.key === "matching")!.steps.map((s) => s.label));
+    expect(m.steps?.[2].done).toBeNull();
+  });
+
   it("forces non-gradable types to graded=false with null scores", () => {
     const raw = { ...sample(), callType: "wrong_number" as const };
     const n = normalizeAnalysis(raw, DEFAULT_CRITERIA, segments.length);

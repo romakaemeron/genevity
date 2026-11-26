@@ -48,8 +48,12 @@ function wordsOf(json: Record<string, unknown>): { language: string; words: Scri
 const BACKCHANNEL_MAX_WORDS = 3;
 const BACKCHANNEL_MAX_S = 1.5;
 const RESUME_GAP_S = 1.0;
-/** Interjections that never carry a turn of their own (normalised: lower-case, no punctuation/hyphens, repeats collapsed). */
-const BACKCHANNEL_LEXICON = new Set(["ага", "угу", "так", "да", "а", "м", "мгм", "ну", "ок", "окей", "добре"]);
+/**
+ * Interjections that never carry a turn of their own (normalised: lower-case, no punctuation/hyphens,
+ * repeats collapsed). Answer words («так», «да», «добре») are deliberately NOT here: a patient's
+ * "Так." can be a real answer, so it is moved only when it overlaps the other speaker.
+ */
+const BACKCHANNEL_LEXICON = new Set(["ага", "угу", "а", "м", "мгм", "ну", "ок", "окей"]);
 
 const normToken = (t: string) =>
   t.toLowerCase().replace(/[^\p{L}]/gu, "").replace(/(\p{L})\1+/gu, "$1");
