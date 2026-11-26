@@ -1,0 +1,85 @@
+import { listCallsForLine, BinotelError } from "./binotel";
+import { getCallsSettings, type CallsSettings } from "./settings";
+import { getSyncState, setSyncState, upsertCall } from "@/lib/db/queries/calls";
+import type { BinotelCall } from "./types";
+
+const HOUR = 3_600_000;
+const DAY = 24 * HOUR;
+// Binotel rejects a period of exactly 24h (error 106); 23h and shorter work. Slice at 12h for margin.
+const SLICE_MS = 12 * HOUR;
+
+export function computeSyncWindow(lastSyncedAt: Date | null, now: Date): { start: Date; stop: Date } {
+  const start = lastSyncedAt ? new Date(lastSyncedAt.getTime() - 2 * HOUR) : new Date(now.getTime() - 30 * DAY);
+  return { start, stop: now };
+}
+
+export function shouldAnalyze(
+  c: BinotelCall,
+  s: Pick<CallsSettings, "minSeconds" | "analyzeDirections">,
+): boolean {
+  return c.disposition === "ANSWER" && c.billsec >= s.minSeconds && s.analyzeDirections.includes(c.direction);
+}
+
+function skipReason(c: BinotelCall, s: Pick<CallsSettings, "minSeconds" | "analyzeDirections">): string {
+  if (c.disposition !== "ANSWER") return "без відповіді";
+  if (!s.analyzeDirections.includes(c.direction)) return "напрямок вимкнено";
+  return "коротший за мінімум";
+}
+
+function slices(start: Date, stop: Date): { start: Date; stop: Date }[] {
+  const out: { start: Date; stop: Date }[] = [];
+  let a = start.getTime();
+  const end = stop.getTime();
+  while (a < end) {
+    const b = Math.min(a + SLICE_MS, end);
+    out.push({ start: new Date(a), stop: new Date(b) });
+    a = b;
+  }
+  return out;
+}
+
+const realSleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+/**
+ * Binotel intermittently answers error 106 to a request that closely follows another one (even an
+ * identical, valid request succeeds a few seconds later). binotel.ts already retries with 2s/4s backoff;
+ * this adds slower outer retries per slice so a backfill does not abort on a transient 106.
+ */
+async function fetchSlice(line: string, w: { start: Date; stop: Date }, sleep: (ms: number) => Promise<void>) {
+  const OUTER = 4;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await listCallsForLine(line, w.start, w.stop);
+    } catch (e) {
+      if (!(e instanceof BinotelError) || attempt >= OUTER) throw e;
+      await sleep(10_000 * attempt);
+    }
+  }
+}
+
+export async function syncLines(
+  now: Date = new Date(),
+  sleep: (ms: number) => Promise<void> = realSleep,
+): Promise<{ line: string; fetched: number; inserted: number; queued: number }[]> {
+  const settings = await getCallsSettings();
+  const results: { line: string; fetched: number; inserted: number; queued: number }[] = [];
+  for (const line of settings.lines) {
+    const { start, stop } = computeSyncWindow(await getSyncState(line), now);
+    let fetched = 0, inserted = 0, queued = 0;
+    for (const w of slices(start, stop)) {
+      const calls = await fetchSlice(line, w, sleep);
+      fetched += calls.length;
+      for (const c of calls) {
+        const analyze = shouldAnalyze(c, settings);
+        const isNew = await upsertCall(c, analyze ? "queued" : "skipped", analyze ? null : skipReason(c, settings));
+        if (isNew) {
+          inserted++;
+          if (analyze) queued++;
+        }
+      }
+    }
+    await setSyncState(line, stop);
+    results.push({ line, fetched, inserted, queued });
+  }
+  return results;
+}
