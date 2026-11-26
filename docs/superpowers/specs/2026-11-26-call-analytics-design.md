@@ -184,8 +184,7 @@ Score and outcome are denormalised on `calls` for fast lists and aggregates.
 
 ### 7.8 Privacy and security
 
-- Recordings stored in **private** Blob and served through an auth-checked admin route only.
-- Retention: recordings auto-deleted after 90 days (transcripts and analyses kept). Builder makes this configurable.
+- **Recordings are not copied** (amended 2026-11-26): the project's Blob store is public-only, and keeping a second copy of patient audio adds risk. Audio is pulled from Binotel in memory for transcription and streamed to the call page through an auth-checked route on demand. Audio retention = Binotel's; transcripts and analyses are kept.
 - ElevenLabs: enable zero-retention if the plan allows.
 - The whole section, audio and CSV: roles `admin` and `callcenter` only (no masking logic needed).
 - Never persist or log raw Binotel settings responses.
