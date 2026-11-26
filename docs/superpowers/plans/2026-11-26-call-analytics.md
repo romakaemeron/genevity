@@ -14,10 +14,10 @@
 
 - Branch `develop`. Before every commit: `git branch --show-current` must print `develop`. Do not touch `src/lib/roapp/*` or `src/components/booking/*`.
 - Only Binotel lines from `BINOTEL_LINES` (currently `701`). Never call Binotel `settings/*` endpoints. Never log full Binotel responses.
-- Analyse only `disposition === "ANSWER"` and `billsec >= CALL_MIN_SECONDS` (default `30`). Shorter/unanswered calls are stored as metadata only.
+- Analyse only `disposition === "ANSWER"`, `billsec >= settings.minSeconds` (default `30`) and `direction ∈ settings.analyzeDirections` (default `["in"]`, v1 = incoming only). Everything else is stored as metadata only (`skipped`). Settings come from the `call_settings` DB row (spec §7.9), env only seeds defaults.
 - Binotel: `POST https://api.binotel.com/api/4.0/<endpoint>.json`, JSON body incl. `key`, `secret`; ≥1 s between requests; retry `status:"error"` with backoff (3 tries).
 - Automatic polling runs only when `process.env.VERCEL_ENV === "production"`. Manual "Синхронізувати зараз" works anywhere.
-- Entire section, audio route and CSV: `admin` role only.
+- Entire section, audio route, CSV and server actions: roles `admin` and `callcenter` only (spec §7.9). `callcenter` is deny-by-default everywhere else.
 - Recordings in Vercel Blob with `access: "private"`; served only via an auth-checked route. Retention: delete audio after `CALL_AUDIO_RETENTION_DAYS` (default `90`); keep transcript and analysis.
 - Telegram red-flag message: a link to the call page only, with no patient data or quotes.
 - All timestamps in DB as `timestamptz`; shifts and "working day" are evaluated in `Europe/Kyiv`.
@@ -134,7 +134,9 @@ Tables (all `IF NOT EXISTS`, UUID PKs `gen_random_uuid()`, `created_at/updated_a
 - [ ] **Step 4: Run** the tests. Expected: PASS.
 - [ ] **Step 5: Commit** `feat(calls): binotel client`.
 
-### Task 3: Sync (Binotel → `calls`)
+### Task 3: Sync (Binotel → `calls`) + admin-editable settings
+
+**Amendment (spec §7.9):** also create `scripts/migrations/031_call_settings.sql` + `scripts/run-migration-031.ts` (single-row table `call_settings(id int primary key default 1 check (id=1), lines text[], min_seconds int, analyze_directions text[], auto_poll bool, audio_retention_days int, updated_at, updated_by)`), and `src/lib/calls/settings.ts` exporting `type CallsSettings = { lines: string[]; minSeconds: number; analyzeDirections: CallDirection[]; autoPoll: boolean; audioRetentionDays: number }`, `getCallsSettings(): Promise<CallsSettings>` (row if present, else defaults from `getCallsConfig()` + `analyzeDirections: ["in"]`, `autoPoll: true`) and `saveCallsSettings(s: CallsSettings, by: string)`. `shouldAnalyze` becomes `shouldAnalyze(c: BinotelCall, s: Pick<CallsSettings,"minSeconds"|"analyzeDirections">): boolean`; `syncLines` uses `getCallsSettings().lines`. Skipped-by-direction rows get `error = 'напрямок вимкнено'` as the skip reason. Extra tests: an `out` call with `billsec:120` and `analyzeDirections:["in"]` → false; same with `["in","out"]` → true; `getCallsSettings()` with no row → `{lines:["701"], minSeconds:30, analyzeDirections:["in"], …}` (mock sql).
 
 **Files:** Create `src/lib/calls/sync.ts`, `src/lib/calls/sync.test.ts`, `src/lib/db/queries/calls.ts` (start it here)
 
@@ -242,7 +244,7 @@ Also set `missedIntroBy` when the method is `line` and no name was said.
 - `notifyRedFlag(callId: string)`: `sendTelegram({ text: "⚠️ Червоний прапорець у дзвінку: <a href=\"https://admin.genevity.com.ua/calls/<id>\">відкрити</a>" })`. Link only. Use the host the admin rewrite expects (check `src/proxy.ts` for whether `/calls/*` on the `admin.` host maps to `/admin/calls/*`); fall back to `https://genevity.com.ua/admin/calls/<id>`.
 - `purgeOldAudio(now: Date)`: `del()` blobs where `started_at < now − retentionDays` and `audio_deleted_at IS NULL`; set `audio_deleted_at`.
 - `generateWeeklyBriefing(weekStart: Date)`: aggregates the previous Mon–Sun (Kyiv) via `metrics.ts` (Task 7 provides `getOverview`; if Task 7 isn't done yet, implement briefing after it), asks the LLM for a 3–5 sentence Ukrainian briefing with one action per operator, and upserts `call_weekly_briefings`.
-- Cron `calls-sync` (`*/10 * * * *`, `export const maxDuration = 300`): `CRON_SECRET` bearer check (same as `refresh-reviews`). If `!isAutoPollEnabled()`, return `{ skipped: "not production" }`. Otherwise `syncLines()` then `processQueue(5, start + 280_000)`.
+- Cron `calls-sync` (`*/10 * * * *`, `export const maxDuration = 300`): `CRON_SECRET` bearer check (same as `refresh-reviews`). If `!isAutoPollEnabled()`, return `{ skipped: "not production" }`; if `!(await getCallsSettings()).autoPoll`, return `{ skipped: "disabled in settings" }`. Retention uses `settings.audioRetentionDays`. Otherwise `syncLines()` then `processQueue(5, start + 280_000)`.
 - Cron `calls-daily` (`0 3 * * *`): `purgeOldAudio`; on Mondays (Kyiv) `generateWeeklyBriefing`.
 
 - [ ] **Step 1: Write failing tests** (mock queries, binotel, transcribe, analyze, blob):
@@ -277,7 +279,16 @@ Also set `missedIntroBy` when the method is `line` and no name was said.
 - [ ] **Step 4: Run.** Expected: PASS.
 - [ ] **Step 5: Commit** `feat(calls): metrics and aggregates`.
 
-### Task 8: Admin section, shared pieces and server actions
+### Task 8: Admin section, shared pieces, server actions and the `callcenter` role
+
+**Amendment (spec §7.9):** add role `callcenter` (UI label "Адміністратор колл-центру"):
+- `src/lib/auth/roles.ts`: `Role` gains `"callcenter"` (ROLE_LEVEL 0, not a full role). `canAccessPath("callcenter", p)` allows `/admin/login`, `/admin/logout`, `/admin/calls` and `/admin/calls/**`, `/api/admin/calls/**`; the same path-hygiene rejections (`..`, `//`, `\`, `%`) apply. `frontdesk` behaviour unchanged.
+- `src/proxy.ts` `roleGate`: for `callcenter`, allow non-GET methods and server actions (`next-action`) only when the effective path is within `/admin/calls` (actions post to the page path) or `/admin/logout`; otherwise unchanged deny. Server actions still enforce role themselves.
+- Login lands a `callcenter` user on `/admin/calls` (find where `frontdesk` is redirected to `/scan` after login and mirror it). Sidebar shows only the Дзвінки item for this role (`minRole` can't express this; add an explicit `roles` allow-list on the item or a special case, following existing code).
+- Super → Users: `callcenter` selectable (`users-panel.tsx` both selects; `_actions/super.ts` role allow-lists at lines ~31 and ~90).
+- Every calls action/route uses one guard `requireCallsAccess()` (roles `admin` | `callcenter`) instead of `requireAdmin()`. Add a "Налаштування пайплайну" form in Task 9 settings backed by a new action `saveCallsSettingsAction(input)` (zod: lines = non-empty list of digit strings; minSeconds 0–600; analyzeDirections ⊆ {in,out}, non-empty; retention 7–3650).
+- Tests: extend `src/lib/auth/roles.test.ts`: `canAccessPath("callcenter","/admin/calls/list")` true, `("callcenter","/admin/services")` false, `("callcenter","/admin/calls/../services")` false, `("callcenter","/api/admin/calls/x/audio")` true, `("callcenter","/api/admin/forms")` false; existing frontdesk tests still pass. Action test: `setCallOperator` as `callcenter` succeeds, as `marketing` rejects.
+- `voteOnJudgement` upserts on `(call_id, target, user_name)`; add that unique index in migration 031 (from Task 1 review).
 
 **Files:** Create `src/app/(admin)/admin/calls/layout.tsx`, `src/app/(admin)/admin/_actions/calls.ts`, `src/app/(admin)/admin/_actions/calls.test.ts`, `src/app/api/admin/calls/[id]/audio/route.ts`, `src/app/api/admin/calls/export/route.ts`. Modify `_components/admin-sidebar.tsx` (new item `{ key: "calls", href: "/admin/calls", icon: PhoneCall, minRole: "admin" }` in its own section `sectionKey: "calls"` above "website") and `_i18n/strings.ts`.
 
@@ -296,7 +307,7 @@ Also set `missedIntroBy` when the method is `line` and no name was said.
 - [ ] **Step 1: Write failing tests** in `calls.test.ts` (mock `requireSession` like `loyalty.test.ts` does): `setCallOperator` as role `marketing` rejects "Forbidden"; as `admin` it calls the query with `manual_operator: true`; `saveOperator({aliases:"Іра, Ира ,"})` stores `["Іра","Ира"]`.
 - [ ] **Step 2: Run** `npx vitest run "src/app/(admin)/admin/_actions/calls.test.ts"`. Expected: FAIL.
 - [ ] **Step 3: Implement.**
-- [ ] **Step 4: Run.** Expected: PASS. Then `npm run lint` with no new errors. Log in as a `marketing` user → `/admin/calls` redirects to the dashboard and `/api/admin/calls/<id>/audio` returns 403.
+- [ ] **Step 4: Run.** Expected: PASS. Then `npm run lint` with no new errors. Log in as a `marketing` user → `/admin/calls` redirects to the dashboard and `/api/admin/calls/<id>/audio` returns 403. Log in as a `callcenter` test user (name it `TEST callcenter`, delete afterwards) → lands on `/admin/calls`, can open settings and change an operator, gets 403/redirect on `/admin/services`.
 - [ ] **Step 5: Commit** `feat(calls): admin section shell, actions, audio and CSV routes`.
 
 ### Task 9: Screens
@@ -310,7 +321,7 @@ Screens and what each must show, top to bottom:
 2. **Дзвінки** (`/admin/calls/list`): filters in the URL query (period, operator, type, outcome, score from–to, red flag, needs review); rows: time, direction icon, operator + badge, type, outcome pill, score bar, one-line verdict; CSV button; pagination of 50.
 3. **Дзвінок** (`/admin/calls/[id]`): header (score, verdict, outcome, operator select → `setCallOperator`, re-analyse); "Переломний момент" card (quote with timestamp, why it mattered, better phrase); "Що покращити" (≤3, with phrases) and "Що вийшло добре"; player + transcript (click `[mm:ss]` to seek, operator/patient colours, active segment highlight); collapsed: criteria with steps and evidence links, objections, missed revenue, facts check, technical (model, tokens, cost, attribution method, review reason). 👍/👎 on criteria and objections → `voteOnJudgement`. Audio removed → "Запис видалено за політикою зберігання".
 4. **Оператор** (`/admin/calls/operators/[id]`): coaching plan (habits with example calls); trend chart (weekly score and conversion); intro-compliance calendar (one cell per working day, coloured by % introduced, tooltip "12 з 14"); criteria vs team average; their calls list.
-5. **Налаштування** (`/admin/calls/settings`): tabs: Оператори (name, aliases, role) · Графік (weekly grid per operator + overrides by date) · Лінії · Критерії (title, description, kind, weights per call type; editing shows "Переаналізувати за період" hint) · На перевірку (needs_review queue with one-click confirm or reassign).
+5. **Налаштування** (`/admin/calls/settings`): tabs: Оператори (name, aliases, role) · Графік (weekly grid per operator + overrides by date) · Лінії · Пайплайн (lines, min seconds, incoming/outgoing, auto-poll, audio retention → `saveCallsSettingsAction`) · Критерії (title, description, kind, weights per call type; editing shows "Переаналізувати за період" hint) · На перевірку (needs_review queue with one-click confirm or reassign).
 
 - [ ] **Step 1:** Build Огляд and Дзвінки against real synced data. Verify in the browser (`npm run dev`, log in as admin): the numbers match a manual SQL count for the same week.
 - [ ] **Step 2:** Build the Дзвінок page. Verify: clicking a timestamp seeks the audio; changing the operator persists and survives `reanalyze`.
