@@ -138,8 +138,24 @@ describe("resolveOperator", () => {
   it("nobody on shift -> ambiguous unknown", () => {
     expect(resolveOperator(base()).reviewReason).toBe("ambiguous shift");
   });
-  it("unmatched heard name falls to schedule without missedIntroBy", () => {
+  it("unknown heard name does not fall through to schedule", () => {
     const r = resolveOperator(base({ heardName: "Світлана", shifts: [mon("iryna")] }));
-    expect(r).toMatchObject({ method: "schedule", operatorId: "iryna", missedIntroBy: null });
+    expect(r).toEqual({ operatorId: null, method: "unknown", needsReview: true, reviewReason: "unknown greeting name", missedIntroBy: null });
+  });
+  it("inactive operator's name is an unknown greeting name", () => {
+    expect(resolveOperator(base({ heardName: "Галя" })).reviewReason).toBe("unknown greeting name");
+  });
+  it("heardName without letters counts as no name", () => {
+    const r = resolveOperator(base({ heardName: "...", shifts: [mon("iryna")] }));
+    expect(r).toMatchObject({ method: "schedule", operatorId: "iryna", missedIntroBy: "iryna" });
+  });
+  it("Kyiv date (not UTC) is used for line assignments", () => {
+    const a: LineAssignment[] = [{ line: "L1", operatorId: "olga", fromDate: "2026-12-01", toDate: null }];
+    const r = resolveOperator(base({ at: new Date("2026-11-30T22:30:00Z"), assignments: a }));
+    expect(r).toMatchObject({ method: "line", operatorId: "olga" });
+  });
+  it("non-admin speaker with matched greeting still attributes by greeting", () => {
+    const r = resolveOperator(base({ speakerIsAdmin: false, heardName: "Іра" }));
+    expect(r).toMatchObject({ operatorId: "iryna", method: "greeting", needsReview: false });
   });
 });

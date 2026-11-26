@@ -103,7 +103,8 @@ export interface Resolution {
 
 export function resolveOperator(input: ResolveInput): Resolution {
   const { manualOperatorId, line, at, heardName, speakerIsAdmin, operators, assignments, shifts, overrides } = input;
-  const nameHeard = !!heardName && heardName.trim() !== "";
+  // A heardName without any letters (e.g. "...") counts as no name heard.
+  const nameHeard = !!heardName && /\p{L}/u.test(heardName);
 
   // 1. manual
   if (manualOperatorId) {
@@ -131,7 +132,7 @@ export function resolveOperator(input: ResolveInput): Resolution {
     .filter((o): o is Operator => !!o && o.active);
 
   // 3. greeting
-  const greeted = matchAlias(heardName, operators.filter((o) => o.active));
+  const greeted = matchAlias(nameHeard ? heardName : null, operators.filter((o) => o.active));
   if (greeted) {
     const mismatch = candidates.length > 0 && !candidates.some((c) => c.id === greeted.id);
     return {
@@ -141,6 +142,11 @@ export function resolveOperator(input: ResolveInput): Resolution {
       reviewReason: mismatch ? "greeting≠schedule" : null,
       missedIntroBy: null,
     };
+  }
+
+  // A name was said but belongs to no active operator: do not guess from the schedule.
+  if (nameHeard) {
+    return { operatorId: null, method: "unknown", needsReview: true, reviewReason: "unknown greeting name", missedIntroBy: null };
   }
 
   // 4. schedule
