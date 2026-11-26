@@ -147,7 +147,7 @@ Per-criterion scoring: checklist items are yes/no/not-applicable; judged items a
 - **Facts check** (§7.4).
 - Attribution result: name heard, admin-or-staff judgement.
 
-Model: a strong model through the AI gateway (my pick: `anthropic/claude-sonnet-5-5`, structured output with a zod schema). Cost is negligible at ~25 calls/day. The prompt includes Genevity's clinic facts (services, doctors, prices) and brand tone. Store the model, prompt version and token cost per call.
+Model: **OpenAI via the project's existing `OPENAI_API_KEY`** (`@ai-sdk/openai`, Roman 2026-11-26; replaces the earlier gateway/Claude pick), model id from env `CALLS_ANALYSIS_MODEL` with the strongest available OpenAI model as default; structured output with a zod schema. Cost is negligible at ~25 calls/day. The prompt includes Genevity's clinic facts (services, doctors, prices) and brand tone. Store the model, prompt version and token cost per call.
 
 **Booking conversion** *(builder call)* = calls with outcome `booked` ÷ graded calls where a booking was possible (inbound: booking, price, consultation; outbound: site-request callback, sales/reactivation). Reschedule, results, complaint and reminder calls are excluded. "Callback agreed" is shown as its own secondary rate, not counted as a booking. Inbound and outbound conversion are also shown separately.
 

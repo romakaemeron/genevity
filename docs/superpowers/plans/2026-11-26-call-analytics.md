@@ -21,7 +21,7 @@
 - Recordings in Vercel Blob with `access: "private"`; served only via an auth-checked route. Retention: delete audio after `CALL_AUDIO_RETENTION_DAYS` (default `90`); keep transcript and analysis.
 - Telegram red-flag message: a link to the call page only, with no patient data or quotes.
 - All timestamps in DB as `timestamptz`; shifts and "working day" are evaluated in `Europe/Kyiv`.
-- LLM via gateway model string `anthropic/claude-sonnet-5-5`; store `model`, `prompt_version`, token cost per analysis.
+- LLM: OpenAI via `@ai-sdk/openai` and existing `OPENAI_API_KEY` (Roman 2026-11-26), model from `CALLS_ANALYSIS_MODEL` env (default: strongest OpenAI model in the installed SDK); store `model`, `prompt_version`, token cost per analysis. No AI gateway key needed.
 - Admin UI copy is Ukrainian, added to `src/app/(admin)/admin/_i18n/strings.ts` (uk/ru/en keys like existing ones). Visual language: existing admin shell + Genevity brand (taupe `#8B7B6B`, champagne `#FAF9F6`), conclusion first, details collapsed.
 - Env vars: `BINOTEL_API_KEY`, `BINOTEL_API_SECRET`, `BINOTEL_LINES`, `CALL_MIN_SECONDS`, `ELEVENLABS_API_KEY`, `CRON_SECRET`, `BLOB_READ_WRITE_TOKEN` (exists), `AI_GATEWAY_API_KEY` (local only; on Vercel OIDC), optional `CALL_AUDIO_RETENTION_DAYS`.
 
