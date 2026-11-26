@@ -63,6 +63,28 @@ describe("parseScribeResponse", () => {
     ]);
   });
 
+  it("keeps a non-overlapping real turn («Я подумаю.») in its place", () => {
+    const r = parseScribeResponse({
+      language_code: "ukr",
+      words: [...w("Ціна", 8, 9, 0), ...w("5000.", 9, 10, 0), ...w("Я", 10.2, 10.4, 1), ...w("подумаю.", 10.4, 10.9, 1),
+        ...w("Що", 11.0, 11.3, 0), ...w("зупиняє?", 11.3, 12, 0)],
+    });
+    expect(r.segments.map((s) => `${s.start}|${s.speaker}:${s.text}`)).toEqual([
+      "8|ch0:Ціна 5000.", "10.2|ch1:Я подумаю.", "11|ch0:Що зупиняє?",
+    ]);
+  });
+
+  it("merges an overlapping «ага» and keeps chronological order", () => {
+    const r = parseScribeResponse({
+      language_code: "ukr",
+      words: [...w("Лікарка", 3.0, 3.4, 0), ...w("приймає", 3.4, 3.9, 0), ...w("ага", 3.6, 3.8, 1),
+        ...w("у", 4.0, 4.1, 0), ...w("четвер.", 4.1, 4.6, 0)],
+    });
+    expect(r.segments.map((s) => `${s.speaker}:${s.text}`)).toEqual(["ch0:Лікарка приймає у четвер.", "ch1:ага"]);
+    const starts = r.segments.map((s) => s.start);
+    expect([...starts].sort((a, b) => a - b)).toEqual(starts);
+  });
+
   it("joins a moved backchannel with the same speaker's next turn", () => {
     const r = parseScribeResponse({
       language_code: "ukr",

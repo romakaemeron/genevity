@@ -3,8 +3,9 @@ import { MockLanguageModelV3 } from "ai/test";
 
 vi.mock("@/lib/db/client", () => ({ sql: vi.fn(async () => []) }));
 
-import { buildAnalysisPrompt, analyzeTranscript, normalizeAnalysis, PROMPT_VERSION, MODEL_ID } from "./analyze";
-import { CallAnalysisSchema, type CallAnalysis } from "./analysis-schema";
+import { z } from "zod";
+import { buildAnalysisPrompt, analyzeTranscript, normalizeAnalysis, estimateCostUsd, PROMPT_VERSION, MODEL_ID } from "./analyze";
+import { CallAnalysisSchema, CallAnalysisModelSchema, type CallAnalysis } from "./analysis-schema";
 import { DEFAULT_CRITERIA } from "./criteria";
 import type { Segment } from "./types";
 
@@ -27,7 +28,7 @@ const sample = (): CallAnalysis => ({
   strengths: ["Представилась"],
   criteria: [
     { key: "greeting", score: 0, steps: [{ label: "a", done: true }, { label: "b", done: true }, { label: "c", done: null }], evidence: [0, 99], comment: "ok" },
-    { key: "value", score: null, evidence: [], comment: "н/з" },
+    { key: "value", score: null, steps: null, evidence: [], comment: "н/з" },
   ],
   redFlags: [], facts: [],
 });
@@ -58,6 +59,35 @@ describe("CallAnalysisSchema", () => {
   });
 });
 
+describe("CallAnalysisModelSchema (OpenAI strict structured outputs)", () => {
+  const json = z.toJSONSchema(CallAnalysisModelSchema) as Record<string, unknown>;
+  const walk = (node: unknown, path: string, out: string[]) => {
+    if (!node || typeof node !== "object") return;
+    const n = node as Record<string, unknown>;
+    if (n.type === "object" && n.properties) {
+      const keys = Object.keys(n.properties as object);
+      const req = new Set((n.required as string[]) ?? []);
+      for (const k of keys) if (!req.has(k)) out.push(`${path}.${k} not required`);
+    }
+    for (const kw of ["minimum", "maximum", "minItems", "maxItems", "exclusiveMinimum", "exclusiveMaximum"]) {
+      if (kw in n) out.push(`${path} uses ${kw}`);
+    }
+    for (const [k, v] of Object.entries(n)) {
+      if (Array.isArray(v)) v.forEach((x, i) => walk(x, `${path}.${k}[${i}]`, out));
+      else if (v && typeof v === "object") walk(v, `${path}.${k}`, out);
+    }
+  };
+  it("has every property required and no bound keywords", () => {
+    const problems: string[] = [];
+    walk(json, "$", problems);
+    expect(problems).toEqual([]);
+  });
+});
+
+describe("estimateCostUsd", () => {
+  it("returns null for an unpriced model", () => expect(estimateCostUsd("some-model", { input: 1, cachedInput: 0, output: 1 })).toBeNull());
+});
+
 describe("normalizeAnalysis", () => {
   it("recomputes checklist score from steps, drops out-of-range evidence, truncates lists", () => {
     const raw = sample();
@@ -82,7 +112,7 @@ describe("analyzeTranscript", () => {
         content: [{ type: "text", text: JSON.stringify(sample()) }],
         finishReason: { unified: "stop", raw: undefined },
         usage: {
-          inputTokens: { total: 1200, noCache: 1200, cacheRead: undefined, cacheWrite: undefined },
+          inputTokens: { total: 1200, noCache: 200, cacheRead: 1000, cacheWrite: undefined },
           outputTokens: { total: 300, text: 300, reasoning: undefined },
         },
         warnings: [],
@@ -90,8 +120,11 @@ describe("analyzeTranscript", () => {
     });
     const r = await analyzeTranscript({ segments, facts: FACTS, criteria: DEFAULT_CRITERIA, meta }, { model });
     expect(r.result.verdict).toContain("ботоксу");
-    expect(r.usage).toEqual({ input: 1200, output: 300 });
+    expect(r.usage).toEqual({ input: 1200, cachedInput: 1000, output: 300 });
     expect(r.model).toBe(MODEL_ID);
+    expect(MODEL_ID).toBe("gpt-5.5");
+    // 200 uncached × $5 + 1000 cached × $0.5 + 300 out × $30, per 1M
+    expect(r.costUsd).toBeCloseTo((200 * 5 + 1000 * 0.5 + 300 * 30) / 1e6, 10);
     expect(r.promptVersion).toBe(PROMPT_VERSION);
   });
   it("refuses an empty transcript", async () => {

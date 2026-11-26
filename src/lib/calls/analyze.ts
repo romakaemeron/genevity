@@ -1,13 +1,38 @@
 import { generateText, Output, type LanguageModel } from "ai";
-import { gateway } from "@ai-sdk/gateway";
+import { openai } from "@ai-sdk/openai";
 import { CallAnalysisModelSchema, CallAnalysisSchema, type CallAnalysis, type CallAnalysisDraft } from "./analysis-schema";
 import type { CriterionDef } from "./criteria";
 import { UNGRADED_TYPES } from "./scoring";
 import type { CallDirection, Segment } from "./types";
 
-export const MODEL_ID = "anthropic/claude-sonnet-5-5";
+/**
+ * OpenAI model for call analysis (user decision 2026-11-26: OpenAI via OPENAI_API_KEY, not the gateway).
+ * Default: gpt-5.5, the most capable general model known to the installed @ai-sdk/openai (3.0.65).
+ * Override with CALLS_ANALYSIS_MODEL. This id is what gets stored as `model` on each analysis.
+ */
+export const DEFAULT_ANALYSIS_MODEL = "gpt-5.5";
+export const MODEL_ID = process.env.CALLS_ANALYSIS_MODEL?.trim() || DEFAULT_ANALYSIS_MODEL;
+
+/**
+ * USD per 1M tokens (OpenAI standard tier, developers.openai.com/api/docs/models/gpt-5.5, checked 2026-11-26).
+ * Cached input is billed at the cached rate; reasoning tokens are billed as output.
+ * A model missing here gets costUsd = null rather than a wrong number.
+ */
+export const MODEL_PRICING_USD_PER_1M: Record<string, { input: number; cachedInput: number; output: number }> = {
+  "gpt-5.5": { input: 5, cachedInput: 0.5, output: 30 },
+  "gpt-5.5-2026-04-23": { input: 5, cachedInput: 0.5, output: 30 },
+};
+
+export function estimateCostUsd(
+  model: string, usage: { input: number; cachedInput: number; output: number },
+): number | null {
+  const p = MODEL_PRICING_USD_PER_1M[model];
+  if (!p) return null;
+  const uncached = Math.max(0, usage.input - usage.cachedInput);
+  return (uncached * p.input + usage.cachedInput * p.cachedInput + usage.output * p.output) / 1_000_000;
+}
 /** Bump whenever the system prompt, criteria rendering or schema semantics change. */
-export const PROMPT_VERSION = "2026-11-26.1";
+export const PROMPT_VERSION = "2026-11-26.4";
 
 export type AnalysisMeta = { direction: CallDirection; startedAt: Date; billsec: number; isNewCaller: boolean };
 export type AnalysisInput = { segments: Segment[]; facts: string; criteria: CriterionDef[]; meta: AnalysisMeta };
@@ -65,13 +90,14 @@ const SYSTEM_PROMPT = `You are the head of patient sales and the call coach at G
 6. missedRevenue: only concrete opportunities that fit this caller: a consultation not offered, a warm caller not given a time, no next step, a complementary service from CLINIC FACTS that matches the caller's stated goal, a course or package where the procedure is done in courses. Medicine first: never suggest selling something the caller does not need. Nothing missed → [].
 7. criteria: exactly one entry per criterion key listed in CRITERIA.
    - checklist: return steps with the given labels; done = true or false, or null when the step does not fit this call (e.g. the address when nothing was booked; need-finding questions when the patient called to reschedule).
-   - judged: 0–100, or null when the criterion does not apply to this call.
+   - judged: 0–100, or null when the criterion does not apply to this call. steps = null for judged and redflag criteria.
    - A step or criterion that does not fit this call is null, NOT 0. 0 means it applied and was completely missed.
    - Scale: 90–100 exemplary; 70–89 good with small gaps; 50–69 gaps that cost conversion; below 50 a serious failure.
    - redflag criterion: 100 if there is no red flag, 0 if there is one.
+   - Read each criterion's description for when it applies. In particular next_step judges the fallback when NO booking was made: it is null when the call ended with a booking, or when a service call was fully resolved and nothing further was needed.
    - evidence: segment indices that support the judgement. comment: one specific sentence about THIS call, not a definition of the criterion.
 8. redFlags, medical safety only: diagnosing or prescribing by phone; saying a procedure is safe or suitable for a specific medical condition without a doctor; downplaying alarming symptoms (severe pain, bleeding, allergic reaction, fever after a procedure) instead of directing the caller to a doctor urgently or to 103; disclosing another patient's data; guaranteeing a result. Not a red flag: general information from CLINIC FACTS, recommending a consultation, «лікар підбере індивідуально».
-9. facts: every concrete claim the operator made about prices, doctors, services, equipment, address, hours or promotions. correct = matches CLINIC FACTS (a price inside a listed range or above a listed «від» counts as correct); wrong = CLINIC FACTS clearly contradicts it (a different price for the same item, a wrong address); unverified = CLINIC FACTS does not cover it. A fact that is missing from CLINIC FACTS is "unverified", never "wrong". Do not penalise unverified facts.
+9. facts: every concrete claim the operator made about the clinic's offer: prices, which doctor does what, services, equipment, address, hours, availability, parking, preparation, promotions. Skip non-claims: the clinic's name, the operator's own name, greetings, and anything only the caller said. correct = matches CLINIC FACTS (a price inside a listed range or above a listed «від» counts as correct); wrong = CLINIC FACTS states something different about the SAME item (a different price for the same listed service, different opening hours); unverified = CLINIC FACTS does not cover it. A fact that is missing from CLINIC FACTS is "unverified", never "wrong": an extra address or location, a doctor or service not in the list, a schedule detail may all be real (the list is incomplete, the clinic may work with partner locations or new staff). Do not penalise unverified facts.
 10. Attribution: heardOperatorName is the name the employee said about herself, in the Ukrainian nominative (e.g. «Ірина», «Софія»), correcting obvious transcription slips; null if she did not say it. introducedName = true only if she said her own name. speakerIsAdmin = false when the employee is clearly medical staff (answers clinical questions as staff, says she is a nurse, speaks about her own procedures with the patient).
 
 # Improvements and better phrases (the most important part)
@@ -144,7 +170,7 @@ export function normalizeAnalysis(raw: CallAnalysisDraft, criteria: CriterionDef
   const outCriteria = active.map((def) => {
     const c = byKey.get(def.key);
     const evidence = [...new Set((c?.evidence ?? []).filter(isIdx))];
-    const steps = c?.steps?.map((s) => ({ label: s.label, done: s.done }));
+    const steps = c?.steps ? c.steps.map((s) => ({ label: s.label, done: s.done })) : undefined;
     let score: number | null = c?.score == null ? null : clampScore(c.score);
     if (def.kind === "checklist" && steps && steps.length) {
       const applicable = steps.filter((s) => s.done !== null);
@@ -175,24 +201,42 @@ export function normalizeAnalysis(raw: CallAnalysisDraft, criteria: CriterionDef
   return CallAnalysisSchema.parse(result);
 }
 
+export type AnalysisUsage = { input: number; cachedInput: number; output: number };
+
 export async function analyzeTranscript(
   args: AnalysisInput,
   opts: { model?: LanguageModel; abortSignal?: AbortSignal } = {},
-): Promise<{ result: CallAnalysis; usage: { input: number; output: number }; model: string; promptVersion: string }> {
+): Promise<{ result: CallAnalysis; usage: AnalysisUsage; costUsd: number | null; model: string; promptVersion: string }> {
   if (args.segments.length === 0) throw new Error("Empty transcript: nothing to analyse");
   const { system, prompt } = buildAnalysisPrompt(args);
   const res = await generateText({
-    model: opts.model ?? gateway(MODEL_ID),
-    // System prompt + clinic facts are identical across calls: cache them (helps backfills).
-    system: { role: "system", content: system, providerOptions: { anthropic: { cacheControl: { type: "ephemeral" } } } },
+    model: opts.model ?? openai(MODEL_ID),
+    // Static instructions + criteria + clinic facts come first and are identical across calls,
+    // so OpenAI's automatic prefix caching applies; the per-call transcript goes last.
+    system,
     prompt,
-    output: Output.object({ schema: CallAnalysisModelSchema }),
-    maxOutputTokens: 8000,
+    output: Output.object({ schema: CallAnalysisModelSchema, name: "call_analysis" }),
+    // Reasoning tokens count against this limit too.
+    maxOutputTokens: 20_000,
+    providerOptions: {
+      openai: {
+        strictJsonSchema: true,
+        store: false, // transcripts are medical data: don't keep the response on OpenAI's side
+        reasoningEffort: "medium",
+        promptCacheKey: `calls-analysis-${PROMPT_VERSION}`,
+      },
+    },
     abortSignal: opts.abortSignal,
   });
+  const usage: AnalysisUsage = {
+    input: res.usage.inputTokens ?? 0,
+    cachedInput: res.usage.inputTokenDetails?.cacheReadTokens ?? 0,
+    output: res.usage.outputTokens ?? 0,
+  };
   return {
     result: normalizeAnalysis(res.output, args.criteria, args.segments.length),
-    usage: { input: res.usage.inputTokens ?? 0, output: res.usage.outputTokens ?? 0 },
+    usage,
+    costUsd: estimateCostUsd(MODEL_ID, usage),
     model: MODEL_ID,
     promptVersion: PROMPT_VERSION,
   };
