@@ -85,6 +85,15 @@ describe("parseScribeResponse", () => {
     expect([...starts].sort((a, b) => a - b)).toEqual(starts);
   });
 
+  it("never moves a non-overlapping answer «Так.»", () => {
+    const r = parseScribeResponse({
+      language_code: "ukr",
+      words: [...w("Вам", 1.0, 1.3, 0), ...w("зручно", 1.3, 1.8, 0), ...w("Так.", 2.0, 2.3, 1),
+        ...w("Записую.", 2.5, 3.0, 0)],
+    });
+    expect(r.segments.map((s) => `${s.speaker}:${s.text}`)).toEqual(["ch0:Вам зручно", "ch1:Так.", "ch0:Записую."]);
+  });
+
   it("joins a moved backchannel with the same speaker's next turn", () => {
     const r = parseScribeResponse({
       language_code: "ukr",
