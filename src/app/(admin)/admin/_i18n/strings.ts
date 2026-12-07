@@ -129,7 +129,7 @@ const uk = {
       competitor: "Інша клініка", no_need: "Немає потреби", other: "Інше",
     } as Record<string, string>,
     period: {
-      week: "Тиждень", month: "Місяць", custom: "Свій період", from: "З", to: "По", apply: "Показати",
+      all: "Весь час", week: "Тиждень", month: "Місяць", custom: "Свій період", from: "З", to: "По", apply: "Показати",
       label: "Період",
     },
     overviewPage: {
@@ -990,7 +990,7 @@ const ru: typeof uk = {
       competitor: "Другая клиника", no_need: "Нет потребности", other: "Другое",
     } as Record<string, string>,
     period: {
-      week: "Неделя", month: "Месяц", custom: "Свой период", from: "С", to: "По", apply: "Показать",
+      all: "Всё время", week: "Неделя", month: "Месяц", custom: "Свой период", from: "С", to: "По", apply: "Показать",
       label: "Период",
     },
     overviewPage: {
@@ -1849,7 +1849,7 @@ const en: typeof uk = {
       competitor: "Another clinic", no_need: "No need", other: "Other",
     } as Record<string, string>,
     period: {
-      week: "Week", month: "Month", custom: "Custom", from: "From", to: "To", apply: "Show",
+      all: "All time", week: "Week", month: "Month", custom: "Custom", from: "From", to: "To", apply: "Show",
       label: "Period",
     },
     overviewPage: {
