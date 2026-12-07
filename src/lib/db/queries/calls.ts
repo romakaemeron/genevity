@@ -500,16 +500,22 @@ export interface CallExportRow {
   externalNumber: string | null;
 }
 
-/** All synced calls in [from, to), newest first, for the CSV export (metadata-only rows included). */
-export async function fetchCallsForExport(from: Date, to: Date): Promise<CallExportRow[]> {
+export const CALL_EXPORT_MAX_ROWS = 20_000;
+
+/**
+ * Synced calls in [from, to), newest first, for the CSV export (metadata-only rows included),
+ * capped at CALL_EXPORT_MAX_ROWS; `truncated` says whether more rows exist.
+ */
+export async function fetchCallsForExport(from: Date, to: Date): Promise<{ rows: CallExportRow[]; truncated: boolean }> {
   const rows = await sql`
     SELECT c.started_at, c.direction, o.name AS operator_name, c.attribution_method, c.call_type, c.outcome, c.score,
       c.introduced_name, c.verdict, c.external_number
     FROM calls c LEFT JOIN call_operators o ON o.id = c.operator_id
     WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
     ORDER BY c.started_at DESC
-    LIMIT 20000`;
-  return rows.map((r) => ({
+    LIMIT ${CALL_EXPORT_MAX_ROWS + 1}`;
+  const truncated = rows.length > CALL_EXPORT_MAX_ROWS;
+  const mapped = rows.slice(0, CALL_EXPORT_MAX_ROWS).map((r) => ({
     startedAt: new Date(r.started_at as string),
     direction: r.direction as CallDirection,
     operatorName: (r.operator_name as string | null) ?? null,
@@ -521,4 +527,5 @@ export async function fetchCallsForExport(from: Date, to: Date): Promise<CallExp
     verdict: (r.verdict as string | null) ?? null,
     externalNumber: (r.external_number as string | null) ?? null,
   }));
+  return { rows: mapped, truncated };
 }

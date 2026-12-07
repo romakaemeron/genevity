@@ -1,7 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { type NextRequest, NextResponse } from "next/server";
 import { routing } from "@/i18n/routing";
-import { canAccessPath, isCallsPagePath, isFullRole, landingPathFor } from "@/lib/auth/roles";
+import { canAccessPath, isFullRole, landingPathFor } from "@/lib/auth/roles";
 import { readSessionRole } from "@/lib/auth/session-edge";
 import {
   getComposedEpoch,
@@ -20,6 +20,9 @@ function isAdminPath(pathname: string) {
 function isCardPath(pathname: string) {
   return pathname === "/card" || pathname.startsWith("/card/");
 }
+
+/** The one write endpoint of the Дзвінки section (POST { name, input }). */
+const CALLS_ACTION_PATH = "/api/admin/calls/action";
 
 function isAdminApiPath(pathname: string) {
   return pathname.startsWith("/api/admin/");
@@ -44,19 +47,21 @@ async function roleGate(request: NextRequest, host: string, pathname: string) {
   if (isFullRole(role)) return null;
 
   const deny = () => new NextResponse("Forbidden", { status: 403 });
-  // `callcenter` works in the Дзвінки section through server actions and forms; they post to the
-  // page path, so writes are allowed only there (the actions still check the role themselves).
-  const callsWrite = role === "callcenter" && isCallsPagePath(effective) && canAccessPath(role, effective);
-  // Other restricted roles need no server actions on any path (logout is a plain route handler).
-  if (isAction) return callsWrite ? null : deny();
+  // Restricted roles (frontdesk, callcenter) get NO server actions, on any path. A next-action id
+  // selects the function regardless of the page it is posted to, and many CMS actions do not check
+  // the role themselves, so the path cannot be used to scope actions. Fail closed.
+  if (isAction) return deny();
   if (!gated) return null;
 
-  // Restricted roles may only read; the one write they need is logging out.
+  // Restricted roles may only read. The writes they need: logging out (a plain route handler) and,
+  // for callcenter, the single allow-listed calls action route (which checks the role itself).
   const method = request.method;
   const isRead = method === "GET" || method === "HEAD";
   if (!isRead) {
-    if (callsWrite) return null;
-    return method === "POST" && effective === "/admin/logout" ? null : deny();
+    if (method !== "POST") return deny();
+    if (effective === "/admin/logout") return null;
+    if (role === "callcenter" && effective === CALLS_ACTION_PATH) return null;
+    return deny();
   }
 
   if (canAccessPath(role, effective)) return null;

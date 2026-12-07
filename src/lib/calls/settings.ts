@@ -12,7 +12,15 @@ export const callsSettingsSchema = z.object({
     .array(z.string().trim().regex(/^\d{1,10}$/, "Лінія — лише цифри"))
     .min(1, "Вкажіть хоча б одну лінію")
     .max(20)
-    .transform((l) => [...new Set(l)]),
+    .transform((l) => [...new Set(l)])
+    // Only lines this deployment is allowed to analyse (global constraint: BINOTEL_LINES); read at parse time.
+    .superRefine((lines, ctx) => {
+      const allowed = new Set(getCallsConfig().lines);
+      const bad = lines.filter((l) => !allowed.has(l));
+      if (bad.length) {
+        ctx.addIssue({ code: "custom", message: `Лінія не дозволена: ${bad.join(", ")} (дозволено: ${[...allowed].join(", ") || "жодної"})` });
+      }
+    }),
   minSeconds: z.number().int().min(0).max(600),
   analyzeDirections: z
     .array(z.enum(["in", "out"]))

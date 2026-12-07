@@ -1,13 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useTransition } from "react";
 import { RefreshCw } from "lucide-react";
 import { toast } from "sonner";
 import NativeButton from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
-import { syncNow } from "../../_actions/calls";
+import { callsAction } from "./calls-action";
 import { useAdminLocale } from "../../_i18n/context";
 
 const TABS = [
@@ -28,13 +28,15 @@ export default function CallsNav() {
   const { t } = useAdminLocale();
   const s = t.callsSection;
   const [pending, startTransition] = useTransition();
+  const router = useRouter();
 
   function sync() {
     startTransition(async () => {
       try {
-        const res = await syncNow();
+        const res = await callsAction("syncNow", {});
         if (res.ok) toast.success(s.syncDone(res.inserted, res.processed));
         else toast.error(`${s.syncFailed}: ${res.error ?? ""}`.trim());
+        router.refresh();
       } catch {
         toast.error(s.syncFailed);
       }

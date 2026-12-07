@@ -10,7 +10,6 @@ import {
   BookOpen, DollarSign, Users, ScrollText, Star, BarChart2, HelpCircle,
   Newspaper, BadgePercent, PhoneCall,
 } from "lucide-react";
-import { logout } from "../_actions/auth";
 import Button from "@/components/ui/Button";
 import {
   Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupLabel,
@@ -195,7 +194,8 @@ export default function AdminSidebar({ userName, role, counts = {} }: Props) {
               <p className="text-[10px] text-sidebar-foreground/40 capitalize leading-tight">{role}</p>
             </div>
           </div>
-          <form action={logout}>
+          {/* Plain route handler, not a server action: restricted roles (callcenter) get no server actions. */}
+          <form method="post" action="/admin/logout">
             <Button variant="outline-light" icon size="sm" type="submit" title={t.common.logout} ariaLabel={t.common.logout}>
               <LogOut size={14} />
             </Button>

@@ -100,6 +100,7 @@ const uk = {
       date: "Дата (Київ)", direction: "Напрямок", operator: "Оператор", method: "Як визначено оператора", type: "Тип",
       outcome: "Результат", score: "Оцінка", introducedName: "Назвала ім'я", verdict: "Висновок", phone: "Телефон",
       yes: "так", no: "ні",
+      truncated: (n: number) => `Увага: експорт обмежено першими ${n} рядками. Звузьте період, щоб отримати решту.`,
     },
   },
   common: {
@@ -647,6 +648,7 @@ const ru: typeof uk = {
       date: "Дата (Киев)", direction: "Направление", operator: "Оператор", method: "Как определён оператор", type: "Тип",
       outcome: "Результат", score: "Оценка", introducedName: "Назвала имя", verdict: "Вывод", phone: "Телефон",
       yes: "да", no: "нет",
+      truncated: (n: number) => `Внимание: экспорт ограничен первыми ${n} строками. Сузьте период, чтобы получить остальное.`,
     },
   },
   common: {
@@ -1192,6 +1194,7 @@ const en: typeof uk = {
       date: "Date (Kyiv)", direction: "Direction", operator: "Operator", method: "Attribution", type: "Type",
       outcome: "Outcome", score: "Score", introducedName: "Introduced name", verdict: "Verdict", phone: "Phone",
       yes: "yes", no: "no",
+      truncated: (n: number) => `Note: the export was capped at the first ${n} rows. Narrow the period to get the rest.`,
     },
   },
   common: {
