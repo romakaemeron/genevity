@@ -58,7 +58,12 @@ function parseYmd(s: string | undefined): [number, number, number] | null {
 }
 
 /** Kyiv-aligned period [from, to) plus the equally long period right before it. Custom `to` is inclusive. */
-export function periodRange(kind: "week" | "month" | "custom", now: Date, from?: string, to?: string): PeriodRange {
+export function periodRange(kind: "all" | "week" | "month" | "custom", now: Date, from?: string, to?: string): PeriodRange {
+  if (kind === "all") {
+    // Whole history: from before the first synced call up to tomorrow; no previous period to compare.
+    const start = new Date("2020-01-01T00:00:00Z");
+    return { from: start, to: new Date(now.getTime() + 86_400_000), prevFrom: start, prevTo: start };
+  }
   if (kind === "custom") {
     const f = parseYmd(from);
     const t = parseYmd(to);

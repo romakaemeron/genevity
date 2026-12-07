@@ -4,7 +4,8 @@ import type { CallListConditions } from "./list-sql";
 
 /** Filters of the Дзвінки list (and the overview period), all carried in the URL query. */
 export interface CallListFilter {
-  period: "week" | "month" | "custom";
+  /** "all" = whole history (the list's default); the overview defaults to "week". */
+  period: "all" | "week" | "month" | "custom";
   /** YYYY-MM-DD (Kyiv), only with period = custom; `to` is inclusive. */
   from?: string;
   to?: string;
@@ -41,13 +42,13 @@ function score(v: string | undefined): number | undefined {
   return Math.min(100, Math.max(0, Number(v)));
 }
 
-export function parseCallListFilter(p: Params): CallListFilter {
+export function parseCallListFilter(p: Params, defaultPeriod: "week" | "all" = "week"): CallListFilter {
   const from = first(p.from);
   const to = first(p.to);
-  const rawPeriod = first(p.period) ?? (from || to ? "custom" : "week");
-  const f: CallListFilter = { period: "week", redFlag: false, needsReview: false, all: false, page: 1 };
+  const rawPeriod = first(p.period) ?? (from || to ? "custom" : defaultPeriod);
+  const f: CallListFilter = { period: defaultPeriod, redFlag: false, needsReview: false, all: false, page: 1 };
 
-  if (rawPeriod === "month") f.period = "month";
+  if (rawPeriod === "month" || rawPeriod === "week" || rawPeriod === "all") f.period = rawPeriod;
   if (rawPeriod === "custom" && from && to && YMD_RE.test(from) && YMD_RE.test(to) && from <= to) {
     Object.assign(f, { period: "custom", from, to });
   }
@@ -78,7 +79,8 @@ export function parseCallListFilter(p: Params): CallListFilter {
 }
 
 /**
- * Query string (no leading "?") for the filter with `overrides` applied. Defaults are omitted.
+ * Query string (no leading "?") for the filter with `overrides` applied. Defaults are omitted, except
+ * `period`: it is always written, because the list and the overview default to different periods.
  * Overriding any filter (without an explicit `page`) resets the page, since the result set changes.
  */
 export function callListQuery(f: CallListFilter, overrides: Partial<CallListFilter> = {}): string {
@@ -86,7 +88,7 @@ export function callListQuery(f: CallListFilter, overrides: Partial<CallListFilt
   const changesResults = Object.keys(overrides).some((k) => k !== "page");
   if (changesResults && !("page" in overrides)) next.page = 1;
   const q = new URLSearchParams();
-  if (next.period !== "week") q.set("period", next.period);
+  q.set("period", next.period);
   if (next.period === "custom" && next.from && next.to) {
     q.set("from", next.from);
     q.set("to", next.to);

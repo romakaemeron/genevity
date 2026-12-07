@@ -50,19 +50,34 @@ describe("parseCallListFilter", () => {
   });
 });
 
+describe("default period", () => {
+  it("the list defaults to all time, the overview to the week; an explicit period wins", () => {
+    expect(parseCallListFilter({}, "all").period).toBe("all");
+    expect(parseCallListFilter({}).period).toBe("week");
+    expect(parseCallListFilter({ period: "week" }, "all").period).toBe("week");
+    expect(parseCallListFilter({ period: "all" }).period).toBe("all");
+    // An invalid custom range falls back to the page's default.
+    expect(parseCallListFilter({ period: "custom", from: "x" }, "all").period).toBe("all");
+  });
+  it("links always carry the period, so a week drill-down from the overview stays a week", () => {
+    expect(callListQuery(parseCallListFilter({}))).toContain("period=week");
+    expect(callListQuery(parseCallListFilter({}, "all"))).toBe("period=all");
+  });
+});
+
 describe("callListQuery", () => {
   it("round-trips through the parser and omits defaults", () => {
     const f = parseCallListFilter({ period: "custom", from: "2026-11-10", to: "2026-11-20", operator: OP, scoreMin: "50", redFlag: "1", page: "2" });
     const qs = callListQuery(f);
     expect(qs).not.toContain("needsReview");
     expect(parseCallListFilter(Object.fromEntries(new URLSearchParams(qs)))).toEqual(f);
-    expect(callListQuery(parseCallListFilter({}))).toBe("");
+    expect(callListQuery(parseCallListFilter({}))).toBe("period=week");
   });
 
   it("applies overrides and resets the page when a filter changes", () => {
     const f = parseCallListFilter({ outcome: "booked", page: "4" });
-    expect(callListQuery(f, { outcome: undefined })).toBe("");
-    expect(callListQuery(f, { page: 5 })).toBe("outcome=booked&page=5");
+    expect(callListQuery(f, { outcome: undefined })).toBe("period=week");
+    expect(callListQuery(f, { page: 5 })).toBe("period=week&outcome=booked&page=5");
   });
 
   it("exposes the page size", () => {
