@@ -7,10 +7,11 @@ const q = vi.hoisted(() => ({
 }));
 vi.mock("@/lib/db/client", () => ({ sql: vi.fn(async () => []) }));
 vi.mock("@/lib/db/queries/calls", () => q);
+vi.mock("./criteria", () => ({ loadCriteria: vi.fn(async () => [{ key: "value", title: "Цінність" }]) }));
 vi.mock("./settings", () => ({ getCallsSettings: vi.fn(async () => ({ lines: ["701"] })) }));
 
 import {
-  periodRange, summariseConversion, getOverview, getOperatorProfile, getIntroCompliance, kyivDateStr,
+  periodRange, summariseConversion, getOverview, shapeIntroCompliance, shapeOverview, getOperatorProfile, getIntroCompliance, kyivDateStr,
 } from "./metrics";
 import type { CallAggRow } from "@/lib/db/queries/calls";
 
@@ -121,23 +122,22 @@ describe("getOverview", () => {
 
 describe("getOperatorProfile", () => {
   it("trend, criteria vs team, habits", async () => {
-    const imp = (issue: string) => ({ issue, impact: "high" });
+    const sc = (v: number) => [{ key: "value", score: v }, { key: "greeting", score: 100 }];
     q.fetchCallAggRows.mockResolvedValue([
-      row({ id: "1", startedAt: new Date("2026-11-10T10:00:00Z"), outcome: "booked", score: 80,
-        improvements: [imp("Не запропонувала запис"), imp("Без цінності")], criteria: [{ key: "value", score: 50 }] }),
-      row({ id: "2", startedAt: new Date("2026-11-18T10:00:00Z"), score: 40,
-        improvements: [imp("Не запропонувала запис ")], criteria: [{ key: "value", score: 25 }] }),
-      row({ id: "3", startedAt: new Date("2026-11-19T10:00:00Z"), operatorId: "sofia", operatorName: "Софія", score: 90,
-        criteria: [{ key: "value", score: 100 }] }),
+      row({ id: "1", startedAt: new Date("2026-11-10T10:00:00Z"), outcome: "booked", score: 80, criteria: sc(50) }),
+      row({ id: "2", startedAt: new Date("2026-11-18T10:00:00Z"), score: 40, criteria: sc(25) }),
+      row({ id: "4", startedAt: new Date("2026-11-18T11:00:00Z"), score: 40, criteria: sc(59) }),
+      row({ id: "5", startedAt: new Date("2026-11-18T12:00:00Z"), score: 40, criteria: sc(60) }),
+      row({ id: "3", startedAt: new Date("2026-11-19T10:00:00Z"), operatorId: "sofia", operatorName: "Софія", score: 90, criteria: sc(100) }),
     ]);
     const p = await getOperatorProfile("irina", periodRange("month", new Date("2026-11-25T10:00:00Z")));
-    expect(p.summary?.calls).toBe(2);
+    expect(p.summary?.calls).toBe(4);
     expect(p.trend.map((t) => t.weekStart)).toEqual(["2026-11-09", "2026-11-16"]);
     expect(p.trend[0]).toMatchObject({ avgScore: 80, conversion: 1 });
-    expect(p.criteria).toEqual([{ key: "value", operatorAvg: 37.5, teamAvg: expect.closeTo(58.333, 2) }]);
-    expect(p.habits[0]).toEqual({ issue: "Не запропонувала запис", count: 2, callIds: ["1", "2"] });
-    expect(p.habits).toHaveLength(2);
-    expect(p.calls.map((c) => c.id)).toEqual(["2", "1"]);
+    expect(p.criteria.find((c) => c.key === "value")).toMatchObject({ operatorAvg: 48.5 });
+    // value < 60 on 3 of 4 calls (lowest first); greeting never low; a single low call would not qualify
+    expect(p.habits).toEqual([{ key: "value", title: "Цінність", count: 3, total: 4, callIds: ["2", "1", "4"] }]);
+    expect(p.calls.map((c) => c.id)).toEqual(["5", "4", "2", "1"]);
   });
 });
 
@@ -156,6 +156,23 @@ describe("getIntroCompliance", () => {
     expect(all).toContainEqual({ date: "2026-11-25", operatorId: "irina", calls: 1, introduced: 1 });
     const one = await getIntroCompliance("sofia", r);
     expect(one).toEqual([{ date: "2026-11-24", operatorId: "sofia", calls: 1, introduced: 1 }]);
+  });
+});
+
+describe("intro definition", () => {
+  it("manual call with introduced_name=false is a miss, in calendar and introRate alike", async () => {
+    const rows = [
+      row({ id: "1", attributionMethod: "manual", introducedName: false, missedIntroBy: null }),
+      row({ id: "2", attributionMethod: "manual", introducedName: true }),
+      // shift owner irina stayed silent, sofia answered: charged to irina
+      row({ id: "3", operatorId: "sofia", operatorName: "Софія", introducedName: false, missedIntroBy: "irina" }),
+      row({ id: "4", operatorId: null, operatorName: null, attributionMethod: "unknown", introducedName: false }),
+    ];
+    expect(shapeIntroCompliance(null, rows)).toEqual([{ date: "2026-11-24", operatorId: "irina", calls: 3, introduced: 1 }]);
+    q.fetchLineCounts.mockResolvedValue({ answered: 0, missed: 0 });
+    q.getWeeklyBriefing.mockResolvedValue(null);
+    const o = shapeOverview(rows, [], { answered: 0, missed: 0 }, { answered: 0, missed: 0 }, null);
+    expect(o.operators.find((x) => x.operatorId === "irina")?.introRate).toBeCloseTo(1 / 3);
   });
 });
 

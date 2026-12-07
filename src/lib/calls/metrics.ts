@@ -1,6 +1,7 @@
 import {
   fetchCallAggRows, fetchLineCounts, getWeeklyBriefing, type CallAggRow,
 } from "@/lib/db/queries/calls";
+import { loadCriteria } from "./criteria";
 import { isConversionEligible } from "./scoring";
 import { getCallsSettings } from "./settings";
 import type { CallOutcome, CallType } from "./types";
@@ -95,9 +96,12 @@ type ConvRow = { callType: CallType | null; graded: boolean; outcome: CallOutcom
 const ratio = (num: number, den: number): number | null => (den === 0 ? null : num / den);
 const mean = (xs: number[]): number | null => (xs.length === 0 ? null : xs.reduce((a, b) => a + b, 0) / xs.length);
 
+const eligibleRows = (rows: ConvRow[]) =>
+  rows.filter((r) => r.callType !== null && r.graded && isConversionEligible(r.callType));
+
 /** booked / (conversion-eligible AND graded), overall and per direction (direction from the type prefix). */
 export function summariseConversion(rows: ConvRow[]): Conversion {
-  const el = rows.filter((r) => r.callType !== null && r.graded && isConversionEligible(r.callType));
+  const el = eligibleRows(rows);
   const booked = (xs: ConvRow[]) => xs.filter((r) => r.outcome === "booked").length;
   const ins = el.filter((r) => !r.callType!.startsWith("out_"));
   const outs = el.filter((r) => r.callType!.startsWith("out_"));
@@ -110,7 +114,7 @@ export function summariseConversion(rows: ConvRow[]): Conversion {
 }
 
 function callbackRate(rows: ConvRow[]): number | null {
-  const el = rows.filter((r) => r.callType !== null && r.graded && isConversionEligible(r.callType));
+  const el = eligibleRows(rows);
   return ratio(el.filter((r) => r.outcome === "callback_agreed").length, el.length);
 }
 
@@ -133,13 +137,29 @@ export interface Summary {
   calls: number; conversion: Conversion; callbackRate: number | null; avgScore: number | null; introRate: number | null;
 }
 
-function summarise(rows: CallAggRow[]): Summary {
+/**
+ * One definition of "introduced" for the Overview and the calendar. A call counts for the operator whose
+ * greeting it was: `missed_intro_by` when set (the shift owner who stayed silent), else the attributed operator.
+ * Calls without an operator are excluded; introduced = introduced_name === true.
+ */
+const introTarget = (r: CallAggRow): string | null =>
+  r.attributionMethod === "unknown" ? null : (r.missedIntroBy ?? r.operatorId);
+
+function introRateFor(rows: CallAggRow[], operatorId: string | null): number | null {
+  const mine = rows.filter((r) => {
+    const t = introTarget(r);
+    return t !== null && (operatorId === null || t === operatorId);
+  });
+  return ratio(mine.filter((r) => r.introducedName === true).length, mine.length);
+}
+
+function summarise(rows: CallAggRow[], introRate: number | null = introRateFor(rows, null)): Summary {
   return {
     calls: rows.length,
     conversion: summariseConversion(rows),
     callbackRate: callbackRate(rows),
     avgScore: mean(rows.filter((r) => r.graded && r.score !== null).map((r) => r.score as number)),
-    introRate: ratio(rows.filter((r) => r.introducedName === true).length, rows.length),
+    introRate,
   };
 }
 
@@ -162,7 +182,7 @@ function operatorSummaries(rows: CallAggRow[]): OperatorSummary[] {
   for (const r of individual(rows)) (by.get(r.operatorId!) ?? by.set(r.operatorId!, []).get(r.operatorId!)!).push(r);
   return [...by].map(([operatorId, rs]) => {
     const avgs = [...criteriaAvgs(rs)].sort((a, b) => a[1] - b[1]);
-    return { operatorId, name: rs[0].operatorName ?? "—", ...summarise(rs), topWeakness: avgs[0]?.[0] ?? null };
+    return { operatorId, name: rs[0].operatorName ?? "—", ...summarise(rs, introRateFor(individual(rows), operatorId)), topWeakness: avgs[0]?.[0] ?? null };
   }).sort((a, b) => b.calls - a.calls || a.name.localeCompare(b.name));
 }
 
@@ -259,17 +279,41 @@ export async function getOverview(r: PeriodRange): Promise<Overview> {
 // Operator profile
 // ---------------------------------------------------------------------------
 
+export interface Habit { key: string; title: string; count: number; total: number; callIds: string[]; example?: string }
+const HABIT_BELOW = 60;
+const HABIT_MIN_COUNT = 2;
+
+/** Criteria the operator repeatedly scores low on (< 60, at least 2 calls), most frequent first. */
+function deriveHabits(mine: CallAggRow[], titles: Map<string, string>): Habit[] {
+  const per = new Map<string, { total: number; low: { id: string; score: number }[] }>();
+  for (const r of mine) {
+    if (!r.graded) continue;
+    for (const c of r.criteria) {
+      if (c.score === null) continue;
+      const e = per.get(c.key) ?? { total: 0, low: [] };
+      e.total++;
+      if (c.score < HABIT_BELOW) e.low.push({ id: r.id, score: c.score });
+      per.set(c.key, e);
+    }
+  }
+  return [...per].filter(([, e]) => e.low.length >= HABIT_MIN_COUNT)
+    .sort((a, b) => b[1].low.length - a[1].low.length || a[0].localeCompare(b[0]))
+    .slice(0, 3)
+    .map(([key, e]) => ({
+      key, title: titles.get(key) ?? key, count: e.low.length, total: e.total,
+      callIds: [...e.low].sort((x, y) => x.score - y.score).slice(0, 3).map((x) => x.id),
+    }));
+}
+
 export interface OperatorProfile {
   summary: OperatorSummary | null;
   trend: { weekStart: string; calls: number; avgScore: number | null; conversion: number | null }[];
   criteria: { key: string; operatorAvg: number; teamAvg: number | null }[];
-  habits: { issue: string; count: number; callIds: string[] }[];
+  habits: Habit[];
   calls: CallListItem[];
 }
 
-const normIssue = (s: string) => s.trim().replace(/\s+/g, " ").toLowerCase();
-
-export function shapeOperatorProfile(operatorId: string, all: CallAggRow[]): OperatorProfile {
+export function shapeOperatorProfile(operatorId: string, all: CallAggRow[], titles: Map<string, string> = new Map()): OperatorProfile {
   const mine = individual(all).filter((r) => r.operatorId === operatorId);
   const summary = operatorSummaries(mine)[0] ?? null;
 
@@ -288,29 +332,15 @@ export function shapeOperatorProfile(operatorId: string, all: CallAggRow[]): Ope
   const criteria = [...mineAvg].map(([key, operatorAvg]) => ({ key, operatorAvg, teamAvg: teamAvg.get(key) ?? null }))
     .sort((a, b) => a.key.localeCompare(b.key));
 
-  const issues = new Map<string, { issue: string; count: number; high: number; callIds: string[] }>();
-  for (const r of mine) {
-    const seen = new Set<string>();
-    for (const imp of r.improvements) {
-      const k = normIssue(imp.issue);
-      if (!k || seen.has(k)) continue; // one vote per call
-      seen.add(k);
-      const e = issues.get(k) ?? { issue: imp.issue.trim().replace(/\s+/g, " "), count: 0, high: 0, callIds: [] };
-      e.count++;
-      if (imp.impact === "high") e.high++;
-      e.callIds.push(r.id);
-      issues.set(k, e);
-    }
-  }
-  const habits = [...issues.values()].sort((a, b) => b.count - a.count || b.high - a.high)
-    .slice(0, 3).map((e) => ({ issue: e.issue, count: e.count, callIds: e.callIds.slice(0, 3) }));
+  const habits = deriveHabits(mine, titles);
 
   const calls = [...mine].sort((a, b) => b.startedAt.getTime() - a.startedAt.getTime()).map(toItem);
   return { summary, trend, criteria, habits, calls };
 }
 
 export async function getOperatorProfile(operatorId: string, r: PeriodRange): Promise<OperatorProfile> {
-  return shapeOperatorProfile(operatorId, await fetchCallAggRows(r.from, r.to));
+  const [rows, defs] = await Promise.all([fetchCallAggRows(r.from, r.to), loadCriteria()]);
+  return shapeOperatorProfile(operatorId, rows, new Map(defs.map((d) => [d.key, d.title])));
 }
 
 // ---------------------------------------------------------------------------
@@ -321,14 +351,14 @@ export function shapeIntroCompliance(
   operatorId: string | null, rows: CallAggRow[],
 ): { date: string; operatorId: string; calls: number; introduced: number }[] {
   const m = new Map<string, { date: string; operatorId: string; calls: number; introduced: number }>();
-  for (const r of individual(rows)) {
-    if (operatorId && r.operatorId !== operatorId) continue;
+  for (const r of rows) {
+    const target = introTarget(r);
+    if (target === null || (operatorId && target !== operatorId)) continue;
     const date = kyivDateStr(r.startedAt);
-    const key = `${date}|${r.operatorId}`;
-    const e = m.get(key) ?? { date, operatorId: r.operatorId!, calls: 0, introduced: 0 };
+    const key = `${date}|${target}`;
+    const e = m.get(key) ?? { date, operatorId: target, calls: 0, introduced: 0 };
     e.calls++;
-    // A missed intro counts against missed_intro_by (the operator who should have introduced).
-    if (r.missedIntroBy === null || r.missedIntroBy !== r.operatorId) e.introduced++;
+    if (r.introducedName === true) e.introduced++;
     m.set(key, e);
   }
   return [...m.values()].sort((a, b) => a.date.localeCompare(b.date) || a.operatorId.localeCompare(b.operatorId));
