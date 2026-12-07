@@ -68,6 +68,11 @@ function rowToCall(r: Record<string, unknown>): CallRow {
   };
 }
 
+export async function getCallById(id: string): Promise<CallRow | null> {
+  const rows = await sql`SELECT * FROM calls WHERE id = ${id}`;
+  return rows[0] ? rowToCall(rows[0]) : null;
+}
+
 /** Atomically takes the newest queued call (concurrent crons never get the same row). */
 export async function claimNextCall(excludeIds: string[] = []): Promise<CallRow | null> {
   const rows = await sql`
