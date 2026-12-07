@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { logChange } from "@/lib/audit";
@@ -21,6 +23,7 @@ function revalidateFaqPage() {
  * second) — sort_order is assigned from the array index.
  */
 export async function saveFaqPageItems(items: FaqPageItem[]) {
+  await requireSession();
   const beforeRows = await sql`
     SELECT category, question_uk, question_ru, question_en, answer_uk, answer_ru, answer_en
     FROM faq_items

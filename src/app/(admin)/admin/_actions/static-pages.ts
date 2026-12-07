@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -15,6 +17,7 @@ const PROTECTED_SLUGS = new Set([
 ]);
 
 export async function saveStaticPage(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string | null;
   const isNew = !id;
   let slug = formData.get("slug") as string;
@@ -109,6 +112,7 @@ export async function saveStaticPage(_prevState: any, formData: FormData) {
 }
 
 export async function deleteStaticPage(id: string) {
+  await requireSession();
   const rows = await sql`SELECT slug, title_uk FROM static_pages WHERE id = ${id}`;
   const slug = rows[0]?.slug as string | undefined;
   if (slug && PROTECTED_SLUGS.has(slug)) {

@@ -6,6 +6,7 @@ import { processAndUploadImage } from "./upload";
 import { requireSession } from "./auth";
 
 export async function uploadPhase2Image(formData: FormData): Promise<{ url: string }> {
+  await requireSession();
   const file = formData.get("file") as File;
   const url = await processAndUploadImage(file, "phase2");
   if (!url) throw new Error("No file");
@@ -73,6 +74,7 @@ function normalizeFocal(v: unknown): {
 }
 
 export async function saveHeroSlides(slides: HeroSlideInput[]) {
+  await requireSession();
   await sql`DELETE FROM hero_slides`;
   for (let i = 0; i < slides.length; i++) {
     const s = slides[i];
@@ -100,6 +102,7 @@ type GalleryItemInput = {
 };
 
 export async function saveGallery(ownerKey: string, items: GalleryItemInput[]) {
+  await requireSession();
   await sql`DELETE FROM gallery_items WHERE owner_key = ${ownerKey}`;
   for (let i = 0; i < items.length; i++) {
     const g = items[i];
@@ -187,6 +190,7 @@ type LabServiceInput = {
 };
 
 export async function saveLabServices(services: LabServiceInput[]) {
+  await requireSession();
   await sql`DELETE FROM lab_services`;
   for (let i = 0; i < services.length; i++) {
     const s = services[i];
@@ -208,6 +212,7 @@ type LabPrepStepInput = {
 };
 
 export async function saveLabPrepSteps(steps: LabPrepStepInput[]) {
+  await requireSession();
   await sql`DELETE FROM lab_prep_steps`;
   for (let i = 0; i < steps.length; i++) {
     const s = steps[i];
@@ -228,6 +233,7 @@ type LabCheckupInput = {
 };
 
 export async function saveLabCheckups(checkups: LabCheckupInput[]) {
+  await requireSession();
   await sql`DELETE FROM lab_checkups`;
   for (let i = 0; i < checkups.length; i++) {
     const c = checkups[i];

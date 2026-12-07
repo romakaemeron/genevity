@@ -1,10 +1,13 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { processUploadOrKeep, uploadRawOrKeep } from "./upload";
 
 export async function saveCategory(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string;
 
   const fields: Record<string, any> = {};

@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 /**
  * Shared admin image pipeline.
  *
@@ -65,6 +67,7 @@ export async function processAndUploadImage(
   folder: string,
   options: ProcessOptions = {},
 ): Promise<string | null> {
+  await requireSession();
   if (!file || file.size === 0) return null;
 
   const { maxDim = 2400, quality = 88, effort = 5 } = options;
@@ -113,6 +116,7 @@ export async function processUploadOrKeep(
   currentUrl?: string,
   options: ProcessOptions = {},
 ): Promise<string | null> {
+  await requireSession();
   const uploaded = await processAndUploadImage(file, folder, options);
   if (uploaded) return uploaded;
   return currentUrl || null;
@@ -130,6 +134,7 @@ export async function uploadRawImage(
   file: File | null,
   folder: string,
 ): Promise<string | null> {
+  await requireSession();
   if (!file || file.size === 0) return null;
   const buffer = Buffer.from(await file.arrayBuffer());
   const ext = file.name.split(".").pop() || "bin";
@@ -149,6 +154,7 @@ export async function uploadRawOrKeep(
   folder: string,
   currentUrl?: string,
 ): Promise<string | null> {
+  await requireSession();
   const uploaded = await uploadRawImage(file, folder);
   if (uploaded) return uploaded;
   return currentUrl || null;
@@ -163,6 +169,7 @@ export async function uploadFileOrKeep(
   folder: string,
   currentUrl?: string,
 ): Promise<string | null> {
+  await requireSession();
   if (!file || file.size === 0) return currentUrl || null;
   const buffer = Buffer.from(await file.arrayBuffer());
   const ext = file.name.split(".").pop()?.toLowerCase() || "bin";

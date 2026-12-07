@@ -1,11 +1,14 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { randomUUID } from "crypto";
 
 export async function saveLegalDoc(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string | null;
   const isNew = !id;
   const slug = formData.get("slug") as string;
@@ -49,6 +52,7 @@ export async function saveLegalDoc(_prevState: any, formData: FormData) {
 }
 
 export async function deleteLegalDoc(id: string) {
+  await requireSession();
   await sql`DELETE FROM legal_docs WHERE id = ${id}`;
   revalidatePath("/");
   redirect("/admin/pages");

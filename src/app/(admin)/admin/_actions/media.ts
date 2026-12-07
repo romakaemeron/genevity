@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { processAndUploadImage } from "./upload";
@@ -19,6 +21,7 @@ export interface MediaAssetDTO {
  * picker modal (client-callable server action).
  */
 export async function listMediaAssets(): Promise<MediaAssetDTO[]> {
+  await requireSession();
   const rows = await sql`
     SELECT id, url, filename, folder, source, title, created_at
     FROM media_assets
@@ -41,6 +44,7 @@ export async function listMediaAssets(): Promise<MediaAssetDTO[]> {
  * under the chosen folder so the admin can find it in the picker later.
  */
 export async function uploadMediaAsset(formData: FormData) {
+  await requireSession();
   const file = formData.get("file") as File | null;
   const folder = ((formData.get("folder") as string | null) || "uncategorized").trim() || "uncategorized";
   const title = ((formData.get("title") as string | null) || "").trim();
@@ -65,6 +69,7 @@ export async function uploadMediaAsset(formData: FormData) {
 /** Delete a blob-hosted asset from the library. /public/ assets are NOT
  *  deletable from here (they ship with the repo). */
 export async function deleteMediaAsset(id: string) {
+  await requireSession();
   const rows = await sql`SELECT url, source FROM media_assets WHERE id = ${id}`;
   if (!rows.length) return { error: "Not found" };
   if (rows[0].source === "public") {
@@ -81,6 +86,7 @@ export async function deleteMediaAsset(id: string) {
 /** Move an asset into a different folder. Just updates the label — the
  *  underlying URL doesn't change (we don't re-upload). */
 export async function renameFolder(id: string, newFolder: string) {
+  await requireSession();
   const folder = newFolder.trim() || "uncategorized";
   await sql`UPDATE media_assets SET folder = ${folder} WHERE id = ${id}`;
   revalidatePath("/admin/media");

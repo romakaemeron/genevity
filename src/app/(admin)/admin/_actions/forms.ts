@@ -2,7 +2,7 @@
 
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
-import { getSession } from "./auth";
+import { getSession, requireSession } from "./auth";
 
 export type FormStatus = "new" | "processed";
 
@@ -25,6 +25,7 @@ export interface SubmissionListRow {
  * paths receive identically-shaped data.
  */
 export async function listRecentSubmissions(limit = 200): Promise<SubmissionListRow[]> {
+  await requireSession();
   const rows = await sql`
     SELECT id, status, name, phone, direction, form_label,
            page_url, utm_source, utm_campaign, created_at
@@ -54,6 +55,7 @@ export async function listRecentSubmissions(limit = 200): Promise<SubmissionList
  * page can show a processing timestamp.
  */
 export async function setFormStatus(id: string, status: FormStatus) {
+  await requireSession();
   if (status === "processed") {
     await sql`UPDATE form_submissions SET status = ${status}, processed_at = now() WHERE id = ${id}`;
   } else {

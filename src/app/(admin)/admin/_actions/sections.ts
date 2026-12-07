@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { processAndUploadImage } from "./upload";
@@ -29,6 +31,7 @@ async function bumpOwnerUpdatedAt(ownerType: string, ownerId: string) {
 }
 
 export async function saveSections(ownerType: string, ownerId: string, sections: SectionRow[]) {
+  await requireSession();
   // Read current state before mutating
   const beforeRows = await sql`
     SELECT id, section_type AS type, data FROM content_sections
@@ -79,6 +82,7 @@ export async function saveSections(ownerType: string, ownerId: string, sections:
 }
 
 export async function uploadSectionImage(formData: FormData): Promise<{ url: string }> {
+  await requireSession();
   const file = formData.get("file") as File;
   const url = await processAndUploadImage(file, "sections");
   if (!url) throw new Error("No file");
@@ -88,6 +92,7 @@ export async function uploadSectionImage(formData: FormData): Promise<{ url: str
 type FaqRow = { question_uk: string; question_ru: string; question_en: string; answer_uk: string; answer_ru: string; answer_en: string };
 
 export async function saveFaq(ownerType: string, ownerId: string, items: FaqRow[]) {
+  await requireSession();
   const beforeRows = await sql`
     SELECT question_uk, question_ru, question_en, answer_uk, answer_ru, answer_en
     FROM faq_items
