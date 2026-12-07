@@ -680,3 +680,85 @@ export async function fetchCallsForExport(
   }));
   return { rows: mapped, truncated };
 }
+
+// ---------------------------------------------------------------------------
+// Settings and operator screens (Task 9b): reads with ids, for the editors.
+// ---------------------------------------------------------------------------
+
+export async function listOperatorsFull(): Promise<Operator[]> {
+  const rows = await sql`SELECT id, name, aliases, role, active FROM call_operators ORDER BY active DESC, name`;
+  return rows.map((r) => ({
+    id: r.id as string, name: r.name as string, aliases: (r.aliases as string[]) ?? [],
+    role: r.role as OperatorRole, active: Boolean(r.active),
+  }));
+}
+
+export async function getCallOperator(id: string): Promise<Operator | null> {
+  const rows = await sql`SELECT id, name, aliases, role, active FROM call_operators WHERE id = ${id}`;
+  const r = rows[0];
+  return r
+    ? { id: r.id as string, name: r.name as string, aliases: (r.aliases as string[]) ?? [], role: r.role as OperatorRole, active: Boolean(r.active) }
+    : null;
+}
+
+export type LineAssignmentRow = LineAssignment & { id: string };
+export type ShiftRow = Shift & { id: string };
+export type ShiftOverrideRow = ShiftOverride & { id: string };
+
+export async function listLineAssignments(): Promise<LineAssignmentRow[]> {
+  const rows = await sql`
+    SELECT id, line, operator_id, to_char(from_date, 'YYYY-MM-DD') AS from_date, to_char(to_date, 'YYYY-MM-DD') AS to_date
+    FROM call_line_assignments ORDER BY line, from_date DESC`;
+  return rows.map((r) => ({
+    id: r.id as string, line: r.line as string, operatorId: r.operator_id as string,
+    fromDate: r.from_date as string, toDate: (r.to_date as string | null) ?? null,
+  }));
+}
+
+export async function listShifts(): Promise<ShiftRow[]> {
+  const rows = await sql`
+    SELECT id, operator_id, weekday, to_char(start_time, 'HH24:MI') AS start_time, to_char(end_time, 'HH24:MI') AS end_time
+    FROM call_shifts ORDER BY weekday, start_time`;
+  return rows.map((r) => ({
+    id: r.id as string, operatorId: r.operator_id as string, weekday: Number(r.weekday),
+    start: r.start_time as string, end: r.end_time as string,
+  }));
+}
+
+/** Overrides from `sinceDate` on (older ones no longer matter for new calls), by date. */
+export async function listShiftOverrides(sinceDate: string): Promise<ShiftOverrideRow[]> {
+  const rows = await sql`
+    SELECT id, operator_id, to_char(date, 'YYYY-MM-DD') AS date, to_char(start_time, 'HH24:MI') AS start_time,
+      to_char(end_time, 'HH24:MI') AS end_time
+    FROM call_shift_overrides WHERE date >= ${sinceDate}::date ORDER BY date, start_time NULLS FIRST`;
+  return rows.map((r) => ({
+    id: r.id as string, operatorId: r.operator_id as string, date: r.date as string,
+    start: (r.start_time as string | null) ?? null, end: (r.end_time as string | null) ?? null,
+  }));
+}
+
+export interface ReviewQueueRow {
+  id: string; startedAt: Date; direction: CallDirection; operatorId: string | null; operatorName: string | null;
+  attributionMethod: AttributionMethod; reviewReason: string | null; heardName: string | null;
+  callType: CallType | null; score: number | null; verdict: string | null;
+}
+
+/** Analysed calls waiting for a manager's confirmation (newest first) and their total. */
+export async function listReviewQueue(limit = 100): Promise<{ rows: ReviewQueueRow[]; total: number }> {
+  const rows = await sql`
+    SELECT c.id, c.started_at, c.direction, c.operator_id, o.name AS operator_name, c.attribution_method, c.review_reason,
+      c.heard_name, c.call_type, c.score, c.verdict, count(*) OVER() AS total
+    FROM calls c LEFT JOIN call_operators o ON o.id = c.operator_id
+    WHERE c.needs_review AND c.status = 'done'
+    ORDER BY c.started_at DESC LIMIT ${limit}`;
+  return {
+    total: rows[0] ? Number(rows[0].total) : 0,
+    rows: rows.map((r) => ({
+      id: r.id as string, startedAt: new Date(r.started_at as string), direction: r.direction as CallDirection,
+      operatorId: (r.operator_id as string | null) ?? null, operatorName: (r.operator_name as string | null) ?? null,
+      attributionMethod: r.attribution_method as AttributionMethod, reviewReason: (r.review_reason as string | null) ?? null,
+      heardName: (r.heard_name as string | null) ?? null, callType: (r.call_type as CallType | null) ?? null,
+      score: r.score === null || r.score === undefined ? null : Number(r.score), verdict: (r.verdict as string | null) ?? null,
+    })),
+  };
+}
