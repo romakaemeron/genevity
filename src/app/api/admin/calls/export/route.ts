@@ -29,7 +29,7 @@ export async function GET(req: NextRequest) {
   const params = Object.fromEntries(req.nextUrl.searchParams);
   // Explicit dates always win over a `period` keyword.
   if (from && to) params.period = "custom";
-  const filter = parseCallListFilter(params);
+  const filter = parseCallListFilter(params, "all");
   const range = periodRange(filter.period, new Date(), filter.from, filter.to);
   const { rows, truncated } = await fetchCallsForExport(range.from, range.to, listConditions(filter));
   const csv = buildCallsCsv(rows, adminStrings[await getAdminLocale()].callsSection, {

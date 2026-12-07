@@ -8,6 +8,7 @@ import { listCallOperators, listCalls } from "@/lib/db/queries/calls";
 import { cn } from "@/lib/utils";
 import { getAdminLocale, getAdminStrings } from "../../_i18n/server";
 import PeriodSwitch from "../_components/period-switch";
+import ClickableRow from "../_components/clickable-row";
 import {
   AttributionBadge, DirectionIcon, fmtDateTime, fmtDay, OutcomePill, RedFlagMark, ScoreBar,
 } from "../_components/ui";
@@ -21,7 +22,8 @@ const field = "rounded-lg border border-line bg-white px-2.5 py-1.5 text-sm text
 /** Дзвінки: filterable list (all filters live in the URL), 50 per page, CSV of the same selection. */
 export default async function CallsListPage({ searchParams }: { searchParams: Search }) {
   await requireCallsPage();
-  const filter = parseCallListFilter(await searchParams);
+  // The list opens on the whole history, newest first; the overview keeps the week.
+  const filter = parseCallListFilter(await searchParams, "all");
   const range = periodRange(filter.period, new Date(), filter.from, filter.to);
   const [{ rows, total }, operators, t, locale] = await Promise.all([
     listCalls(range.from, range.to, listConditions(filter), PAGE_SIZE, (filter.page - 1) * PAGE_SIZE),
@@ -38,7 +40,9 @@ export default async function CallsListPage({ searchParams }: { searchParams: Se
     return q ? `/admin/calls/list?${q}` : "/admin/calls/list";
   };
   // CSV: same filters, period pinned to the dates shown.
-  const csvQs = callListQuery(filter, { period: "custom", from: kyivDateStr(range.from), to: kyivDateStr(lastDay), page: 1 });
+  const csvQs = filter.period === "all"
+    ? callListQuery(filter, { page: 1 })
+    : callListQuery(filter, { period: "custom", from: kyivDateStr(range.from), to: kyivDateStr(lastDay), page: 1 });
   // Hidden inputs keep what the filter form does not show (period, refusal/objection chips).
   const hidden = new URLSearchParams(callListQuery({ period: filter.period, from: filter.from, to: filter.to, refusal: filter.refusal, objection: filter.objection, redFlag: false, needsReview: false, all: false, page: 1 }));
 
@@ -48,12 +52,12 @@ export default async function CallsListPage({ searchParams }: { searchParams: Se
         <div>
           <h1 className="font-heading text-3xl text-ink">{l.title}</h1>
           <p className="mt-1 text-sm text-muted">
-            {s.overviewPage.subtitle(fmtDay(range.from, locale), fmtDay(lastDay, locale, true))}
+            {filter.period === "all" ? s.period.all : s.overviewPage.subtitle(fmtDay(range.from, locale), fmtDay(lastDay, locale, true))}
             <span className="ml-3">{l.found(total)}</span>
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          <PeriodSwitch basePath="/admin/calls/list" filter={filter} s={s} defaultFrom={kyivDateStr(range.from)} defaultTo={kyivDateStr(lastDay)} />
+          <PeriodSwitch basePath="/admin/calls/list" filter={filter} s={s} allowAll defaultFrom={filter.period === "all" ? kyivDateStr(new Date()) : kyivDateStr(range.from)} defaultTo={kyivDateStr(filter.period === "all" ? new Date() : lastDay)} />
           <a
             href={`/api/admin/calls/export?${csvQs}`}
             className="inline-flex items-center gap-2 rounded-xl border border-line bg-white px-3 py-1.5 text-sm text-ink hover:bg-champagne-dark"
@@ -151,7 +155,7 @@ export default async function CallsListPage({ searchParams }: { searchParams: Se
                   const callHref = `/admin/calls/${c.id}`;
                   const unknown = c.attributionMethod === "unknown" || !c.operatorName;
                   return (
-                    <tr key={c.id} className="group hover:bg-champagne">
+                    <ClickableRow key={c.id} href={callHref} className="group cursor-pointer hover:bg-champagne">
                       <td className="whitespace-nowrap px-4 py-3">
                         <Link href={callHref} className="inline-flex items-center gap-2 text-ink underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-main">
                           <DirectionIcon direction={c.direction} s={s} />
@@ -182,7 +186,7 @@ export default async function CallsListPage({ searchParams }: { searchParams: Se
                           )}
                         </span>
                       </td>
-                    </tr>
+                    </ClickableRow>
                   );
                 })}
               </tbody>
