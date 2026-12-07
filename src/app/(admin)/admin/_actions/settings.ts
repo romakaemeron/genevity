@@ -1,11 +1,14 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { uploadRawOrKeep, uploadFileOrKeep, processUploadOrKeep } from "./upload";
 import { logChange } from "@/lib/audit";
 
 export async function saveHero(_prevState: any, formData: FormData) {
+  await requireSession();
   const fields: Record<string, any> = {};
   for (const suffix of ["uk", "ru", "en"]) {
     for (const f of ["title", "subtitle", "cta", "location"]) {
@@ -38,6 +41,7 @@ export async function saveHero(_prevState: any, formData: FormData) {
  * easy to reorder by editing the box.
  */
 export async function saveHomepageCta(_prevState: any, formData: FormData) {
+  await requireSession();
   const str = (name: string) => {
     const v = formData.get(name);
     return typeof v === "string" ? v.trim() : "";
@@ -101,6 +105,7 @@ export async function saveHomepageCta(_prevState: any, formData: FormData) {
 }
 
 export async function saveAbout(_prevState: any, formData: FormData) {
+  await requireSession();
   const fields: Record<string, any> = {};
   for (const suffix of ["uk", "ru", "en"]) {
     for (const f of ["title", "text1", "text2", "diagnostics", "requisites", "director_name", "director_role", "stats_note"]) {
@@ -142,6 +147,7 @@ export async function saveAbout(_prevState: any, formData: FormData) {
 }
 
 export async function saveSiteSettings(_prevState: any, formData: FormData) {
+  await requireSession();
   const phone1 = formData.get("phone1") as string;
   const phone2 = formData.get("phone2") as string;
   const instagram = formData.get("instagram") as string;
@@ -175,6 +181,7 @@ export async function saveSiteSettings(_prevState: any, formData: FormData) {
 }
 
 export async function savePricelistPdf(_prevState: any, formData: FormData) {
+  await requireSession();
   const file = formData.get("pricelist_pdf") as File | null;
   const currentUrl = (formData.get("pricelist_pdf_current") as string) || undefined;
   const pdfUrl = await uploadFileOrKeep(file, "site", currentUrl);

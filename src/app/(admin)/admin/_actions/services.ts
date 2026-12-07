@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -37,6 +39,7 @@ function slugify(input: string): string {
  * full page editor where the admin fills everything else in.
  */
 export async function createDraftService(_prevState: any, formData: FormData) {
+  await requireSession();
   const title_uk = (formData.get("title_uk") as string | null)?.trim();
   const category_id = formData.get("category_id") as string | null;
 
@@ -65,6 +68,7 @@ export async function createDraftService(_prevState: any, formData: FormData) {
 }
 
 export async function saveService(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string | null;
   const isNew = !id;
 
@@ -187,6 +191,7 @@ export async function saveService(_prevState: any, formData: FormData) {
  * Unknown keys are filtered defensively before write; template also re-validates.
  */
 export async function saveServiceBlockOrder(serviceId: string, order: string[]) {
+  await requireSession();
   const FIXED = new Set(["faq", "doctors", "equipment", "certificates", "relatedServices", "finalCTA"]);
   const cleaned = order.filter((k) => FIXED.has(k) || k.startsWith("section:"));
   await sql`UPDATE services SET block_order = ${cleaned} WHERE id = ${serviceId}`;
@@ -200,6 +205,7 @@ export async function saveServiceBlockOrder(serviceId: string, order: string[]) 
  * then rebuilds each service's block_order using their own section IDs (by sort_order).
  */
 export async function applyLayoutToAllServices(templateOrder: string[], skipServiceId?: string) {
+  await requireSession();
   const FIXED = new Set(["faq", "doctors", "equipment", "certificates", "relatedServices", "finalCTA"]);
 
   // Build structural pattern: collapse all section:* into a single __S__ marker
@@ -241,6 +247,7 @@ export async function applyLayoutToAllServices(templateOrder: string[], skipServ
 /** Upload a service asset (e.g. Final CTA background) to Vercel Blob and
  *  return its URL. Processed through the standard WebP pipeline. */
 export async function uploadServiceImage(formData: FormData): Promise<{ url: string }> {
+  await requireSession();
   const file = formData.get("file") as File;
   const url = await processAndUploadImage(file, "services");
   if (!url) throw new Error("No file");
@@ -286,6 +293,7 @@ export async function saveServiceOverrides(
   serviceId: string,
   headings: ServiceBlockHeadingsInput,
 ) {
+  await requireSession();
   const cleanedHeadings: ServiceBlockHeadingsInput = {};
   for (const k of ["faq", "beforeAfter", "reviews", "doctors", "equipment", "relatedServices"] as const) {
     const cleaned = cleanLocaleString(headings[k]);
@@ -299,6 +307,7 @@ export async function saveServiceOverrides(
 
 /** Persist Final CTA content + background. Lives on the Sections tab. */
 export async function saveFinalCtaData(serviceId: string, finalCta: ServiceFinalCtaInput) {
+  await requireSession();
   const bgType = finalCta.bgType === "color" || finalCta.bgType === "image" ? finalCta.bgType : null;
   const cleanedCta: Record<string, unknown> = {
     bgType,
@@ -319,12 +328,14 @@ export async function saveFinalCtaData(serviceId: string, finalCta: ServiceFinal
 }
 
 export async function deleteFinalCta(serviceId: string) {
+  await requireSession();
   await sql`UPDATE services SET final_cta = NULL, block_order = array_remove(block_order, 'finalCTA') WHERE id = ${serviceId}`;
   revalidatePath("/");
   return { ok: true };
 }
 
 export async function deleteService(id: string) {
+  await requireSession();
   const rows = await sql`SELECT title_uk, category_id FROM services WHERE id = ${id}`;
   const category_id = rows[0]?.category_id as string | undefined;
   await sql`DELETE FROM content_sections WHERE owner_type = 'service' AND owner_id = ${id}`;
@@ -341,6 +352,7 @@ export async function deleteService(id: string) {
 }
 
 export async function saveSections(serviceId: string, ownerType: string, sections: { type: string; data: any }[]) {
+  await requireSession();
   // Delete existing, insert new
   await sql`DELETE FROM content_sections WHERE owner_type = ${ownerType} AND owner_id = ${serviceId}`;
   for (let i = 0; i < sections.length; i++) {
@@ -354,6 +366,7 @@ export async function saveSections(serviceId: string, ownerType: string, section
 }
 
 export async function saveFaq(ownerId: string, ownerType: string, items: { question_uk: string; question_ru: string; question_en: string; answer_uk: string; answer_ru: string; answer_en: string }[]) {
+  await requireSession();
   await sql`DELETE FROM faq_items WHERE owner_type = ${ownerType} AND owner_id = ${ownerId}`;
   for (let i = 0; i < items.length; i++) {
     const f = items[i];

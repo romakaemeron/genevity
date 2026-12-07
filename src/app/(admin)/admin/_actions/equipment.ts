@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
@@ -12,6 +14,7 @@ function parseArray(val: string | null): string[] {
 }
 
 export async function saveEquipment(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string | null;
   const isNew = !id;
 
@@ -75,6 +78,7 @@ export async function saveEquipment(_prevState: any, formData: FormData) {
 }
 
 export async function deleteEquipment(id: string) {
+  await requireSession();
   const rows = await sql`SELECT name FROM equipment WHERE id = ${id}`;
   await sql`DELETE FROM equipment WHERE id = ${id}`;
   await logChange({ action: "delete", entityType: "equipment", entityId: id, entityLabel: rows[0]?.name ?? id });

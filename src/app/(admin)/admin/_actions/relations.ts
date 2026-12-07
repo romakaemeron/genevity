@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 
@@ -7,6 +9,7 @@ export async function saveServiceRelations(
   serviceId: string,
   rel: { doctorIds: string[]; relatedServiceIds: string[]; equipmentIds: string[] },
 ) {
+  await requireSession();
   const oldDoctorRows = await sql`SELECT doctor_id FROM service_doctors WHERE service_id = ${serviceId}`;
   const oldDoctorIds = oldDoctorRows.map((r) => r.doctor_id as string);
 

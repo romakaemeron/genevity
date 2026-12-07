@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { revalidatePath } from "next/cache";
 
@@ -38,6 +40,7 @@ export interface ServiceOption {
 }
 
 export async function listAllReviews(): Promise<ReviewRow[]> {
+  await requireSession();
   const rows = await sql`
     SELECT
       dr.id, dr.doctor_id, d.name_uk AS doctor_name, d.slug AS doctor_slug,
@@ -77,12 +80,14 @@ export async function listAllReviews(): Promise<ReviewRow[]> {
 }
 
 export async function listDoctorsForSelect(): Promise<DoctorOption[]> {
+  await requireSession();
   const rows = await sql`SELECT id, name_uk AS name, slug FROM doctors ORDER BY sort_order, name_uk`;
   return rows.map((r) => ({ id: r.id as string, name: r.name as string, slug: r.slug as string }));
 }
 
 /** Services offered as the "shown on service page" target, grouped by category. */
 export async function listServicesForSelect(): Promise<ServiceOption[]> {
+  await requireSession();
   const rows = await sql`
     SELECT s.id, s.title_uk AS name, c.title_uk AS category
     FROM services s JOIN service_categories c ON c.id = s.category_id
@@ -96,6 +101,7 @@ export async function listServicesForSelect(): Promise<ServiceOption[]> {
 }
 
 export async function setReviewPublished(id: string, published: boolean) {
+  await requireSession();
   await sql`
     UPDATE doctors SET updated_at = now()
     WHERE id = (SELECT doctor_id FROM doctor_reviews WHERE id = ${id})
@@ -108,6 +114,7 @@ export async function setReviewPublished(id: string, published: boolean) {
 }
 
 export async function deleteReview(id: string) {
+  await requireSession();
   // Capture doctor_id and bump its updated_at BEFORE the row disappears.
   await sql`
     UPDATE doctors SET updated_at = now()
@@ -134,6 +141,7 @@ export async function saveReviewEdit(data: {
   isPublished: boolean;
   serviceId: string | null;
 }): Promise<{ ok: boolean; error?: string }> {
+  await requireSession();
   try {
     await sql`
       UPDATE doctor_reviews SET
@@ -178,6 +186,7 @@ export async function createReview(data: {
   isPublished: boolean;
   serviceId: string | null;
 }): Promise<{ ok: boolean; error?: string }> {
+  await requireSession();
   try {
     await sql`
       INSERT INTO doctor_reviews (
@@ -212,6 +221,7 @@ export async function createReview(data: {
 }
 
 export async function countPendingReviews(): Promise<number> {
+  await requireSession();
   const rows = await sql`SELECT count(*) AS n FROM doctor_reviews WHERE is_published = false`;
   return Number(rows[0]?.n ?? 0);
 }
