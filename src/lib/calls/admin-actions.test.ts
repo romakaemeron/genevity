@@ -25,6 +25,7 @@ const q = vi.hoisted(() => ({
   updateCallOperator: vi.fn(async () => true),
   clearCallReview: vi.fn(async () => true),
   upsertCallFeedback: vi.fn(async () => {}),
+  analysisBelongsToCall: vi.fn(async () => true),
   upsertOperator: vi.fn(async () => "op-1"),
   setOperatorActive: vi.fn(async () => true),
   upsertLineAssignment: vi.fn(async () => "la-1"),
@@ -56,6 +57,7 @@ import {
 
 const CALL = "22222222-2222-4222-8222-222222222222";
 const OP = "33333333-3333-4333-8333-333333333333";
+const AN = "44444444-4444-4444-8444-444444444444";
 
 beforeEach(() => {
   vi.clearAllMocks();
@@ -76,7 +78,7 @@ describe("role guard", () => {
       () => reanalyze({ callId: CALL }),
       () => setCallOperator(CALL, OP),
       () => confirmReview(CALL),
-      () => voteOnJudgement(CALL, "verdict", 1),
+      () => voteOnJudgement(CALL, AN, "verdict", 1),
       () => saveOperator({ name: "Іра", aliases: "" }),
       () => archiveOperator(OP),
       () => saveLineAssignment({ line: "701", operatorId: OP, fromDate: "2026-12-01", toDate: null }),
@@ -165,12 +167,20 @@ describe("schedule inputs", () => {
 });
 
 describe("feedback and review", () => {
-  it("votes with the session user's name", async () => {
-    await voteOnJudgement(CALL, "criteria.greeting", -1);
-    expect(q.upsertCallFeedback).toHaveBeenCalledWith(CALL, "criteria.greeting", -1, "Олена");
+  it("votes on a given analysis with the session user's name", async () => {
+    expect(await voteOnJudgement(CALL, AN, "criterion:greeting", -1)).toEqual({ ok: true });
+    expect(q.analysisBelongsToCall).toHaveBeenCalledWith(AN, CALL);
+    expect(q.upsertCallFeedback).toHaveBeenCalledWith(CALL, AN, "criterion:greeting", -1, "Олена");
   });
-  it("rejects a vote other than ±1", async () => {
-    expect((await voteOnJudgement(CALL, "verdict", 0 as 1)).ok).toBe(false);
+  it("rejects a vote other than ±1 or without a valid analysis id", async () => {
+    expect((await voteOnJudgement(CALL, AN, "verdict", 0 as 1)).ok).toBe(false);
+    expect((await voteOnJudgement(CALL, "nope", "verdict", 1)).ok).toBe(false);
+    expect(q.upsertCallFeedback).not.toHaveBeenCalled();
+  });
+  it("rejects an analysis that belongs to another call", async () => {
+    q.analysisBelongsToCall.mockResolvedValueOnce(false);
+    expect((await voteOnJudgement(CALL, AN, "turningPoint", 1)).ok).toBe(false);
+    expect(q.upsertCallFeedback).not.toHaveBeenCalled();
   });
   it("confirmReview clears the flag", async () => {
     expect(await confirmReview(CALL)).toEqual({ ok: true });

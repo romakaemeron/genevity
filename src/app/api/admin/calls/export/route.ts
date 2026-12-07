@@ -26,7 +26,10 @@ export async function GET(req: NextRequest) {
   if ((from && !YMD.test(from)) || (to && !YMD.test(to)) || (!!from !== !!to) || (from && to && from > to)) {
     return Response.json({ error: "Invalid range" }, { status: 400 });
   }
-  const filter = parseCallListFilter(Object.fromEntries(req.nextUrl.searchParams));
+  const params = Object.fromEntries(req.nextUrl.searchParams);
+  // Explicit dates always win over a `period` keyword.
+  if (from && to) params.period = "custom";
+  const filter = parseCallListFilter(params);
   const range = periodRange(filter.period, new Date(), filter.from, filter.to);
   const { rows, truncated } = await fetchCallsForExport(range.from, range.to, listConditions(filter));
   const csv = buildCallsCsv(rows, adminStrings[await getAdminLocale()].callsSection, {

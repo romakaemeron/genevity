@@ -23,16 +23,18 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
   const session = await requireCallsPage();
   const { id } = await params;
   if (!UUID_RE.test(id)) notFound();
-  const [call, transcript, operators, criteria, votes, t, locale] = await Promise.all([
+  const [call, transcript, operators, criteria, t, locale] = await Promise.all([
     getCallDetail(id),
     getTranscript(id),
     listCallOperators(),
     loadCriteria(),
-    getCallVotes(id, session.name || session.email),
     getAdminStrings(),
     getAdminLocale(),
   ]);
   if (!call) notFound();
+  // Votes belong to one analysis: only the latest one's are shown (a re-analysis starts clean).
+  const votes = call.analysis ? await getCallVotes(id, call.analysis.id, session.name || session.email) : {};
+  const analysisId = call.analysis?.id ?? "";
 
   const s = t.callsSection;
   const c = s.callPage;
@@ -75,7 +77,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
                 {call.callType && <span>{s.type[call.callType] ?? call.callType}</span>}
                 <span>{call.isNewCaller ? c.newCaller : c.returningCaller}</span>
               </p>
-              <h1 className="mt-2 max-w-[60ch] font-heading text-2xl leading-snug text-ink">
+              <h1 className="mt-2 max-w-[60ch] font-heading text-xl leading-snug text-ink">
                 {done ? call.verdict ?? "—" : c.notAnalysed}
               </h1>
               <div className="mt-3 flex flex-wrap items-center gap-2">
@@ -115,7 +117,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
           <section className="mt-6 rounded-2xl bg-champagne-dark p-6" aria-labelledby="tp-title">
             <div className="flex items-center justify-between gap-3">
               <h2 id="tp-title" className="text-sm font-semibold text-main-dark">{c.turningTitle}</h2>
-              <Vote callId={call.id} target="turningPoint" initial={votes.turningPoint} />
+              <Vote callId={call.id} analysisId={analysisId} target="turningPoint" initial={votes.turningPoint} />
             </div>
             <blockquote className="mt-3 flex items-start gap-3">
               <SeekSegment index={a.turningPoint.at} className="mt-1.5 shrink-0 text-xs" />
@@ -200,7 +202,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
                             <span className={cn("text-sm font-semibold tabular-nums", cr.score === null ? "text-muted" : toneText(cr.score))}>
                               {cr.score === null ? c.notApplicable : cr.score}
                             </span>
-                            <Vote callId={call.id} target={`criterion:${cr.key}`} initial={votes[`criterion:${cr.key}`]} />
+                            <Vote callId={call.id} analysisId={analysisId} target={`criterion:${cr.key}`} initial={votes[`criterion:${cr.key}`]} />
                           </span>
                         </div>
                         {cr.comment && <p className="mt-1 text-sm leading-relaxed text-muted">{cr.comment}</p>}
@@ -222,7 +224,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
                         {cr.evidence.length > 0 && (
                           <p className="mt-2 flex flex-wrap items-center gap-1.5 text-xs text-muted">
                             {c.evidence}:
-                            {cr.evidence.map((ix) => <SeekSegment key={ix} index={ix} className="text-xs" />)}
+                            {[...new Set(cr.evidence)].map((ix) => <SeekSegment key={ix} index={ix} className="text-xs" />)}
                           </p>
                         )}
                       </li>
@@ -243,7 +245,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
                         <h3 className="text-sm font-semibold text-ink">{s.objection[o.category] ?? o.category}</h3>
                         <span className="flex items-center gap-3">
                           <span className={cn("text-xs", o.handled ? "text-success" : "text-error")}>{o.handled ? c.handled : c.notHandled}</span>
-                          <Vote callId={call.id} target={`objection:${i}`} initial={votes[`objection:${i}`]} />
+                          <Vote callId={call.id} analysisId={analysisId} target={`objection:${i}`} initial={votes[`objection:${i}`]} />
                         </span>
                       </div>
                       <p className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted">

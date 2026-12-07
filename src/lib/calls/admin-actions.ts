@@ -9,7 +9,7 @@ import { callsSettingsSchema, getCallsSettings, saveCallsSettings, type CallsSet
 import { criterionInputSchema, type CriterionInput } from "@/lib/calls/criteria";
 import { periodRange } from "@/lib/calls/metrics";
 import {
-  clearCallReview, removeLineAssignment, removeShift, removeShiftOverride, requeueCalls, setOperatorActive,
+  analysisBelongsToCall, clearCallReview, removeLineAssignment, removeShift, removeShiftOverride, requeueCalls, setOperatorActive,
   updateCallOperator, upsertCallFeedback, upsertCriterion, upsertLineAssignment, upsertOperator, upsertShift,
   upsertShiftOverride,
 } from "@/lib/db/queries/calls";
@@ -139,14 +139,22 @@ export async function confirmReview(callId: string): Promise<ActionResult> {
   }, "Не вдалося підтвердити");
 }
 
-export async function voteOnJudgement(callId: string, target: string, vote: 1 | -1): Promise<ActionResult> {
+/**
+ * 👍/👎 on one AI judgement of one specific analysis: a re-analysis produces new judgements, so a vote
+ * never carries over to them. The analysis must belong to the call.
+ */
+export async function voteOnJudgement(callId: string, analysisId: string, target: string, vote: 1 | -1): Promise<ActionResult> {
   const session = await requireCallsAccess();
   const parsed = z
-    .object({ callId: uuid, target: z.string().trim().min(1).max(100), vote: z.union([z.literal(1), z.literal(-1)]) })
-    .safeParse({ callId, target, vote });
+    .object({
+      callId: uuid, analysisId: uuid, target: z.string().trim().min(1).max(100), vote: z.union([z.literal(1), z.literal(-1)]),
+    })
+    .safeParse({ callId, analysisId, target, vote });
   if (!parsed.success) return { ok: false, error: "Невірна оцінка" };
+  const v = parsed.data;
   return guarded(async () => {
-    await upsertCallFeedback(parsed.data.callId, parsed.data.target, parsed.data.vote, session.name || session.email);
+    if (!(await analysisBelongsToCall(v.analysisId, v.callId))) return { ok: false as const, error: "Аналіз не знайдено" };
+    await upsertCallFeedback(v.callId, v.analysisId, v.target, v.vote, session.name || session.email);
     return { ok: true as const };
   }, "Не вдалося зберегти оцінку");
 }
@@ -319,8 +327,10 @@ export const callsActionHandlers = {
   },
   confirmReview: (i: unknown) => confirmReview(callInput.parse(i).callId),
   voteOnJudgement: (i: unknown) => {
-    const v = z.object({ callId: z.string(), target: z.string(), vote: z.union([z.literal(1), z.literal(-1)]) }).parse(i);
-    return voteOnJudgement(v.callId, v.target, v.vote);
+    const v = z
+      .object({ callId: z.string(), analysisId: z.string(), target: z.string(), vote: z.union([z.literal(1), z.literal(-1)]) })
+      .parse(i);
+    return voteOnJudgement(v.callId, v.analysisId, v.target, v.vote);
   },
   saveOperator: (i: unknown) => saveOperator(i as z.input<typeof operatorSchema>),
   archiveOperator: (i: unknown) => archiveOperator(idInput.parse(i).id),
@@ -342,7 +352,7 @@ export interface CallsActionMap {
   reanalyze: { input: { callId?: string; from?: string; to?: string }; result: ReanalyzeResult };
   setCallOperator: { input: { callId: string; operatorId: string | null }; result: ActionResult };
   confirmReview: { input: { callId: string }; result: ActionResult };
-  voteOnJudgement: { input: { callId: string; target: string; vote: 1 | -1 }; result: ActionResult };
+  voteOnJudgement: { input: { callId: string; analysisId: string; target: string; vote: 1 | -1 }; result: ActionResult };
   saveOperator: { input: z.input<typeof operatorSchema>; result: SaveResult };
   archiveOperator: { input: { id: string }; result: ActionResult };
   saveLineAssignment: { input: z.input<typeof lineAssignmentSchema>; result: SaveResult };

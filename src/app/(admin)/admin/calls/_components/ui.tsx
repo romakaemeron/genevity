@@ -35,14 +35,7 @@ export function fmtDay(d: Date, l: AdminLocale, withYear = false): string {
 export const pct = (v: number | null) => (v === null ? "—" : `${Math.round(v * 100)}%`);
 export const num = (v: number | null, digits = 0) => (v === null ? "—" : v.toFixed(digits));
 
-/** Seconds → m:ss (or h:mm:ss). */
-export function clock(sec: number): string {
-  const s = Math.max(0, Math.floor(sec));
-  const h = Math.floor(s / 3600);
-  const m = Math.floor((s % 3600) / 60);
-  const ss = String(s % 60).padStart(2, "0");
-  return h ? `${h}:${String(m).padStart(2, "0")}:${ss}` : `${m}:${ss}`;
-}
+export { clock } from "./clock";
 
 /** Thin horizontal score bar with the number; colour by tone. */
 export function ScoreBar({ score, className }: { score: number | null; className?: string }) {

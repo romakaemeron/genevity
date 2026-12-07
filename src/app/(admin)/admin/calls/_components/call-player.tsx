@@ -5,12 +5,7 @@ import { Play } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useAdminLocale } from "../../_i18n/context";
 import type { Segment } from "@/lib/calls/types";
-
-/** Seconds → m:ss (client copy of ui.tsx `clock`, kept local so this module stays client-only). */
-function clock(sec: number): string {
-  const s = Math.max(0, Math.floor(sec));
-  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-}
+import { clock } from "./clock";
 
 interface PlayerCtx {
   segments: Segment[];
@@ -151,17 +146,20 @@ export function Transcript() {
   }, [active]);
 
   if (segments.length === 0) return <p className="text-sm text-muted">{c.noTranscript}</p>;
+  // Before analysis nobody knows which channel is the operator: neutral "Спікер 1/2" labels.
+  const speakers = [...new Set(segments.map((x) => x.speaker))];
   return (
     <ol ref={box} className="relative mt-4 flex max-h-[32rem] flex-col gap-1 overflow-y-auto pr-2">
       {segments.map((s, i) => {
         const isOp = operatorSpeaker !== null && s.speaker === operatorSpeaker;
+        const label = operatorSpeaker === null ? c.speakerN(speakers.indexOf(s.speaker) + 1) : isOp ? c.speakerOperator : c.speakerPatient;
         return (
           <li
             key={i}
             data-seg={i}
             className={cn(
               "grid grid-cols-[3.5rem_1fr] gap-3 rounded-lg px-3 py-2 transition-colors",
-              i === active ? "bg-champagne-darker" : isOp ? "bg-champagne" : "bg-ice-subtle",
+              i === active ? "bg-champagne-darker" : isOp || operatorSpeaker === null ? "bg-champagne" : "bg-ice-subtle",
             )}
             aria-current={i === active ? "true" : undefined}
           >
@@ -174,8 +172,8 @@ export function Transcript() {
               [{clock(s.start)}]
             </button>
             <div className="min-w-0">
-              <span className={cn("block text-[11px] font-semibold", isOp ? "text-main-dark" : "text-ice-darker")}>
-                {isOp ? c.speakerOperator : c.speakerPatient}
+              <span className={cn("block text-[11px] font-semibold", isOp || operatorSpeaker === null ? "text-main-dark" : "text-ice-darker")}>
+                {label}
               </span>
               <p className="text-sm leading-relaxed text-ink">{s.text}</p>
             </div>

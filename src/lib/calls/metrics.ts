@@ -3,6 +3,7 @@ import {
 } from "@/lib/db/queries/calls";
 import { loadCriteria } from "./criteria";
 import { isConversionEligible } from "./scoring";
+import { countsAsRefusal } from "./refusal";
 import { getCallsSettings } from "./settings";
 import type { CallOutcome, CallType } from "./types";
 
@@ -225,8 +226,8 @@ export function shapeOverview(
   briefing: string | null,
 ): Overview {
   const refusals = groupIds(
-    rows.filter((r) => r.outcome === "not_booked" || r.outcome === "callback_agreed")
-      .filter((r) => r.refusalCategory).map((r) => [r.refusalCategory as string, r.id] as [string, string]),
+    rows.filter((r) => countsAsRefusal(r.outcome, r.refusalCategory))
+      .map((r) => [r.refusalCategory as string, r.id] as [string, string]),
   );
   const handled = new Map<string, number>();
   const obj = groupIds(rows.flatMap((r) => r.objections.map((o) => {

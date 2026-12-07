@@ -90,8 +90,10 @@ export function ReanalyzeButton({ callId }: { callId: string }) {
   );
 }
 
-/** 👍/👎 on one AI judgement → voteOnJudgement (one vote per user and target; voting again replaces it). */
-export function Vote({ callId, target, initial }: { callId: string; target: string; initial?: 1 | -1 }) {
+/** 👍/👎 on one AI judgement of one analysis → voteOnJudgement (one vote per user, analysis and target; voting again replaces it). */
+export function Vote({
+  callId, analysisId, target, initial,
+}: { callId: string; analysisId: string; target: string; initial?: 1 | -1 }) {
   const { t } = useAdminLocale();
   const c = t.callsSection.callPage;
   const [vote, setVote] = useState<1 | -1 | undefined>(initial);
@@ -102,7 +104,7 @@ export function Vote({ callId, target, initial }: { callId: string; target: stri
     setVote(v);
     start(async () => {
       try {
-        const res = await callsAction("voteOnJudgement", { callId, target, vote: v });
+        const res = await callsAction("voteOnJudgement", { callId, analysisId, target, vote: v });
         if (!res.ok) throw new Error(res.error);
         toast.success(c.voteSaved);
       } catch {
