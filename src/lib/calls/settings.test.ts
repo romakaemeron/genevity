@@ -25,7 +25,19 @@ describe("getCallsSettings", () => {
 });
 
 describe("callsSettingsSchema", () => {
+  beforeEach(() => { process.env.BINOTEL_LINES = "701, 702"; });
   const ok = { lines: ["701"], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true };
+  it("rejects lines that are not in BINOTEL_LINES", async () => {
+    const { callsSettingsSchema } = await import("./settings");
+    const r = callsSettingsSchema.safeParse({ ...ok, lines: ["701", "999"] });
+    expect(r.success).toBe(false);
+    expect(r.error?.issues[0].message).toContain("999");
+  });
+  it("rejects every line when BINOTEL_LINES is empty", async () => {
+    process.env.BINOTEL_LINES = "";
+    const { callsSettingsSchema } = await import("./settings");
+    expect(callsSettingsSchema.safeParse(ok).success).toBe(false);
+  });
   it("accepts valid settings and trims lines", async () => {
     const { callsSettingsSchema } = await import("./settings");
     expect(callsSettingsSchema.parse({ ...ok, lines: [" 701 ", "702"] }).lines).toEqual(["701", "702"]);
@@ -53,7 +65,7 @@ describe("callsSettingsSchema", () => {
 });
 
 describe("saveCallsSettings", () => {
-  beforeEach(() => sqlMock.mockReset());
+  beforeEach(() => { sqlMock.mockReset(); process.env.BINOTEL_LINES = "701"; });
   it("refuses invalid settings without touching the DB", async () => {
     const { saveCallsSettings } = await import("./settings");
     await expect(saveCallsSettings({ lines: [], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true }, "x")).rejects.toThrow();

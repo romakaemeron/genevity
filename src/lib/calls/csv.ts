@@ -21,7 +21,8 @@ export function kyivDateTime(d: Date): string {
 
 type S = AdminStrings["callsSection"];
 
-export function buildCallsCsv(rows: CallExportRow[], t: S): string {
+/** `truncatedAt`: the row cap that was hit; the file then ends with a note row saying so. */
+export function buildCallsCsv(rows: CallExportRow[], t: S, opts: { truncatedAt?: number } = {}): string {
   const c = t.csv;
   const header = [c.date, c.direction, c.operator, c.method, c.type, c.outcome, c.score, c.introducedName, c.verdict, c.phone];
   const lines = [header.map(csvCell).join(SEP)];
@@ -39,6 +40,7 @@ export function buildCallsCsv(rows: CallExportRow[], t: S): string {
       r.externalNumber ?? "",
     ].map(csvCell).join(SEP));
   }
-  return "﻿" + lines.join("\r\n") + "\r\n";
+  if (opts.truncatedAt) lines.push(csvCell(c.truncated(opts.truncatedAt)));
+  return "\uFEFF" + lines.join("\r\n") + "\r\n";
 }
 

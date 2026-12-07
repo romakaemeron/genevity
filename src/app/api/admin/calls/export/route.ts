@@ -1,6 +1,6 @@
 import { NextRequest } from "next/server";
 import { requireCallsApiSession } from "@/lib/auth/calls-access";
-import { fetchCallsForExport } from "@/lib/db/queries/calls";
+import { CALL_EXPORT_MAX_ROWS, fetchCallsForExport } from "@/lib/db/queries/calls";
 import { buildCallsCsv, kyivDateTime } from "@/lib/calls/csv";
 import { periodRange } from "@/lib/calls/metrics";
 import { getAdminLocale } from "@/app/(admin)/admin/_i18n/server";
@@ -22,8 +22,10 @@ export async function GET(req: NextRequest) {
     return Response.json({ error: "Invalid range" }, { status: 400 });
   }
   const range = from && to ? periodRange("custom", new Date(), from, to) : periodRange("week", new Date());
-  const rows = await fetchCallsForExport(range.from, range.to);
-  const csv = buildCallsCsv(rows, adminStrings[await getAdminLocale()].callsSection);
+  const { rows, truncated } = await fetchCallsForExport(range.from, range.to);
+  const csv = buildCallsCsv(rows, adminStrings[await getAdminLocale()].callsSection, {
+    truncatedAt: truncated ? CALL_EXPORT_MAX_ROWS : undefined,
+  });
 
   const name = `genevity-dzvinky-${from ?? kyivDateTime(range.from).slice(0, 10)}_${to ?? kyivDateTime(new Date(range.to.getTime() - 1)).slice(0, 10)}.csv`;
   return new Response(csv, {
@@ -32,6 +34,7 @@ export async function GET(req: NextRequest) {
       "Content-Disposition": `attachment; filename="${name}"`,
       "Cache-Control": "no-store",
       "X-Row-Count": String(rows.length),
+      "X-Truncated": truncated ? "1" : "0",
     },
   });
 }

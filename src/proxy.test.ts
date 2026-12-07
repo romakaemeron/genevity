@@ -204,31 +204,41 @@ describe("proxy callcenter gate", () => {
     expect((await call("/api/admin/forms/export", "callcenter")).status).toBe(403);
   });
 
+  // Fail-closed: a next-action id selects ANY server action regardless of the path, so restricted
+  // roles get no server actions at all; calls writes go through POST /api/admin/calls/action.
   it.each([
     ["/admin/calls", "genevity.com.ua"],
     ["/admin/calls/settings", "genevity.com.ua"],
     ["/calls/list", "admin.genevity.com.ua"],
-  ])("allows callcenter server actions on %s (%s)", async (p, host) => {
-    expect((await call(p, "callcenter", host, act)).status).not.toBe(403);
+    ["/admin/services", "genevity.com.ua"],
+    ["/", "genevity.com.ua"],
+    ["/api/admin/calls/action", "genevity.com.ua"],
+  ])("forbids callcenter server actions on %s (%s)", async (p, host) => {
+    expect((await call(p, "callcenter", host, act)).status).toBe(403);
   });
 
-  it.each(["/admin/services", "/", "/admin/calls/../services", "/api/admin/calls/x/audio"])(
-    "forbids callcenter server actions on %s",
-    async (p) => {
-      expect((await call(p, "callcenter", "genevity.com.ua", act)).status).toBe(403);
-    },
-  );
-
-  it("allows callcenter POST within calls and logout, forbids elsewhere", async () => {
-    const post = async (path: string) =>
-      (await proxy(new NextRequest(`https://genevity.com.ua${path}`, {
+  it("allows callcenter POST only to the calls action route and logout", async () => {
+    const post = async (path: string, host = "genevity.com.ua") =>
+      (await proxy(new NextRequest(`https://${host}${path}`, {
         method: "POST",
-        headers: { host: "genevity.com.ua", cookie: await cookieFor("callcenter") },
+        headers: { host, cookie: await cookieFor("callcenter") },
       }))).status;
-    expect(await post("/admin/calls/settings")).not.toBe(403);
+    expect(await post("/api/admin/calls/action")).not.toBe(403);
+    expect(await post("/api/admin/calls/action", "admin.genevity.com.ua")).not.toBe(403);
     expect(await post("/admin/logout")).not.toBe(403);
+    expect(await post("/admin/calls")).toBe(403);
+    expect(await post("/admin/calls/settings")).toBe(403);
     expect(await post("/admin/services")).toBe(403);
     expect(await post("/api/admin/calls/x/audio")).toBe(403);
+    expect(await post("/api/admin/calls/export")).toBe(403);
+    expect(await post("/api/admin/forms/export")).toBe(403);
+  });
+
+  it("frontdesk may not POST to the calls action route", async () => {
+    const res = await proxy(new NextRequest("https://genevity.com.ua/api/admin/calls/action", {
+      method: "POST", headers: { host: "genevity.com.ua", cookie: await cookieFor("frontdesk") },
+    }));
+    expect(res.status).toBe(403);
   });
 
   it("frontdesk still may not use server actions on the calls path", async () => {

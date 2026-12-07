@@ -26,3 +26,15 @@ describe("buildCallsCsv", () => {
     expect(row).toBe("2026-12-01 10:05;Вхідний;Ірина;За привітанням;Запис;Записаний;82;так;Записала на 3.12;0671234567");
   });
 });
+
+describe("buildCallsCsv truncation", () => {
+  it("ends with a note row when the export was capped", () => {
+    const csv = buildCallsCsv([], adminStrings.uk.callsSection, { truncatedAt: 20000 });
+    const lines = csv.slice(1).trim().split("\r\n");
+    expect(lines).toHaveLength(2);
+    expect(lines[1]).toContain("20000");
+  });
+  it("adds no note otherwise", () => {
+    expect(buildCallsCsv([], adminStrings.uk.callsSection).slice(1).trim().split("\r\n")).toHaveLength(1);
+  });
+});

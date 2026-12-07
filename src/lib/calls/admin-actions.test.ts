@@ -2,7 +2,8 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const session = { userId: "11111111-1111-4111-8111-111111111111", email: "e@x", name: "Олена", role: "admin" };
 let currentSession: typeof session | null = { ...session };
-vi.mock("./auth", () => ({
+vi.mock("server-only", () => ({}));
+vi.mock("@/app/(admin)/admin/_actions/auth", () => ({
   getSession: async () => currentSession,
   requireSession: async () => currentSession,
   requireAnySession: async () => currentSession,
@@ -49,9 +50,9 @@ const pipe = vi.hoisted(() => ({ processQueue: vi.fn(async () => ({ processed: 1
 vi.mock("@/lib/calls/pipeline", () => pipe);
 
 import {
-  archiveOperator, confirmReview, reanalyze, saveCallsSettingsAction, saveCriterion, saveLineAssignment, saveOperator,
+  archiveOperator, confirmReview, deleteLineAssignment, deleteShift, deleteShiftOverride, reanalyze, saveCallsSettingsAction, saveCriterion, saveLineAssignment, saveOperator,
   saveShift, saveShiftOverride, setCallOperator, syncNow, voteOnJudgement,
-} from "./calls";
+} from "./admin-actions";
 
 const CALL = "22222222-2222-4222-8222-222222222222";
 const OP = "33333333-3333-4333-8333-333333333333";
@@ -68,13 +69,30 @@ describe("role guard", () => {
     expect(q.updateCallOperator).not.toHaveBeenCalled();
   });
 
-  it.each(["support", "frontdesk", "nonsense"])("rejects %s on every action", async (role) => {
+  it.each(["support", "marketing", "frontdesk", "nonsense"])("rejects %s on every one of the 15 actions", async (role) => {
     currentSession = { ...session, role };
-    await expect(syncNow()).rejects.toThrow("Forbidden");
-    await expect(saveOperator({ name: "Іра", aliases: "" })).rejects.toThrow("Forbidden");
-    await expect(reanalyze({ callId: CALL })).rejects.toThrow("Forbidden");
+    const all: (() => Promise<unknown>)[] = [
+      () => syncNow(),
+      () => reanalyze({ callId: CALL }),
+      () => setCallOperator(CALL, OP),
+      () => confirmReview(CALL),
+      () => voteOnJudgement(CALL, "verdict", 1),
+      () => saveOperator({ name: "Іра", aliases: "" }),
+      () => archiveOperator(OP),
+      () => saveLineAssignment({ line: "701", operatorId: OP, fromDate: "2026-12-01", toDate: null }),
+      () => deleteLineAssignment(OP),
+      () => saveShift({ operatorId: OP, weekday: 1, start: "09:00", end: "18:00" }),
+      () => deleteShift(OP),
+      () => saveShiftOverride({ operatorId: OP, date: "2026-12-08", start: null, end: null }),
+      () => deleteShiftOverride(OP),
+      () => saveCriterion({ key: "greeting", title: "x", kind: "judged", sortOrder: 1, active: true, weights: {} }),
+      () => saveCallsSettingsAction({ lines: ["701"], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true }),
+    ];
+    expect(all).toHaveLength(15);
+    for (const run of all) await expect(run()).rejects.toThrow("Forbidden");
+    for (const fn of Object.values(q)) expect(fn).not.toHaveBeenCalled();
     expect(sync.syncLines).not.toHaveBeenCalled();
-    expect(q.upsertOperator).not.toHaveBeenCalled();
+    expect(st.saveCallsSettings).not.toHaveBeenCalled();
   });
 
   it("sends a missing session to login", async () => {
@@ -195,6 +213,8 @@ describe("syncNow", () => {
 
 describe("settings and criteria", () => {
   it("validates pipeline settings", async () => {
+    vi.stubEnv("BINOTEL_LINES", "701");
+    expect((await saveCallsSettingsAction({ lines: ["702"], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true })).ok).toBe(false);
     expect((await saveCallsSettingsAction({ lines: [], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true })).ok).toBe(false);
     expect(st.saveCallsSettings).not.toHaveBeenCalled();
     expect((await saveCallsSettingsAction({ lines: ["701"], minSeconds: 45, analyzeDirections: ["in"], autoPoll: false })).ok).toBe(true);

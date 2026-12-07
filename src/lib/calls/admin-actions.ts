@@ -1,5 +1,4 @@
-"use server";
-
+import "server-only";
 import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { requireCallsAccess } from "@/lib/auth/calls-access";
@@ -15,8 +14,11 @@ import {
   upsertShiftOverride,
 } from "@/lib/db/queries/calls";
 
-// Every action here starts with requireCallsAccess() (roles admin | callcenter, re-read from the DB).
-// Validation problems come back as { ok: false, error } in Ukrainian; a wrong role throws "Forbidden".
+// Calls admin actions. NOT a "use server" module: the only entry point is the route handler
+// POST /api/admin/calls/action (explicit allow-list), so no server-action id can reach these.
+// Every function still starts with requireCallsAccess() (roles admin | callcenter, re-read from the DB)
+// as defence in depth. Validation problems come back as { ok: false, error } in Ukrainian;
+// a wrong role throws "Forbidden".
 
 export type ActionResult = { ok: true } | { ok: false; error: string };
 export type SaveResult = { ok: true; id: string } | { ok: false; error: string };
@@ -297,4 +299,58 @@ export async function saveCallsSettingsAction(input: z.input<typeof callsSetting
     revalidate();
     return { ok: true as const };
   }, "Не вдалося зберегти налаштування");
+}
+
+/* ── Dispatcher for POST /api/admin/calls/action (the single entry point) ── */
+
+const idInput = z.object({ id: z.string() });
+const callInput = z.object({ callId: z.string() });
+
+/**
+ * Explicit allow-list: name → (input) => result. Each entry only reshapes the JSON body into the
+ * function's arguments; the function itself guards the role and validates with its zod schema.
+ */
+export const callsActionHandlers = {
+  syncNow: () => syncNow(),
+  reanalyze: (i: unknown) => reanalyze(z.object({ callId: z.string().optional(), from: z.string().optional(), to: z.string().optional() }).parse(i)),
+  setCallOperator: (i: unknown) => {
+    const v = z.object({ callId: z.string(), operatorId: z.string().nullable() }).parse(i);
+    return setCallOperator(v.callId, v.operatorId);
+  },
+  confirmReview: (i: unknown) => confirmReview(callInput.parse(i).callId),
+  voteOnJudgement: (i: unknown) => {
+    const v = z.object({ callId: z.string(), target: z.string(), vote: z.union([z.literal(1), z.literal(-1)]) }).parse(i);
+    return voteOnJudgement(v.callId, v.target, v.vote);
+  },
+  saveOperator: (i: unknown) => saveOperator(i as z.input<typeof operatorSchema>),
+  archiveOperator: (i: unknown) => archiveOperator(idInput.parse(i).id),
+  saveLineAssignment: (i: unknown) => saveLineAssignment(i as z.input<typeof lineAssignmentSchema>),
+  deleteLineAssignment: (i: unknown) => deleteLineAssignment(idInput.parse(i).id),
+  saveShift: (i: unknown) => saveShift(i as z.input<typeof shiftSchema>),
+  deleteShift: (i: unknown) => deleteShift(idInput.parse(i).id),
+  saveShiftOverride: (i: unknown) => saveShiftOverride(i as z.input<typeof shiftOverrideSchema>),
+  deleteShiftOverride: (i: unknown) => deleteShiftOverride(idInput.parse(i).id),
+  saveCriterion: (i: unknown) => saveCriterion(i as z.input<typeof criterionInputSchema>),
+  saveCallsSettingsAction: (i: unknown) => saveCallsSettingsAction(i as z.input<typeof callsSettingsSchema>),
+} as const;
+
+export type CallsActionName = keyof typeof callsActionHandlers;
+
+/** Typed request/response shapes for the client helper. */
+export interface CallsActionMap {
+  syncNow: { input: Record<string, never>; result: SyncResult };
+  reanalyze: { input: { callId?: string; from?: string; to?: string }; result: ReanalyzeResult };
+  setCallOperator: { input: { callId: string; operatorId: string | null }; result: ActionResult };
+  confirmReview: { input: { callId: string }; result: ActionResult };
+  voteOnJudgement: { input: { callId: string; target: string; vote: 1 | -1 }; result: ActionResult };
+  saveOperator: { input: z.input<typeof operatorSchema>; result: SaveResult };
+  archiveOperator: { input: { id: string }; result: ActionResult };
+  saveLineAssignment: { input: z.input<typeof lineAssignmentSchema>; result: SaveResult };
+  deleteLineAssignment: { input: { id: string }; result: ActionResult };
+  saveShift: { input: z.input<typeof shiftSchema>; result: SaveResult };
+  deleteShift: { input: { id: string }; result: ActionResult };
+  saveShiftOverride: { input: z.input<typeof shiftOverrideSchema>; result: SaveResult };
+  deleteShiftOverride: { input: { id: string }; result: ActionResult };
+  saveCriterion: { input: z.input<typeof criterionInputSchema>; result: ActionResult };
+  saveCallsSettingsAction: { input: z.input<typeof callsSettingsSchema>; result: ActionResult };
 }
