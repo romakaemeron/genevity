@@ -12,15 +12,9 @@ describe("getCallsConfig", () => {
     vi.stubEnv("CALL_MIN_SECONDS", "");
     expect(getCallsConfig().minSeconds).toBe(30);
   });
-  it("defaults retentionDays to 90", () => {
-    vi.stubEnv("CALL_AUDIO_RETENTION_DAYS", "");
-    expect(getCallsConfig().retentionDays).toBe(90);
-  });
   it("reads overrides", () => {
     vi.stubEnv("CALL_MIN_SECONDS", "45");
-    vi.stubEnv("CALL_AUDIO_RETENTION_DAYS", "30");
-    const c = getCallsConfig();
-    expect([c.minSeconds, c.retentionDays]).toEqual([45, 30]);
+    expect(getCallsConfig().minSeconds).toBe(45);
   });
 });
 

@@ -1,3 +1,4 @@
+import { z } from "zod";
 import { sql } from "@/lib/db/client";
 import type { CallType } from "./types";
 
@@ -15,7 +16,7 @@ export interface CriterionDef {
   title: string;
   description: string;
   kind: CriterionKind;
-  /** Checklist steps (code-defined; the DB has no column for them). The score is derived from them. */
+  /** Checklist steps (admin-editable, `call_criteria.steps`; code defaults when unset). The score is derived from them. */
   steps: StepDef[];
   /** Judged criteria: behavioural description per level, plus when the criterion is null. */
   rubric?: { na: string; levels: Record<JudgedLevel, string> };
@@ -166,6 +167,45 @@ export const DEFAULT_CRITERIA: CriterionDef[] = [
 
 const DEFAULT_BY_KEY = new Map(DEFAULT_CRITERIA.map((c) => [c.key, c]));
 
+const CALL_TYPES = [
+  "in_booking", "in_price", "in_consultation", "in_reschedule", "in_results", "in_complaint", "in_other",
+  "out_callback", "out_sales", "out_reminder", "out_other", "wrong_number",
+] as const satisfies readonly CallType[];
+
+const stepSchema = z.object({
+  label: z.string().trim().min(1, "Назва кроку обов'язкова").max(120),
+  done: z.string().trim().min(1, "Опишіть, коли крок виконано").max(1000),
+  na: z.string().trim().max(1000),
+});
+
+/** Admin input for one criterion (Налаштування → Критерії). Judged/redflag criteria carry no steps. */
+export const criterionInputSchema = z
+  .object({
+    key: z.string().trim().regex(/^[a-z][a-z0-9_]{1,39}$/, "Ключ: латиниця, цифри, _"),
+    title: z.string().trim().min(1, "Назва обов'язкова").max(120),
+    description: z.string().trim().max(1000).default(""),
+    kind: z.enum(["checklist", "judged", "redflag"]),
+    sortOrder: z.number().int().min(0).max(10_000),
+    active: z.boolean(),
+    weights: z.partialRecord(z.enum(CALL_TYPES), z.number().int().min(0).max(100)),
+    steps: z.array(stepSchema).max(12).default([]),
+  })
+  .transform((c) => (c.kind === "checklist" ? c : { ...c, steps: [] }))
+  .refine((c) => c.kind !== "checklist" || c.steps.length > 0, {
+    message: "Чек-лист потребує хоча б одного кроку", path: ["steps"],
+  });
+
+export type CriterionInput = z.infer<typeof criterionInputSchema>;
+
+const storedStepsSchema = z.array(z.object({ label: z.string().min(1), done: z.string().min(1), na: z.string() })).min(1);
+
+/** Steps stored in the DB win; null or malformed values fall back to the code defaults. */
+function stepsFor(key: string, stored: unknown): StepDef[] {
+  const parsed = storedStepsSchema.safeParse(stored);
+  if (parsed.success) return parsed.data;
+  return DEFAULT_BY_KEY.get(key)?.steps ?? [];
+}
+
 function rowToDef(r: Record<string, unknown>): CriterionDef {
   const key = String(r.key);
   return {
@@ -173,7 +213,7 @@ function rowToDef(r: Record<string, unknown>): CriterionDef {
     title: String(r.title),
     description: (r.description as string | null) ?? "",
     kind: r.kind as CriterionKind,
-    steps: DEFAULT_BY_KEY.get(key)?.steps ?? [],
+    steps: stepsFor(key, r.steps),
     rubric: DEFAULT_BY_KEY.get(key)?.rubric,
     sortOrder: Number(r.sort_order ?? 0),
     active: Boolean(r.active),
@@ -184,18 +224,19 @@ function rowToDef(r: Record<string, unknown>): CriterionDef {
 export async function seedDefaultCriteria(): Promise<void> {
   for (const c of DEFAULT_CRITERIA) {
     await sql`
-      INSERT INTO call_criteria (key, title, description, kind, sort_order, active, weights)
-      VALUES (${c.key}, ${c.title}, ${c.description}, ${c.kind}, ${c.sortOrder}, ${c.active}, ${JSON.stringify(c.weights)}::jsonb)
+      INSERT INTO call_criteria (key, title, description, kind, sort_order, active, weights, steps)
+      VALUES (${c.key}, ${c.title}, ${c.description}, ${c.kind}, ${c.sortOrder}, ${c.active}, ${JSON.stringify(c.weights)}::jsonb,
+        ${c.steps.length ? JSON.stringify(c.steps) : null}::jsonb)
       ON CONFLICT (key) DO NOTHING`;
   }
 }
 
 /** All criteria (active and inactive), ordered. Seeds the defaults when the table is empty. */
 export async function loadCriteria(): Promise<CriterionDef[]> {
-  let rows = await sql`SELECT key, title, description, kind, sort_order, active, weights FROM call_criteria ORDER BY sort_order, key`;
+  let rows = await sql`SELECT key, title, description, kind, sort_order, active, weights, steps FROM call_criteria ORDER BY sort_order, key`;
   if (rows.length === 0) {
     await seedDefaultCriteria();
-    rows = await sql`SELECT key, title, description, kind, sort_order, active, weights FROM call_criteria ORDER BY sort_order, key`;
+    rows = await sql`SELECT key, title, description, kind, sort_order, active, weights, steps FROM call_criteria ORDER BY sort_order, key`;
   }
   return rows.map(rowToDef);
 }

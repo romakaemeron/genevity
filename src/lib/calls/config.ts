@@ -3,14 +3,13 @@ function posInt(raw: string | undefined, fallback: number): number {
   return Number.isFinite(n) && n > 0 ? n : fallback;
 }
 
-export function getCallsConfig(): { lines: string[]; minSeconds: number; retentionDays: number } {
+export function getCallsConfig(): { lines: string[]; minSeconds: number } {
   return {
     lines: (process.env.BINOTEL_LINES ?? "")
       .split(",")
       .map((s) => s.trim())
       .filter(Boolean),
     minSeconds: posInt(process.env.CALL_MIN_SECONDS, 30),
-    retentionDays: posInt(process.env.CALL_AUDIO_RETENTION_DAYS, 90),
   };
 }
 

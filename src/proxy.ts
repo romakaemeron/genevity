@@ -1,7 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { type NextRequest, NextResponse } from "next/server";
 import { routing } from "@/i18n/routing";
-import { canAccessPath, isFullRole } from "@/lib/auth/roles";
+import { canAccessPath, isCallsPagePath, isFullRole, landingPathFor } from "@/lib/auth/roles";
 import { readSessionRole } from "@/lib/auth/session-edge";
 import {
   getComposedEpoch,
@@ -26,7 +26,7 @@ function isAdminApiPath(pathname: string) {
 }
 
 /**
- * Server-side path gate for restricted roles (`frontdesk`). Runs on the
+ * Server-side path gate for restricted roles (`frontdesk`, `callcenter`). Runs on the
  * effective path: on the `admin.` host a request for `/forms` is `/admin/forms`.
  * Requests without a valid session are left to the existing login flow.
  */
@@ -44,21 +44,26 @@ async function roleGate(request: NextRequest, host: string, pathname: string) {
   if (isFullRole(role)) return null;
 
   const deny = () => new NextResponse("Forbidden", { status: 403 });
-  // Restricted roles need no server actions on any path (logout is a plain route handler).
-  if (isAction) return deny();
+  // `callcenter` works in the Дзвінки section through server actions and forms; they post to the
+  // page path, so writes are allowed only there (the actions still check the role themselves).
+  const callsWrite = role === "callcenter" && isCallsPagePath(effective) && canAccessPath(role, effective);
+  // Other restricted roles need no server actions on any path (logout is a plain route handler).
+  if (isAction) return callsWrite ? null : deny();
   if (!gated) return null;
 
   // Restricted roles may only read; the one write they need is logging out.
   const method = request.method;
   const isRead = method === "GET" || method === "HEAD";
   if (!isRead) {
+    if (callsWrite) return null;
     return method === "POST" && effective === "/admin/logout" ? null : deny();
   }
 
   if (canAccessPath(role, effective)) return null;
-  // API paths keep the bare 403; a forbidden PAGE sends them to the scan landing.
+  // API paths keep the bare 403; a forbidden PAGE sends them to their landing page.
   if (isAdminApiPath(effective)) return deny();
-  const target = host.startsWith("admin.") ? "/scan" : "/admin/scan";
+  const landing = landingPathFor(role);
+  const target = host.startsWith("admin.") ? landing.replace(/^\/admin/, "") : landing;
   return NextResponse.redirect(new URL(target, request.url), 307);
 }
 

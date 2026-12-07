@@ -28,6 +28,11 @@ describe("afterLoginPath", () => {
     expect(afterLoginPath("frontdesk", `/admin/scan/${TOKEN}`)).toBe(`/admin/scan/${TOKEN}`);
     expect(afterLoginPath("admin", "/admin/forms")).toBe("/admin/forms");
   });
+  it("sends callcenter to the calls section", () => {
+    expect(afterLoginPath("callcenter", null)).toBe("/admin/calls");
+    expect(afterLoginPath("callcenter", "/admin/forms")).toBe("/admin/calls");
+    expect(afterLoginPath("callcenter", "/admin/calls/list")).toBe("/admin/calls/list");
+  });
   it("defaults other roles to the dashboard", () => {
     expect(afterLoginPath("admin", null)).toBe("/admin/dashboard");
   });

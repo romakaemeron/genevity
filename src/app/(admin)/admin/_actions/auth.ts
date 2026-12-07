@@ -8,6 +8,7 @@ import { sql } from "@/lib/db/client";
 
 import { getJwtSecret } from "@/lib/auth/session-secret";
 import { afterLoginPath, safeNextPath } from "@/lib/auth/next-path";
+import { landingPathFor } from "@/lib/auth/roles";
 
 const JWT_SECRET = getJwtSecret();
 const FULL_ROLES = new Set(["admin", "marketing", "support"]);
@@ -55,10 +56,10 @@ export async function requireAnySession() {
   return session;
 }
 
-/** Full-CMS session: admin, marketing or support. Other roles go to the scan page. */
+/** Full-CMS session: admin, marketing or support. Other roles go to their own landing (scan or calls). */
 export async function requireSession() {
   const session = await requireAnySession();
-  if (!FULL_ROLES.has(session.role)) redirect("/admin/scan");
+  if (!FULL_ROLES.has(session.role)) redirect(landingPathFor(session.role));
   return session;
 }
 

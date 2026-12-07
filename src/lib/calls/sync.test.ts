@@ -50,7 +50,7 @@ describe("shouldAnalyze", () => {
 describe("syncLines", () => {
   beforeEach(() => {
     vi.clearAllMocks();
-    vi.mocked(getCallsSettings).mockResolvedValue({ lines: ["701"], ...s, autoPoll: true, audioRetentionDays: 90 });
+    vi.mocked(getCallsSettings).mockResolvedValue({ lines: ["701"], ...s, autoPoll: true });
   });
   it("does not advance cursor when a slice fails", async () => {
     vi.mocked(getSyncState).mockResolvedValue(null);

@@ -8,7 +8,7 @@ import {
   LayoutDashboard, FileText, Stethoscope, Cpu,
   StickyNote, MessageSquare, Image as ImageIcon, Settings, LogOut,
   BookOpen, DollarSign, Users, ScrollText, Star, BarChart2, HelpCircle,
-  Newspaper, BadgePercent,
+  Newspaper, BadgePercent, PhoneCall,
 } from "lucide-react";
 import { logout } from "../_actions/auth";
 import Button from "@/components/ui/Button";
@@ -20,10 +20,13 @@ import {
 import { useAdminLocale } from "../_i18n/context";
 import LocaleSelector from "./locale-selector";
 
-type Role = "admin" | "marketing" | "support" | "frontdesk";
+type Role = "admin" | "marketing" | "support" | "frontdesk" | "callcenter";
 
-const ROLE_LEVEL: Record<Role, number> = { admin: 3, marketing: 2, support: 1, frontdesk: 0 };
-function canSee(item: { minRole?: Role }, role: Role) {
+const ROLE_LEVEL: Record<Role, number> = { admin: 3, marketing: 2, support: 1, frontdesk: 0, callcenter: 0 };
+/** `roles` is an explicit allow-list (it wins over `minRole`); narrow roles see only items that list them. */
+function canSee(item: { minRole?: Role; roles?: Role[] }, role: Role) {
+  if (item.roles) return item.roles.includes(role);
+  if (ROLE_LEVEL[role] === undefined) return false;
   return !item.minRole || ROLE_LEVEL[role] >= ROLE_LEVEL[item.minRole];
 }
 
@@ -33,6 +36,7 @@ type NavItemDef = {
   icon: React.ElementType;
   countKey?: string;
   minRole?: Role;
+  roles?: Role[];
 };
 
 type NavSectionDef = {
@@ -65,6 +69,12 @@ const navSections: NavSectionDef[] = [
       { key: "pricing",   href: "/admin/pricing",   icon: DollarSign,                        minRole: "marketing" },
       { key: "faq",       href: "/admin/faq",       icon: HelpCircle,                        minRole: "marketing" },
       { key: "press",     href: "/admin/press",     icon: Newspaper,                         minRole: "marketing" },
+    ],
+  },
+  {
+    sectionKey: "calls",
+    items: [
+      { key: "calls", href: "/admin/calls", icon: PhoneCall, roles: ["admin", "callcenter"] },
     ],
   },
   {

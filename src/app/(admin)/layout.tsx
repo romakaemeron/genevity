@@ -53,8 +53,11 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     );
   }
 
-  // Restricted roles (frontdesk) get a bare shell: no sidebar, header or counts.
-  if (!["admin", "marketing", "support"].includes(session.role)) {
+  // `callcenter` gets the normal shell (its sidebar shows only Дзвінки) but none of the CMS counts.
+  const isCallcenter = session.role === "callcenter";
+
+  // Other restricted roles (frontdesk) get a bare shell: no sidebar, header or counts.
+  if (!isCallcenter && !["admin", "marketing", "support"].includes(session.role)) {
     return (
       <RootHtml lang="uk" chrome={false}>
         <div className="font-body" data-admin-root="true">
@@ -65,7 +68,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     );
   }
 
-  const [counts, locale] = await Promise.all([getCounts(), getAdminLocale()]);
+  const [counts, locale] = await Promise.all([isCallcenter ? Promise.resolve({}) : getCounts(), getAdminLocale()]);
 
   return (
     <RootHtml lang={htmlLang(locale)} chrome={false}>

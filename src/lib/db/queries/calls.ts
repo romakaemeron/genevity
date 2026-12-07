@@ -346,3 +346,179 @@ export async function upsertWeeklyBriefing(weekStart: string, text: string, stat
     VALUES (${weekStart}::date, ${text}, ${JSON.stringify(stats)}::jsonb)
     ON CONFLICT (week_start) DO UPDATE SET text = EXCLUDED.text, stats = EXCLUDED.stats, updated_at = now()`;
 }
+
+// ---------------------------------------------------------------------------
+// Admin writes (Task 8 server actions). Inputs arrive already validated by zod.
+// ---------------------------------------------------------------------------
+
+export interface CallOperatorUpdate {
+  operatorId: string | null;
+  manualOperator: boolean;
+  attributionMethod: AttributionMethod;
+  needsReview: boolean;
+}
+
+/** Sets the call's operator (manual attribution); returns false when the call does not exist. */
+export async function updateCallOperator(callId: string, u: CallOperatorUpdate): Promise<boolean> {
+  const rows = await sql`
+    UPDATE calls SET operator_id = ${u.operatorId}, manual_operator = ${u.manualOperator},
+      attribution_method = ${u.attributionMethod}, needs_review = ${u.needsReview},
+      review_reason = CASE WHEN ${u.needsReview} THEN review_reason ELSE NULL END, updated_at = now()
+    WHERE id = ${callId}
+    RETURNING id`;
+  return rows.length > 0;
+}
+
+export async function clearCallReview(callId: string): Promise<boolean> {
+  const rows = await sql`
+    UPDATE calls SET needs_review = false, review_reason = NULL, updated_at = now() WHERE id = ${callId} RETURNING id`;
+  return rows.length > 0;
+}
+
+/** One vote per (call, judgement target, user); voting again replaces the earlier vote. */
+export async function upsertCallFeedback(callId: string, target: string, vote: 1 | -1, userName: string): Promise<void> {
+  await sql`
+    INSERT INTO call_feedback (call_id, target, vote, user_name)
+    VALUES (${callId}, ${target}, ${vote}, ${userName})
+    ON CONFLICT (call_id, target, user_name) DO UPDATE SET vote = EXCLUDED.vote, updated_at = now()`;
+}
+
+export interface OperatorInput { id?: string; name: string; aliases: string[]; role: OperatorRole; active: boolean }
+
+export async function upsertOperator(o: OperatorInput): Promise<string> {
+  if (o.id) {
+    const rows = await sql`
+      UPDATE call_operators SET name = ${o.name}, aliases = ${o.aliases}, role = ${o.role}, active = ${o.active},
+        updated_at = now()
+      WHERE id = ${o.id} RETURNING id`;
+    if (!rows[0]) throw new Error("Operator not found");
+    return rows[0].id as string;
+  }
+  const rows = await sql`
+    INSERT INTO call_operators (name, aliases, role, active)
+    VALUES (${o.name}, ${o.aliases}, ${o.role}, ${o.active}) RETURNING id`;
+  return rows[0].id as string;
+}
+
+/** Operators are archived, never deleted: past calls keep their attribution. */
+export async function setOperatorActive(id: string, active: boolean): Promise<boolean> {
+  const rows = await sql`UPDATE call_operators SET active = ${active}, updated_at = now() WHERE id = ${id} RETURNING id`;
+  return rows.length > 0;
+}
+
+export interface LineAssignmentInput { id?: string; line: string; operatorId: string; fromDate: string; toDate: string | null }
+
+export async function upsertLineAssignment(a: LineAssignmentInput): Promise<string> {
+  if (a.id) {
+    const rows = await sql`
+      UPDATE call_line_assignments SET line = ${a.line}, operator_id = ${a.operatorId}, from_date = ${a.fromDate}::date,
+        to_date = ${a.toDate}::date, updated_at = now()
+      WHERE id = ${a.id} RETURNING id`;
+    if (!rows[0]) throw new Error("Assignment not found");
+    return rows[0].id as string;
+  }
+  const rows = await sql`
+    INSERT INTO call_line_assignments (line, operator_id, from_date, to_date)
+    VALUES (${a.line}, ${a.operatorId}, ${a.fromDate}::date, ${a.toDate}::date) RETURNING id`;
+  return rows[0].id as string;
+}
+
+export async function removeLineAssignment(id: string): Promise<boolean> {
+  return (await sql`DELETE FROM call_line_assignments WHERE id = ${id} RETURNING id`).length > 0;
+}
+
+export interface ShiftInput { id?: string; operatorId: string; weekday: number; start: string; end: string }
+
+export async function upsertShift(s: ShiftInput): Promise<string> {
+  if (s.id) {
+    const rows = await sql`
+      UPDATE call_shifts SET operator_id = ${s.operatorId}, weekday = ${s.weekday}, start_time = ${s.start}::time,
+        end_time = ${s.end}::time, updated_at = now()
+      WHERE id = ${s.id} RETURNING id`;
+    if (!rows[0]) throw new Error("Shift not found");
+    return rows[0].id as string;
+  }
+  const rows = await sql`
+    INSERT INTO call_shifts (operator_id, weekday, start_time, end_time)
+    VALUES (${s.operatorId}, ${s.weekday}, ${s.start}::time, ${s.end}::time) RETURNING id`;
+  return rows[0].id as string;
+}
+
+export async function removeShift(id: string): Promise<boolean> {
+  return (await sql`DELETE FROM call_shifts WHERE id = ${id} RETURNING id`).length > 0;
+}
+
+export interface ShiftOverrideInput { id?: string; operatorId: string; date: string; start: string | null; end: string | null }
+
+export async function upsertShiftOverride(o: ShiftOverrideInput): Promise<string> {
+  if (o.id) {
+    const rows = await sql`
+      UPDATE call_shift_overrides SET operator_id = ${o.operatorId}, date = ${o.date}::date,
+        start_time = ${o.start}::time, end_time = ${o.end}::time, updated_at = now()
+      WHERE id = ${o.id} RETURNING id`;
+    if (!rows[0]) throw new Error("Override not found");
+    return rows[0].id as string;
+  }
+  const rows = await sql`
+    INSERT INTO call_shift_overrides (operator_id, date, start_time, end_time)
+    VALUES (${o.operatorId}, ${o.date}::date, ${o.start}::time, ${o.end}::time) RETURNING id`;
+  return rows[0].id as string;
+}
+
+export async function removeShiftOverride(id: string): Promise<boolean> {
+  return (await sql`DELETE FROM call_shift_overrides WHERE id = ${id} RETURNING id`).length > 0;
+}
+
+export interface CriterionRowInput {
+  key: string; title: string; description: string; kind: "checklist" | "judged" | "redflag";
+  sortOrder: number; active: boolean; weights: Partial<Record<CallType, number>>;
+  steps: { label: string; done: string; na: string }[];
+}
+
+/** Upsert by key. Checklist steps are stored; judged/redflag rows keep steps NULL. */
+export async function upsertCriterion(c: CriterionRowInput): Promise<void> {
+  const steps = c.kind === "checklist" && c.steps.length ? JSON.stringify(c.steps) : null;
+  await sql`
+    INSERT INTO call_criteria (key, title, description, kind, sort_order, active, weights, steps)
+    VALUES (${c.key}, ${c.title}, ${c.description}, ${c.kind}, ${c.sortOrder}, ${c.active},
+      ${JSON.stringify(c.weights)}::jsonb, ${steps}::jsonb)
+    ON CONFLICT (key) DO UPDATE SET title = EXCLUDED.title, description = EXCLUDED.description, kind = EXCLUDED.kind,
+      sort_order = EXCLUDED.sort_order, active = EXCLUDED.active, weights = EXCLUDED.weights, steps = EXCLUDED.steps,
+      updated_at = now()`;
+}
+
+export interface CallExportRow {
+  startedAt: Date;
+  direction: CallDirection;
+  operatorName: string | null;
+  attributionMethod: AttributionMethod;
+  callType: CallType | null;
+  outcome: CallOutcome | null;
+  score: number | null;
+  introducedName: boolean | null;
+  verdict: string | null;
+  externalNumber: string | null;
+}
+
+/** All synced calls in [from, to), newest first, for the CSV export (metadata-only rows included). */
+export async function fetchCallsForExport(from: Date, to: Date): Promise<CallExportRow[]> {
+  const rows = await sql`
+    SELECT c.started_at, c.direction, o.name AS operator_name, c.attribution_method, c.call_type, c.outcome, c.score,
+      c.introduced_name, c.verdict, c.external_number
+    FROM calls c LEFT JOIN call_operators o ON o.id = c.operator_id
+    WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
+    ORDER BY c.started_at DESC
+    LIMIT 20000`;
+  return rows.map((r) => ({
+    startedAt: new Date(r.started_at as string),
+    direction: r.direction as CallDirection,
+    operatorName: (r.operator_name as string | null) ?? null,
+    attributionMethod: r.attribution_method as AttributionMethod,
+    callType: (r.call_type as CallType | null) ?? null,
+    outcome: (r.outcome as CallOutcome | null) ?? null,
+    score: r.score === null || r.score === undefined ? null : Number(r.score),
+    introducedName: r.introduced_name === null || r.introduced_name === undefined ? null : Boolean(r.introduced_name),
+    verdict: (r.verdict as string | null) ?? null,
+    externalNumber: (r.external_number as string | null) ?? null,
+  }));
+}
