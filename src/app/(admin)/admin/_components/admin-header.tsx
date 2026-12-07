@@ -9,16 +9,24 @@ import {
 import { Separator } from "@/components/ui/separator";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { useAdminLocale } from "../_i18n/context";
+import { useBreadcrumbLabels } from "./breadcrumb-labels";
 
-function labelFor(segment: string, breadcrumb: Record<string, string>): string {
+const ID_RE = /^[0-9a-f-]{8,}$/;
+
+function labelFor(segment: string, prev: string | undefined, breadcrumb: Record<string, string>, own: Record<string, string>): string {
+  if (own[segment]) return own[segment];
   if (breadcrumb[segment]) return breadcrumb[segment];
-  if (/^[0-9a-f-]{8,}$/.test(segment) || /^\d+$/.test(segment)) return breadcrumb.edit ?? "Edit";
+  // Дзвінки: /calls/<id> is a call, /calls/operators/<id> an operator (the page sets the name via BreadcrumbLabel).
+  if (ID_RE.test(segment) && prev === "calls") return breadcrumb.call ?? "Call";
+  if (ID_RE.test(segment) && prev === "operators") return breadcrumb.operators ?? "Operators";
+  if (ID_RE.test(segment) || /^\d+$/.test(segment)) return breadcrumb.edit ?? "Edit";
   return segment.charAt(0).toUpperCase() + segment.slice(1).replace(/-/g, " ");
 }
 
 export default function AdminHeader() {
   const pathname = usePathname();
   const { t } = useAdminLocale();
+  const own = useBreadcrumbLabels();
 
   const segments = pathname.split("/").filter(Boolean);
   const crumbs: { label: string; href: string }[] = [];
@@ -26,7 +34,7 @@ export default function AdminHeader() {
   for (let i = 0; i < segments.length; i++) {
     const seg = segments[i];
     if (seg === "admin") continue;
-    const label = labelFor(seg, t.breadcrumb as Record<string, string>);
+    const label = labelFor(seg, segments[i - 1], t.breadcrumb as Record<string, string>, own);
     const href = "/" + segments.slice(0, i + 1).join("/");
     crumbs.push({ label, href });
   }

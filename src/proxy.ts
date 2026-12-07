@@ -1,7 +1,7 @@
 import createMiddleware from "next-intl/middleware";
 import { type NextRequest, NextResponse } from "next/server";
 import { routing } from "@/i18n/routing";
-import { canAccessPath, isFullRole } from "@/lib/auth/roles";
+import { canAccessPath, isFullRole, landingPathFor } from "@/lib/auth/roles";
 import { readSessionRole } from "@/lib/auth/session-edge";
 import {
   getComposedEpoch,
@@ -21,12 +21,15 @@ function isCardPath(pathname: string) {
   return pathname === "/card" || pathname.startsWith("/card/");
 }
 
+/** The one write endpoint of the Дзвінки section (POST { name, input }). */
+const CALLS_ACTION_PATH = "/api/admin/calls/action";
+
 function isAdminApiPath(pathname: string) {
   return pathname.startsWith("/api/admin/");
 }
 
 /**
- * Server-side path gate for restricted roles (`frontdesk`). Runs on the
+ * Server-side path gate for restricted roles (`frontdesk`, `callcenter`). Runs on the
  * effective path: on the `admin.` host a request for `/forms` is `/admin/forms`.
  * Requests without a valid session are left to the existing login flow.
  */
@@ -44,21 +47,28 @@ async function roleGate(request: NextRequest, host: string, pathname: string) {
   if (isFullRole(role)) return null;
 
   const deny = () => new NextResponse("Forbidden", { status: 403 });
-  // Restricted roles need no server actions on any path (logout is a plain route handler).
+  // Restricted roles (frontdesk, callcenter) get NO server actions, on any path. A next-action id
+  // selects the function regardless of the page it is posted to, and many CMS actions do not check
+  // the role themselves, so the path cannot be used to scope actions. Fail closed.
   if (isAction) return deny();
   if (!gated) return null;
 
-  // Restricted roles may only read; the one write they need is logging out.
+  // Restricted roles may only read. The writes they need: logging out (a plain route handler) and,
+  // for callcenter, the single allow-listed calls action route (which checks the role itself).
   const method = request.method;
   const isRead = method === "GET" || method === "HEAD";
   if (!isRead) {
-    return method === "POST" && effective === "/admin/logout" ? null : deny();
+    if (method !== "POST") return deny();
+    if (effective === "/admin/logout") return null;
+    if (role === "callcenter" && effective === CALLS_ACTION_PATH) return null;
+    return deny();
   }
 
   if (canAccessPath(role, effective)) return null;
-  // API paths keep the bare 403; a forbidden PAGE sends them to the scan landing.
+  // API paths keep the bare 403; a forbidden PAGE sends them to their landing page.
   if (isAdminApiPath(effective)) return deny();
-  const target = host.startsWith("admin.") ? "/scan" : "/admin/scan";
+  const landing = landingPathFor(role);
+  const target = host.startsWith("admin.") ? landing.replace(/^\/admin/, "") : landing;
   return NextResponse.redirect(new URL(target, request.url), 307);
 }
 
