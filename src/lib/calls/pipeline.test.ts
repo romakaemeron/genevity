@@ -1,6 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 
-vi.mock("@vercel/blob", () => ({ put: vi.fn(async () => ({ pathname: "calls/g1.mp3" })), get: vi.fn() }));
 vi.mock("./binotel", () => ({ getRecordUrl: vi.fn(async () => "https://rec.example/a.mp3") }));
 vi.mock("./transcribe", () => ({ transcribeAudio: vi.fn() }));
 vi.mock("./analyze", () => ({ analyzeTranscript: vi.fn() }));
@@ -17,11 +16,11 @@ vi.mock("@/lib/db/queries/calls", () => ({
     assignments: [], shifts: [], overrides: [],
   })),
   saveAnalysis: vi.fn(async () => ({ isFirst: true })), saveTranscript: vi.fn(),
-  setBlobPathname: vi.fn(), setCallStatus: vi.fn(), skipCall: vi.fn(),
+  setCallStatus: vi.fn(), skipCall: vi.fn(),
 }));
 
 import { processCall, processQueue } from "./pipeline";
-import { put } from "@vercel/blob";
+import { getRecordUrl } from "./binotel";
 import { transcribeAudio } from "./transcribe";
 import { analyzeTranscript } from "./analyze";
 import { notifyRedFlag } from "./notify";
@@ -30,7 +29,7 @@ import * as q from "@/lib/db/queries/calls";
 const call = (o: Partial<q.CallRow> = {}): q.CallRow => ({
   id: "11111111-1111-1111-1111-111111111111", generalCallId: "g1", line: "701", direction: "in",
   startedAt: new Date("2026-11-25T10:00:00Z"), billsec: 60, isNewCaller: false, status: "transcribing",
-  attempts: 1, blobPathname: null, audioDeletedAt: null, operatorId: null, manualOperator: false, ...o,
+  attempts: 1, operatorId: null, manualOperator: false, ...o,
 });
 
 const result = (o: Record<string, unknown> = {}) => ({
@@ -53,10 +52,9 @@ beforeEach(() => {
 });
 
 describe("processCall", () => {
-  it("happy path: private blob upload, score computed, attribution method passed", async () => {
+  it("happy path: audio goes straight to transcription, score computed, attribution method passed", async () => {
     expect(await processCall(call())).toBe("done");
-    expect(vi.mocked(put).mock.calls[0][0]).toBe("calls/g1.mp3");
-    expect(vi.mocked(put).mock.calls[0][2]).toMatchObject({ access: "private" });
+    expect(vi.mocked(transcribeAudio).mock.calls[0][0]).toBeInstanceOf(ArrayBuffer);
     const f = vi.mocked(q.finishCall).mock.calls[0][1];
     expect(f.score).toBe(80);
     expect(f.callType).toBe("in_booking");
@@ -109,8 +107,30 @@ describe("processCall", () => {
 
   it("existing transcript with no segments is skipped without transcribing", async () => {
     vi.mocked(q.getTranscript).mockResolvedValue({ language: "uk", channels: 2, segments: [] });
-    expect(await processCall(call({ blobPathname: "calls/g1.mp3" }))).toBe("skipped");
+    expect(await processCall(call())).toBe("skipped");
     expect(transcribeAudio).not.toHaveBeenCalled();
+  });
+});
+
+describe("record download", () => {
+  it("existing transcript: no download at all", async () => {
+    vi.mocked(q.getTranscript).mockResolvedValue({
+      language: "uk", channels: 2, segments: [{ start: 0, end: 1, speaker: "ch0", text: "x" }],
+    });
+    await processCall(call());
+    expect(getRecordUrl).not.toHaveBeenCalled();
+    expect(fetch).not.toHaveBeenCalled();
+  });
+  it("Binotel 404 on the record: failCall with a clear error", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("", { status: 404 })));
+    expect(await processCall(call())).toBe("failed");
+    expect(q.failCall).toHaveBeenCalledWith(expect.any(String), expect.stringContaining("Binotel не віддав запис"));
+    expect(transcribeAudio).not.toHaveBeenCalled();
+  });
+  it("getRecordUrl error: failCall", async () => {
+    vi.mocked(getRecordUrl).mockRejectedValueOnce(new Error("no record"));
+    expect(await processCall(call())).toBe("failed");
+    expect(q.failCall).toHaveBeenCalledWith(expect.any(String), expect.stringContaining("no record"));
   });
 });
 
