@@ -1,5 +1,7 @@
 "use server";
 
+
+import { requireSession } from "./auth";
 import { sql } from "@/lib/db/client";
 import { put } from "@vercel/blob";
 import { revalidatePath } from "next/cache";
@@ -149,6 +151,7 @@ function sanitizePublications(raw: FormDataEntryValue | null): PublicationRecord
 }
 
 export async function saveDoctor(_prevState: any, formData: FormData) {
+  await requireSession();
   const id = formData.get("id") as string | null;
   const isNew = !id;
 
@@ -314,6 +317,7 @@ export type DoctorFinalCtaInput = {
 };
 
 export async function saveDoctorFinalCtaData(doctorId: string, finalCta: DoctorFinalCtaInput) {
+  await requireSession();
   const bgType = finalCta.bgType === "color" || finalCta.bgType === "image" ? finalCta.bgType : null;
   const cleaned: Record<string, unknown> = {
     bgType,
@@ -339,6 +343,7 @@ export async function saveDoctorFinalCtaData(doctorId: string, finalCta: DoctorF
 }
 
 export async function deleteDoctor(id: string) {
+  await requireSession();
   const rows = await sql`SELECT name_uk FROM doctors WHERE id = ${id}`;
 
   // Bump referencing service/blog rows before the doctor row disappears —
@@ -373,6 +378,7 @@ export async function rotateCertificateImage(
   certUrl: string,
   direction: "cw" | "ccw",
 ): Promise<{ error?: string }> {
+  await requireSession();
   try {
     const rows = await sql`SELECT certificate_images, slug FROM doctors WHERE id = ${doctorId}`;
     if (!rows.length) return { error: "Doctor not found" };
@@ -408,6 +414,7 @@ export async function deleteCertificateImage(
   doctorId: string,
   certUrl: string,
 ): Promise<{ error?: string }> {
+  await requireSession();
   try {
     const rows = await sql`SELECT certificate_images, slug FROM doctors WHERE id = ${doctorId}`;
     if (!rows.length) return { error: "Doctor not found" };
@@ -427,6 +434,7 @@ export async function uploadCertificateImage(
   doctorId: string,
   formData: FormData,
 ): Promise<{ error?: string }> {
+  await requireSession();
   try {
     const file = formData.get("file") as File | null;
     if (!file || !file.size) return { error: "No file provided" };
