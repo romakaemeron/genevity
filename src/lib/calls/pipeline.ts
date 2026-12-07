@@ -1,4 +1,3 @@
-import { put, get } from "@vercel/blob";
 import { getRecordUrl } from "./binotel";
 import { transcribeAudio, type Transcription } from "./transcribe";
 import { analyzeTranscript } from "./analyze";
@@ -9,7 +8,7 @@ import { resolveOperator } from "./attribution";
 import { notifyRedFlag } from "./notify";
 import {
   claimNextCall, failCall, finishCall, getTranscript, loadAttributionContext, saveAnalysis, saveTranscript,
-  setBlobPathname, setCallStatus, skipCall, type CallRow,
+  setCallStatus, skipCall, type CallRow,
 } from "@/lib/db/queries/calls";
 
 /** Analysis takes 25-55 s; leave room before the function limit. */
@@ -17,36 +16,24 @@ const ANALYSIS_TIMEOUT_MS = 80_000;
 /** Do not start another call with less than this before the deadline. */
 const MIN_MARGIN_MS = 90_000;
 
-async function downloadAndStoreAudio(call: CallRow): Promise<ArrayBuffer> {
-  const url = await getRecordUrl(call.generalCallId);
+/** Recordings are not copied anywhere: the mp3 goes from Binotel into memory and straight to transcription. */
+async function downloadRecord(call: CallRow): Promise<ArrayBuffer> {
+  let url: string;
+  try {
+    url = await getRecordUrl(call.generalCallId);
+  } catch (e) {
+    throw new Error(`Binotel не віддав запис: ${e instanceof Error ? e.message : "unknown"}`);
+  }
   const res = await fetch(url, { signal: AbortSignal.timeout(60_000) });
-  if (!res.ok) throw new Error(`Record download failed: HTTP ${res.status}`);
-  const audio = await res.arrayBuffer();
-  const stored = await put(`calls/${call.generalCallId}.mp3`, audio, {
-    access: "private",
-    contentType: "audio/mpeg",
-    addRandomSuffix: false,
-    allowOverwrite: true,
-  });
-  await setBlobPathname(call.id, stored.pathname);
-  return audio;
-}
-
-async function readStoredAudio(call: CallRow): Promise<ArrayBuffer> {
-  if (call.audioDeletedAt || !call.blobPathname) throw new Error("Audio no longer available and no transcript");
-  const blob = await get(call.blobPathname, { access: "private" });
-  if (!blob || blob.statusCode !== 200) throw new Error("Stored audio not found");
-  return new Response(blob.stream).arrayBuffer();
+  if (!res.ok) throw new Error(`Binotel не віддав запис: HTTP ${res.status}`);
+  return res.arrayBuffer();
 }
 
 export async function processCall(call: CallRow): Promise<"done" | "skipped" | "failed"> {
   try {
-    let audio: ArrayBuffer | null = null;
-    if (!call.blobPathname) audio = await downloadAndStoreAudio(call);
-
     let transcript: Transcription | null = await getTranscript(call.id);
     if (!transcript) {
-      audio ??= await readStoredAudio(call);
+      const audio = await downloadRecord(call);
       transcript = await transcribeAudio(audio, `${call.generalCallId}.mp3`);
       await saveTranscript(call.id, transcript);
     }
@@ -109,7 +96,8 @@ export async function processCall(call: CallRow): Promise<"done" | "skipped" | "
     }
     return "done";
   } catch (e) {
-    const msg = e instanceof Error ? e.message : "unknown error";
+    const cause = e instanceof Error && e.cause instanceof Error ? ` (${e.cause.message})` : "";
+    const msg = (e instanceof Error ? e.message : "unknown error") + cause;
     console.error(`[calls] processing failed for ${call.id}:`, msg);
     try {
       await failCall(call.id, msg);

@@ -48,8 +48,6 @@ export interface CallRow {
   isNewCaller: boolean;
   status: CallStatus;
   attempts: number;
-  blobPathname: string | null;
-  audioDeletedAt: Date | null;
   operatorId: string | null;
   manualOperator: boolean;
 }
@@ -65,8 +63,6 @@ function rowToCall(r: Record<string, unknown>): CallRow {
     isNewCaller: Boolean(r.is_new_caller),
     status: r.status as CallStatus,
     attempts: Number(r.attempts),
-    blobPathname: (r.blob_pathname as string | null) ?? null,
-    audioDeletedAt: r.audio_deleted_at ? new Date(r.audio_deleted_at as string) : null,
     operatorId: (r.operator_id as string | null) ?? null,
     manualOperator: Boolean(r.manual_operator),
   };
@@ -101,10 +97,6 @@ export async function releaseStuckCalls(olderThanMs = 15 * 60_000): Promise<numb
 
 export async function setCallStatus(callId: string, status: CallStatus): Promise<void> {
   await sql`UPDATE calls SET status = ${status}, updated_at = now() WHERE id = ${callId}`;
-}
-
-export async function setBlobPathname(callId: string, pathname: string): Promise<void> {
-  await sql`UPDATE calls SET blob_pathname = ${pathname}, audio_deleted_at = NULL, updated_at = now() WHERE id = ${callId}`;
 }
 
 export async function getTranscript(callId: string): Promise<Transcription | null> {
@@ -254,21 +246,4 @@ export async function loadAttributionContext(): Promise<AttributionContext> {
       start: (r.start_time as string | null) ?? null, end: (r.end_time as string | null) ?? null,
     })),
   };
-}
-
-// ---------------------------------------------------------------------------
-// Audio retention
-// ---------------------------------------------------------------------------
-
-export async function listAudioToPurge(cutoff: Date, limit = 200): Promise<{ id: string; blobPathname: string }[]> {
-  const rows = await sql`
-    SELECT id, blob_pathname FROM calls
-    WHERE started_at < ${cutoff.toISOString()} AND audio_deleted_at IS NULL AND blob_pathname IS NOT NULL
-    ORDER BY started_at LIMIT ${limit}`;
-  return rows.map((r) => ({ id: r.id as string, blobPathname: r.blob_pathname as string }));
-}
-
-export async function markAudioDeleted(ids: string[]): Promise<void> {
-  if (ids.length === 0) return;
-  await sql`UPDATE calls SET audio_deleted_at = now(), updated_at = now() WHERE id = ANY(${ids}::uuid[])`;
 }
