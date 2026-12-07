@@ -18,6 +18,8 @@ const TABS = [
 
 function isActive(pathname: string, href: string): boolean {
   if (href === "/admin/calls") return pathname === href || pathname === "/calls";
+  // A single call page belongs to the list tab.
+  if (href === "/admin/calls/list" && /^(\/admin)?\/calls\/[0-9a-f-]{36}$/i.test(pathname)) return true;
   const bare = href.replace(/^\/admin/, "");
   return [href, bare].some((h) => pathname === h || pathname.startsWith(h + "/"));
 }
