@@ -11,10 +11,10 @@ import {
   setCallStatus, skipCall, type CallRow,
 } from "@/lib/db/queries/calls";
 
-/** Analysis takes 25-55 s; leave room before the function limit. */
-const ANALYSIS_TIMEOUT_MS = 80_000;
-/** Do not start another call with less than this before the deadline. */
-const MIN_MARGIN_MS = 90_000;
+/** Analysis usually takes 25-55 s, but 1.5-6.5 min calls have exceeded 80 s (batch import 2026-12-07). */
+const ANALYSIS_TIMEOUT_MS = 150_000;
+/** Do not start another call with less than this before the deadline: transcription + a worst-case analysis. */
+const MIN_MARGIN_MS = 200_000;
 
 /** Recordings are not copied anywhere: the mp3 goes from Binotel into memory and straight to transcription. */
 async function downloadRecord(call: CallRow): Promise<ArrayBuffer> {
