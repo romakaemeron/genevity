@@ -37,6 +37,11 @@ describe("requireSession", () => {
     await expect(requireSession()).rejects.toThrow("REDIRECT:/admin/scan");
   });
 
+  it("redirects callcenter to the calls section", async () => {
+    await as("callcenter");
+    await expect(requireSession()).rejects.toThrow("REDIRECT:/admin/calls");
+  });
+
   it("redirects anonymous users to login", async () => {
     await expect(requireSession()).rejects.toThrow("REDIRECT:/admin/login");
   });

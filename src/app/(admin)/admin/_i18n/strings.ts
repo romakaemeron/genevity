@@ -14,6 +14,7 @@ const uk = {
     sections: {
       operations: "ОПЕРАЦІЇ",
       content: "КОНТЕНТ",
+      calls: "ДЗВІНКИ",
       website: "САЙТ",
       admin: "АДМІН",
     },
@@ -36,6 +37,7 @@ const uk = {
       users: "Користувачі",
       logs: "Журнал змін",
       loyalty: "Картки друзів",
+      calls: "Дзвінки",
     },
   },
   breadcrumb: {
@@ -56,6 +58,8 @@ const uk = {
     users: "Користувачі",
     logs: "Журнал змін",
     loyalty: "Картки друзів",
+    calls: "Дзвінки",
+    list: "Список",
     categories: "Категорії",
     legal: "Юридичні",
     super: "Система",
@@ -69,6 +73,34 @@ const uk = {
     homepage: "Головна",
     new: "Новий",
     edit: "Редагування",
+  },
+  callsSection: {
+    overview: "Огляд",
+    list: "Дзвінки",
+    settings: "Налаштування",
+    syncNow: "Синхронізувати зараз",
+    syncing: "Синхронізуємо…",
+    syncHint: "Забирає нові дзвінки з Binotel і аналізує до трьох із черги. Може тривати кілька хвилин.",
+    syncDone: (inserted: number, processed: number) => `Нових дзвінків: ${inserted}. Проаналізовано: ${processed}.`,
+    syncFailed: "Не вдалося синхронізувати",
+    direction: { in: "Вхідний", out: "Вихідний" } as Record<string, string>,
+    type: {
+      in_booking: "Запис", in_price: "Питання ціни", in_consultation: "Консультація щодо процедури",
+      in_reschedule: "Перенесення / скасування", in_results: "Результати / медичне питання", in_complaint: "Скарга",
+      in_other: "Інше (вхідний)", out_callback: "Передзвін на заявку", out_sales: "Продаж / реактивація",
+      out_reminder: "Нагадування / підтвердження", out_other: "Інше (вихідний)", wrong_number: "Помилковий номер",
+    } as Record<string, string>,
+    outcome: {
+      booked: "Записаний", not_booked: "Не записаний", resolved: "Вирішено", callback_agreed: "Домовились про передзвін", na: "—",
+    } as Record<string, string>,
+    method: {
+      manual: "Вручну", line: "За лінією", greeting: "За привітанням", schedule: "За графіком", unknown: "Не визначено",
+    } as Record<string, string>,
+    csv: {
+      date: "Дата (Київ)", direction: "Напрямок", operator: "Оператор", method: "Як визначено оператора", type: "Тип",
+      outcome: "Результат", score: "Оцінка", introducedName: "Назвала ім'я", verdict: "Висновок", phone: "Телефон",
+      yes: "так", no: "ні",
+    },
   },
   common: {
     save: "Зберегти",
@@ -529,6 +561,7 @@ const ru: typeof uk = {
     sections: {
       operations: "ОПЕРАЦИИ",
       content: "КОНТЕНТ",
+      calls: "ЗВОНКИ",
       website: "САЙТ",
       admin: "АДМИНИСТРИРОВАНИЕ",
     },
@@ -551,6 +584,7 @@ const ru: typeof uk = {
       users: "Пользователи",
       logs: "Журнал изменений",
       loyalty: "Карты друзей",
+      calls: "Звонки",
     },
   },
   breadcrumb: {
@@ -571,6 +605,8 @@ const ru: typeof uk = {
     users: "Пользователи",
     logs: "Журнал изменений",
     loyalty: "Карты друзей",
+    calls: "Звонки",
+    list: "Список",
     categories: "Категории",
     legal: "Юридические",
     super: "Система",
@@ -584,6 +620,34 @@ const ru: typeof uk = {
     homepage: "Главная",
     new: "Новый",
     edit: "Редактирование",
+  },
+  callsSection: {
+    overview: "Обзор",
+    list: "Звонки",
+    settings: "Настройки",
+    syncNow: "Синхронизировать сейчас",
+    syncing: "Синхронизируем…",
+    syncHint: "Забирает новые звонки из Binotel и анализирует до трёх из очереди. Может занять несколько минут.",
+    syncDone: (inserted: number, processed: number) => `Новых звонков: ${inserted}. Проанализировано: ${processed}.`,
+    syncFailed: "Не удалось синхронизировать",
+    direction: { in: "Входящий", out: "Исходящий" } as Record<string, string>,
+    type: {
+      in_booking: "Запись", in_price: "Вопрос цены", in_consultation: "Консультация по процедуре",
+      in_reschedule: "Перенос / отмена", in_results: "Результаты / медицинский вопрос", in_complaint: "Жалоба",
+      in_other: "Другое (входящий)", out_callback: "Перезвон по заявке", out_sales: "Продажа / реактивация",
+      out_reminder: "Напоминание / подтверждение", out_other: "Другое (исходящий)", wrong_number: "Ошибочный номер",
+    } as Record<string, string>,
+    outcome: {
+      booked: "Записан", not_booked: "Не записан", resolved: "Решено", callback_agreed: "Договорились о перезвоне", na: "—",
+    } as Record<string, string>,
+    method: {
+      manual: "Вручную", line: "По линии", greeting: "По приветствию", schedule: "По графику", unknown: "Не определено",
+    } as Record<string, string>,
+    csv: {
+      date: "Дата (Киев)", direction: "Направление", operator: "Оператор", method: "Как определён оператор", type: "Тип",
+      outcome: "Результат", score: "Оценка", introducedName: "Назвала имя", verdict: "Вывод", phone: "Телефон",
+      yes: "да", no: "нет",
+    },
   },
   common: {
     save: "Сохранить",
@@ -1042,6 +1106,7 @@ const en: typeof uk = {
     sections: {
       operations: "OPERATIONS",
       content: "CONTENT",
+      calls: "CALLS",
       website: "WEBSITE",
       admin: "ADMIN",
     },
@@ -1064,6 +1129,7 @@ const en: typeof uk = {
       users: "Users",
       logs: "Change Log",
       loyalty: "Friends cards",
+      calls: "Calls",
     },
   },
   breadcrumb: {
@@ -1084,6 +1150,8 @@ const en: typeof uk = {
     users: "Users",
     logs: "Change Log",
     loyalty: "Friends cards",
+    calls: "Calls",
+    list: "List",
     categories: "Categories",
     legal: "Legal",
     super: "Super",
@@ -1097,6 +1165,34 @@ const en: typeof uk = {
     homepage: "Homepage",
     new: "New",
     edit: "Edit",
+  },
+  callsSection: {
+    overview: "Overview",
+    list: "Calls",
+    settings: "Settings",
+    syncNow: "Sync now",
+    syncing: "Syncing…",
+    syncHint: "Pulls new calls from Binotel and analyses up to three from the queue. May take a few minutes.",
+    syncDone: (inserted: number, processed: number) => `New calls: ${inserted}. Analysed: ${processed}.`,
+    syncFailed: "Sync failed",
+    direction: { in: "Incoming", out: "Outgoing" } as Record<string, string>,
+    type: {
+      in_booking: "Booking", in_price: "Price question", in_consultation: "Procedure consultation",
+      in_reschedule: "Reschedule / cancel", in_results: "Results / medical question", in_complaint: "Complaint",
+      in_other: "Other (incoming)", out_callback: "Callback on a request", out_sales: "Sales / reactivation",
+      out_reminder: "Reminder / confirmation", out_other: "Other (outgoing)", wrong_number: "Wrong number",
+    } as Record<string, string>,
+    outcome: {
+      booked: "Booked", not_booked: "Not booked", resolved: "Resolved", callback_agreed: "Callback agreed", na: "—",
+    } as Record<string, string>,
+    method: {
+      manual: "Manual", line: "By line", greeting: "By greeting", schedule: "By schedule", unknown: "Unknown",
+    } as Record<string, string>,
+    csv: {
+      date: "Date (Kyiv)", direction: "Direction", operator: "Operator", method: "Attribution", type: "Type",
+      outcome: "Outcome", score: "Score", introducedName: "Introduced name", verdict: "Verdict", phone: "Phone",
+      yes: "yes", no: "no",
+    },
   },
   common: {
     save: "Save",

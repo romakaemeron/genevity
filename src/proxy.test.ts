@@ -175,3 +175,63 @@ describe("proxy next-action on any path", () => {
     expect((await call("/", null, "genevity.com.ua", act)).status).not.toBe(403);
   });
 });
+
+describe("proxy callcenter gate", () => {
+  const act = { "next-action": "abc" };
+  it.each([
+    ["/admin/calls", "genevity.com.ua"],
+    ["/admin/calls/list", "genevity.com.ua"],
+    ["/calls/settings", "admin.genevity.com.ua"],
+    ["/api/admin/calls/x/audio", "genevity.com.ua"],
+    ["/api/admin/calls/export", "admin.genevity.com.ua"],
+  ])("lets callcenter GET %s (%s)", async (p, host) => {
+    expect((await call(p, "callcenter", host)).status).not.toBe(403);
+  });
+
+  it.each([
+    ["/admin/services", "genevity.com.ua", "/admin/calls"],
+    ["/admin/dashboard", "genevity.com.ua", "/admin/calls"],
+    ["/admin/scan", "genevity.com.ua", "/admin/calls"],
+    ["/", "admin.genevity.com.ua", "/calls"],
+    ["/forms", "admin.genevity.com.ua", "/calls"],
+  ])("redirects callcenter GET page %s (%s) to the calls landing", async (p, host, to) => {
+    const res = await call(p, "callcenter", host);
+    expect(res.status).toBe(307);
+    expect(new URL(res.headers.get("location")!).pathname).toBe(to);
+  });
+
+  it("forbids callcenter on other admin APIs", async () => {
+    expect((await call("/api/admin/forms/export", "callcenter")).status).toBe(403);
+  });
+
+  it.each([
+    ["/admin/calls", "genevity.com.ua"],
+    ["/admin/calls/settings", "genevity.com.ua"],
+    ["/calls/list", "admin.genevity.com.ua"],
+  ])("allows callcenter server actions on %s (%s)", async (p, host) => {
+    expect((await call(p, "callcenter", host, act)).status).not.toBe(403);
+  });
+
+  it.each(["/admin/services", "/", "/admin/calls/../services", "/api/admin/calls/x/audio"])(
+    "forbids callcenter server actions on %s",
+    async (p) => {
+      expect((await call(p, "callcenter", "genevity.com.ua", act)).status).toBe(403);
+    },
+  );
+
+  it("allows callcenter POST within calls and logout, forbids elsewhere", async () => {
+    const post = async (path: string) =>
+      (await proxy(new NextRequest(`https://genevity.com.ua${path}`, {
+        method: "POST",
+        headers: { host: "genevity.com.ua", cookie: await cookieFor("callcenter") },
+      }))).status;
+    expect(await post("/admin/calls/settings")).not.toBe(403);
+    expect(await post("/admin/logout")).not.toBe(403);
+    expect(await post("/admin/services")).toBe(403);
+    expect(await post("/api/admin/calls/x/audio")).toBe(403);
+  });
+
+  it("frontdesk still may not use server actions on the calls path", async () => {
+    expect((await call("/admin/calls", "frontdesk", "genevity.com.ua", act)).status).toBe(403);
+  });
+});

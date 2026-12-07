@@ -12,6 +12,7 @@ const ROLE_LABELS: Record<string, { label: string; color: string; desc: string }
   marketing: { label: "Marketing", color: "bg-main/15 text-main",       desc: "Content editing + form submissions" },
   support:   { label: "Support",   color: "bg-success/15 text-success", desc: "Form submissions only" },
   frontdesk: { label: "Рецепція",  color: "bg-main/15 text-main",       desc: "Лише сканування карток друзів" },
+  callcenter: { label: "Адміністратор колл-центру", color: "bg-main/15 text-main", desc: "Лише розділ «Дзвінки»" },
 };
 
 interface User {
@@ -127,6 +128,7 @@ function UserRow({ user, currentUserId }: { user: User; currentUserId: string })
                   <option value="marketing">Marketing</option>
                   <option value="support">Support</option>
                   <option value="frontdesk">Рецепція</option>
+                  <option value="callcenter">Адміністратор колл-центру</option>
                 </select>
                 <ChevronDown size={12} className="absolute right-2 top-1/2 -translate-y-1/2 text-muted pointer-events-none" />
               </div>
@@ -321,6 +323,7 @@ export default function UsersPanel({ users, currentUserId }: Props) {
                     <option value="marketing">Marketing</option>
                     <option value="support">Support</option>
                     <option value="frontdesk">Рецепція</option>
+                    <option value="callcenter">Адміністратор колл-центру</option>
                     <option value="admin">Admin</option>
                   </select>
                 </div>
