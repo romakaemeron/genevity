@@ -303,7 +303,9 @@ export default function UsersPanel({ users, currentUserId }: Props) {
 
         {showCreate && (
           <div className="border-t border-line p-5">
-            <form ref={createFormRef} action={createAction} onSubmit={() => { if (createFormRef.current) createFormRef.current.reset(); }} className="flex flex-col gap-4">
+            {/* No manual reset on submit: it emptied the fields before React read them, so the action got an
+                empty form ("All fields required"). React clears the form itself after the action completes. */}
+            <form ref={createFormRef} action={createAction} className="flex flex-col gap-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1.5">
                   <label className="text-[11px] font-medium text-muted uppercase tracking-wider">Name</label>
