@@ -1,6 +1,6 @@
 import { CALL_OUTCOMES, CALL_TYPES, OBJECTION_CATEGORIES, REFUSAL_CATEGORIES } from "./analysis-schema";
 import type { CallOutcome, CallType } from "./types";
-import type { CallListConditions } from "@/lib/db/queries/calls";
+import type { CallListConditions } from "./list-sql";
 
 /** Filters of the Дзвінки list (and the overview period), all carried in the URL query. */
 export interface CallListFilter {

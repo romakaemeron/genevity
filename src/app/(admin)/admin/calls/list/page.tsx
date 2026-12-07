@@ -125,7 +125,14 @@ export default async function CallsListPage({ searchParams }: { searchParams: Se
 
       <div className="overflow-hidden rounded-2xl border border-line bg-white">
         {rows.length === 0 ? (
-          <p className="px-6 py-12 text-center text-sm text-muted">{l.empty}</p>
+          total > 0 ? (
+            // A page past the end (the selection shrank): offer the last page instead of "nothing found".
+            <p className="px-6 py-12 text-center text-sm">
+              <Link href={href({ page: pages })} className="text-main-dark underline-offset-4 hover:underline">{l.page(pages, pages)}</Link>
+            </p>
+          ) : (
+            <p className="px-6 py-12 text-center text-sm text-muted">{l.empty}</p>
+          )
         ) : (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[56rem] text-sm">

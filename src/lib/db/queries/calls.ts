@@ -4,6 +4,7 @@ import type {
   OperatorRole, Segment, Shift, ShiftOverride,
 } from "@/lib/calls/types";
 import type { CallAnalysis } from "@/lib/calls/analysis-schema";
+import { countCallsQuery, exportCallsQuery, listCallsQuery, type CallListConditions } from "@/lib/calls/list-sql";
 import type { Transcription } from "@/lib/calls/transcribe";
 
 /** Insert a call; returns true when a new row was inserted (false if it already existed). */
@@ -375,12 +376,19 @@ export async function clearCallReview(callId: string): Promise<boolean> {
   return rows.length > 0;
 }
 
-/** One vote per (call, judgement target, user); voting again replaces the earlier vote. */
-export async function upsertCallFeedback(callId: string, target: string, vote: 1 | -1, userName: string): Promise<void> {
+/** One vote per (call, analysis, judgement target, user); voting again replaces the earlier vote. */
+export async function upsertCallFeedback(
+  callId: string, analysisId: string, target: string, vote: 1 | -1, userName: string,
+): Promise<void> {
   await sql`
-    INSERT INTO call_feedback (call_id, target, vote, user_name)
-    VALUES (${callId}, ${target}, ${vote}, ${userName})
-    ON CONFLICT (call_id, target, user_name) DO UPDATE SET vote = EXCLUDED.vote, updated_at = now()`;
+    INSERT INTO call_feedback (call_id, analysis_id, target, vote, user_name)
+    VALUES (${callId}, ${analysisId}, ${target}, ${vote}, ${userName})
+    ON CONFLICT (call_id, analysis_id, target, user_name) DO UPDATE SET vote = EXCLUDED.vote, updated_at = now()`;
+}
+
+export async function analysisBelongsToCall(analysisId: string, callId: string): Promise<boolean> {
+  const rows = await sql`SELECT 1 FROM call_analyses WHERE id = ${analysisId} AND call_id = ${callId}`;
+  return rows.length > 0;
 }
 
 export interface OperatorInput { id?: string; name: string; aliases: string[]; role: OperatorRole; active: boolean }
@@ -506,38 +514,9 @@ export const CALL_EXPORT_MAX_ROWS = 20_000;
 // Call list / call page (Task 9 screens)
 // ---------------------------------------------------------------------------
 
-/** Row-level filters of the Дзвінки list (the period is passed separately as [from, to)). */
-export interface CallListConditions {
-  /** Only analysed (status = done) calls. */
-  onlyDone: boolean;
-  /** Operator uuid, or "none" for calls without an individual operator. */
-  operator?: string;
-  type?: CallType;
-  outcome?: CallOutcome;
-  refusal?: string;
-  objection?: string;
-  scoreMin?: number;
-  scoreMax?: number;
-  redFlag?: boolean;
-  needsReview?: boolean;
-}
+export type { CallListConditions } from "@/lib/calls/list-sql";
 
 const ALL_SYNCED: CallListConditions = { onlyDone: false };
-
-function conditionParams(f: CallListConditions) {
-  return {
-    onlyDone: f.onlyDone,
-    operator: f.operator ?? null,
-    type: f.type ?? null,
-    outcome: f.outcome ?? null,
-    refusal: f.refusal ?? null,
-    objection: f.objection ?? null,
-    scoreMin: f.scoreMin ?? null,
-    scoreMax: f.scoreMax ?? null,
-    redFlag: f.redFlag ?? false,
-    needsReview: f.needsReview ?? false,
-  };
-}
 
 export interface CallListRow {
   id: string;
@@ -560,33 +539,16 @@ export interface CallListRow {
 export async function listCalls(
   from: Date, to: Date, filter: CallListConditions, limit: number, offset: number,
 ): Promise<{ rows: CallListRow[]; total: number }> {
-  const p = conditionParams(filter);
-  const rows = await sql`
-    SELECT c.id, c.started_at, c.direction, c.billsec, c.status, c.operator_id, o.name AS operator_name,
-      c.attribution_method, c.call_type, c.outcome, c.score, c.verdict, c.red_flag, c.needs_review,
-      count(*) OVER() AS total
-    FROM calls c
-    LEFT JOIN call_operators o ON o.id = c.operator_id
-    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
-    WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
-      AND (${p.onlyDone}::boolean = false OR c.status = 'done')
-      AND (${p.operator}::text IS NULL
-           OR (${p.operator}::text = 'none' AND (c.operator_id IS NULL OR c.attribution_method = 'unknown'))
-           OR (${p.operator}::text <> 'none' AND c.operator_id::text = ${p.operator}::text AND c.attribution_method <> 'unknown'))
-      AND (${p.type}::text IS NULL OR c.call_type = ${p.type}::text)
-      AND (${p.outcome}::text IS NULL OR c.outcome = ${p.outcome}::text)
-      AND (${p.refusal}::text IS NULL OR a.result->'refusalReason'->>'category' = ${p.refusal}::text)
-      AND (${p.objection}::text IS NULL OR EXISTS (
-            SELECT 1 FROM jsonb_array_elements(COALESCE(a.result->'objections', '[]'::jsonb)) x
-            WHERE x->>'category' = ${p.objection}::text))
-      AND (${p.scoreMin}::int IS NULL OR c.score >= ${p.scoreMin}::int)
-      AND (${p.scoreMax}::int IS NULL OR c.score <= ${p.scoreMax}::int)
-      AND (${p.redFlag}::boolean = false OR c.red_flag)
-      AND (${p.needsReview}::boolean = false OR c.needs_review)
-    ORDER BY c.started_at DESC
-    LIMIT ${limit} OFFSET ${offset}`;
+  const q = listCallsQuery(from, to, filter, limit, offset);
+  const rows = (await sql.query(q.text, q.params)) as Record<string, unknown>[];
+  let total = rows[0] ? Number(rows[0].total) : 0;
+  if (rows.length === 0 && offset > 0) {
+    // A page past the end has no row to carry the windowed count.
+    const c = countCallsQuery(from, to, filter);
+    total = Number(((await sql.query(c.text, c.params)) as Record<string, unknown>[])[0]?.total ?? 0);
+  }
   return {
-    total: rows[0] ? Number(rows[0].total) : 0,
+    total,
     rows: rows.map((r) => ({
       id: r.id as string,
       startedAt: new Date(r.started_at as string),
@@ -624,6 +586,7 @@ export interface CallDetail extends CallListRow {
   introducedName: boolean | null;
   manualOperator: boolean;
   analysis: {
+    id: string;
     result: CallAnalysis;
     model: string | null;
     promptVersion: string | null;
@@ -638,7 +601,7 @@ export interface CallDetail extends CallListRow {
 export async function getCallDetail(id: string): Promise<CallDetail | null> {
   const rows = await sql`
     SELECT c.*, o.name AS operator_name,
-      a.result, a.model, a.prompt_version, a.input_tokens, a.output_tokens, a.cost_usd, a.created_at AS analysed_at
+      a.id AS analysis_id, a.result, a.model, a.prompt_version, a.input_tokens, a.output_tokens, a.cost_usd, a.created_at AS analysed_at
     FROM calls c
     LEFT JOIN call_operators o ON o.id = c.operator_id
     LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
@@ -672,6 +635,7 @@ export async function getCallDetail(id: string): Promise<CallDetail | null> {
     manualOperator: Boolean(r.manual_operator),
     analysis: r.result
       ? {
+          id: r.analysis_id as string,
           result: r.result as CallAnalysis,
           model: (r.model as string | null) ?? null,
           promptVersion: (r.prompt_version as string | null) ?? null,
@@ -684,9 +648,11 @@ export async function getCallDetail(id: string): Promise<CallDetail | null> {
   };
 }
 
-/** The current user's votes on this call's judgements: target → 1 | -1. */
-export async function getCallVotes(callId: string, userName: string): Promise<Record<string, 1 | -1>> {
-  const rows = await sql`SELECT target, vote FROM call_feedback WHERE call_id = ${callId} AND user_name = ${userName}`;
+/** The current user's votes on one analysis of this call: target → 1 | -1. */
+export async function getCallVotes(callId: string, analysisId: string, userName: string): Promise<Record<string, 1 | -1>> {
+  const rows = await sql`
+    SELECT target, vote FROM call_feedback
+    WHERE call_id = ${callId} AND analysis_id = ${analysisId} AND user_name = ${userName}`;
   return Object.fromEntries(rows.map((r) => [r.target as string, Number(r.vote) === 1 ? 1 : -1]));
 }
 
@@ -697,30 +663,8 @@ export async function getCallVotes(callId: string, userName: string): Promise<Re
 export async function fetchCallsForExport(
   from: Date, to: Date, filter: CallListConditions = ALL_SYNCED,
 ): Promise<{ rows: CallExportRow[]; truncated: boolean }> {
-  const p = conditionParams(filter);
-  const rows = await sql`
-    SELECT c.started_at, c.direction, o.name AS operator_name, c.attribution_method, c.call_type, c.outcome, c.score,
-      c.introduced_name, c.verdict, c.external_number
-    FROM calls c
-    LEFT JOIN call_operators o ON o.id = c.operator_id
-    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
-    WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
-      AND (${p.onlyDone}::boolean = false OR c.status = 'done')
-      AND (${p.operator}::text IS NULL
-           OR (${p.operator}::text = 'none' AND (c.operator_id IS NULL OR c.attribution_method = 'unknown'))
-           OR (${p.operator}::text <> 'none' AND c.operator_id::text = ${p.operator}::text AND c.attribution_method <> 'unknown'))
-      AND (${p.type}::text IS NULL OR c.call_type = ${p.type}::text)
-      AND (${p.outcome}::text IS NULL OR c.outcome = ${p.outcome}::text)
-      AND (${p.refusal}::text IS NULL OR a.result->'refusalReason'->>'category' = ${p.refusal}::text)
-      AND (${p.objection}::text IS NULL OR EXISTS (
-            SELECT 1 FROM jsonb_array_elements(COALESCE(a.result->'objections', '[]'::jsonb)) x
-            WHERE x->>'category' = ${p.objection}::text))
-      AND (${p.scoreMin}::int IS NULL OR c.score >= ${p.scoreMin}::int)
-      AND (${p.scoreMax}::int IS NULL OR c.score <= ${p.scoreMax}::int)
-      AND (${p.redFlag}::boolean = false OR c.red_flag)
-      AND (${p.needsReview}::boolean = false OR c.needs_review)
-    ORDER BY c.started_at DESC
-    LIMIT ${CALL_EXPORT_MAX_ROWS + 1}`;
+  const q = exportCallsQuery(from, to, filter, CALL_EXPORT_MAX_ROWS + 1);
+  const rows = (await sql.query(q.text, q.params)) as Record<string, unknown>[];
   const truncated = rows.length > CALL_EXPORT_MAX_ROWS;
   const mapped = rows.slice(0, CALL_EXPORT_MAX_ROWS).map((r) => ({
     startedAt: new Date(r.started_at as string),

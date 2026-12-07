@@ -105,18 +105,14 @@ export default async function CallsOverviewPage({ searchParams }: { searchParams
 
 function Briefing({ ov, filter, s }: { ov: Overview; filter: CallListFilter; s: S }) {
   const o = s.overviewPage;
-  const text = ov.briefing ?? (filter.period === "week" ? o.briefingEmpty : o.briefingNotWeek);
+  // No briefing: one muted line, so the KPI row is the first real insight.
+  if (!ov.briefing) {
+    return <p className="text-sm text-muted">{filter.period === "week" ? o.briefingEmpty : o.briefingNotWeek}</p>;
+  }
   return (
     <section className="rounded-2xl bg-champagne-dark px-8 py-7" aria-labelledby="calls-briefing">
       <h2 id="calls-briefing" className="text-sm font-semibold text-main-dark">{o.briefingTitle}</h2>
-      <p
-        className={cn(
-          "mt-3 max-w-[68ch] whitespace-pre-line font-heading leading-relaxed",
-          ov.briefing ? "text-xl text-ink" : "text-base text-muted",
-        )}
-      >
-        {text}
-      </p>
+      <p className="mt-3 max-w-[68ch] whitespace-pre-line font-heading text-xl leading-relaxed text-ink">{ov.briefing}</p>
     </section>
   );
 }
