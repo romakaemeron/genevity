@@ -3,6 +3,7 @@ import { sql } from "@/lib/db/client";
 import AdminSidebar from "./admin/_components/admin-sidebar";
 import AdminHeader from "./admin/_components/admin-header";
 import { UnsavedChangesProvider } from "./admin/_components/unsaved-changes";
+import { BreadcrumbLabelsProvider } from "./admin/_components/breadcrumb-labels";
 import HideWidgets from "./admin/_components/hide-widgets";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import { Toaster } from "@/components/ui/sonner";
@@ -83,8 +84,10 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         >
           <AdminSidebar userName={session.name} role={session.role} counts={counts} />
           <SidebarInset>
-            <AdminHeader />
-            {children}
+            <BreadcrumbLabelsProvider>
+              <AdminHeader />
+              {children}
+            </BreadcrumbLabelsProvider>
           </SidebarInset>
         </SidebarProvider>
       </UnsavedChangesProvider>

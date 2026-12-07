@@ -17,7 +17,8 @@ const TABS = [
 ] as const;
 
 function isActive(pathname: string, href: string): boolean {
-  if (href === "/admin/calls") return pathname === href || pathname === "/calls";
+  // Operator profiles are reached from the overview.
+  if (href === "/admin/calls") return pathname === href || pathname === "/calls" || /^(\/admin)?\/calls\/operators\//.test(pathname);
   // A single call page belongs to the list tab.
   if (href === "/admin/calls/list" && /^(\/admin)?\/calls\/[0-9a-f-]{36}$/i.test(pathname)) return true;
   const bare = href.replace(/^\/admin/, "");

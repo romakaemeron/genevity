@@ -90,7 +90,7 @@ export default async function CallPage({ params }: { params: Promise<{ id: strin
                 )}
                 {call.needsReview && (
                   <span className="rounded-full bg-warning-light px-2.5 py-0.5 text-xs text-warning">
-                    {c.reviewReason}{call.reviewReason ? `: ${call.reviewReason}` : ""}
+                    {c.reviewReason}{call.reviewReason ? `: ${s.reviewReason[call.reviewReason] ?? call.reviewReason}` : ""}
                   </span>
                 )}
               </div>
@@ -356,7 +356,7 @@ function Technical({
     [c.cost, an?.costUsd !== null && an?.costUsd !== undefined ? `$${an.costUsd.toFixed(4)}` : "—"],
     [c.method, s.method[call.attributionMethod] ?? call.attributionMethod],
     [c.heardName, call.heardName ?? "—"],
-    [c.reviewReason, call.reviewReason ?? "—"],
+    [c.reviewReason, call.reviewReason ? s.reviewReason[call.reviewReason] ?? call.reviewReason : "—"],
     [c.analysedAt, an ? fmtDateTime(an.createdAt, locale) : "—"],
     [c.line, call.line],
   ];
