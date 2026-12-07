@@ -252,3 +252,97 @@ export async function loadAttributionContext(): Promise<AttributionContext> {
     })),
   };
 }
+
+// ---------------------------------------------------------------------------
+// Metrics (Task 7). Aggregates read only status='done' rows and the latest analysis.
+// ---------------------------------------------------------------------------
+
+export interface CallAggRow {
+  id: string;
+  startedAt: Date;
+  direction: CallDirection;
+  operatorId: string | null;
+  operatorName: string | null;
+  attributionMethod: AttributionMethod;
+  callType: CallType | null;
+  graded: boolean;
+  outcome: CallOutcome | null;
+  score: number | null;
+  introducedName: boolean | null;
+  missedIntroBy: string | null;
+  redFlag: boolean;
+  needsReview: boolean;
+  verdict: string | null;
+  refusalCategory: string | null;
+  objections: { category: string; handled: boolean }[];
+  improvements: { issue: string; impact: string }[];
+  criteria: { key: string; score: number | null }[];
+}
+
+/** Done calls in [from, to) with the slim slice of the latest analysis that aggregates need. */
+export async function fetchCallAggRows(from: Date, to: Date): Promise<CallAggRow[]> {
+  const rows = await sql`
+    SELECT c.id, c.started_at, c.direction, c.operator_id, o.name AS operator_name, c.attribution_method,
+      c.call_type, c.graded, c.outcome, c.score, c.introduced_name, c.missed_intro_by, c.red_flag,
+      c.needs_review, c.verdict,
+      a.result->'refusalReason'->>'category' AS refusal_category,
+      COALESCE((SELECT jsonb_agg(jsonb_build_object('category', x->>'category', 'handled', x->'handled'))
+                FROM jsonb_array_elements(COALESCE(a.result->'objections', '[]'::jsonb)) x), '[]'::jsonb) AS objections,
+      COALESCE((SELECT jsonb_agg(jsonb_build_object('issue', x->>'issue', 'impact', x->>'impact'))
+                FROM jsonb_array_elements(COALESCE(a.result->'improvements', '[]'::jsonb)) x), '[]'::jsonb) AS improvements,
+      COALESCE((SELECT jsonb_agg(jsonb_build_object('key', x->>'key', 'score', x->'score'))
+                FROM jsonb_array_elements(COALESCE(a.result->'criteria', '[]'::jsonb)) x), '[]'::jsonb) AS criteria
+    FROM calls c
+    LEFT JOIN call_operators o ON o.id = c.operator_id
+    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
+    WHERE c.status = 'done' AND c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
+    ORDER BY c.started_at`;
+  return rows.map((r) => ({
+    id: r.id as string,
+    startedAt: new Date(r.started_at as string),
+    direction: r.direction as CallDirection,
+    operatorId: (r.operator_id as string | null) ?? null,
+    operatorName: (r.operator_name as string | null) ?? null,
+    attributionMethod: r.attribution_method as AttributionMethod,
+    callType: (r.call_type as CallType | null) ?? null,
+    graded: Boolean(r.graded),
+    outcome: (r.outcome as CallOutcome | null) ?? null,
+    score: r.score === null || r.score === undefined ? null : Number(r.score),
+    introducedName: r.introduced_name === null || r.introduced_name === undefined ? null : Boolean(r.introduced_name),
+    missedIntroBy: (r.missed_intro_by as string | null) ?? null,
+    redFlag: Boolean(r.red_flag),
+    needsReview: Boolean(r.needs_review),
+    verdict: (r.verdict as string | null) ?? null,
+    refusalCategory: (r.refusal_category as string | null) ?? null,
+    objections: ((r.objections as { category: string; handled: unknown }[]) ?? []).map((o) => ({
+      category: o.category, handled: o.handled === true,
+    })),
+    improvements: (r.improvements as { issue: string; impact: string }[]) ?? [],
+    criteria: ((r.criteria as { key: string; score: unknown }[]) ?? []).map((c) => ({
+      key: c.key, score: typeof c.score === "number" ? c.score : null,
+    })),
+  }));
+}
+
+/** Metadata-only counts for the configured lines (any status): answered and missed incoming calls. */
+export async function fetchLineCounts(lines: string[], from: Date, to: Date): Promise<{ answered: number; missed: number }> {
+  const rows = await sql`
+    SELECT count(*) FILTER (WHERE disposition = 'ANSWER') AS answered,
+           count(*) FILTER (WHERE disposition <> 'ANSWER') AS missed
+    FROM calls
+    WHERE direction = 'in' AND line = ANY(${lines}::text[])
+      AND started_at >= ${from.toISOString()} AND started_at < ${to.toISOString()}`;
+  return { answered: Number(rows[0]?.answered ?? 0), missed: Number(rows[0]?.missed ?? 0) };
+}
+
+export async function getWeeklyBriefing(weekStart: string): Promise<string | null> {
+  const rows = await sql`SELECT text FROM call_weekly_briefings WHERE week_start = ${weekStart}::date`;
+  return (rows[0]?.text as string | undefined) ?? null;
+}
+
+export async function upsertWeeklyBriefing(weekStart: string, text: string, stats: unknown): Promise<void> {
+  await sql`
+    INSERT INTO call_weekly_briefings (week_start, text, stats)
+    VALUES (${weekStart}::date, ${text}, ${JSON.stringify(stats)}::jsonb)
+    ON CONFLICT (week_start) DO UPDATE SET text = EXCLUDED.text, stats = EXCLUDED.stats, updated_at = now()`;
+}
