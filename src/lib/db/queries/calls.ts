@@ -502,16 +502,223 @@ export interface CallExportRow {
 
 export const CALL_EXPORT_MAX_ROWS = 20_000;
 
+// ---------------------------------------------------------------------------
+// Call list / call page (Task 9 screens)
+// ---------------------------------------------------------------------------
+
+/** Row-level filters of the Дзвінки list (the period is passed separately as [from, to)). */
+export interface CallListConditions {
+  /** Only analysed (status = done) calls. */
+  onlyDone: boolean;
+  /** Operator uuid, or "none" for calls without an individual operator. */
+  operator?: string;
+  type?: CallType;
+  outcome?: CallOutcome;
+  refusal?: string;
+  objection?: string;
+  scoreMin?: number;
+  scoreMax?: number;
+  redFlag?: boolean;
+  needsReview?: boolean;
+}
+
+const ALL_SYNCED: CallListConditions = { onlyDone: false };
+
+function conditionParams(f: CallListConditions) {
+  return {
+    onlyDone: f.onlyDone,
+    operator: f.operator ?? null,
+    type: f.type ?? null,
+    outcome: f.outcome ?? null,
+    refusal: f.refusal ?? null,
+    objection: f.objection ?? null,
+    scoreMin: f.scoreMin ?? null,
+    scoreMax: f.scoreMax ?? null,
+    redFlag: f.redFlag ?? false,
+    needsReview: f.needsReview ?? false,
+  };
+}
+
+export interface CallListRow {
+  id: string;
+  startedAt: Date;
+  direction: CallDirection;
+  billsec: number;
+  status: CallStatus;
+  operatorId: string | null;
+  operatorName: string | null;
+  attributionMethod: AttributionMethod;
+  callType: CallType | null;
+  outcome: CallOutcome | null;
+  score: number | null;
+  verdict: string | null;
+  redFlag: boolean;
+  needsReview: boolean;
+}
+
+/** One page of calls in [from, to), newest first, plus the total matching count. */
+export async function listCalls(
+  from: Date, to: Date, filter: CallListConditions, limit: number, offset: number,
+): Promise<{ rows: CallListRow[]; total: number }> {
+  const p = conditionParams(filter);
+  const rows = await sql`
+    SELECT c.id, c.started_at, c.direction, c.billsec, c.status, c.operator_id, o.name AS operator_name,
+      c.attribution_method, c.call_type, c.outcome, c.score, c.verdict, c.red_flag, c.needs_review,
+      count(*) OVER() AS total
+    FROM calls c
+    LEFT JOIN call_operators o ON o.id = c.operator_id
+    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
+    WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
+      AND (${p.onlyDone}::boolean = false OR c.status = 'done')
+      AND (${p.operator}::text IS NULL
+           OR (${p.operator}::text = 'none' AND (c.operator_id IS NULL OR c.attribution_method = 'unknown'))
+           OR (${p.operator}::text <> 'none' AND c.operator_id::text = ${p.operator}::text AND c.attribution_method <> 'unknown'))
+      AND (${p.type}::text IS NULL OR c.call_type = ${p.type}::text)
+      AND (${p.outcome}::text IS NULL OR c.outcome = ${p.outcome}::text)
+      AND (${p.refusal}::text IS NULL OR a.result->'refusalReason'->>'category' = ${p.refusal}::text)
+      AND (${p.objection}::text IS NULL OR EXISTS (
+            SELECT 1 FROM jsonb_array_elements(COALESCE(a.result->'objections', '[]'::jsonb)) x
+            WHERE x->>'category' = ${p.objection}::text))
+      AND (${p.scoreMin}::int IS NULL OR c.score >= ${p.scoreMin}::int)
+      AND (${p.scoreMax}::int IS NULL OR c.score <= ${p.scoreMax}::int)
+      AND (${p.redFlag}::boolean = false OR c.red_flag)
+      AND (${p.needsReview}::boolean = false OR c.needs_review)
+    ORDER BY c.started_at DESC
+    LIMIT ${limit} OFFSET ${offset}`;
+  return {
+    total: rows[0] ? Number(rows[0].total) : 0,
+    rows: rows.map((r) => ({
+      id: r.id as string,
+      startedAt: new Date(r.started_at as string),
+      direction: r.direction as CallDirection,
+      billsec: Number(r.billsec),
+      status: r.status as CallStatus,
+      operatorId: (r.operator_id as string | null) ?? null,
+      operatorName: (r.operator_name as string | null) ?? null,
+      attributionMethod: r.attribution_method as AttributionMethod,
+      callType: (r.call_type as CallType | null) ?? null,
+      outcome: (r.outcome as CallOutcome | null) ?? null,
+      score: r.score === null || r.score === undefined ? null : Number(r.score),
+      verdict: (r.verdict as string | null) ?? null,
+      redFlag: Boolean(r.red_flag),
+      needsReview: Boolean(r.needs_review),
+    })),
+  };
+}
+
+export interface CallOperatorOption { id: string; name: string; role: OperatorRole; active: boolean }
+
+export async function listCallOperators(): Promise<CallOperatorOption[]> {
+  const rows = await sql`SELECT id, name, role, active FROM call_operators ORDER BY active DESC, name`;
+  return rows.map((r) => ({ id: r.id as string, name: r.name as string, role: r.role as OperatorRole, active: Boolean(r.active) }));
+}
+
+export interface CallDetail extends CallListRow {
+  line: string;
+  disposition: string;
+  waitsec: number;
+  isNewCaller: boolean;
+  error: string | null;
+  reviewReason: string | null;
+  heardName: string | null;
+  introducedName: boolean | null;
+  manualOperator: boolean;
+  analysis: {
+    result: CallAnalysis;
+    model: string | null;
+    promptVersion: string | null;
+    inputTokens: number | null;
+    outputTokens: number | null;
+    costUsd: number | null;
+    createdAt: Date;
+  } | null;
+}
+
+/** Everything the call page shows: the call row, its operator and the latest analysis. */
+export async function getCallDetail(id: string): Promise<CallDetail | null> {
+  const rows = await sql`
+    SELECT c.*, o.name AS operator_name,
+      a.result, a.model, a.prompt_version, a.input_tokens, a.output_tokens, a.cost_usd, a.created_at AS analysed_at
+    FROM calls c
+    LEFT JOIN call_operators o ON o.id = c.operator_id
+    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
+    WHERE c.id = ${id}`;
+  const r = rows[0];
+  if (!r) return null;
+  const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
+  return {
+    id: r.id as string,
+    startedAt: new Date(r.started_at as string),
+    direction: r.direction as CallDirection,
+    billsec: Number(r.billsec),
+    status: r.status as CallStatus,
+    operatorId: (r.operator_id as string | null) ?? null,
+    operatorName: (r.operator_name as string | null) ?? null,
+    attributionMethod: r.attribution_method as AttributionMethod,
+    callType: (r.call_type as CallType | null) ?? null,
+    outcome: (r.outcome as CallOutcome | null) ?? null,
+    score: num(r.score),
+    verdict: (r.verdict as string | null) ?? null,
+    redFlag: Boolean(r.red_flag),
+    needsReview: Boolean(r.needs_review),
+    line: r.line as string,
+    disposition: r.disposition as string,
+    waitsec: Number(r.waitsec),
+    isNewCaller: Boolean(r.is_new_caller),
+    error: (r.error as string | null) ?? null,
+    reviewReason: (r.review_reason as string | null) ?? null,
+    heardName: (r.heard_name as string | null) ?? null,
+    introducedName: r.introduced_name === null || r.introduced_name === undefined ? null : Boolean(r.introduced_name),
+    manualOperator: Boolean(r.manual_operator),
+    analysis: r.result
+      ? {
+          result: r.result as CallAnalysis,
+          model: (r.model as string | null) ?? null,
+          promptVersion: (r.prompt_version as string | null) ?? null,
+          inputTokens: num(r.input_tokens),
+          outputTokens: num(r.output_tokens),
+          costUsd: num(r.cost_usd),
+          createdAt: new Date(r.analysed_at as string),
+        }
+      : null,
+  };
+}
+
+/** The current user's votes on this call's judgements: target → 1 | -1. */
+export async function getCallVotes(callId: string, userName: string): Promise<Record<string, 1 | -1>> {
+  const rows = await sql`SELECT target, vote FROM call_feedback WHERE call_id = ${callId} AND user_name = ${userName}`;
+  return Object.fromEntries(rows.map((r) => [r.target as string, Number(r.vote) === 1 ? 1 : -1]));
+}
+
 /**
  * Synced calls in [from, to), newest first, for the CSV export (metadata-only rows included),
  * capped at CALL_EXPORT_MAX_ROWS; `truncated` says whether more rows exist.
  */
-export async function fetchCallsForExport(from: Date, to: Date): Promise<{ rows: CallExportRow[]; truncated: boolean }> {
+export async function fetchCallsForExport(
+  from: Date, to: Date, filter: CallListConditions = ALL_SYNCED,
+): Promise<{ rows: CallExportRow[]; truncated: boolean }> {
+  const p = conditionParams(filter);
   const rows = await sql`
     SELECT c.started_at, c.direction, o.name AS operator_name, c.attribution_method, c.call_type, c.outcome, c.score,
       c.introduced_name, c.verdict, c.external_number
-    FROM calls c LEFT JOIN call_operators o ON o.id = c.operator_id
+    FROM calls c
+    LEFT JOIN call_operators o ON o.id = c.operator_id
+    LEFT JOIN call_analyses a ON a.call_id = c.id AND a.is_latest
     WHERE c.started_at >= ${from.toISOString()} AND c.started_at < ${to.toISOString()}
+      AND (${p.onlyDone}::boolean = false OR c.status = 'done')
+      AND (${p.operator}::text IS NULL
+           OR (${p.operator}::text = 'none' AND (c.operator_id IS NULL OR c.attribution_method = 'unknown'))
+           OR (${p.operator}::text <> 'none' AND c.operator_id::text = ${p.operator}::text AND c.attribution_method <> 'unknown'))
+      AND (${p.type}::text IS NULL OR c.call_type = ${p.type}::text)
+      AND (${p.outcome}::text IS NULL OR c.outcome = ${p.outcome}::text)
+      AND (${p.refusal}::text IS NULL OR a.result->'refusalReason'->>'category' = ${p.refusal}::text)
+      AND (${p.objection}::text IS NULL OR EXISTS (
+            SELECT 1 FROM jsonb_array_elements(COALESCE(a.result->'objections', '[]'::jsonb)) x
+            WHERE x->>'category' = ${p.objection}::text))
+      AND (${p.scoreMin}::int IS NULL OR c.score >= ${p.scoreMin}::int)
+      AND (${p.scoreMax}::int IS NULL OR c.score <= ${p.scoreMax}::int)
+      AND (${p.redFlag}::boolean = false OR c.red_flag)
+      AND (${p.needsReview}::boolean = false OR c.needs_review)
     ORDER BY c.started_at DESC
     LIMIT ${CALL_EXPORT_MAX_ROWS + 1}`;
   const truncated = rows.length > CALL_EXPORT_MAX_ROWS;
