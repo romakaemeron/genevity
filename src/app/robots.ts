@@ -30,6 +30,14 @@ export default function robots(): MetadataRoute.Robots {
           // App Router RSC payload requests (?_rsc=…) are duplicates of the
           // HTML page — Google was picking them up as separate URLs.
           "/*?_rsc=",
+          // ТЗ #23 §1 — blog category filters (/blog?category=…, any locale)
+          // are canonicalised to /blog, but a canonical does not stop
+          // crawling; Google kept spending budget on them.
+          "/*blog?category=",
+          // ТЗ #23 §4 — GA4 event collection relayed through the first-party
+          // tag gateway. Only this endpoint: the rest of /metrics/ serves
+          // gtm.js, which Google must still fetch to render pages.
+          "/metrics/ag/g/c",
         ],
       },
     ],
