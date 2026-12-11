@@ -1,5 +1,6 @@
 import { generateText } from "ai";
 import { openai } from "@ai-sdk/openai";
+import { BLOG_BLOCK_PINNED_ATTRS } from "@/lib/blog-blocks";
 
 const LANG: Record<"ru" | "en", string> = { ru: "Russian", en: "English" };
 
@@ -36,7 +37,11 @@ export async function translateHeadline(text: string, target: "ru" | "en"): Prom
 /** Longest body we will send in one shot; see translateHtml. */
 const MAX_BODY_CHARS = 50_000;
 
-const PINNED_ATTRS = new Set(["src", "href", "colspan", "rowspan", "data-type", "data-checked"]);
+const PINNED_ATTRS = new Set<string>([
+  "src", "href", "colspan", "rowspan", "data-type", "data-checked",
+  // ТЗ #23 in-article blocks: which block, which services, which promotion.
+  ...BLOG_BLOCK_PINNED_ATTRS,
+]);
 
 const TAG_RE = /<(\/?)([a-zA-Z][a-zA-Z0-9]*)([^>]*)>/g;
 const ATTR_RE = /([a-zA-Z_:][-\w:.]*)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'`=<>]+)))?/g;
@@ -106,7 +111,8 @@ export async function translateHtml(html: string, target: "ru" | "en"): Promise<
     `Translate the text content of this Ukrainian aesthetic-medicine article into ${LANG[target]}.\n` +
     `Rules:\n` +
     `- Keep the HTML markup byte-for-byte identical: same tags, same order, same attributes.\n` +
-    `- Translate ONLY the text between tags, and alt/title attribute values.\n` +
+    `- Translate ONLY the text between tags, and alt/title/data-heading/data-text/data-button attribute values.\n` +
+    `- Keep data-blog-block, data-services, data-variant and data-promo values exactly as they are.\n` +
     `- Never change src or href values.\n` +
     `- Do not add, remove, merge or reorder any element.\n` +
     `- Keep medical terminology accurate and the register editorial.\n` +

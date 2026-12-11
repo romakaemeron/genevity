@@ -28,6 +28,10 @@ import {
   Type, TableIcon, Trash2,
 } from "lucide-react";
 import type { Editor } from "@tiptap/react";
+import { LayoutGrid, Megaphone } from "lucide-react";
+import {
+  createBlogBlockNodes, insertBlogBlock, SERVICES_NODE, CTA_NODE, type BlogBlockOptions,
+} from "./blog-blocks-extension";
 
 interface Props {
   value: string;
@@ -36,6 +40,8 @@ interface Props {
   editorRef?: React.MutableRefObject<Editor | null>;
   placeholder?: string;
   minHeight?: number;
+  /** Enables the ТЗ #23 in-article services / CTA blocks (blog editor only). */
+  blogBlocks?: BlogBlockOptions;
 }
 
 // ── Slash command items ────────────────────────────────────────────────────
@@ -50,6 +56,12 @@ const SLASH_ITEMS = [
   { title: "Blockquote",  desc: "Highlighted quote",      icon: Quote,       cmd: (e: Editor) => e.chain().focus().toggleBlockquote().run() },
   { title: "Code Block",  desc: "Monospace code block",   icon: Code2,       cmd: (e: Editor) => e.chain().focus().toggleCodeBlock().run() },
   { title: "Divider",     desc: "Horizontal separator",   icon: Minus,       cmd: (e: Editor) => e.chain().focus().setHorizontalRule().run() },
+];
+
+// Offered only when the editor is created with `blogBlocks`.
+const BLOG_SLASH_ITEMS: typeof SLASH_ITEMS = [
+  { title: "Послуги",  desc: "Блок рекомендованих послуг", icon: LayoutGrid, cmd: (e: Editor) => insertBlogBlock(e, SERVICES_NODE) },
+  { title: "CTA",      desc: "Кнопка, форма або акція",    icon: Megaphone,  cmd: (e: Editor) => insertBlogBlock(e, CTA_NODE) },
 ];
 
 // ── Slash menu state type ──────────────────────────────────────────────────
@@ -134,7 +146,7 @@ function useBubbleMenu(editor: Editor | null) {
     if (!editor) return;
     const update = () => {
       const { selection } = editor.state;
-      if (selection.empty || editor.isActive("image")) {
+      if (selection.empty || editor.isActive("image") || editor.isActive(SERVICES_NODE) || editor.isActive(CTA_NODE)) {
         setPos(null);
         return;
       }
@@ -156,7 +168,7 @@ function useBubbleMenu(editor: Editor | null) {
   return { pos, containerRef };
 }
 
-export default function RichTextEditor({ value, onChange, onImageRequest, editorRef, placeholder, minHeight = 320 }: Props) {
+export default function RichTextEditor({ value, onChange, onImageRequest, editorRef, placeholder, minHeight = 320, blogBlocks }: Props) {
   const [linkInput, setLinkInput] = useState<string | null>(null);
   const linkRef = useRef<HTMLInputElement>(null);
   const [slashMenu, setSlashMenu] = useState<SlashMenuState | null>(null);
@@ -179,6 +191,9 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
   }, []);
 
   const slashExt = useRef(createSlashExtension()).current;
+  // Created once: Tiptap reads extensions only when the editor is built.
+  const [blockNodes] = useState(() => (blogBlocks ? createBlogBlockNodes(blogBlocks) : []));
+  const [slashAll] = useState(() => (blogBlocks ? [...SLASH_ITEMS, ...BLOG_SLASH_ITEMS] : SLASH_ITEMS));
 
   const editor = useEditor({
     immediatelyRender: false,
@@ -201,6 +216,7 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
       TableHeader,
       TableCell,
       slashExt,
+      ...blockNodes,
     ],
     content: value || "",
     onUpdate: ({ editor }) => onChange(editor.getHTML()),
@@ -290,8 +306,8 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
     if (!slashMenu) return;
     const q = slashMenu.query.toLowerCase();
     const filtered = q
-      ? SLASH_ITEMS.filter(i => i.title.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q))
-      : SLASH_ITEMS;
+      ? slashAll.filter(i => i.title.toLowerCase().includes(q) || i.desc.toLowerCase().includes(q))
+      : slashAll;
 
     const onKey = (e: KeyboardEvent) => {
       if (!slashMenuRef.current) return;
@@ -311,7 +327,7 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
     };
     window.addEventListener("keydown", onKey, true);
     return () => window.removeEventListener("keydown", onKey, true);
-  }, [slashMenu, slashSelected, editor, closeSlash]);
+  }, [slashMenu, slashSelected, editor, closeSlash, slashAll]);
 
   const { pos, containerRef } = useBubbleMenu(editor);
 
@@ -320,8 +336,8 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
   // Slash menu filtered items
   const slashQuery = slashMenu?.query.toLowerCase() ?? "";
   const slashItems = slashQuery
-    ? SLASH_ITEMS.filter(i => i.title.toLowerCase().includes(slashQuery) || i.desc.toLowerCase().includes(slashQuery))
-    : SLASH_ITEMS;
+    ? slashAll.filter(i => i.title.toLowerCase().includes(slashQuery) || i.desc.toLowerCase().includes(slashQuery))
+    : slashAll;
 
   const ia = (name: string, attrs?: Record<string, unknown>) => editor.isActive(name, attrs);
   const inTable = editor.isActive("tableCell") || editor.isActive("tableHeader");
@@ -453,6 +469,22 @@ export default function RichTextEditor({ value, onChange, onImageRequest, editor
 
         {onImageRequest && (
           <ToolBtn onClick={onImageRequest} title="Insert image"><ImageIcon size={13} /></ToolBtn>
+        )}
+
+        {blogBlocks && (
+          <>
+            <Sep />
+            <button type="button" title="Вставити блок рекомендованих послуг"
+              onMouseDown={e => { e.preventDefault(); insertBlogBlock(editor, SERVICES_NODE); }}
+              className="h-7 px-2 rounded flex items-center gap-1.5 text-[11px] font-medium text-main hover:bg-champagne-darker transition-colors shrink-0">
+              <LayoutGrid size={13} /> Послуги
+            </button>
+            <button type="button" title="Вставити CTA: кнопка з формою, форма або банер акції"
+              onMouseDown={e => { e.preventDefault(); insertBlogBlock(editor, CTA_NODE); }}
+              className="h-7 px-2 rounded flex items-center gap-1.5 text-[11px] font-medium text-main hover:bg-champagne-darker transition-colors shrink-0">
+              <Megaphone size={13} /> CTA
+            </button>
+          </>
         )}
 
         <Sep />
