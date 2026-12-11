@@ -24,6 +24,8 @@ interface Props {
   /** Published doctors as {id, name} — used by the "Reviewed by" selector below. */
   doctorOptions?: { id: string; name: string }[];
   services: { slug: string; title_uk: string; cat_title: string }[];
+  /** Promotions for the in-article promo banner (ТЗ #23 §3). */
+  promotions?: { id: string; label: string; active: boolean }[];
   isNew: boolean;
   justSaved?: boolean;
   /** False while the blog is gated off on production — preview is a dead end there. */
@@ -94,7 +96,7 @@ function SeoPreview({ title, desc, slug, t }: { title: string; desc: string; slu
   );
 }
 
-export default function BlogPostForm({ post, categories, doctors, doctorOptions = [], services, isNew, justSaved, previewAvailable = true }: Props) {
+export default function BlogPostForm({ post, categories, doctors, doctorOptions = [], services, promotions = [], isNew, justSaved, previewAvailable = true }: Props) {
   const { t } = useAdminLocale();
   const p = post || {};
   const [state, formAction] = useActionState<BlogActionState, FormData>(savePost, null);
@@ -132,6 +134,11 @@ export default function BlogPostForm({ post, categories, doctors, doctorOptions 
   const [translating, setTranslating] = useState<"ru" | "en" | null>(null);
   const [translateError, setTranslateError] = useState<string | null>(null);
   const [bodyFailed, setBodyFailed] = useState(false);
+  // In-article services / CTA blocks (ТЗ #23). Built once: the editors read it at creation.
+  const [blogBlockOptions] = useState(() => ({
+    services: services.map(s => ({ id: s.slug, label: s.title_uk, sub: s.cat_title })),
+    promotions,
+  }));
   const [coverPreview, setCoverPreview] = useState<string | null>(p.cover_image || null);
   const [activeLang, setActiveLang] = useState<"Uk" | "Ru" | "En">("Uk");
 
@@ -448,6 +455,7 @@ export default function BlogPostForm({ post, categories, doctors, doctorOptions 
                 editorRef={editorRefs[lang]}
                 placeholder={t.blogForm.editorPlaceholder}
                 minHeight={400}
+                blogBlocks={blogBlockOptions}
               />
               <p className="mt-1.5 text-[11px] text-black-40 text-right">
                 {t.blogForm.minWords(

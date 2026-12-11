@@ -328,6 +328,7 @@ export async function getServicesBySlugs(locale: string, slugs: string[]): Promi
            s.title_uk, s.title_ru, s.title_en,
            s.summary_uk, s.summary_ru, s.summary_en,
            s.price_from_uk, s.price_from_ru, s.price_from_en,
+           COALESCE(NULLIF(s.hero_image, ''), NULLIF(s.seo_og_image, ''), NULLIF(c.hero_image, '')) AS card_image,
            c.slug AS category_slug
     FROM services s
     JOIN service_categories c ON s.category_id = c.id
@@ -340,6 +341,7 @@ export async function getServicesBySlugs(locale: string, slugs: string[]): Promi
     slug: r.slug,
     summary: pick(r, "summary", l) || "",
     heroImage: r.hero_image,
+    cardImage: r.card_image ?? null,
     categorySlug: r.category_slug,
     priceFrom: pick(r, "price_from", l),
   }));
