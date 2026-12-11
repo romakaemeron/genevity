@@ -466,6 +466,8 @@ export interface ServiceCardData {
   slug: string;
   summary: string;
   heroImage: string | null;
+  /** Best available picture for a card: service hero → service OG → category hero. */
+  cardImage?: string | null;
   categorySlug: string;
   priceFrom: string | null;
 }

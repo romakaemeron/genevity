@@ -7,7 +7,8 @@ import { getServicesBySlugs, getUiStringsData } from "@/lib/db/queries";
 import { generatePageMetadata } from "@/lib/seo";
 import type { Locale } from "@/i18n/routing";
 import MegaMenuHeader from "@/components/layout/MegaMenuHeader";
-import ArticleBody, { processBody, parseTocItems } from "@/components/blog/ArticleBody";
+import { processBody, parseTocItems } from "@/components/blog/ArticleBody";
+import ArticleContent from "@/components/blog/ArticleContent";
 import TableOfContents from "@/components/blog/TableOfContents";
 import BlogTocBar from "@/components/blog/BlogTocBar";
 import BlogCard from "@/components/blog/BlogCard";
@@ -177,7 +178,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ local
         <div className="max-w-[var(--container-max)] mx-auto px-4 sm:px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_280px] gap-12 lg:gap-16 items-start">
             <article className="min-w-0">
-              {html && <ArticleBody html={html} />}
+              {html && <ArticleContent html={html} locale={locale} />}
               {eeatUi?.disclaimer && <MedicalDisclaimer text={eeatUi.disclaimer} />}
               {post.tags.length > 0 && (
                 <div className="flex flex-wrap gap-2 mt-12 pt-8 border-t border-black-10">

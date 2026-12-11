@@ -67,6 +67,9 @@ export const CTA_REGISTRY: readonly CtaRegistryEntry[] = [
   // Embedded sections
   { key: "ctaSection",             group: "Embedded sections", label: "In-content CTA section",       description: "CTA rendered by the section.cta page builder block." },
   { key: "priceTeaser",            group: "Embedded sections", label: "Price teaser section",         description: "CTA attached to the price-teaser section." },
+  { key: "blogInlineCta",          group: "Embedded sections", label: "Blog article — CTA button",    description: "Booking button an editor placed inside a blog article (ТЗ #23 §3)." },
+  { key: "blogInlineForm",         group: "Embedded sections", label: "Blog article — inline form",   description: "Booking form an editor placed inside a blog article (ТЗ #23 §3)." },
+  { key: "blogPromo",              group: "Embedded sections", label: "Blog article — promo banner",  description: "Booking CTA on a promotion banner inside a blog article (ТЗ #23 §3)." },
 ] as const;
 
 /** Union of every registered key — useful for strict call sites. */
