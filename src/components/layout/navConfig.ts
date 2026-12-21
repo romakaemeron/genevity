@@ -140,6 +140,56 @@ const R = {
   plasticPostWeightLoss:    "/services/plastic-surgery/post-weight-loss-contouring",
   plasticDiastasis:         "/services/plastic-surgery/diastasis-correction",
 
+  // ТЗ #19 — procedure-level landing pages
+  plasticEndoFacelift:      "/services/plastic-surgery/endoscopic-facelift",
+  plasticUpperBleph:        "/services/plastic-surgery/upper-blepharoplasty",
+  plasticLowerBleph:        "/services/plastic-surgery/lower-blepharoplasty",
+  plasticCircularBleph:     "/services/plastic-surgery/circular-blepharoplasty",
+  plasticTransconjBleph:    "/services/plastic-surgery/transconjunctival-blepharoplasty",
+  plasticAsianBleph:        "/services/plastic-surgery/asian-blepharoplasty",
+  plasticEpicanthoplasty:   "/services/plastic-surgery/epicanthoplasty",
+  plasticEndoscopic:        "/services/plastic-surgery/endoscopic-surgery",
+  plasticPeriareolar:       "/services/plastic-surgery/periareolar-mastopexy",
+  plasticVertical:          "/services/plastic-surgery/vertical-mastopexy",
+  plasticCircularLift:      "/services/plastic-surgery/circular-breast-lift",
+  plasticLiftNoImplants:    "/services/plastic-surgery/breast-lift-without-implants",
+  plasticLiftImplants:      "/services/plastic-surgery/breast-lift-with-implants",
+  plasticLiftReduction:     "/services/plastic-surgery/breast-lift-reduction",
+  plasticLiftPregnancy:     "/services/plastic-surgery/breast-lift-after-pregnancy",
+  plasticGynecomastia:      "/services/plastic-surgery/gynecomastia",
+  plasticBuffaloHump:       "/services/plastic-surgery/buffalo-hump-removal",
+  plasticButtock:           "/services/plastic-surgery/buttock-augmentation",
+  plasticThighLift:         "/services/plastic-surgery/thigh-lift",
+  plasticCalfLipofilling:   "/services/plastic-surgery/calf-lipofilling",
+  plasticUmbilicoplasty:    "/services/plastic-surgery/umbilicoplasty",
+  plasticMonsplasty:        "/services/plastic-surgery/monsplasty",
+  plasticLabiaplasty:       "/services/plastic-surgery/labiaplasty",
+
+  // ТЗ #21 — zone liposuction, lipofilling, nose, intimate surgery
+  plasticDoubleChin:        "/services/plastic-surgery/double-chin-correction",
+  plasticChinLipo:          "/services/plastic-surgery/chin-liposuction",
+  plasticFacialLipofilling: "/services/plastic-surgery/facial-lipofilling",
+  plasticBullhorn:          "/services/plastic-surgery/bullhorn-lip-lift",
+  plasticRevisionRhino:     "/services/plastic-surgery/revision-rhinoplasty",
+  plasticAlarReduction:     "/services/plastic-surgery/alar-reduction",
+  plasticSeptoplasty:       "/services/plastic-surgery/septoplasty",
+  plasticBreastLipofilling: "/services/plastic-surgery/breast-lipofilling",
+  plasticAbdominalLipo:     "/services/plastic-surgery/abdominal-liposuction",
+  plasticFlankLipo:         "/services/plastic-surgery/flank-liposuction",
+  plasticThighLipo:         "/services/plastic-surgery/thigh-liposuction",
+  plasticArmLipo:           "/services/plastic-surgery/arm-liposuction",
+  plasticBackLipo:          "/services/plastic-surgery/back-liposuction",
+  plasticKneeLipo:          "/services/plastic-surgery/knee-liposuction",
+  plasticButtockLipofilling:"/services/plastic-surgery/buttock-lipofilling",
+  plasticBrachioplasty:     "/services/plastic-surgery/brachioplasty",
+  plasticCruroplasty:       "/services/plastic-surgery/cruroplasty",
+  plasticVaginoplasty:      "/services/plastic-surgery/vaginoplasty",
+  plasticPerineoplasty:     "/services/plastic-surgery/perineoplasty",
+  plasticColporrhaphy:      "/services/plastic-surgery/colporrhaphy",
+  plasticClitoralHood:      "/services/plastic-surgery/clitoral-hood-reduction",
+  plasticLabiaAsymmetry:    "/services/plastic-surgery/labia-asymmetry-correction",
+  injectableIntimateContour:"/services/injectable-cosmetology/intimate-contouring",
+
   diagBioimpedance:           "/services/diagnostics/bioimpedance",
   diagUltrasound:             "/services/diagnostics/ultrasound",
   diagEndocrinologist:        "/services/diagnostics/endocrinologist",
@@ -361,6 +411,7 @@ const intimate: NavCategory = {
     { key: "rf-lifting", label: L("Монополярний RF-ліфтинг", "Монополярный RF-лифтинг", "Monopolar RF lifting"), href: R.intimateRf },
     { key: "acupulse-co2", label: L("Інтимне омолодження AcuPulse CO₂", "Интимное омоложение AcuPulse CO₂", "Intimate AcuPulse CO₂ rejuvenation"), href: R.intimateAcupulse },
     { key: "nav-intimate-whitening", label: L("Відбілювання інтимних зон", "Отбеливание интимных зон", "Intimate area whitening"), href: R.intimateWhitening },
+    { key: "nav-intimate-contouring", label: L("Інтимна контурна пластика", "Интимная контурная пластика", "Intimate contouring"), href: R.injectableIntimateContour },
   ],
 };
 
@@ -401,11 +452,26 @@ const plasticFace: NavCategory = {
   href: R.plasticFace,
   items: [
     { key: "plastic-facelift",       label: L("Підтяжка обличчя", "Подтяжка лица", "Facelift"),                       href: R.plasticFacelift },
+    { key: "plastic-endo-facelift",     label: L("Ендоскопічна підтяжка обличчя", "Эндоскопическая подтяжка лица", "Endoscopic facelift"), href: R.plasticEndoFacelift },
     { key: "plastic-necklift",       label: L("Підтяжка шиї", "Подтяжка шеи", "Neck lift"),                           href: R.plasticNecklift },
     { key: "plastic-blepharoplasty", label: L("Блефаропластика", "Блефаропластика", "Blepharoplasty"),                href: R.plasticBlepharoplasty },
+    { key: "plastic-upper-bleph",       label: L("Блефаропластика верхніх повік", "Блефаропластика верхних век", "Upper eyelid surgery"), href: R.plasticUpperBleph },
+    { key: "plastic-lower-bleph",       label: L("Блефаропластика нижніх повік", "Блефаропластика нижних век", "Lower eyelid surgery"), href: R.plasticLowerBleph },
+    { key: "plastic-circular-bleph",    label: L("Кругова блефаропластика", "Круговая блефаропластика", "Circular blepharoplasty"), href: R.plasticCircularBleph },
+    { key: "plastic-transconj-bleph",   label: L("Трансконʼюнктивальна блефаропластика", "Трансконъюнктивальная блефаропластика", "Transconjunctival blepharoplasty"), href: R.plasticTransconjBleph },
+    { key: "plastic-asian-bleph",       label: L("Блефаропластика азіатських очей", "Блефаропластика азиатских глаз", "Asian eyelid surgery"), href: R.plasticAsianBleph },
+    { key: "plastic-epicanthoplasty",   label: L("Епікантопластика", "Эпикантопластика", "Epicanthoplasty"), href: R.plasticEpicanthoplasty },
     { key: "plastic-rhinoplasty",    label: L("Ринопластика", "Ринопластика", "Rhinoplasty"),                         href: R.plasticRhinoplasty },
+    { key: "plastic-revision-rhino",    label: L("Повторна ринопластика", "Повторная ринопластика", "Revision rhinoplasty"), href: R.plasticRevisionRhino },
+    { key: "plastic-alar-reduction",    label: L("Корекція крил носа", "Коррекция крыльев носа", "Alar reduction"), href: R.plasticAlarReduction },
+    { key: "plastic-septoplasty",       label: L("Септопластика", "Септопластика", "Septoplasty"), href: R.plasticSeptoplasty },
     { key: "plastic-otoplasty",      label: L("Отопластика", "Отопластика", "Otoplasty"),                             href: R.plasticOtoplasty },
     { key: "plastic-face-contour",   label: L("Корекція овалу обличчя", "Коррекция овала лица", "Facial contouring"), href: R.plasticFaceContour },
+    { key: "plastic-double-chin",       label: L("Корекція подвійного підборіддя", "Коррекция двойного подбородка", "Double chin correction"), href: R.plasticDoubleChin },
+    { key: "plastic-chin-lipo",         label: L("Ліпосакція підборіддя", "Липосакция подбородка", "Chin liposuction"), href: R.plasticChinLipo },
+    { key: "plastic-facial-lipofilling",label: L("Ліпофілінг обличчя", "Липофилинг лица", "Facial fat grafting"), href: R.plasticFacialLipofilling },
+    { key: "plastic-bullhorn",          label: L("Підтяжка верхньої губи (Bullhorn)", "Подтяжка верхней губы (Bullhorn)", "Bullhorn lip lift"), href: R.plasticBullhorn },
+    { key: "plastic-endoscopic",        label: L("Ендоскопічна пластична хірургія", "Эндоскопическая пластическая хирургия", "Endoscopic plastic surgery"), href: R.plasticEndoscopic },
   ],
 };
 
@@ -418,12 +484,21 @@ const plasticBreast: NavCategory = {
     { key: "plastic-breast-aug",       label: L("Збільшення грудей", "Увеличение груди", "Breast augmentation"),                              href: R.plasticBreastAug },
     { key: "plastic-breast-reduction", label: L("Зменшення грудей", "Уменьшение груди", "Breast reduction"),                                  href: R.plasticBreastReduction },
     { key: "plastic-breast-lift",      label: L("Підтяжка грудей", "Подтяжка груди", "Breast lift"),                                          href: R.plasticBreastLift },
+    { key: "plastic-periareolar",       label: L("Періареолярна мастопексія", "Периареолярная мастопексия", "Periareolar mastopexy"), href: R.plasticPeriareolar },
+    { key: "plastic-vertical",          label: L("Вертикальна мастопексія", "Вертикальная мастопексия", "Vertical mastopexy"), href: R.plasticVertical },
+    { key: "plastic-circular-lift",     label: L("Циркулярна підтяжка грудей", "Циркулярная подтяжка груди", "Circular breast lift"), href: R.plasticCircularLift },
+    { key: "plastic-lift-no-implants",  label: L("Підтяжка грудей без імплантів", "Подтяжка груди без имплантов", "Breast lift without implants"), href: R.plasticLiftNoImplants },
+    { key: "plastic-lift-implants",     label: L("Підтяжка грудей з імплантами", "Подтяжка груди с имплантами", "Breast lift with implants"), href: R.plasticLiftImplants },
+    { key: "plastic-lift-reduction",    label: L("Підтяжка та зменшення грудей", "Подтяжка и уменьшение груди", "Breast lift and reduction"), href: R.plasticLiftReduction },
+    { key: "plastic-lift-pregnancy",    label: L("Підтяжка грудей після пологів", "Подтяжка груди после родов", "Breast lift after pregnancy"), href: R.plasticLiftPregnancy },
+    { key: "plastic-breast-lipofilling", label: L("Ліпофілінг грудей", "Липофилинг груди", "Breast fat grafting"), href: R.plasticBreastLipofilling },
     { key: "plastic-breast-shape",     label: L("Корекція форми та асиметрії", "Коррекция формы и асимметрии", "Shape and asymmetry"),        href: R.plasticBreastShape },
   ],
 };
 
 const plasticBody: NavCategory = {
   key: "plastic-body",
+  paneLabel: L("Операції", "Операции", "Procedures"),
   label: L("Пластична хірургія тіла", "Пластическая хирургия тела", "Body plastic surgery"),
   href: R.plasticBody,
   compact: true,
@@ -433,6 +508,47 @@ const plasticBody: NavCategory = {
     { key: "plastic-body-contouring",  label: L("Корекція контурів тіла", "Коррекция контуров тела", "Body contouring"),                      href: R.plasticBodyContouring },
     { key: "plastic-post-weight-loss", label: L("Контурна пластика після схуднення", "Контурная пластика после похудения", "After weight loss"), href: R.plasticPostWeightLoss },
     { key: "plastic-diastasis",        label: L("Корекція діастазу", "Коррекция диастаза", "Diastasis correction"),                           href: R.plasticDiastasis },
+    { key: "plastic-gynecomastia",      label: L("Гінекомастія", "Гинекомастия", "Gynecomastia"), href: R.plasticGynecomastia },
+    { key: "plastic-buffalo-hump",      label: L("Видалення шийного горба", "Удаление шейного горба", "Neck hump removal"), href: R.plasticBuffaloHump },
+    { key: "plastic-buttock",           label: L("Збільшення сідниць", "Увеличение ягодиц", "Buttock augmentation"), href: R.plasticButtock },
+    { key: "plastic-thigh-lift",        label: L("Пластика стегон", "Пластика бедер", "Thigh lift"), href: R.plasticThighLift },
+    { key: "plastic-calf-lipofilling",  label: L("Ліпофілінг гомілок", "Липофилинг голеней", "Calf lipofilling"), href: R.plasticCalfLipofilling },
+    { key: "plastic-umbilicoplasty",    label: L("Пластика пупка", "Пластика пупка", "Belly button surgery"), href: R.plasticUmbilicoplasty },
+    { key: "plastic-monsplasty",        label: L("Пластика лобка", "Пластика лобка", "Monsplasty"), href: R.plasticMonsplasty },
+    { key: "plastic-buttock-lipofilling", label: L("Ліпофілінг сідниць", "Липофилинг ягодиц", "Buttock fat grafting"), href: R.plasticButtockLipofilling },
+    { key: "plastic-brachioplasty",     label: L("Брахіопластика", "Брахиопластика", "Arm lift (brachioplasty)"), href: R.plasticBrachioplasty },
+    { key: "plastic-cruroplasty",       label: L("Круропластика", "Круропластика", "Calf augmentation (cruroplasty)"), href: R.plasticCruroplasty },
+  ],
+};
+
+// ТЗ #21 — zone liposuction, shown as a sub-heading under the body pane.
+const plasticLipo: NavCategory = {
+  key: "plastic-lipo",
+  label: L("Ліпосакція за зонами", "Липосакция по зонам", "Liposuction by area"),
+  href: R.plasticLiposuction,
+  compact: true,
+  items: [
+    { key: "plastic-abdominal-lipo", label: L("Ліпосакція живота", "Липосакция живота", "Abdominal liposuction"), href: R.plasticAbdominalLipo },
+    { key: "plastic-flank-lipo",     label: L("Ліпосакція боків", "Липосакция боков", "Flank liposuction"), href: R.plasticFlankLipo },
+    { key: "plastic-thigh-lipo",     label: L("Ліпосакція стегон", "Липосакция бедер", "Thigh liposuction"), href: R.plasticThighLipo },
+    { key: "plastic-arm-lipo",       label: L("Ліпосакція рук", "Липосакция рук", "Arm liposuction"), href: R.plasticArmLipo },
+    { key: "plastic-back-lipo",      label: L("Ліпосакція спини", "Липосакция спины", "Back liposuction"), href: R.plasticBackLipo },
+    { key: "plastic-knee-lipo",      label: L("Ліпосакція колін", "Липосакция коленей", "Knee liposuction"), href: R.plasticKneeLipo },
+  ],
+};
+
+// ТЗ #21 — surgical intimate procedures get their own rail entry.
+const plasticIntimate: NavCategory = {
+  key: "plastic-intimate",
+  label: L("Інтимна пластика", "Интимная пластика", "Intimate surgery"),
+  href: R.plasticLabiaplasty,
+  items: [
+    { key: "plastic-labiaplasty",       label: L("Пластика статевих губ", "Пластика половых губ", "Labiaplasty"), href: R.plasticLabiaplasty },
+    { key: "plastic-labia-asymmetry",   label: L("Корекція асиметрії статевих губ", "Коррекция асимметрии половых губ", "Labia asymmetry correction"), href: R.plasticLabiaAsymmetry },
+    { key: "plastic-clitoral-hood",     label: L("Пластика капюшона клітора", "Пластика капюшона клитора", "Clitoral hood reduction"), href: R.plasticClitoralHood },
+    { key: "plastic-vaginoplasty",      label: L("Вагінопластика", "Вагинопластика", "Vaginoplasty"), href: R.plasticVaginoplasty },
+    { key: "plastic-perineoplasty",     label: L("Перинеопластика", "Перинеопластика", "Perineoplasty"), href: R.plasticPerineoplasty },
+    { key: "plastic-colporrhaphy",      label: L("Кольпорафія", "Кольпорафия", "Colporrhaphy"), href: R.plasticColporrhaphy },
   ],
 };
 
@@ -458,7 +574,13 @@ const megaSections: NavSection[] = [
   { key: "longevity",        label: longevity.label,         href: R.longevity,    groups: [longevity] },
   { key: "intimate",         label: intimate.label,          href: "/services/intimate-rejuvenation", groups: [intimate] },
   { key: "diagnosticsNav",   label: diagnosticsNav.label,    href: R.diagnostics,  groups: [diagnosticsNav, consultationsNav] },
-  { key: "plastic",          label: L("Пластична хірургія", "Пластическая хирургия", "Plastic surgery"), href: R.plastic, groups: [plasticFace, plasticBreast, plasticBody] },
+  // Plastic surgery is three rail entries, not one: with the ТЗ #19 procedure
+  // pages the combined pane ran ~45 links, taller than the viewport, and the
+  // panel sits in the fixed header where it cannot scroll with the page.
+  { key: "plastic-face",     label: plasticFace.label,       href: R.plasticFace,  groups: [plasticFace] },
+  { key: "plastic-breast",   label: plasticBreast.label,     href: R.plasticBreast, groups: [plasticBreast] },
+  { key: "plastic-body",     label: plasticBody.label,       href: R.plasticBody,  groups: [plasticBody, plasticLipo] },
+  { key: "plastic-intimate", label: plasticIntimate.label,   href: R.plasticLabiaplasty, groups: [plasticIntimate] },
   { key: "more",             label: otherServices.label,     href: R.services,     groups: [otherServices] },
 ];
 
