@@ -25,6 +25,7 @@ import ReviewedByBadge from "@/components/ui/ReviewedByBadge";
 import MedicalDisclaimer from "@/components/ui/MedicalDisclaimer";
 import ServiceReviews from "@/components/reviews/ServiceReviews";
 import BeforeAfterBlock from "@/components/before-after/BeforeAfterBlock";
+import SeoTextBlock from "@/components/sections/SeoTextBlock";
 import { absoluteUrl } from "@/lib/url";
 import { formatReviewDate } from "@/lib/formatDate";
 import { useScrollReveal } from "@/lib/useReveal";
@@ -76,7 +77,7 @@ const CERTIFICATES_COPY: Record<string, { heading: string; all: string }> = {
   en: { heading: "Equipment certificates", all: "All certificates" },
 };
 
-export const SERVICE_FIXED_BLOCKS = ["faq", "beforeAfter", "reviews", "doctors", "equipment", "certificates", "relatedServices", "finalCTA"] as const;
+export const SERVICE_FIXED_BLOCKS = ["faq", "beforeAfter", "reviews", "doctors", "equipment", "certificates", "relatedServices", "seoText", "finalCTA"] as const;
 export type ServiceFixedBlockKey = typeof SERVICE_FIXED_BLOCKS[number];
 export type ServiceBlockKey = ServiceFixedBlockKey | `section:${string}`;
 
@@ -97,8 +98,18 @@ export default function ServiceDetailTemplate({ data, locale, doctorsUi, details
   const isValidKey = (k: ServiceBlockKey) =>
     k.startsWith("section:") ? sectionBlockKeys.includes(k) : (SERVICE_FIXED_BLOCKS as readonly string[]).includes(k);
   const savedValid = saved ? saved.filter(isValidKey) : null;
+  // Fixed blocks missing from a saved order are appended, as before — except
+  // `seoText`, added after most orders were saved: it slots in just before
+  // the final CTA instead of after it.
   const resolvedOrder: ServiceBlockKey[] = savedValid && savedValid.length
-    ? [...savedValid, ...defaultOrder.filter((k) => !savedValid.includes(k))]
+    ? (() => {
+        const order = [...savedValid, ...defaultOrder.filter((k) => !savedValid.includes(k) && k !== "seoText")];
+        if (!order.includes("seoText")) {
+          const cta = order.indexOf("finalCTA");
+          order.splice(cta === -1 ? order.length : cta, 0, "seoText");
+        }
+        return order;
+      })()
     : defaultOrder;
 
   const tocItems = (data.sections || [])
@@ -227,6 +238,11 @@ export default function ServiceDetailTemplate({ data, locale, doctorsUi, details
         }
 
         switch (blockKey) {
+          case "seoText":
+            return data.seoText ? (
+              <SeoTextBlock key="seoText" heading={data.seoText.heading} body={data.seoText.body} className="max-w-container mx-auto px-4 sm:px-6 lg:px-12 mt-20 lg:mt-24" />
+            ) : null;
+
           case "faq":
             return data.faq?.length > 0 ? (
               <FaqBlock key="faq" heading={heading(data.blockHeadings.faq, t("faq"))} items={data.faq} openIndex={openFaq} onToggle={(i) => setOpenFaq(openFaq === i ? null : i)} className="max-w-container mx-auto px-4 sm:px-6 lg:px-12 mt-20 lg:mt-24" />

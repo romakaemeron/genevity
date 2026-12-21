@@ -13,6 +13,7 @@ import { FormDirtyTracker } from "../../_components/unsaved-changes";
 import FinalCtaEditor from "../../_components/final-cta-editor";
 import CertificatesEditor from "./certificates-editor";
 import PublicationsEditor from "./publications-editor";
+import ChronologyEditor from "./chronology-editor";
 import { saveDoctorFinalCtaData } from "../../_actions/doctors";
 import type { ServiceFinalCtaInput } from "../../_actions/services";
 import Button from "@/components/ui/Button";
@@ -26,7 +27,8 @@ interface Doctor {
   seo_title_uk?: string | null; seo_title_ru?: string | null; seo_title_en?: string | null;
   seo_desc_uk?: string | null; seo_desc_ru?: string | null; seo_desc_en?: string | null;
   bio_uk?: string | null; bio_ru?: string | null; bio_en?: string | null;
-  education?: any; certifications?: any; publications?: any;
+  education?: any; certifications?: any; publications?: any; work_history?: any;
+  consultation_price?: number | null;
   final_cta?: any;
   photo_card: string | null;
   photo_full: string | null;
@@ -80,6 +82,8 @@ export default function DoctorForm({ doctor }: Props) {
   // PublicationsEditor is React-controlled (hidden JSON input), so the native
   // form-dirty check can't see its edits — it reports them up instead.
   const [publicationsDirty, setPublicationsDirty] = useState(false);
+  const [educationDirty, setEducationDirty] = useState(false);
+  const [workDirty, setWorkDirty] = useState(false);
 
   // Position state is React-managed (not a native form field) — track its
   // change against the initial snapshot so the guard notices focal-point tweaks
@@ -95,7 +99,7 @@ export default function DoctorForm({ doctor }: Props) {
     cardUrl !== (doctor?.photo_card ?? null) ||
     fullUrl !== (doctor?.photo_full ?? null) ||
     circleUrl !== (doctor?.photo_circle ?? null) ||
-    publicationsDirty;
+    publicationsDirty || educationDirty || workDirty;
 
   return (
     <>
@@ -268,8 +272,20 @@ export default function DoctorForm({ doctor }: Props) {
           </div>
         </div>
 
-        <div className="mb-8 w-32">
-          <FormField label="Sort Order" name="sort_order" type="number" defaultValue={doctor?.sort_order ?? 0} />
+        <div className="mb-8 flex flex-wrap gap-6">
+          <div className="w-32">
+            <FormField label="Sort Order" name="sort_order" type="number" defaultValue={doctor?.sort_order ?? 0} />
+          </div>
+          <div className="w-64">
+            <FormField
+              label="Consultation price, UAH"
+              name="consultation_price"
+              type="number"
+              defaultValue={doctor?.consultation_price ?? ""}
+              placeholder="1600"
+              hint="Shown as «Консультація від N грн» by the booking button. Empty = hidden."
+            />
+          </div>
         </div>
 
         {/* Slug */}
@@ -331,28 +347,60 @@ export default function DoctorForm({ doctor }: Props) {
           )}
         </TranslationTabs>
 
-        {/* Education & Certifications (JSON raw editor for now) */}
-        <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <div className="flex flex-col gap-2">
-            <label className="text-xs font-medium text-muted uppercase tracking-wider">Education (JSON array)</label>
-            <p className="text-xs text-muted">Each item: institution_uk/ru/en, degree_uk/ru/en, year</p>
-            <textarea
+        {/* Doctor-page optimisation §4–5 — dated chronologies */}
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div>
+            <h3 className="text-sm font-semibold text-foreground mb-1">Education &amp; qualification (Освіта)</h3>
+            <p className="text-xs text-muted mb-4">
+              One line per step, oldest first: university, internship, qualification category, key courses.
+              Rendered as «рік — спеціальність, заклад».
+            </p>
+            <ChronologyEditor
               name="education_json"
-              rows={8}
-              defaultValue={doctor?.education ? JSON.stringify(doctor.education, null, 2) : "[]"}
-              className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-mono text-ink focus:outline-none focus:ring-2 focus:ring-main/40 resize-y"
+              initial={doctor?.education ?? []}
+              periodKey="year"
+              periodLabel="Year / years"
+              periodPlaceholder="1994–2000"
+              fields={[
+                { base: "degree", label: "Speciality / step", placeholder: "Лікувальна справа · інтернатура «Акушерство та гінекологія» · вища категорія" },
+                { base: "institution", label: "Institution (optional)", placeholder: "Дніпровська державна медична академія" },
+              ]}
+              addLabel="Add education step"
+              emptyText="No education yet — the block is hidden until you add a step."
+              onDirtyChange={setEducationDirty}
             />
           </div>
-          <div className="flex flex-col gap-2">
-            <label className="text-xs font-medium text-muted uppercase tracking-wider">Certifications (JSON array)</label>
-            <p className="text-xs text-muted">Each item: title_uk/ru/en, issuer_uk/ru/en (optional), year (optional)</p>
-            <textarea
-              name="certifications_json"
-              rows={8}
-              defaultValue={doctor?.certifications ? JSON.stringify(doctor.certifications, null, 2) : "[]"}
-              className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-mono text-ink focus:outline-none focus:ring-2 focus:ring-main/40 resize-y"
+          <div>
+            <h3 className="text-sm font-semibold text-foreground mb-1">Work history (Досвід роботи)</h3>
+            <p className="text-xs text-muted mb-4">
+              Workplaces in order. Last line: «з 2020 — GENEVITY, Дніпро».
+            </p>
+            <ChronologyEditor
+              name="work_history_json"
+              initial={doctor?.work_history ?? []}
+              periodKey="period"
+              periodLabel="Period"
+              periodPlaceholder="2013–2020"
+              fields={[
+                { base: "place", label: "Workplace", placeholder: "Міський пологовий будинок № 2, Дніпро", required: true },
+                { base: "role", label: "Position (optional)", placeholder: "акушер-гінеколог" },
+              ]}
+              addLabel="Add workplace"
+              emptyText="No workplaces yet — the block is hidden until you add one."
+              onDirtyChange={setWorkDirty}
             />
           </div>
+        </div>
+
+        <div className="mt-8 flex flex-col gap-2">
+          <label className="text-xs font-medium text-muted uppercase tracking-wider">Certifications (JSON array)</label>
+          <p className="text-xs text-muted">Each item: title_uk/ru/en, issuer_uk/ru/en (optional), year (optional)</p>
+          <textarea
+            name="certifications_json"
+            rows={8}
+            defaultValue={doctor?.certifications ? JSON.stringify(doctor.certifications, null, 2) : "[]"}
+            className="w-full rounded-xl border border-line bg-white px-4 py-3 text-sm font-mono text-ink focus:outline-none focus:ring-2 focus:ring-main/40 resize-y"
+          />
         </div>
 
         {/* ТЗ #15 §1 — Наукова діяльність */}

@@ -1,0 +1,557 @@
+{
+  "slug": "chin-liposuction",
+  "related": ["liposuction", "double-chin-correction", "necklift", "face-contour"],
+  "h1": {
+    "uk": "Ліпосакція другого підборіддя у Дніпрі",
+    "ru": "Липосакция второго подбородка в Днепре",
+    "en": "Double Chin Liposuction in Dnipro"
+  },
+  "title": {
+    "uk": "Ліпосакція підборіддя",
+    "ru": "Липосакция подбородка",
+    "en": "Chin Liposuction"
+  },
+  "summary": {
+    "uk": "Ліпосакція другого підборіддя у GENEVITY — видалення підшкірного жиру під нижньою щелепою через кілька мікропроколів. Втручання повертає чіткість кута між підборіддям і шиєю, але працює лише з жиром: шкіру та м'язи шиї воно не змінює.",
+    "ru": "Липосакция второго подбородка в GENEVITY — удаление подкожного жира под нижней челюстью через несколько микропроколов. Вмешательство возвращает чёткость угла между подбородком и шеей, но работает только с жиром: кожу и мышцы шеи оно не меняет.",
+    "en": "Double chin liposuction at GENEVITY removes the subcutaneous fat beneath the jaw through a few tiny punctures. It restores a cleaner angle between the chin and the neck, but it works on fat alone and does not change the skin or the neck muscles."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке ліпосакція підборіддя і кому вона підходить",
+          "ru": "Что такое липосакция подбородка и кому она подходит",
+          "en": "What chin liposuction is and who it suits"
+        },
+        "body": {
+          "uk": "Друге підборіддя не завжди пов'язане із зайвою вагою. Часто це спадкова особливість: під нижньою щелепою зберігається щільна жирова «подушка», яка не зменшується ні від дієти, ні від вправ для шиї. Через неї лінія щелепи розмивається, а профіль здається важчим, ніж є насправді.\n\n**Ліпосакція другого підборіддя** — найменш об'ємне втручання в цій зоні. Хірург робить два-три проколи завдовжки кілька міліметрів — під підборіддям і за мочками вух — і тонкою канюлею видаляє жир, що лежить над м'язом шиї. Розрізів, швів на шкірі та переміщення тканин немає.\n\nМетод дає передбачуваний результат у пацієнтів, у яких шкіра шиї ще пружна, а об'єм утворений саме підшкірним жиром. Після видалення жиру така шкіра скорочується й щільніше прилягає до нового контуру. Якщо ж до жиру додаються в'ялість шкіри чи помітні вертикальні тяжі м'яза, однієї ліпосакції буде замало.",
+          "ru": "Второй подбородок далеко не всегда связан с лишним весом. Нередко это наследственная особенность: под нижней челюстью сохраняется плотная жировая «подушка», которая не уходит ни от диеты, ни от упражнений для шеи. Из-за неё линия челюсти теряет чёткость, а профиль кажется тяжелее, чем есть на самом деле.\n\n**Липосакция второго подбородка** — наименее объёмное вмешательство в этой зоне. Хирург делает два-три прокола длиной в несколько миллиметров — под подбородком и за мочками ушей — и тонкой канюлей удаляет жир, лежащий над мышцей шеи. Разрезов, швов на коже и перемещения тканей нет.\n\nМетод даёт предсказуемый результат у пациентов с ещё упругой кожей шеи, когда объём образован именно подкожным жиром. После удаления жира такая кожа сокращается и плотнее прилегает к новому контуру. Если же к жиру добавляются дряблость кожи или заметные вертикальные тяжи мышцы, одной липосакции окажется недостаточно.",
+          "en": "A double chin is not always a sign of excess weight. Often it is inherited: a dense pad of fat sits beneath the jaw and does not shrink with diet or neck exercises. It blurs the jawline and makes the profile look heavier than the person actually is.\n\n**Double chin liposuction** is the least extensive procedure for this area. The surgeon makes two or three punctures a few millimetres long — under the chin and behind the earlobes — and uses a fine cannula to remove the fat lying above the neck muscle. There are no incisions, no skin sutures and no repositioning of tissue.\n\nThe method works best when the neck skin is still firm and the fullness is made up of subcutaneous fat. Once the fat is removed, such skin contracts and settles closely over the new contour. If the fat comes with loose skin or visible vertical muscle bands, liposuction alone will not be enough."
+        },
+        "calloutBody": {
+          "uk": "Головне питання консультації — що саме формує друге підборіддя: жир над м'язом, жир під ним, надлишок шкіри чи особливості щелепи. Від відповіді залежить, чи достатньо ліпосакції, чи потрібна інша операція.",
+          "ru": "Главный вопрос консультации — что именно формирует второй подбородок: жир над мышцей, жир под ней, избыток кожи или особенности челюсти. От ответа зависит, хватит ли липосакции или нужна другая операция.",
+          "en": "The key question at consultation is what actually creates the double chin: fat above the muscle, fat beneath it, excess skin or the shape of the jaw. The answer decides whether liposuction is enough or a different operation is needed."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Показання до ліпосакції підборіддя",
+          "ru": "Показания к липосакции подбородка",
+          "en": "When chin liposuction is indicated"
+        },
+        "indications": [
+          {
+            "uk": "Локальний підшкірний жир під підборіддям за стабільної ваги.",
+            "ru": "Локальный подкожный жир под подбородком при стабильном весе.",
+            "en": "Localised fat under the chin at a stable weight."
+          },
+          {
+            "uk": "Розмита лінія нижньої щелепи через жирові відкладення.",
+            "ru": "Размытая линия нижней челюсти из-за жировых отложений.",
+            "en": "A blurred jawline caused by fat deposits."
+          },
+          {
+            "uk": "Спадкове друге підборіддя в молодому віці.",
+            "ru": "Наследственный второй подбородок в молодом возрасте.",
+            "en": "An inherited double chin at a young age."
+          },
+          {
+            "uk": "Збережена пружність шкіри шиї.",
+            "ru": "Сохранённая упругость кожи шеи.",
+            "en": "Neck skin that has kept its firmness."
+          },
+          {
+            "uk": "Бажання покращити профіль без розрізів і тривалої реабілітації.",
+            "ru": "Желание улучшить профиль без разрезов и длительной реабилитации.",
+            "en": "A wish to refine the profile without incisions or a long recovery."
+          },
+          {
+            "uk": "Доповнення до підтяжки обличчя або контурної пластики за планом хірурга.",
+            "ru": "Дополнение к подтяжке лица или контурной пластике по плану хирурга.",
+            "en": "An add-on to a facelift or facial contouring when the surgeon plans it."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Коли ліпосакція підборіддя не підходить",
+          "ru": "Когда липосакция подбородка не подходит",
+          "en": "When chin liposuction is not suitable"
+        },
+        "contraindications": [
+          {
+            "uk": "Виражена в'ялість шкіри шиї — її краще коригувати підтяжкою.",
+            "ru": "Выраженная дряблость кожи шеи — её лучше корректировать подтяжкой.",
+            "en": "Marked loose neck skin, which is better treated with a lift."
+          },
+          {
+            "uk": "Помітні тяжі платизми та об'єм, утворений жиром під м'язом.",
+            "ru": "Заметные тяжи платизмы и объём, образованный жиром под мышцей.",
+            "en": "Visible platysmal bands, or fullness caused by fat beneath the muscle."
+          },
+          {
+            "uk": "Гострі інфекційні та запальні процеси, зокрема в ділянці шиї.",
+            "ru": "Острые инфекционные и воспалительные процессы, в том числе в области шеи.",
+            "en": "Acute infections or inflammation, including in the neck."
+          },
+          {
+            "uk": "Порушення згортання крові та неконтрольований цукровий діабет.",
+            "ru": "Нарушения свёртываемости крови и неконтролируемый сахарный диабет.",
+            "en": "Bleeding disorders or uncontrolled diabetes."
+          },
+          {
+            "uk": "Збільшена щитоподібна залоза чи інші утворення шиї без попереднього обстеження.",
+            "ru": "Увеличенная щитовидная железа или другие образования шеи без предварительного обследования.",
+            "en": "An enlarged thyroid or other neck swellings that have not been investigated."
+          },
+          {
+            "uk": "Вагітність і грудне вигодовування.",
+            "ru": "Беременность и грудное вскармливание.",
+            "en": "Pregnancy and breastfeeding."
+          },
+          {
+            "uk": "Інші стани, за яких лікар вважає втручання небезпечним.",
+            "ru": "Другие состояния, при которых врач считает вмешательство небезопасным.",
+            "en": "Other conditions in which the surgeon considers the procedure unsafe."
+          }
+        ]
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "Ліпосакція підборіддя чи інші методи корекції",
+          "ru": "Липосакция подбородка или другие методы коррекции",
+          "en": "Chin liposuction or another way to treat a double chin"
+        },
+        "intro": {
+          "uk": "Друге підборіддя можна коригувати по-різному — від ін'єкцій до операції на м'язах шиї. Вибір залежить від того, яка тканина створює об'єм і в якому стані шкіра.",
+          "ru": "Второй подбородок можно корректировать по-разному — от инъекций до операции на мышцах шеи. Выбор зависит от того, какая ткань создаёт объём и в каком состоянии кожа.",
+          "en": "A double chin can be treated in several ways, from injections to surgery on the neck muscles. The right choice depends on which tissue creates the fullness and on the condition of the skin."
+        },
+        "uniqueHeading": {
+          "uk": "Що відрізняє ліпосакцію другого підборіддя",
+          "ru": "Чем отличается липосакция второго подбородка",
+          "en": "What sets double chin liposuction apart"
+        },
+        "unique": [
+          {
+            "uk": "Працює лише з підшкірним жиром — через мікропроколи, без розрізів і швів.",
+            "ru": "Работает только с подкожным жиром — через микропроколы, без разрезов и швов.",
+            "en": "Treats subcutaneous fat only, through micro-punctures, with no incisions or sutures."
+          },
+          {
+            "uk": "Результат досягається за одне втручання, а видалені жирові клітини не відновлюються.",
+            "ru": "Результат достигается за одно вмешательство, а удалённые жировые клетки не восстанавливаются.",
+            "en": "The result is achieved in a single procedure, and the removed fat cells do not grow back."
+          },
+          {
+            "uk": "Зазвичай проводиться під місцевим знеболенням, часто з седацією.",
+            "ru": "Обычно проводится под местной анестезией, нередко с седацией.",
+            "en": "Usually performed under local anaesthesia, often with sedation."
+          },
+          {
+            "uk": "Коротке відновлення порівняно з операціями на шиї.",
+            "ru": "Короткое восстановление по сравнению с операциями на шее.",
+            "en": "A shorter recovery than surgery on the neck."
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з альтернативами",
+          "ru": "Сравнение с альтернативами",
+          "en": "How it compares"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Корекція другого підборіддя (комплексна операція)",
+              "ru": "Коррекция второго подбородка (комплексная операция)",
+              "en": "Double chin correction (combined surgery)"
+            },
+            "theirs": {
+              "uk": "Поєднує видалення жиру з роботою над платизмою, глибшими тканинами та за потреби зі шкірою. Потребує розрізу під підборіддям і довшого відновлення.",
+              "ru": "Сочетает удаление жира с работой над платизмой, глубокими тканями и при необходимости с кожей. Требует разреза под подбородком и более длительного восстановления.",
+              "en": "Combines fat removal with work on the platysma, deeper tissues and, if needed, the skin. Requires an incision under the chin and a longer recovery."
+            },
+            "ours": {
+              "uk": "Видаляє тільки жир над м'язом. Підходить, коли м'язи й шкіра в доброму стані; якщо ні — правильнішим вибором буде комплексна операція.",
+              "ru": "Удаляет только жир над мышцей. Подходит, когда мышцы и кожа в хорошем состоянии; если нет — правильнее выбрать комплексную операцию.",
+              "en": "Removes only the fat above the muscle. Suitable when the muscles and skin are in good condition; if they are not, the combined operation is the better choice."
+            }
+          },
+          {
+            "name": {
+              "uk": "Підтяжка шиї",
+              "ru": "Подтяжка шеи",
+              "en": "Neck lift"
+            },
+            "theirs": {
+              "uk": "Підтягує й перерозподіляє шкіру та м'язи шиї, усуває надлишок шкіри. Рубці розташовуються за вухами та під підборіддям.",
+              "ru": "Подтягивает и перераспределяет кожу и мышцы шеи, устраняет избыток кожи. Рубцы располагаются за ушами и под подбородком.",
+              "en": "Lifts and redrapes the neck skin and muscles and removes excess skin. Scars sit behind the ears and under the chin."
+            },
+            "ours": {
+              "uk": "Не прибирає надлишок шкіри, зате не залишає розрізів. Доречна, поки шкіра здатна скоротитися сама.",
+              "ru": "Не убирает избыток кожи, зато не оставляет разрезов. Уместна, пока кожа способна сократиться сама.",
+              "en": "Does not remove excess skin, but leaves no incisions. Appropriate while the skin can still contract on its own."
+            }
+          },
+          {
+            "name": {
+              "uk": "Ін'єкційний ліполіз",
+              "ru": "Инъекционный липолиз",
+              "en": "Injection lipolysis"
+            },
+            "theirs": {
+              "uk": "Препарат руйнує частину жирових клітин без хірургії. Зазвичай потрібно кілька сеансів, після кожного буває виражений набряк; ефект поступовий і помірний.",
+              "ru": "Препарат разрушает часть жировых клеток без хирургии. Обычно нужно несколько сеансов, после каждого бывает выраженный отёк; эффект постепенный и умеренный.",
+              "en": "An injected product breaks down some fat cells without surgery. Several sessions are usually needed, each followed by noticeable swelling; the effect is gradual and moderate."
+            },
+            "ours": {
+              "uk": "Дозволяє видалити більший об'єм за один раз і точніше змоделювати контур. Ін'єкції можуть бути розумним вибором при невеликому об'ємі.",
+              "ru": "Позволяет удалить больший объём за один раз и точнее смоделировать контур. Инъекции могут быть разумным выбором при небольшом объёме.",
+              "en": "Removes more volume in one session and allows finer shaping of the contour. Injections can be a sensible choice when the volume is small."
+            }
+          },
+          {
+            "name": {
+              "uk": "Апаратні неінвазивні методики",
+              "ru": "Аппаратные неинвазивные методики",
+              "en": "Non-invasive device treatments"
+            },
+            "theirs": {
+              "uk": "Холод, ультразвук чи радіочастотна енергія частково зменшують жир або ущільнюють шкіру без проколів. Ефект м'який і зазвичай потребує курсу.",
+              "ru": "Холод, ультразвук или радиочастотная энергия частично уменьшают жир или уплотняют кожу без проколов. Эффект мягкий и обычно требует курса.",
+              "en": "Cold, ultrasound or radiofrequency energy partly reduces fat or tightens the skin without punctures. The effect is subtle and usually needs a course."
+            },
+            "ours": {
+              "uk": "Дає помітніший і прогнозованіший результат при вираженому жировому об'ємі. Апаратні методики можуть доповнювати ліпосакцію для якості шкіри.",
+              "ru": "Даёт более заметный и предсказуемый результат при выраженном жировом объёме. Аппаратные методики могут дополнять липосакцию для качества кожи.",
+              "en": "Gives a clearer, more predictable result when the fat volume is marked. Device treatments can complement liposuction to improve skin quality."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Ліпосакція підборіддя — точковий інструмент для однієї тканини. Якщо огляд показує проблему з м'язами чи шкірою, хірург запропонує метод, який працює саме з нею.",
+          "ru": "Липосакция подбородка — точечный инструмент для одной ткани. Если осмотр выявляет проблему с мышцами или кожей, хирург предложит метод, который работает именно с ней.",
+          "en": "Chin liposuction is a precise tool for one type of tissue. If the examination points to the muscles or the skin, the surgeon will suggest a method that addresses them."
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить ліпосакція другого підборіддя",
+          "ru": "Как проходит липосакция второго подбородка",
+          "en": "How double chin liposuction is performed"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Консультація та оцінка профілю",
+              "ru": "Консультация и оценка профиля",
+              "en": "Consultation and profile assessment"
+            },
+            "description": {
+              "uk": "Хірург оглядає шию в спокої та під час руху, пальпаторно визначає товщину жирового шару, оцінює пружність шкіри, стан платизми та форму підборіддя. Обговорюються очікування й межі методу.",
+              "ru": "Хирург осматривает шею в покое и в движении, пальпаторно определяет толщину жирового слоя, оценивает упругость кожи, состояние платизмы и форму подбородка. Обсуждаются ожидания и границы метода.",
+              "en": "The surgeon examines the neck at rest and in motion, feels the thickness of the fat layer, and assesses skin firmness, the platysma and the shape of the chin. Expectations and the limits of the method are discussed."
+            }
+          },
+          {
+            "title": {
+              "uk": "Обстеження",
+              "ru": "Обследование",
+              "en": "Pre-operative tests"
+            },
+            "description": {
+              "uk": "Призначаються аналізи крові та інші обстеження за показаннями. Лікар пояснює, які препарати слід тимчасово припинити і як підготуватися до дня втручання.",
+              "ru": "Назначаются анализы крови и другие обследования по показаниям. Врач объясняет, какие препараты нужно временно отменить и как подготовиться ко дню вмешательства.",
+              "en": "Blood tests and any other checks are arranged as needed. The doctor explains which medicines to pause and how to prepare for the day of the procedure."
+            }
+          },
+          {
+            "title": {
+              "uk": "Знеболення",
+              "ru": "Обезболивание",
+              "en": "Anaesthesia"
+            },
+            "description": {
+              "uk": "Зону під підборіддям інфільтрують розчином з анестетиком — він знеболює та зменшує кровоточивість. За бажанням пацієнта чи в поєднанні з іншими втручаннями застосовують седацію або загальну анестезію.",
+              "ru": "Зону под подбородком инфильтрируют раствором с анестетиком — он обезболивает и уменьшает кровоточивость. По желанию пациента или при сочетании с другими вмешательствами применяют седацию или общий наркоз.",
+              "en": "The area under the chin is infiltrated with an anaesthetic solution that numbs the tissue and reduces bleeding. Sedation or general anaesthesia is used if the patient prefers it or the procedure is combined with others."
+            }
+          },
+          {
+            "title": {
+              "uk": "Видалення жиру через мікропроколи",
+              "ru": "Удаление жира через микропроколы",
+              "en": "Fat removal through micro-punctures"
+            },
+            "description": {
+              "uk": "Через проколи тонкою канюлею хірург рівномірно видаляє жир від кута щелепи до кута щелепи, залишаючи тонкий шар під шкірою. Це захищає від нерівностей і надто «сухого» вигляду шиї. Саме втручання зазвичай триває до години.",
+              "ru": "Через проколы тонкой канюлей хирург равномерно удаляет жир от угла челюсти до угла челюсти, оставляя тонкий слой под кожей. Это защищает от неровностей и слишком «сухого» вида шеи. Само вмешательство обычно длится до часа.",
+              "en": "Through the punctures, the surgeon evenly removes fat from one angle of the jaw to the other, leaving a thin layer beneath the skin. This prevents irregularities and an over-hollowed look. The procedure itself usually takes up to an hour."
+            }
+          },
+          {
+            "title": {
+              "uk": "Компресійна пов'язка та виписка",
+              "ru": "Компрессионная повязка и выписка",
+              "en": "Compression garment and discharge"
+            },
+            "description": {
+              "uk": "Одразу після втручання надягають компресійний бандаж для підборіддя. Після короткого спостереження пацієнт зазвичай їде додому того ж дня з рекомендаціями щодо догляду.",
+              "ru": "Сразу после вмешательства надевают компрессионный бандаж для подбородка. После короткого наблюдения пациент обычно уезжает домой в тот же день с рекомендациями по уходу.",
+              "en": "A compression chin strap is fitted straight after the procedure. After a short period of observation, patients usually go home the same day with aftercare instructions."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що впливає на результат ліпосакції підборіддя",
+          "ru": "Что влияет на результат липосакции подбородка",
+          "en": "What shapes the result of chin liposuction"
+        },
+        "body": {
+          "uk": "**Пружність шкіри.** Це головний чинник. Молода щільна шкіра після видалення жиру скорочується й обтягує новий контур. З віком ця здатність знижується, тому в пацієнтів старшого віку хірург частіше пропонує поєднати ліпосакцію з підтяжкою.\n\n**Анатомія щелепи та підборіддя.** Коротке чи скошене підборіддя, низьке положення під'язикової кістки візуально «скорочують» шию. Ліпосакція прибирає жир, але не змінює кісткову основу, тому межі результату обговорюються заздалегідь.\n\n**Рівень жиру.** Видалити можна лише жир над платизмою. Глибокий жир під м'язом недоступний для ліпосакції — його корекція потребує операції.\n\n**Стабільна вага.** Жирові клітини, що залишилися, можуть збільшуватися при наборі ваги, тому контур стабільніше зберігається за стабільної маси тіла.",
+          "ru": "**Упругость кожи.** Это главный фактор. Молодая плотная кожа после удаления жира сокращается и обтягивает новый контур. С возрастом эта способность снижается, поэтому пациентам старшего возраста хирург чаще предлагает сочетать липосакцию с подтяжкой.\n\n**Анатомия челюсти и подбородка.** Короткий или скошенный подбородок, низкое положение подъязычной кости визуально «укорачивают» шею. Липосакция убирает жир, но не меняет костную основу, поэтому пределы результата обсуждаются заранее.\n\n**Уровень жира.** Удалить можно только жир над платизмой. Глубокий жир под мышцей недоступен для липосакции — его коррекция требует операции.\n\n**Стабильный вес.** Оставшиеся жировые клетки могут увеличиваться при наборе веса, поэтому контур стабильнее сохраняется при стабильной массе тела.",
+          "en": "**Skin firmness.** This is the main factor. Young, firm skin contracts after the fat is removed and settles over the new contour. This ability declines with age, so in older patients the surgeon more often suggests combining liposuction with a lift.\n\n**Jaw and chin anatomy.** A short or receding chin and a low-set hyoid bone make the neck look shorter. Liposuction removes fat but does not change the bony framework, so the limits of the result are discussed in advance.\n\n**Depth of the fat.** Only the fat above the platysma can be removed. Deep fat beneath the muscle cannot be reached with liposuction and requires surgery.\n\n**Stable weight.** The remaining fat cells can enlarge with weight gain, so the contour lasts best when body weight stays stable."
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Відновлення після ліпосакції підборіддя",
+          "ru": "Восстановление после липосакции подбородка",
+          "en": "Recovery after chin liposuction"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Перші 2–3 дні",
+              "ru": "Первые 2–3 дня",
+              "en": "Days 1–3"
+            },
+            "description": {
+              "uk": "Набряк, відчуття стягнутості та можливі синці під підборіддям. Бандаж носять майже цілодобово, голову під час сну тримають трохи піднятою.",
+              "ru": "Отёк, ощущение стянутости и возможные синяки под подбородком. Бандаж носят почти круглосуточно, во время сна голову держат слегка приподнятой.",
+              "en": "Swelling, a feeling of tightness and possible bruising under the chin. The strap is worn almost round the clock, and the head is kept slightly raised during sleep."
+            }
+          },
+          {
+            "title": {
+              "uk": "Перший тиждень",
+              "ru": "Первая неделя",
+              "en": "The first week"
+            },
+            "description": {
+              "uk": "Більшість пацієнтів повертаються до роботи, не пов'язаної з фізичним навантаженням, через кілька днів. Сліди від проколів загоюються, синці поступово зникають.",
+              "ru": "Большинство пациентов возвращаются к работе без физической нагрузки через несколько дней. Следы от проколов заживают, синяки постепенно проходят.",
+              "en": "Most patients return to non-physical work within a few days. The puncture marks heal and the bruising gradually fades."
+            }
+          },
+          {
+            "title": {
+              "uk": "2–4 тижні",
+              "ru": "2–4 недели",
+              "en": "Weeks 2–4"
+            },
+            "description": {
+              "uk": "Бандаж зазвичай переходять носити переважно вночі — точний режим визначає хірург. Тканини можуть бути трохи щільними, чутливість шкіри відновлюється. Тренування поновлюють за дозволом лікаря.",
+              "ru": "Бандаж обычно переходят носить преимущественно ночью — точный режим определяет хирург. Ткани могут оставаться немного плотными, чувствительность кожи восстанавливается. Тренировки возобновляют с разрешения врача.",
+              "en": "The strap is usually worn mainly at night by now, with the exact schedule set by the surgeon. The tissues may still feel slightly firm while skin sensation returns. Exercise resumes with the doctor's approval."
+            }
+          },
+          {
+            "title": {
+              "uk": "3–6 місяців",
+              "ru": "3–6 месяцев",
+              "en": "Months 3–6"
+            },
+            "description": {
+              "uk": "Залишковий набряк спадає, шкіра остаточно скорочується, і лінія щелепи набуває стабільного вигляду. На цьому етапі оцінюється кінцевий результат.",
+              "ru": "Остаточный отёк уходит, кожа окончательно сокращается, и линия челюсти приобретает стабильный вид. На этом этапе оценивается итоговый результат.",
+              "en": "Residual swelling settles, the skin finishes contracting and the jawline takes on its lasting shape. This is when the final result is assessed."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Ризики, які обговорюються на консультації",
+          "ru": "Риски, которые обсуждаются на консультации",
+          "en": "Risks discussed at consultation"
+        },
+        "items": [
+          {
+            "uk": "Набряк, синці та тимчасове оніміння шкіри під підборіддям.",
+            "ru": "Отёк, синяки и временное онемение кожи под подбородком.",
+            "en": "Swelling, bruising and temporary numbness under the chin."
+          },
+          {
+            "uk": "Нерівності контуру, ямки чи тяжі, якщо жир видалено нерівномірно або шкіра скоротилася нерівно.",
+            "ru": "Неровности контура, ямки или тяжи, если жир удалён неравномерно или кожа сократилась неравномерно.",
+            "en": "Contour irregularities, dimples or bands if fat removal or skin contraction is uneven."
+          },
+          {
+            "uk": "Тимчасова слабкість нижньої губи через подразнення гілки лицевого нерва — рідкісне ускладнення, яке зазвичай минає самостійно.",
+            "ru": "Временная слабость нижней губы из-за раздражения ветви лицевого нерва — редкое осложнение, которое обычно проходит само.",
+            "en": "Temporary weakness of the lower lip from irritation of a facial nerve branch — a rare complication that usually resolves on its own."
+          },
+          {
+            "uk": "Гематома чи інфекція — рідко, але вимагають уваги лікаря.",
+            "ru": "Гематома или инфекция — редко, но требуют внимания врача.",
+            "en": "Haematoma or infection — uncommon, but they need medical attention."
+          },
+          {
+            "uk": "Недостатнє скорочення шкіри та потреба в додатковій корекції.",
+            "ru": "Недостаточное сокращение кожи и необходимость дополнительной коррекции.",
+            "en": "Insufficient skin contraction and the need for further correction."
+          },
+          {
+            "uk": "Як і будь-яке хірургічне втручання, ліпосакція має ризики, пов'язані з анестезією та загальним станом здоров'я.",
+            "ru": "Как и любое хирургическое вмешательство, липосакция несёт риски, связанные с анестезией и общим состоянием здоровья.",
+            "en": "As with any surgery, there are risks related to anaesthesia and general health."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "На консультації в GENEVITY пластичний хірург визначить, яка тканина формує друге підборіддя, і чесно скаже, чи дасть ліпосакція бажаний результат. Якщо краще підійде комплексна корекція чи підтяжка шиї, ви отримаєте пояснення, чому.",
+          "ru": "На консультации в GENEVITY пластический хирург определит, какая ткань формирует второй подбородок, и честно скажет, даст ли липосакция желаемый результат. Если лучше подойдёт комплексная коррекция или подтяжка шеи, вы получите объяснение, почему.",
+          "en": "At a consultation at GENEVITY, the plastic surgeon will establish which tissue forms the double chin and tell you honestly whether liposuction will give the result you want. If combined correction or a neck lift would suit you better, you will be told why."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує ліпосакція підборіддя в Дніпрі?",
+        "ru": "Сколько стоит липосакция подбородка в Днепре?",
+        "en": "How much does chin liposuction cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість залежить від об'єму жиру, виду знеболення, поєднання з іншими втручаннями та необхідних обстежень. Точну суму хірург називає після консультації та огляду.",
+        "ru": "Стоимость зависит от объёма жира, вида обезболивания, сочетания с другими вмешательствами и необходимых обследований. Точную сумму хирург называет после консультации и осмотра.",
+        "en": "The cost depends on the volume of fat, the type of anaesthesia, any combined procedures and the tests required. The surgeon gives the exact figure after the consultation and examination."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи боляче робити ліпосакцію другого підборіддя?",
+        "ru": "Больно ли делать липосакцию второго подбородка?",
+        "en": "Is double chin liposuction painful?"
+      },
+      "answer": {
+        "uk": "Під час втручання зона знеболена. Після нього зазвичай відчуваються стягнутість і помірна болючість, які контролюються призначеними лікарем знеболювальними та минають за кілька днів.",
+        "ru": "Во время вмешательства зона обезболена. После него обычно ощущаются стянутость и умеренная болезненность, которые снимаются назначенными врачом обезболивающими и проходят за несколько дней.",
+        "en": "The area is numb during the procedure. Afterwards there is usually tightness and moderate soreness, managed with prescribed painkillers and easing within a few days."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чим ліпосакція підборіддя відрізняється від корекції другого підборіддя?",
+        "ru": "Чем липосакция подбородка отличается от коррекции второго подбородка?",
+        "en": "How is chin liposuction different from double chin correction?"
+      },
+      "answer": {
+        "uk": "Ліпосакція видаляє лише підшкірний жир через проколи. Корекція другого підборіддя — комплексна операція, яка додатково працює з м'язом шиї, глибоким жиром і за потреби зі шкірою.",
+        "ru": "Липосакция удаляет только подкожный жир через проколы. Коррекция второго подбородка — комплексная операция, которая дополнительно работает с мышцей шеи, глубоким жиром и при необходимости с кожей.",
+        "en": "Liposuction removes only subcutaneous fat through punctures. Double chin correction is a combined operation that also addresses the neck muscle, deep fat and, where needed, the skin."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли буде видно результат?",
+        "ru": "Когда будет виден результат?",
+        "en": "When will I see the result?"
+      },
+      "answer": {
+        "uk": "Покращення контуру помітне вже після спадання основного набряку, через 2–3 тижні. Остаточний результат формується за 3–6 місяців, коли шкіра повністю скоротиться.",
+        "ru": "Улучшение контура заметно уже после спада основного отёка, через 2–3 недели. Окончательный результат формируется за 3–6 месяцев, когда кожа полностью сократится.",
+        "en": "The improved contour shows once the main swelling settles, after 2–3 weeks. The final result takes 3–6 months, as the skin finishes contracting."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи залишаються сліди після ліпосакції підборіддя?",
+        "ru": "Остаются ли следы после липосакции подбородка?",
+        "en": "Will there be any scars?"
+      },
+      "answer": {
+        "uk": "Проколи мають довжину кілька міліметрів і розташовуються в складці під підборіддям і за мочками вух. Зазвичай вони стають малопомітними, але повністю безслідне загоєння гарантувати неможливо.",
+        "ru": "Проколы длиной несколько миллиметров располагаются в складке под подбородком и за мочками ушей. Обычно они становятся малозаметными, но полностью бесследное заживление гарантировать невозможно.",
+        "en": "The punctures are a few millimetres long and placed in the crease under the chin and behind the earlobes. They usually become barely visible, although completely invisible healing cannot be guaranteed."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи повернеться друге підборіддя?",
+        "ru": "Вернётся ли второй подбородок?",
+        "en": "Can the double chin come back?"
+      },
+      "answer": {
+        "uk": "Видалені жирові клітини не відновлюються. Проте при значному наборі ваги збільшуються ті, що залишилися, а з віком шкіра шиї природно втрачає пружність. За стабільної ваги результат тривалий.",
+        "ru": "Удалённые жировые клетки не восстанавливаются. Но при значительном наборе веса увеличиваются оставшиеся, а с возрастом кожа шеи естественно теряет упругость. При стабильном весе результат долговременный.",
+        "en": "Removed fat cells do not return. However, the remaining ones can enlarge with significant weight gain, and neck skin naturally loses firmness with age. At a stable weight the result is long-lasting."
+      }
+    },
+    {
+      "question": {
+        "uk": "З якого віку можна робити ліпосакцію підборіддя?",
+        "ru": "С какого возраста можно делать липосакцию подбородка?",
+        "en": "From what age can chin liposuction be done?"
+      },
+      "answer": {
+        "uk": "Втручання виконують дорослим пацієнтам після завершення формування обличчя. Верхньої межі віку немає, але з роками зростає ймовірність, що знадобиться ще й робота зі шкірою.",
+        "ru": "Вмешательство выполняют взрослым пациентам после завершения формирования лица. Верхней границы возраста нет, но с годами растёт вероятность, что потребуется ещё и работа с кожей.",
+        "en": "It is performed on adults once facial development is complete. There is no upper age limit, but over the years it becomes more likely that the skin will also need treatment."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна поєднати ліпосакцію підборіддя з іншими операціями?",
+        "ru": "Можно ли совместить липосакцию подбородка с другими операциями?",
+        "en": "Can chin liposuction be combined with other surgery?"
+      },
+      "answer": {
+        "uk": "Так, її часто поєднують із підтяжкою обличчя чи шиї, блефаропластикою або ліпофілінгом обличчя. Доцільність поєднання та обсяг втручання визначає хірург.",
+        "ru": "Да, её часто сочетают с подтяжкой лица или шеи, блефаропластикой или липофилингом лица. Целесообразность сочетания и объём вмешательства определяет хирург.",
+        "en": "Yes, it is often combined with a facelift or neck lift, blepharoplasty or facial lipofilling. The surgeon decides whether a combination makes sense and how extensive it should be."
+      }
+    },
+    {
+      "question": {
+        "uk": "Скільки потрібно носити бандаж?",
+        "ru": "Сколько нужно носить бандаж?",
+        "en": "How long do I need to wear the chin strap?"
+      },
+      "answer": {
+        "uk": "Зазвичай перший тиждень — майже цілодобово, потім ще кілька тижнів переважно вночі. Точний режим хірург підбирає індивідуально, бо він впливає на рівність контуру.",
+        "ru": "Обычно первую неделю — почти круглосуточно, затем ещё несколько недель преимущественно ночью. Точный режим хирург подбирает индивидуально, так как он влияет на ровность контура.",
+        "en": "Usually almost round the clock for the first week, then mainly at night for several more weeks. The surgeon sets the exact schedule, as it affects how smooth the contour will be."
+      }
+    }
+  ]
+}

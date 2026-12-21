@@ -1,0 +1,507 @@
+{
+  "slug": "knee-liposuction",
+  "related": ["liposuction", "thigh-liposuction", "thigh-lift", "calf-lipofilling"],
+  "h1": {
+    "uk": "Ліпосакція колін у Дніпрі",
+    "ru": "Липосакция коленей в Днепре",
+    "en": "Knee Liposuction in Dnipro"
+  },
+  "title": {
+    "uk": "Ліпосакція колін",
+    "ru": "Липосакция коленей",
+    "en": "Knee Liposuction"
+  },
+  "summary": {
+    "uk": "Ліпосакція колін у GENEVITY — видалення жиру з колін, найчастіше з внутрішньої поверхні, де він утворює округлі «подушечки». Невелике за об'ємом втручання робить лінію ноги від стегна до гомілки стрункішою та рівнішою.",
+    "ru": "Липосакция коленей в GENEVITY — удаление жира с коленей, чаще всего с внутренней поверхности, где он образует округлые «подушечки». Небольшое по объёму вмешательство делает линию ноги от бедра до голени стройнее и ровнее.",
+    "en": "Knee liposuction at GENEVITY is the removal of fat from the knees, most often from the inner side, where it forms rounded pads. A small-volume procedure, it makes the line of the leg from thigh to calf slimmer and smoother."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке ліпосакція колін",
+          "ru": "Что такое липосакция коленей",
+          "en": "What knee liposuction involves"
+        },
+        "body": {
+          "uk": "Коліно — одна з небагатьох зон, де навіть кількасот мілілітрів жиру змінюють загальне враження від ніг. Жирова «подушечка» на внутрішній поверхні коліна робить суглоб масивним, а ноги в зімкнутому положенні — без просвіту. Ця особливість часто спадкова й мало залежить від ваги та тренувань.\n\n**Ліпосакція колін** видаляє цей локальний жир через один-два проколи біля коліна. Іноді хірург додатково обробляє ділянку над наколінком, якщо там є виражений валик.\n\nЗона невелика, але делікатна: шкіра тут тонша, ніж на стегні, а жировий шар — тонкий. Надмірне видалення легко створює западини, тому головне завдання хірурга — не прибрати якомога більше, а зробити плавний перехід між стегном, коліном і гомілкою.",
+          "ru": "Колено — одна из немногих зон, где даже несколько сотен миллилитров жира меняют общее впечатление от ног. Жировая «подушечка» на внутренней поверхности колена делает сустав массивным, а ноги в сомкнутом положении — без просвета. Эта особенность часто наследственная и мало зависит от веса и тренировок.\n\n**Липосакция коленей** удаляет этот локальный жир через один-два прокола около колена. Иногда хирург дополнительно обрабатывает область над надколенником, если там есть выраженный валик.\n\nЗона небольшая, но деликатная: кожа здесь тоньше, чем на бедре, а жировой слой — тонкий. Избыточное удаление легко создаёт западения, поэтому главная задача хирурга — не убрать как можно больше, а сделать плавный переход между бедром, коленом и голенью.",
+          "en": "The knee is one of the few areas where even a few hundred millilitres of fat changes how the legs look overall. A fat pad on the inner knee makes the joint look heavy and closes the gap between the legs when they are together. This trait is often inherited and has little to do with weight or exercise.\n\n**Knee liposuction** removes this localised fat through one or two punctures near the knee. The surgeon sometimes also treats the area above the kneecap if there is a distinct bulge there.\n\nThe area is small but delicate: the skin is thinner than on the thigh and the fat layer is shallow. Over-removal easily leaves hollows, so the surgeon's main goal is not to take out as much as possible, but to create a smooth transition from thigh to knee to calf."
+        },
+        "calloutBody": {
+          "uk": "Не кожне «повне» коліно — це жир. Набряк суглоба, варикозне розширення вен чи ліпедема мають інші причини й потребують окремого обстеження до будь-якої естетичної корекції.",
+          "ru": "Не каждое «полное» колено — это жир. Отёк сустава, варикозное расширение вен или липедема имеют другие причины и требуют отдельного обследования до любой эстетической коррекции.",
+          "en": "Not every full-looking knee is caused by fat. Joint swelling, varicose veins or lipoedema have other causes and need investigating before any aesthetic treatment."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Кому підходить ліпосакція колін",
+          "ru": "Кому подходит липосакция коленей",
+          "en": "Who knee liposuction suits"
+        },
+        "indications": [
+          {
+            "uk": "Жирові «подушечки» на внутрішній поверхні колін.",
+            "ru": "Жировые «подушечки» на внутренней поверхности коленей.",
+            "en": "Fat pads on the inner side of the knees."
+          },
+          {
+            "uk": "Валик над наколінком, що зберігається за нормальної ваги.",
+            "ru": "Валик над надколенником, сохраняющийся при нормальном весе.",
+            "en": "A bulge above the kneecap that persists at a healthy weight."
+          },
+          {
+            "uk": "Непропорційно масивні коліна відносно стегон і гомілок.",
+            "ru": "Непропорционально массивные колени относительно бёдер и голеней.",
+            "en": "Knees that look heavy compared with the thighs and calves."
+          },
+          {
+            "uk": "Бажання вирівняти лінію ноги разом із корекцією стегон.",
+            "ru": "Желание выровнять линию ноги вместе с коррекцией бёдер.",
+            "en": "A wish to refine the leg line together with thigh treatment."
+          },
+          {
+            "uk": "Пружна шкіра в ділянці колін.",
+            "ru": "Упругая кожа в области коленей.",
+            "en": "Firm skin around the knees."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Протипоказання до ліпосакції колін",
+          "ru": "Противопоказания к липосакции коленей",
+          "en": "Contraindications to knee liposuction"
+        },
+        "contraindications": [
+          {
+            "uk": "Набряк ніг невстановленої причини, лімфедема.",
+            "ru": "Отёки ног неустановленной причины, лимфедема.",
+            "en": "Leg swelling of unknown cause, or lymphoedema."
+          },
+          {
+            "uk": "Тромбоз глибоких вен в анамнезі без судинного обстеження.",
+            "ru": "Тромбоз глубоких вен в анамнезе без сосудистого обследования.",
+            "en": "A history of deep vein thrombosis without a vascular assessment."
+          },
+          {
+            "uk": "Виражене варикозне розширення вен у зоні корекції.",
+            "ru": "Выраженное варикозное расширение вен в зоне коррекции.",
+            "en": "Marked varicose veins in the treatment area."
+          },
+          {
+            "uk": "Запальні захворювання колінного суглоба в гострій фазі.",
+            "ru": "Воспалительные заболевания коленного сустава в острой фазе.",
+            "en": "Inflammatory knee joint disease in an active phase."
+          },
+          {
+            "uk": "В'яла шкіра з надлишком, який не скоротиться після видалення жиру.",
+            "ru": "Дряблая кожа с избытком, который не сократится после удаления жира.",
+            "en": "Loose skin with an excess that will not contract once fat is removed."
+          },
+          {
+            "uk": "Порушення згортання крові, неконтрольований діабет, вагітність.",
+            "ru": "Нарушения свёртываемости крови, неконтролируемый диабет, беременность.",
+            "en": "Bleeding disorders, uncontrolled diabetes or pregnancy."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить ліпосакція колін",
+          "ru": "Как проходит липосакция коленей",
+          "en": "How knee liposuction is carried out"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Огляд ніг повністю",
+              "ru": "Осмотр ног целиком",
+              "en": "Assessing the whole leg"
+            },
+            "description": {
+              "uk": "Хірург оцінює не лише коліна, а й стегна та гомілки: пропорції, симетрію, стан шкіри й вен. Якщо зайвий об'єм є і на внутрішній поверхні стегна, найчастіше пропонується обробити обидві зони, щоб уникнути «сходинки».",
+              "ru": "Хирург оценивает не только колени, но и бёдра, и голени: пропорции, симметрию, состояние кожи и вен. Если лишний объём есть и на внутренней поверхности бедра, чаще всего предлагается обработать обе зоны, чтобы избежать «ступеньки».",
+              "en": "The surgeon assesses not only the knees but also the thighs and calves: proportions, symmetry, skin and veins. If there is also excess on the inner thigh, treating both areas is usually suggested to avoid a step in the contour."
+            }
+          },
+          {
+            "title": {
+              "uk": "Підготовка",
+              "ru": "Подготовка",
+              "en": "Preparation"
+            },
+            "description": {
+              "uk": "Перед втручанням проводяться аналізи та за показаннями ультразвукове обстеження вен ніг. Лікар пояснює, як підготуватися й підібрати компресійний одяг.",
+              "ru": "Перед вмешательством проводятся анализы и по показаниям ультразвуковое исследование вен ног. Врач объясняет, как подготовиться и подобрать компрессионную одежду.",
+              "en": "Blood tests are done before the procedure and, where indicated, an ultrasound scan of the leg veins. The doctor explains how to prepare and choose compression wear."
+            }
+          },
+          {
+            "title": {
+              "uk": "Знеболення",
+              "ru": "Обезболивание",
+              "en": "Anaesthesia"
+            },
+            "description": {
+              "uk": "Ізольовану ліпосакцію колін часто виконують під місцевою анестезією, за потреби з седацією. Якщо її поєднують із корекцією стегон чи інших зон, зазвичай обирають загальну анестезію.",
+              "ru": "Изолированную липосакцию коленей часто выполняют под местной анестезией, при необходимости с седацией. Если её совмещают с коррекцией бёдер или других зон, обычно выбирают общий наркоз.",
+              "en": "Knee liposuction on its own is often done under local anaesthesia, with sedation if needed. When it is combined with thigh or other areas, general anaesthesia is usually chosen."
+            }
+          },
+          {
+            "title": {
+              "uk": "Видалення жиру",
+              "ru": "Удаление жира",
+              "en": "Removing the fat"
+            },
+            "description": {
+              "uk": "Через прокол у природній складці біля коліна хірург тонкою канюлею обережно видаляє жир, постійно контролюючи товщину шару, що залишається. Операція на колінах зазвичай займає до години.",
+              "ru": "Через прокол в естественной складке у колена хирург тонкой канюлей бережно удаляет жир, постоянно контролируя толщину остающегося слоя. Операция на коленях обычно занимает до часа.",
+              "en": "Through a puncture in a natural crease near the knee, the surgeon gently removes fat with a fine cannula, constantly checking the thickness of the remaining layer. Treating the knees alone usually takes up to an hour."
+            }
+          },
+          {
+            "title": {
+              "uk": "Компресія та виписка",
+              "ru": "Компрессия и выписка",
+              "en": "Compression and going home"
+            },
+            "description": {
+              "uk": "На ноги одягають компресійний трикотаж. Після ізольованого втручання пацієнт зазвичай іде додому того ж дня, після комбінованого — залишається під наглядом за рішенням лікаря.",
+              "ru": "На ноги надевают компрессионный трикотаж. После изолированного вмешательства пациент обычно уходит домой в тот же день, после комбинированного — остаётся под наблюдением по решению врача.",
+              "en": "Compression garments are put on the legs. After knee-only treatment patients usually go home the same day; after a combined procedure they may stay under observation, as the doctor decides."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "Ліпосакція колін у порівнянні з іншими методами",
+          "ru": "Липосакция коленей в сравнении с другими методами",
+          "en": "Knee liposuction compared with other methods"
+        },
+        "intro": {
+          "uk": "Для невеликої зони, як коліно, вибір методу особливо залежить від об'єму жиру й стану шкіри. Ось як ліпосакція співвідноситься з варіантами, про які найчастіше запитують.",
+          "ru": "Для небольшой зоны, такой как колено, выбор метода особенно зависит от объёма жира и состояния кожи. Вот как липосакция соотносится с вариантами, о которых чаще всего спрашивают.",
+          "en": "For a small area such as the knee, the choice of method depends heavily on the volume of fat and the skin. Here is how liposuction compares with the options patients ask about most."
+        },
+        "uniqueHeading": {
+          "uk": "У чому особливість ліпосакції колін",
+          "ru": "В чём особенность липосакции коленей",
+          "en": "What makes knee liposuction distinctive"
+        },
+        "unique": [
+          {
+            "uk": "Точкова робота з невеликим об'ємом там, де кожен міліметр контуру помітний.",
+            "ru": "Точечная работа с небольшим объёмом там, где каждый миллиметр контура заметен.",
+            "en": "Precise work on a small volume, where every millimetre of the contour shows."
+          },
+          {
+            "uk": "Часто можлива під місцевим знеболенням і без ночі в стаціонарі.",
+            "ru": "Часто возможна под местной анестезией и без ночи в стационаре.",
+            "en": "Often possible under local anaesthesia and without an overnight stay."
+          },
+          {
+            "uk": "Легко поєднується з ліпосакцією стегон для цілісної лінії ноги.",
+            "ru": "Легко совмещается с липосакцией бёдер для цельной линии ноги.",
+            "en": "Combines easily with thigh liposuction for a continuous leg line."
+          },
+          {
+            "uk": "Ефект однієї процедури, без курсу сеансів.",
+            "ru": "Эффект одной процедуры, без курса сеансов.",
+            "en": "A one-off procedure rather than a course of sessions."
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з альтернативами",
+          "ru": "Сравнение с альтернативами",
+          "en": "How it compares"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Вправи для ніг",
+              "ru": "Упражнения для ног",
+              "en": "Leg exercises"
+            },
+            "theirs": {
+              "uk": "Зміцнюють м'язи стегна й стабілізують коліно, але не прибирають жир вибірково з ділянки коліна.",
+              "ru": "Укрепляют мышцы бедра и стабилизируют колено, но не убирают жир избирательно с области колена.",
+              "en": "Strengthen the thigh muscles and support the knee, but cannot remove fat selectively from the knee."
+            },
+            "ours": {
+              "uk": "Прибирає саме ту «подушечку», що зберігається попри тренування. Регулярна активність після операції допомагає зберегти результат.",
+              "ru": "Убирает именно ту «подушечку», которая сохраняется несмотря на тренировки. Регулярная активность после операции помогает сохранить результат.",
+              "en": "Removes the specific pad that remains despite training. Staying active after surgery helps maintain the result."
+            }
+          },
+          {
+            "name": {
+              "uk": "Ін'єкційний ліполіз",
+              "ru": "Инъекционный липолиз",
+              "en": "Injection lipolysis"
+            },
+            "theirs": {
+              "uk": "Без проколів канюлею, але потребує кількох сеансів, а результат на колінах менш передбачуваний.",
+              "ru": "Без проколов канюлей, но требует нескольких сеансов, а результат на коленях менее предсказуем.",
+              "en": "Avoids cannula punctures but needs several sessions, and results on the knees are less predictable."
+            },
+            "ours": {
+              "uk": "Контрольоване видалення за одне втручання. При дуже малому об'ємі ін'єкції можуть бути доречнішими — це оцінює лікар.",
+              "ru": "Контролируемое удаление за одно вмешательство. При очень малом объёме инъекции могут быть уместнее — это оценивает врач.",
+              "en": "Controlled removal in a single procedure. For a very small volume, injections may be more appropriate, which the doctor will assess."
+            }
+          },
+          {
+            "name": {
+              "uk": "Кріоліполіз та інші апаратні методики",
+              "ru": "Криолиполиз и другие аппаратные методики",
+              "en": "Cryolipolysis and other device treatments"
+            },
+            "theirs": {
+              "uk": "Неінвазивно зменшують частину жиру, проте насадки не завжди добре прилягають до вигнутої поверхні коліна.",
+              "ru": "Неинвазивно уменьшают часть жира, но насадки не всегда хорошо прилегают к изогнутой поверхности колена.",
+              "en": "Reduce some fat non-invasively, but applicators do not always sit well on the curved surface of the knee."
+            },
+            "ours": {
+              "uk": "Хірург моделює контур вручну, з урахуванням анатомії конкретного коліна.",
+              "ru": "Хирург моделирует контур вручную, с учётом анатомии конкретного колена.",
+              "en": "The surgeon shapes the contour by hand, following the anatomy of each knee."
+            }
+          },
+          {
+            "name": {
+              "uk": "Підтяжка стегон",
+              "ru": "Подтяжка бёдер",
+              "en": "Thigh lift"
+            },
+            "theirs": {
+              "uk": "Видаляє надлишок шкіри внутрішньої поверхні стегна, наприклад після значного схуднення. Залишає рубець.",
+              "ru": "Удаляет избыток кожи внутренней поверхности бедра, например после значительного похудения. Оставляет рубец.",
+              "en": "Removes excess skin from the inner thigh, for example after major weight loss. Leaves a scar."
+            },
+            "ours": {
+              "uk": "Працює лише з жиром і без розрізів. Якщо шкіра над коліном і стегном провисає, підтяжка стегон буде точнішим рішенням.",
+              "ru": "Работает только с жиром и без разрезов. Если кожа над коленом и бедром провисает, подтяжка бёдер будет более точным решением.",
+              "en": "Treats fat only, without incisions. If the skin above the knee and on the thigh sags, a thigh lift is the more accurate solution."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Коли причина — локальний жир, а шкіра пружна, ліпосакція колін дає найпрогнозованіший результат. В інших випадках лікар запропонує метод, що відповідає вашій ситуації.",
+          "ru": "Когда причина — локальный жир, а кожа упругая, липосакция коленей даёт наиболее прогнозируемый результат. В других случаях врач предложит метод, соответствующий вашей ситуации.",
+          "en": "When the cause is localised fat and the skin is firm, knee liposuction gives the most predictable result. In other cases the doctor will suggest a method that suits your situation."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що впливає на результат ліпосакції колін",
+          "ru": "Что влияет на результат липосакции коленей",
+          "en": "What affects the result of knee liposuction"
+        },
+        "items": [
+          {
+            "uk": "**Перехід до стегна.** Якщо стегно над коліном залишається об'ємним, ізольована корекція колін може створити нерівну лінію.",
+            "ru": "**Переход к бедру.** Если бедро над коленом остаётся объёмным, изолированная коррекция коленей может создать неровную линию.",
+            "en": "**The transition to the thigh.** If the thigh above stays full, treating the knees alone can leave an uneven line."
+          },
+          {
+            "uk": "**Товщина шкіри.** Тонка шкіра чутливіша до нерівностей, тому хірург залишає рівний захисний шар жиру.",
+            "ru": "**Толщина кожи.** Тонкая кожа чувствительнее к неровностям, поэтому хирург оставляет ровный защитный слой жира.",
+            "en": "**Skin thickness.** Thin skin shows irregularities more readily, so the surgeon leaves an even protective layer of fat."
+          },
+          {
+            "uk": "**Форма ніг.** Ліпосакція не змінює кісток і не виправляє вальгусне чи варусне викривлення.",
+            "ru": "**Форма ног.** Липосакция не меняет костей и не исправляет вальгусное или варусное искривление.",
+            "en": "**Leg shape.** Liposuction does not change the bones or correct knock knees or bow legs."
+          },
+          {
+            "uk": "**Дотримання компресії.** Саме на ногах від неї найбільше залежить, як швидко спаде набряк.",
+            "ru": "**Соблюдение компрессии.** Именно на ногах от неё больше всего зависит, как быстро уйдёт отёк.",
+            "en": "**Wearing compression.** On the legs, more than anywhere, it determines how quickly swelling settles."
+          },
+          {
+            "uk": "**Стабільна вага.** Утримання ваги зберігає досягнутий контур надовго.",
+            "ru": "**Стабильный вес.** Удержание веса сохраняет достигнутый контур надолго.",
+            "en": "**Stable weight.** Keeping your weight steady preserves the contour for the long term."
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Відновлення після ліпосакції колін",
+          "ru": "Восстановление после липосакции коленей",
+          "en": "Recovery after knee liposuction"
+        },
+        "body": {
+          "uk": "Ходити рекомендують уже в день втручання — рух покращує кровообіг і знижує ризик тромбозу. Перші дні коліна болять при згинанні, можливі синці, які з часом «спускаються» до гомілок і щиколоток.\n\nОсобливість цієї зони — набряк. Під дією сили тяжіння рідина затримується в нижній частині ніг, тому набряк після ліпосакції колін зазвичай тримається довше, ніж після корекції живота чи спини. Компресійний трикотаж носять кілька тижнів за схемою хірурга, а у вільний час корисно відпочивати з піднятими ногами.\n\nДо офісної роботи пацієнти зазвичай повертаються за кілька днів. Глибокі присідання, біг і стрибки відкладають на 3–4 тижні. Остаточний контур формується за 3–6 місяців.",
+          "ru": "Ходить рекомендуют уже в день вмешательства — движение улучшает кровообращение и снижает риск тромбоза. Первые дни колени болят при сгибании, возможны синяки, которые со временем «спускаются» к голеням и щиколоткам.\n\nОсобенность этой зоны — отёк. Под действием силы тяжести жидкость задерживается в нижней части ног, поэтому отёк после липосакции коленей обычно держится дольше, чем после коррекции живота или спины. Компрессионный трикотаж носят несколько недель по схеме хирурга, а в свободное время полезно отдыхать с приподнятыми ногами.\n\nК офисной работе пациенты обычно возвращаются через несколько дней. Глубокие приседания, бег и прыжки откладывают на 3–4 недели. Окончательный контур формируется за 3–6 месяцев.",
+          "en": "Walking is encouraged on the day of the procedure, as movement improves circulation and lowers the risk of thrombosis. For the first few days the knees are sore when bent, and any bruising may gradually drift down towards the calves and ankles.\n\nSwelling is the defining feature of this area. Gravity keeps fluid in the lower legs, so swelling after knee liposuction usually lasts longer than after abdominal or back treatment. Compression garments are worn for several weeks as the surgeon directs, and resting with the legs raised helps.\n\nMost patients return to desk work within a few days. Deep squats, running and jumping are put off for 3–4 weeks. The final contour develops over 3–6 months."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Ризики, про які ми говоримо заздалегідь",
+          "ru": "Риски, о которых мы говорим заранее",
+          "en": "Risks we discuss in advance"
+        },
+        "items": [
+          {
+            "uk": "Тривалий набряк гомілок і щиколоток.",
+            "ru": "Длительный отёк голеней и щиколоток.",
+            "en": "Prolonged swelling of the calves and ankles."
+          },
+          {
+            "uk": "Нерівності, западини чи асиметрія між колінами.",
+            "ru": "Неровности, западения или асимметрия между коленями.",
+            "en": "Irregularities, hollows or asymmetry between the knees."
+          },
+          {
+            "uk": "Тимчасове зниження чутливості шкіри.",
+            "ru": "Временное снижение чувствительности кожи.",
+            "en": "Temporarily reduced skin sensation."
+          },
+          {
+            "uk": "Пігментація в місцях проколів.",
+            "ru": "Пигментация в местах проколов.",
+            "en": "Pigmentation at the puncture sites."
+          },
+          {
+            "uk": "Серома, гематома, інфекція та тромботичні ускладнення — як і після будь-якої операції.",
+            "ru": "Серома, гематома, инфекция и тромботические осложнения — как и после любой операции.",
+            "en": "Seroma, haematoma, infection and thrombotic complications, as with any surgery."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "На консультації в GENEVITY хірург оцінить ноги цілком і підкаже, чи достатньо ліпосакції колін, чи результат буде гармонійнішим разом із корекцією стегон. Остаточне рішення ухвалюється після обстеження.",
+          "ru": "На консультации в GENEVITY хирург оценит ноги целиком и подскажет, достаточно ли липосакции коленей или результат будет гармоничнее вместе с коррекцией бёдер. Окончательное решение принимается после обследования.",
+          "en": "At a consultation at GENEVITY, the surgeon will assess your legs as a whole and advise whether knee liposuction is enough or whether the result would be more balanced with thigh treatment too. The final decision is made after the tests."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує ліпосакція колін у Дніпрі?",
+        "ru": "Сколько стоит липосакция коленей в Днепре?",
+        "en": "How much does knee liposuction cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість залежить від кількості зон (лише коліна чи разом зі стегнами), виду анестезії, обстежень і компресійного одягу. Точний кошторис хірург називає після консультації.",
+        "ru": "Стоимость зависит от количества зон (только колени или вместе с бёдрами), вида анестезии, обследований и компрессионной одежды. Точную смету хирург называет после консультации.",
+        "en": "The cost depends on the number of areas (knees only or with the thighs), the type of anaesthesia, the tests and compression wear. The surgeon gives an exact estimate after the consultation."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна прибрати жир з колін тренуваннями?",
+        "ru": "Можно ли убрать жир с коленей тренировками?",
+        "en": "Can exercise get rid of knee fat?"
+      },
+      "answer": {
+        "uk": "Тренування знижують загальний відсоток жиру та покращують тонус ніг, але вибірково зменшити жир саме на колінах не можуть. Спадкові «подушечки» часто зберігаються навіть у спортивних людей.",
+        "ru": "Тренировки снижают общий процент жира и улучшают тонус ног, но избирательно уменьшить жир именно на коленях не могут. Наследственные «подушечки» часто сохраняются даже у спортивных людей.",
+        "en": "Exercise lowers overall body fat and tones the legs, but it cannot reduce fat on the knees selectively. Inherited fat pads often remain even in very active people."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи боляче після ліпосакції колін?",
+        "ru": "Больно ли после липосакции коленей?",
+        "en": "Is knee liposuction painful afterwards?"
+      },
+      "answer": {
+        "uk": "Під час втручання зона знеболена. Після нього кілька днів відчувається болючість при згинанні колін, яку знімають призначені лікарем препарати.",
+        "ru": "Во время вмешательства зона обезболена. После него несколько дней ощущается болезненность при сгибании коленей, которую снимают назначенные врачом препараты.",
+        "en": "The area is numb during the procedure. Afterwards the knees are sore to bend for a few days, which prescribed painkillers control."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли можна повернутися до спорту?",
+        "ru": "Когда можно вернуться к спорту?",
+        "en": "When can I go back to sport?"
+      },
+      "answer": {
+        "uk": "Ходьба — з першого дня. Легкі навантаження зазвичай дозволяють через 2–3 тижні, а біг, стрибки та глибокі присідання — через 3–4 тижні за рішенням хірурга.",
+        "ru": "Ходьба — с первого дня. Лёгкие нагрузки обычно разрешают через 2–3 недели, а бег, прыжки и глубокие приседания — через 3–4 недели по решению хирурга.",
+        "en": "Walking from day one. Light exercise is usually allowed after 2–3 weeks, and running, jumping and deep squats after 3–4 weeks, as the surgeon advises."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли буде видно результат ліпосакції колін?",
+        "ru": "Когда будет виден результат липосакции коленей?",
+        "en": "When will the result of knee liposuction show?"
+      },
+      "answer": {
+        "uk": "Перші зміни помітні через кілька тижнів, але набряк на ногах спадає повільно. Остаточний контур оцінюють через 3–6 місяців.",
+        "ru": "Первые изменения заметны через несколько недель, но отёк на ногах уходит медленно. Окончательный контур оценивают через 3–6 месяцев.",
+        "en": "The first changes show after a few weeks, but swelling in the legs settles slowly. The final contour is assessed after 3–6 months."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чому ліпосакцію колін часто поєднують із ліпосакцією стегон?",
+        "ru": "Почему липосакцию коленей часто совмещают с липосакцией бёдер?",
+        "en": "Why is knee liposuction often combined with thigh liposuction?"
+      },
+      "answer": {
+        "uk": "Жир на внутрішній поверхні коліна часто продовжується на стегно. Якщо обробити лише коліно, може утворитися помітний перехід. Поєднання дає плавну лінію ноги за одне втручання.",
+        "ru": "Жир на внутренней поверхности колена часто продолжается на бедро. Если обработать только колено, может образоваться заметный переход. Сочетание даёт плавную линию ноги за одно вмешательство.",
+        "en": "Fat on the inner knee often continues up the thigh. Treating the knee alone can leave a visible step. Combining the two gives a smooth leg line in one procedure."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи залишаються шрами після ліпосакції колін?",
+        "ru": "Остаются ли шрамы после липосакции коленей?",
+        "en": "Does knee liposuction leave scars?"
+      },
+      "answer": {
+        "uk": "Залишаються невеликі сліди від проколів у природних складках біля коліна. Зазвичай вони світлішають і стають малопомітними, але схильність до пігментації варто обговорити з лікарем.",
+        "ru": "Остаются небольшие следы от проколов в естественных складках около колена. Обычно они светлеют и становятся малозаметными, но склонность к пигментации стоит обсудить с врачом.",
+        "en": "Small puncture marks remain in natural creases near the knee. They usually fade and become barely visible, but any tendency to pigmentation is worth discussing with the doctor."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи допоможе ліпосакція при ліпедемі?",
+        "ru": "Поможет ли липосакция при липедеме?",
+        "en": "Can liposuction help with lipoedema?"
+      },
+      "answer": {
+        "uk": "Ліпедема — окреме захворювання з болючим симетричним відкладенням жиру на ногах. Вона потребує діагностики та спеціального підходу, тому естетична ліпосакція колін не є методом її лікування.",
+        "ru": "Липедема — отдельное заболевание с болезненным симметричным отложением жира на ногах. Она требует диагностики и специального подхода, поэтому эстетическая липосакция коленей не является методом её лечения.",
+        "en": "Lipoedema is a distinct condition with painful, symmetrical fat build-up on the legs. It needs proper diagnosis and a specific approach, so cosmetic knee liposuction is not a treatment for it."
+      }
+    }
+  ]
+}

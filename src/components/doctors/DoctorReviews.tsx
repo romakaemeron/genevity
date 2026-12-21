@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 const ReviewFormModal = dynamic(() => import("./ReviewFormModal"), { ssr: false });
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Button from "@/components/ui/Button";
+import { Link } from "@/i18n/navigation";
 import type { DoctorReview } from "@/lib/db/types";
 
 interface Props {
@@ -21,7 +22,7 @@ const L = {
   ru: { title: "Отзывы пациентов", write: "Оставить отзыв" },
   en: { title: "Patient Reviews", write: "Share Your Experience" },
 };
-const l = (locale: string) => L[locale as keyof typeof L] ?? L.uk;
+const l = (locale: string) => L[(locale === "ua" ? "uk" : locale) as keyof typeof L] ?? L.uk;
 
 function Stars({ n }: { n: number }) {
   return (
@@ -36,11 +37,15 @@ function Stars({ n }: { n: number }) {
 }
 
 function ReviewCard({ review, locale }: { review: DoctorReview; locale: string }) {
-  const { reviewerName, procedureTag, rating, reviewText, reviewedAt } = review;
+  const { reviewerName, procedureTag, rating, reviewText, reviewedAt, serviceHref } = review;
   const initial = reviewerName.charAt(0).toUpperCase();
+  // The app's Ukrainian locale is "ua" (not "uk"), which used to fall through
+  // to en-US and print "May 2026" on Ukrainian pages.
   const dateStr = new Date(reviewedAt).toLocaleDateString(
-    locale === "uk" ? "uk-UA" : locale === "ru" ? "ru-RU" : "en-US",
-    { year: "numeric", month: "long" },
+    locale === "ua" ? "uk-UA" : locale === "ru" ? "ru-RU" : "en-US",
+    // UTC: the stored value is a bare date, and the page is now server-
+    // rendered — pinning the zone keeps server and browser output identical.
+    { year: "numeric", month: "long", timeZone: "UTC" },
   );
 
   return (
@@ -64,11 +69,20 @@ function ReviewCard({ review, locale }: { review: DoctorReview; locale: string }
         <div className="flex flex-col gap-1 min-w-0">
           <span className="body-strong text-black text-sm leading-none">{reviewerName}</span>
           <div className="flex items-center gap-2 flex-wrap">
-            {procedureTag && (
+            {procedureTag && serviceHref ? (
+              /* The tag links to the service the review is about, so a
+                 reader convinced by the review lands on the procedure page. */
+              <Link
+                href={serviceHref}
+                className="text-[11px] px-2 py-0.5 rounded-full bg-champagne border border-champagne-darker text-black-50 hover:text-main hover:border-main/40 transition-colors"
+              >
+                {procedureTag}
+              </Link>
+            ) : procedureTag ? (
               <span className="text-[11px] px-2 py-0.5 rounded-full bg-champagne border border-champagne-darker text-black-50">
                 {procedureTag}
               </span>
-            )}
+            ) : null}
             <span className="body-s text-black-40">{dateStr}</span>
           </div>
         </div>

@@ -1,0 +1,560 @@
+{
+  "slug": "arm-liposuction",
+  "related": [
+    "liposuction",
+    "brachioplasty",
+    "back-liposuction",
+    "post-weight-loss-contouring"
+  ],
+  "h1": {
+    "uk": "Ліпосакція рук у Дніпрі",
+    "ru": "Липосакция рук в Днепре",
+    "en": "Arm liposuction in Dnipro"
+  },
+  "title": {
+    "uk": "Ліпосакція рук",
+    "ru": "Липосакция рук",
+    "en": "Arm liposuction"
+  },
+  "summary": {
+    "uk": "Ліпосакція рук у GENEVITY — видалення жиру із задньої поверхні плеча, ділянки біля пахви та плечового поясу, коли об'єм зберігається попри тренування. Операція робить руки стрункішими й пропорційнішими до решти тіла. Вона доречна за пружної шкіри: якщо шкіра звисає, хірург порадить розглянути брахіопластику.",
+    "ru": "Липосакция рук в GENEVITY — удаление жира с задней поверхности плеча, области возле подмышки и плечевого пояса, когда объём сохраняется несмотря на тренировки. Операция делает руки стройнее и пропорциональнее остальному телу. Она уместна при упругой коже: если кожа провисает, хирург посоветует рассмотреть брахиопластику.",
+    "en": "Arm liposuction at GENEVITY removes fat from the back of the upper arm, the area next to the armpit and the shoulder region when the volume persists despite exercise. It makes the arms slimmer and more in proportion with the rest of the body. It is appropriate when the skin is firm; if the skin sags, the surgeon will suggest considering a brachioplasty."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Ліпосакція рук: кому вона підходить",
+          "ru": "Липосакция рук: кому она подходит",
+          "en": "Arm liposuction: who it suits"
+        },
+        "body": {
+          "uk": "Руки рідко бувають головною зоною набору ваги, але саме вони часто першими «видають» об'єм у відкритому одязі. Найчастіше жир накопичується на задній поверхні плеча, над триголовим м'язом, а також у передпахвовій ділянці — там, де рука переходить у груди. Через це руки можуть виглядати масивнішими, ніж решта фігури.\n\nТренування зміцнюють м'язи, але не прибирають локальний жир, тому навіть у людей, які регулярно займаються спортом, задня поверхня плеча може залишатися м'якою й об'ємною.\n\n**Ліпосакція рук** зменшує цей шар через 1–2 проколи на кожній руці — зазвичай біля ліктя та в пахвовій ділянці. Найкраще операція підходить людям зі стабільною вагою, у яких шкіра пружна, а при піднятій руці не утворюється звисаюча складка.",
+          "ru": "Руки редко становятся главной зоной набора веса, но именно они часто первыми «выдают» объём в открытой одежде. Чаще всего жир скапливается на задней поверхности плеча, над трёхглавой мышцей, а также в передней подмышечной области — там, где рука переходит в грудь. Из-за этого руки могут выглядеть массивнее, чем остальная фигура.\n\nТренировки укрепляют мышцы, но не убирают локальный жир, поэтому даже у людей, которые регулярно занимаются спортом, задняя поверхность плеча может оставаться мягкой и объёмной.\n\n**Липосакция рук** уменьшает этот слой через 1–2 прокола на каждой руке — обычно возле локтя и в подмышечной области. Лучше всего операция подходит людям со стабильным весом, у которых кожа упругая, а при поднятой руке не образуется свисающая складка.",
+          "en": "The arms are rarely the main area of weight gain, but they are often the first to show volume in sleeveless clothing. Fat most commonly collects at the back of the upper arm, over the triceps, and in the front of the armpit, where the arm meets the chest. This can make the arms look heavier than the rest of the figure.\n\nExercise strengthens the muscles but does not remove localised fat, so even in people who train regularly the back of the upper arm can stay soft and full.\n\n**Arm liposuction** reduces this layer through one or two small incisions on each arm — usually near the elbow and in the armpit. The operation is best suited to people with a stable weight whose skin is firm and does not hang in a fold when the arm is raised."
+        },
+        "calloutBody": {
+          "uk": "Ліпосакція зменшує об'єм, але не прибирає шкіру. Якщо після схуднення або з віком шкіра на плечі звисає, тільки видалення жиру може зробити провисання помітнішим.",
+          "ru": "Липосакция уменьшает объём, но не убирает кожу. Если после похудения или с возрастом кожа на плече свисает, одно лишь удаление жира может сделать провисание заметнее.",
+          "en": "Liposuction reduces volume but does not remove skin. If the upper arm skin hangs after weight loss or with age, removing fat alone can make the sagging more noticeable."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Показання до ліпосакції рук",
+          "ru": "Показания к липосакции рук",
+          "en": "Indications for arm liposuction"
+        },
+        "indications": [
+          {
+            "uk": "Локальний жир на задній поверхні плеча, стійкий до тренувань.",
+            "ru": "Локальный жир на задней поверхности плеча, устойчивый к тренировкам.",
+            "en": "Localised fat on the back of the upper arm that resists exercise."
+          },
+          {
+            "uk": "Об'єм у передпахвовій ділянці, помітний у сукнях і топах без рукавів.",
+            "ru": "Объём в передней подмышечной области, заметный в платьях и топах без рукавов.",
+            "en": "Fullness at the front of the armpit that shows in sleeveless dresses and tops."
+          },
+          {
+            "uk": "Руки непропорційно масивні порівняно з рештою фігури.",
+            "ru": "Руки непропорционально массивные по сравнению с остальной фигурой.",
+            "en": "Arms that look heavy in proportion to the rest of the figure."
+          },
+          {
+            "uk": "Пружна шкіра без звисаючої складки при піднятій руці.",
+            "ru": "Упругая кожа без свисающей складки при поднятой руке.",
+            "en": "Firm skin with no hanging fold when the arm is raised."
+          },
+          {
+            "uk": "Доповнення до брахіопластики для моделювання контуру.",
+            "ru": "Дополнение к брахиопластике для моделирования контура.",
+            "en": "An addition to brachioplasty to refine the contour."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Протипоказання та обмеження",
+          "ru": "Противопоказания и ограничения",
+          "en": "Contraindications and limitations"
+        },
+        "contraindications": [
+          {
+            "uk": "Виражений надлишок і провисання шкіри плеча.",
+            "ru": "Выраженный избыток и провисание кожи плеча.",
+            "en": "Marked excess and sagging of the upper arm skin."
+          },
+          {
+            "uk": "Лімфедема верхньої кінцівки або видалення пахвових лімфовузлів в анамнезі без оцінки профільного лікаря.",
+            "ru": "Лимфедема верхней конечности или удаление подмышечных лимфоузлов в анамнезе без оценки профильного врача.",
+            "en": "Lymphoedema of the arm, or previous removal of the armpit lymph nodes, without assessment by the relevant specialist."
+          },
+          {
+            "uk": "Об'єм рук переважно за рахунок м'язів, а не жиру.",
+            "ru": "Объём рук преимущественно за счёт мышц, а не жира.",
+            "en": "Arm volume that is mainly muscle rather than fat."
+          },
+          {
+            "uk": "Нестабільна вага, вагітність, грудне вигодовування.",
+            "ru": "Нестабильный вес, беременность, грудное вскармливание.",
+            "en": "An unstable weight, pregnancy or breastfeeding."
+          },
+          {
+            "uk": "Порушення згортання крові, гострі інфекції, запалення шкіри в зоні корекції.",
+            "ru": "Нарушения свёртываемости крови, острые инфекции, воспаления кожи в зоне коррекции.",
+            "en": "Clotting disorders, acute infections or skin inflammation in the treatment area."
+          },
+          {
+            "uk": "Декомпенсовані хронічні захворювання, неконтрольований діабет.",
+            "ru": "Декомпенсированные хронические заболевания, неконтролируемый диабет.",
+            "en": "Decompensated chronic conditions or uncontrolled diabetes."
+          },
+          {
+            "uk": "Інші обмеження, які лікар визначає після обстеження.",
+            "ru": "Другие ограничения, которые врач определяет после обследования.",
+            "en": "Other limitations identified by the doctor after examination."
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Жир чи шкіра: як хірург обирає між ліпосакцією рук і брахіопластикою",
+          "ru": "Жир или кожа: как хирург выбирает между липосакцией рук и брахиопластикой",
+          "en": "Fat or skin: how the surgeon chooses between arm liposuction and brachioplasty"
+        },
+        "body": {
+          "uk": "Головне питання консультації — що саме створює об'єм плеча. Для цього хірург оглядає руку в кількох положеннях.\n\n**Рука опущена й піднята в бік.** Якщо при піднятій руці під плечем утворюється м'яка звисаюча складка, яка «гойдається» під час руху, — це переважно надлишок шкіри. Якщо ж рука рівномірно повна, а шкіра щільно прилягає, основна проблема — жир.\n\n**Товщина складки.** Хірург захоплює шкіру із жиром на задній поверхні плеча. Товста складка з пружною шкірою — хороший випадок для ліпосакції. Тонка складка з розтягнутою, зморщеною шкірою свідчить, що видаляти треба шкіру, а не жир.\n\nЗа змішаної картини можливе поєднання: ліпосакція зменшує об'єм, а брахіопластика прибирає зайву шкіру. Ціна такого рішення — рубець на внутрішній поверхні плеча, тому його переваги й обмеження обговорюють заздалегідь.",
+          "ru": "Главный вопрос консультации — что именно создаёт объём плеча. Для этого хирург осматривает руку в нескольких положениях.\n\n**Рука опущена и поднята в сторону.** Если при поднятой руке под плечом образуется мягкая свисающая складка, которая «покачивается» при движении, — это преимущественно избыток кожи. Если же рука равномерно полная, а кожа плотно прилегает, основная проблема — жир.\n\n**Толщина складки.** Хирург захватывает кожу с жиром на задней поверхности плеча. Толстая складка с упругой кожей — хороший случай для липосакции. Тонкая складка с растянутой, морщинистой кожей говорит о том, что удалять нужно кожу, а не жир.\n\nПри смешанной картине возможно сочетание: липосакция уменьшает объём, а брахиопластика убирает лишнюю кожу. Цена такого решения — рубец на внутренней поверхности плеча, поэтому его преимущества и ограничения обсуждают заранее.",
+          "en": "The key question at the consultation is what is actually creating the volume of the upper arm. To find out, the surgeon examines the arm in several positions.\n\n**Arm down and raised to the side.** If a soft fold hangs beneath the upper arm when it is raised and swings with movement, the problem is mainly excess skin. If the arm is evenly full and the skin sits snugly, the main issue is fat.\n\n**Thickness of the fold.** The surgeon pinches the skin and fat at the back of the upper arm. A thick fold with firm skin is a good case for liposuction. A thin fold with stretched, crêpey skin shows that skin, not fat, needs to be removed.\n\nWhere both are present, the two can be combined: liposuction reduces the volume and brachioplasty removes the excess skin. The trade-off is a scar on the inner upper arm, so its benefits and limitations are discussed in advance."
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить ліпосакція рук",
+          "ru": "Как проходит липосакция рук",
+          "en": "How arm liposuction is performed"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Консультація",
+              "ru": "Консультация",
+              "en": "Consultation"
+            },
+            "description": {
+              "uk": "Хірург оцінює розподіл жиру на плечі та в пахвовій ділянці, якість шкіри й симетрію рук, з'ясовує історію змін ваги. Обговорюєте, якого результату ви очікуєте і чи достатньо для цього ліпосакції.",
+              "ru": "Хирург оценивает распределение жира на плече и в подмышечной области, качество кожи и симметрию рук, выясняет историю изменений веса. Обсуждаете, какого результата вы ожидаете и достаточно ли для этого липосакции.",
+              "en": "The surgeon assesses the distribution of fat on the upper arm and around the armpit, skin quality and the symmetry of the arms, and asks about your weight history. You discuss the result you expect and whether liposuction alone can achieve it."
+            }
+          },
+          {
+            "title": {
+              "uk": "Обстеження",
+              "ru": "Обследование",
+              "en": "Tests"
+            },
+            "description": {
+              "uk": "Аналізи, ЕКГ, консультація анестезіолога та інші обстеження за показаннями. Якщо в минулому були операції в пахвовій ділянці або набряки рук, лікар може призначити додаткову оцінку.",
+              "ru": "Анализы, ЭКГ, консультация анестезиолога и другие обследования по показаниям. Если в прошлом были операции в подмышечной области или отёки рук, врач может назначить дополнительную оценку.",
+              "en": "Blood tests, an ECG, an anaesthetic assessment and other tests as indicated. If you have had surgery around the armpit or arm swelling in the past, the doctor may order an additional assessment."
+            }
+          },
+          {
+            "title": {
+              "uk": "Анестезія",
+              "ru": "Анестезия",
+              "en": "Anaesthesia"
+            },
+            "description": {
+              "uk": "Ліпосакцію лише рук нерідко можна провести під місцевим знеболенням із седацією. У поєднанні з іншими зонами зазвичай обирають загальну анестезію. Рішення ухвалюють разом з анестезіологом.",
+              "ru": "Липосакцию только рук нередко можно провести под местным обезболиванием с седацией. В сочетании с другими зонами обычно выбирают общую анестезию. Решение принимают вместе с анестезиологом.",
+              "en": "Liposuction of the arms alone can often be done under local anaesthesia with sedation. When combined with other areas, general anaesthesia is usually chosen. The decision is made with the anaesthetist."
+            }
+          },
+          {
+            "title": {
+              "uk": "Операція",
+              "ru": "Операция",
+              "en": "The operation"
+            },
+            "description": {
+              "uk": "Руки розмічають у положенні стоячи. Під час операції руку відводять у бік, хірург вводить розчин і тонкими канюлями рівномірно зменшує жир на задній поверхні плеча та біля пахви. На внутрішній поверхні працюють обережно: тут поверхнево проходять нерви й судини, а шкіра тонка. Тривалість — зазвичай близько години.",
+              "ru": "Руки размечают в положении стоя. Во время операции руку отводят в сторону, хирург вводит раствор и тонкими канюлями равномерно уменьшает жир на задней поверхности плеча и возле подмышки. На внутренней поверхности работают осторожно: здесь поверхностно проходят нервы и сосуды, а кожа тонкая. Длительность — обычно около часа.",
+              "en": "The arms are marked while you stand. During surgery the arm is positioned out to the side, the surgeon infiltrates a solution and uses fine cannulas to reduce the fat evenly at the back of the upper arm and near the armpit. The inner arm is treated with care, as nerves and vessels run close to the surface and the skin is thin. The operation usually takes around an hour."
+            }
+          },
+          {
+            "title": {
+              "uk": "Компресія та виписка",
+              "ru": "Компрессия и выписка",
+              "en": "Compression and discharge"
+            },
+            "description": {
+              "uk": "Після операції вдягають компресійні рукави або болеро, що охоплюють плечі. Пацієнт перебуває під наглядом, доки лікар не переконається в стабільному стані, і отримує рекомендації та графік оглядів.",
+              "ru": "После операции надевают компрессионные рукава или болеро, охватывающие плечи. Пациент находится под наблюдением, пока врач не убедится в стабильном состоянии, и получает рекомендации и график осмотров.",
+              "en": "After surgery, compression sleeves or a bolero-style garment covering the shoulders are fitted. You stay under observation until the doctor is satisfied you are stable, and receive instructions and a follow-up schedule."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "Ліпосакція рук чи брахіопластика",
+          "ru": "Липосакция рук или брахиопластика",
+          "en": "Arm liposuction or brachioplasty"
+        },
+        "intro": {
+          "uk": "Коли руки здаються об'ємними, пацієнти обирають між тренуваннями, апаратними процедурами, ліпосакцією та брахіопластикою. Кожен метод вирішує свою задачу.",
+          "ru": "Когда руки кажутся объёмными, пациенты выбирают между тренировками, аппаратными процедурами, липосакцией и брахиопластикой. Каждый метод решает свою задачу.",
+          "en": "When the arms look full, patients choose between exercise, device treatments, liposuction and brachioplasty. Each method solves a different problem."
+        },
+        "uniqueHeading": {
+          "uk": "Чим особлива ліпосакція рук",
+          "ru": "Чем особенна липосакция рук",
+          "en": "What sets arm liposuction apart"
+        },
+        "unique": [
+          {
+            "uk": "Без довгого рубця на внутрішній поверхні плеча",
+            "ru": "Без длинного рубца на внутренней поверхности плеча",
+            "en": "No long scar on the inner upper arm"
+          },
+          {
+            "uk": "Зменшує жир, на який не впливають тренування трицепса",
+            "ru": "Уменьшает жир, на который не влияют тренировки трицепса",
+            "en": "Reduces fat that triceps training does not shift"
+          },
+          {
+            "uk": "Моделює перехід від плеча до пахви та грудей",
+            "ru": "Моделирует переход от плеча к подмышке и груди",
+            "en": "Shapes the transition from the upper arm to the armpit and chest"
+          },
+          {
+            "uk": "Часто можлива під місцевим знеболенням із седацією",
+            "ru": "Часто возможна под местным обезболиванием с седацией",
+            "en": "Can often be done under local anaesthesia with sedation"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з альтернативами",
+          "ru": "Сравнение с альтернативами",
+          "en": "Compared with the alternatives"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Брахіопластика",
+              "ru": "Брахиопластика",
+              "en": "Brachioplasty"
+            },
+            "theirs": {
+              "uk": "Видаляє надлишок шкіри та жиру з плеча, усуваючи звисаючу складку. Залишає рубець на внутрішній поверхні руки, іноді від пахви до ліктя.",
+              "ru": "Удаляет избыток кожи и жира с плеча, устраняя свисающую складку. Оставляет рубец на внутренней поверхности руки, иногда от подмышки до локтя.",
+              "en": "Removes excess skin and fat from the upper arm, eliminating the hanging fold. It leaves a scar on the inner arm, sometimes running from the armpit to the elbow."
+            },
+            "ours": {
+              "uk": "Ліпосакція обходиться малими проколами, але підходить лише за пружної шкіри. За вираженого провисання брахіопластика — єдиний спосіб його прибрати.",
+              "ru": "Липосакция обходится небольшими проколами, но подходит только при упругой коже. При выраженном провисании брахиопластика — единственный способ его устранить.",
+              "en": "Liposuction needs only small incisions but suits firm skin only. When there is marked sagging, brachioplasty is the only way to correct it."
+            }
+          },
+          {
+            "name": {
+              "uk": "Силові тренування",
+              "ru": "Силовые тренировки",
+              "en": "Strength training"
+            },
+            "theirs": {
+              "uk": "Зміцнюють трицепс і покращують рельєф, але не зменшують локальний жир саме на плечі.",
+              "ru": "Укрепляют трицепс и улучшают рельеф, но не уменьшают локальный жир именно на плече.",
+              "en": "Strengthen the triceps and improve definition, but do not reduce localised fat on the upper arm specifically."
+            },
+            "ours": {
+              "uk": "Ліпосакція прибирає жировий шар, а тренування після відновлення підкреслюють новий контур. Методи доповнюють один одного.",
+              "ru": "Липосакция убирает жировой слой, а тренировки после восстановления подчёркивают новый контур. Методы дополняют друг друга.",
+              "en": "Liposuction removes the fat layer, and exercise after recovery brings out the new contour. The two complement each other."
+            }
+          },
+          {
+            "name": {
+              "uk": "Апаратні методи корекції фігури",
+              "ru": "Аппаратные методы коррекции фигуры",
+              "en": "Non-surgical body contouring devices"
+            },
+            "theirs": {
+              "uk": "Без розрізів і відновлення, ефект помірний і поступовий, потрібен курс процедур. Деякі методи додатково покращують тонус шкіри.",
+              "ru": "Без разрезов и восстановления, эффект умеренный и постепенный, нужен курс процедур. Некоторые методы дополнительно улучшают тонус кожи.",
+              "en": "No incisions or downtime; the effect is moderate and gradual, and a course of sessions is needed. Some methods also improve skin tone."
+            },
+            "ours": {
+              "uk": "Ліпосакція дає виразніший результат за одну процедуру. За невеликого об'єму або небажання оперуватися апаратні методи — розумна альтернатива.",
+              "ru": "Липосакция даёт более выраженный результат за одну процедуру. При небольшом объёме или нежелании оперироваться аппаратные методы — разумная альтернатива.",
+              "en": "Liposuction produces a clearer result in a single procedure. For small volumes, or if you prefer to avoid surgery, devices are a sensible alternative."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Чесна відповідь на питання «ліпосакція чи брахіопластика» можлива лише після огляду рук у русі. Хірург пояснить, що дасть кожен варіант саме вам.",
+          "ru": "Честный ответ на вопрос «липосакция или брахиопластика» возможен только после осмотра рук в движении. Хирург объяснит, что даст каждый вариант именно вам.",
+          "en": "An honest answer to the question of liposuction or brachioplasty is only possible after examining your arms in motion. The surgeon will explain what each option would achieve for you."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що впливає на результат ліпосакції рук",
+          "ru": "Что влияет на результат липосакции рук",
+          "en": "What affects the result of arm liposuction"
+        },
+        "items": [
+          {
+            "uk": "**Еластичність шкіри плеча** — з віком і після схуднення вона скорочується гірше.",
+            "ru": "**Эластичность кожи плеча** — с возрастом и после похудения она сокращается хуже.",
+            "en": "**Upper arm skin elasticity** — it contracts less well with age and after weight loss."
+          },
+          {
+            "uk": "**Співвідношення жиру та м'язів** — якщо об'єм створює переважно трицепс, ліпосакція мало що змінить.",
+            "ru": "**Соотношение жира и мышц** — если объём создаёт преимущественно трицепс, липосакция мало что изменит.",
+            "en": "**The balance of fat and muscle** — if most of the volume is triceps, liposuction will change little."
+          },
+          {
+            "uk": "**Зона біля пахви** — без її корекції рука може виглядати стрункою, а перехід до грудей залишиться об'ємним.",
+            "ru": "**Зона возле подмышки** — без её коррекции рука может выглядеть стройной, а переход к груди останется объёмным.",
+            "en": "**The armpit area** — without treating it, the arm may look slimmer while the transition to the chest stays full."
+          },
+          {
+            "uk": "**Рівномірність видалення** — на тонкій шкірі руки нерівності помітніші, тому хірург залишає захисний шар жиру.",
+            "ru": "**Равномерность удаления** — на тонкой коже руки неровности заметнее, поэтому хирург оставляет защитный слой жира.",
+            "en": "**Even fat removal** — irregularities show more on the thin skin of the arm, so the surgeon leaves a protective layer of fat."
+          },
+          {
+            "uk": "**Компресія та стабільна вага** після операції.",
+            "ru": "**Компрессия и стабильный вес** после операции.",
+            "en": "**Compression and a stable weight** after surgery."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Відновлення після ліпосакції рук",
+          "ru": "Восстановление после липосакции рук",
+          "en": "Recovery after arm liposuction"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Перші дні",
+              "ru": "Первые дни",
+              "en": "The first days"
+            },
+            "description": {
+              "uk": "Плечі набряклі й чутливі, з'являються синці. Набряк може спускатися до ліктя й передпліччя, тому лікар може порадити тримати руки на подушці у піднятому положенні під час відпочинку. Рухати руками в побуті можна, але без різких махів і підйому рук над головою з навантаженням.",
+              "ru": "Плечи отёчные и чувствительные, появляются синяки. Отёк может спускаться к локтю и предплечью, поэтому врач может посоветовать держать руки на подушке в приподнятом положении во время отдыха. Двигать руками в быту можно, но без резких махов и подъёма рук над головой с нагрузкой.",
+              "en": "The upper arms are swollen and tender, and bruising appears. Swelling may travel down to the elbow and forearm, so the doctor may advise resting your arms raised on a pillow. Everyday arm movements are fine, but avoid sudden swinging and lifting weights above your head."
+            }
+          },
+          {
+            "title": {
+              "uk": "1–2 тижні",
+              "ru": "1–2 недели",
+              "en": "Weeks 1–2"
+            },
+            "description": {
+              "uk": "До офісної роботи зазвичай повертаються через 3–7 днів. Синці поступово зникають, з'являються ущільнення, які розсмоктуються протягом кількох тижнів. Важкі сумки та підйом тяжкого поки обмежені.",
+              "ru": "К офисной работе обычно возвращаются через 3–7 дней. Синяки постепенно проходят, появляются уплотнения, которые рассасываются в течение нескольких недель. Тяжёлые сумки и подъём тяжестей пока ограничены.",
+              "en": "Most people return to office work after 3–7 days. Bruising gradually fades, and firm areas may appear that soften over several weeks. Heavy bags and lifting are still restricted."
+            }
+          },
+          {
+            "title": {
+              "uk": "3–6 тижнів",
+              "ru": "3–6 недель",
+              "en": "Weeks 3–6"
+            },
+            "description": {
+              "uk": "Компресійні рукави зазвичай носять 4–6 тижнів — точний термін визначає хірург. Тренування для верхньої частини тіла поновлюють поступово, після дозволу лікаря.",
+              "ru": "Компрессионные рукава обычно носят 4–6 недель — точный срок определяет хирург. Тренировки для верхней части тела возобновляют постепенно, после разрешения врача.",
+              "en": "Compression sleeves are usually worn for 4–6 weeks; the surgeon sets the exact period. Upper-body training is gradually resumed once the doctor approves."
+            }
+          },
+          {
+            "title": {
+              "uk": "3–6 місяців",
+              "ru": "3–6 месяцев",
+              "en": "Months 3–6"
+            },
+            "description": {
+              "uk": "Набряк спадає, шкіра скорочується, і контур плеча стає остаточним. Тимчасові зміни чутливості шкіри, якщо вони були, зазвичай поступово минають.",
+              "ru": "Отёк спадает, кожа сокращается, и контур плеча становится окончательным. Временные изменения чувствительности кожи, если они были, обычно постепенно проходят.",
+              "en": "The swelling settles, the skin contracts and the upper arm contour reaches its final shape. Any temporary change in skin sensation usually resolves gradually."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Підготовка до операції та ризики",
+          "ru": "Подготовка к операции и риски",
+          "en": "Preparing for surgery, and the risks"
+        },
+        "items": [
+          {
+            "uk": "Досягніть стабільної ваги перед операцією.",
+            "ru": "Достигните стабильного веса перед операцией.",
+            "en": "Reach a stable weight before surgery."
+          },
+          {
+            "uk": "Відмовтеся від куріння за кілька тижнів до операції та на час відновлення.",
+            "ru": "Откажитесь от курения за несколько недель до операции и на время восстановления.",
+            "en": "Stop smoking several weeks before surgery and throughout recovery."
+          },
+          {
+            "uk": "Підготуйте одяг, що легко вдягається поверх компресійних рукавів, — з широкими рукавами або на застібці.",
+            "ru": "Подготовьте одежду, которая легко надевается поверх компрессионных рукавов, — с широкими рукавами или на застёжке.",
+            "en": "Have clothes that go on easily over compression sleeves — with wide sleeves or front fastenings."
+          },
+          {
+            "uk": "Узгодьте з лікарем прийом ліків і добавок, що впливають на згортання крові.",
+            "ru": "Согласуйте с врачом приём лекарств и добавок, влияющих на свёртываемость крови.",
+            "en": "Agree with the doctor which medicines and supplements affecting blood clotting you can take."
+          },
+          {
+            "uk": "Ризики, які обговорюємо: нерівності контуру, асиметрія, провисання шкіри, тривалий набряк, гематоми, серома, інфекція, зміни чутливості, рідко — пошкодження поверхневих нервів, а також можлива потреба в повторній корекції.",
+            "ru": "Риски, которые обсуждаем: неровности контура, асимметрия, провисание кожи, длительный отёк, гематомы, серома, инфекция, изменения чувствительности, редко — повреждение поверхностных нервов, а также возможная необходимость повторной коррекции.",
+            "en": "Risks we discuss: contour irregularities, asymmetry, skin sagging, prolonged swelling, haematoma, seroma, infection, altered sensation, rarely injury to superficial nerves, and a possible need for revision."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "Чи підходить вам ліпосакція рук, найкраще видно під час огляду. На консультації в GENEVITY пластичний хірург оцінить шкіру та жир у кількох положеннях руки й чесно скаже, що дасть результат: ліпосакція, брахіопластика чи їх поєднання.",
+          "ru": "Подходит ли вам липосакция рук, лучше всего видно при осмотре. На консультации в GENEVITY пластический хирург оценит кожу и жир в нескольких положениях руки и честно скажет, что даст результат: липосакция, брахиопластика или их сочетание.",
+          "en": "Whether arm liposuction is right for you is best judged at an examination. At a consultation at GENEVITY, a plastic surgeon will assess the skin and fat with your arm in several positions and tell you honestly what will work: liposuction, brachioplasty or a combination."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує ліпосакція рук у Дніпрі?",
+        "ru": "Сколько стоит липосакция рук в Днепре?",
+        "en": "How much does arm liposuction cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість залежить від кількості зон (плечі, пахвова ділянка, верх спини), обсягу жиру, виду анестезії та обстежень, а також від того, чи поєднується ліпосакція з брахіопластикою. Точну вартість хірург визначає після консультації.",
+        "ru": "Стоимость зависит от количества зон (плечи, подмышечная область, верх спины), объёма жира, вида анестезии и обследований, а также от того, сочетается ли липосакция с брахиопластикой. Точную стоимость хирург определяет после консультации.",
+        "en": "The cost depends on the number of areas (upper arms, armpit area, upper back), the volume of fat, the type of anaesthesia and tests, and whether liposuction is combined with brachioplasty. The surgeon sets the exact cost after the consultation."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи підтягнеться шкіра на руках після ліпосакції?",
+        "ru": "Подтянется ли кожа на руках после липосакции?",
+        "en": "Will the skin on my arms tighten after liposuction?"
+      },
+      "answer": {
+        "uk": "За пружної шкіри вона зазвичай скорочується й рівно прилягає до нового контуру. Якщо шкіра вже провисає, ліпосакція її не підтягне, і провисання може стати помітнішим. У такому разі розглядають брахіопластику.",
+        "ru": "При упругой коже она обычно сокращается и ровно прилегает к новому контуру. Если кожа уже провисает, липосакция её не подтянет, и провисание может стать заметнее. В таком случае рассматривают брахиопластику.",
+        "en": "If the skin is firm, it usually contracts and sits smoothly on the new contour. If the skin already sags, liposuction will not tighten it and the sagging may become more noticeable. In that case brachioplasty is considered."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи буде боляче?",
+        "ru": "Будет ли больно?",
+        "en": "Will it hurt?"
+      },
+      "answer": {
+        "uk": "Під час операції біль знімає анестезія. Після неї руки болять, як після інтенсивного тренування, особливо під час піднімання рук. Дискомфорт контролюють знеболювальними, і за кілька днів він помітно зменшується.",
+        "ru": "Во время операции боль снимает анестезия. После неё руки болят, как после интенсивной тренировки, особенно при поднятии рук. Дискомфорт контролируют обезболивающими, и за несколько дней он заметно уменьшается.",
+        "en": "Anaesthesia prevents pain during surgery. Afterwards the arms ache as they would after an intense workout, especially when you raise them. The discomfort is managed with painkillers and eases noticeably within a few days."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли можна повернутися до роботи та спорту?",
+        "ru": "Когда можно вернуться к работе и спорту?",
+        "en": "When can I return to work and exercise?"
+      },
+      "answer": {
+        "uk": "До офісної роботи зазвичай повертаються через 3–7 днів. Кардіо можна поновити через 2–3 тижні, силові тренування для рук і плечей — через 4–6 тижнів, після дозволу хірурга.",
+        "ru": "К офисной работе обычно возвращаются через 3–7 дней. Кардио можно возобновить через 2–3 недели, силовые тренировки для рук и плеч — через 4–6 недель, после разрешения хирурга.",
+        "en": "Most people return to office work after 3–7 days. Cardio can usually be resumed after 2–3 weeks, and strength training for the arms and shoulders after 4–6 weeks, with the surgeon's approval."
+      }
+    },
+    {
+      "question": {
+        "uk": "Де залишаються сліди від проколів?",
+        "ru": "Где остаются следы от проколов?",
+        "en": "Where will the incision marks be?"
+      },
+      "answer": {
+        "uk": "Зазвичай біля ліктя на задній поверхні руки та в пахвовій западині. Проколи мають довжину кілька міліметрів і з часом зазвичай стають малопомітними, хоча загоєння в кожного індивідуальне.",
+        "ru": "Обычно возле локтя на задней поверхности руки и в подмышечной впадине. Проколы длиной в несколько миллиметров со временем обычно становятся малозаметными, хотя заживление у всех индивидуально.",
+        "en": "Usually near the elbow at the back of the arm and in the armpit. The incisions are a few millimetres long and usually fade over time, although healing varies from person to person."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли буде видно результат?",
+        "ru": "Когда будет виден результат?",
+        "en": "When will I see the result?"
+      },
+      "answer": {
+        "uk": "Перші зміни помітні через 2–3 тижні, коли спадає основний набряк. Остаточний контур плеча зазвичай формується за 3–6 місяців.",
+        "ru": "Первые изменения заметны через 2–3 недели, когда спадает основной отёк. Окончательный контур плеча обычно формируется за 3–6 месяцев.",
+        "en": "The first changes are visible at 2–3 weeks, once the main swelling subsides. The final upper arm contour usually takes shape over 3–6 months."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна поєднати ліпосакцію рук з іншими зонами?",
+        "ru": "Можно ли совместить липосакцию рук с другими зонами?",
+        "en": "Can arm liposuction be combined with other areas?"
+      },
+      "answer": {
+        "uk": "Так. Руки часто поєднують з ліпосакцією спини або пахвової ділянки, щоб силует верхньої частини тіла був цілісним, а за надлишку шкіри — з брахіопластикою. Обсяг одного втручання визначають хірург і анестезіолог.",
+        "ru": "Да. Руки часто сочетают с липосакцией спины или подмышечной области, чтобы силуэт верхней части тела был цельным, а при избытке кожи — с брахиопластикой. Объём одного вмешательства определяют хирург и анестезиолог.",
+        "en": "Yes. The arms are often combined with back or armpit liposuction for a cohesive upper-body silhouette and, where there is excess skin, with brachioplasty. The surgeon and anaesthetist decide the extent of a single operation."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи повернеться жир на руки?",
+        "ru": "Вернётся ли жир на руки?",
+        "en": "Will the fat come back on my arms?"
+      },
+      "answer": {
+        "uk": "Видалені жирові клітини не відновлюються. За значного набору ваги ті, що залишилися, збільшуються, і об'єм може частково повернутися. За стабільної ваги результат зберігається тривало.",
+        "ru": "Удалённые жировые клетки не восстанавливаются. При значительном наборе веса оставшиеся увеличиваются, и объём может частично вернуться. При стабильном весе результат сохраняется надолго.",
+        "en": "The fat cells removed do not regrow. With significant weight gain the remaining cells enlarge and some volume may return. With a stable weight the result lasts a long time."
+      }
+    }
+  ]
+}

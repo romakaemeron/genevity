@@ -111,6 +111,12 @@ export async function getServiceBySlug(
     seoTitle: pick(r, "seo_title", l),
     seoDescription: pick(r, "seo_desc", l),
     seoNoindex: Boolean(r.seo_noindex),
+    seoText: (() => {
+      const body = typeof r[`seo_text_${l}`] === "string" ? (r[`seo_text_${l}`] as string).trim() : "";
+      if (!body) return null;
+      const h = r[`seo_text_heading_${l}`];
+      return { heading: typeof h === "string" && h.trim() ? h.trim() : null, body };
+    })(),
     sections,
     faq,
     relatedDoctors,
