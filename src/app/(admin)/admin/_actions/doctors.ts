@@ -150,6 +150,25 @@ function sanitizePublications(raw: FormDataEntryValue | null): PublicationRecord
   return out;
 }
 
+/** Work-history rows from ChronologyEditor: keep only strings, drop empty places. */
+function sanitizeWorkHistory(raw: FormDataEntryValue | null): Record<string, string>[] | null {
+  if (typeof raw !== "string") return null;
+  let parsed: unknown;
+  try { parsed = JSON.parse(raw); } catch { return null; }
+  if (!Array.isArray(parsed)) return null;
+  const keys = ["period", "place_uk", "place_ru", "place_en", "role_uk", "role_ru", "role_en"];
+  const out: Record<string, string>[] = [];
+  for (const item of parsed) {
+    if (!item || typeof item !== "object") continue;
+    const e = item as Record<string, unknown>;
+    const row: Record<string, string> = {};
+    for (const k of keys) row[k] = e[k] == null ? "" : String(e[k]).trim().slice(0, 300);
+    if (!row.place_uk && !row.place_ru && !row.place_en) continue;
+    out.push(row);
+  }
+  return out;
+}
+
 export async function saveDoctor(_prevState: any, formData: FormData) {
   await requireSession();
   const id = formData.get("id") as string | null;
@@ -184,6 +203,13 @@ export async function saveDoctor(_prevState: any, formData: FormData) {
   // unparsable or missing value must preserve nothing rather than wipe the
   // list: `null` is passed through as "leave the column alone" below.
   const publications = sanitizePublications(formData.get("publications_json"));
+  // Doctor-page optimisation §3/§5. Absent field (older cached bundle) →
+  // null → the UPDATE leaves the column alone, like publications.
+  const work_history = sanitizeWorkHistory(formData.get("work_history_json"));
+  const priceRaw = formData.get("consultation_price");
+  const priceNum = typeof priceRaw === "string" ? parseInt(priceRaw.replace(/\s/g, ""), 10) : NaN;
+  const consultation_price = Number.isFinite(priceNum) && priceNum > 0 ? priceNum : null;
+  const hasPriceField = priceRaw !== null;
   const is_published = formData.get("is_published") === "1";
   const sort_order = parseInt(formData.get("sort_order") as string) || 0;
   const card_position = (formData.get("card_position") as string) || "center center";
@@ -248,12 +274,13 @@ export async function saveDoctor(_prevState: any, formData: FormData) {
     await sql`
       INSERT INTO doctors (name_uk, name_ru, name_en, role_uk, role_ru, role_en, experience_uk, experience_ru, experience_en,
         slug, seo_title_uk, seo_title_ru, seo_title_en, seo_desc_uk, seo_desc_ru, seo_desc_en,
-        bio_uk, bio_ru, bio_en, education, certifications, publications,
+        bio_uk, bio_ru, bio_en, education, certifications, publications, work_history, consultation_price,
         photo_card, photo_full, photo_circle, card_position, modal_position, circle_focal_point, circle_scale,
         profile_focal_point, profile_scale, sort_order, is_published)
       VALUES (${name_uk}, ${name_ru}, ${name_en}, ${role_uk}, ${role_ru}, ${role_en}, ${experience_uk}, ${experience_ru}, ${experience_en},
         ${slug}, ${seo_title_uk}, ${seo_title_ru}, ${seo_title_en}, ${seo_desc_uk}, ${seo_desc_ru}, ${seo_desc_en},
         ${bio_uk}, ${bio_ru}, ${bio_en}, ${JSON.stringify(education)}, ${JSON.stringify(certifications)}, ${JSON.stringify(publications ?? [])},
+        ${JSON.stringify(work_history ?? [])}, ${consultation_price},
         ${photo_card}, ${photo_full}, ${photo_circle}, ${card_position}, ${modal_position}, ${circle_focal_point}, ${circle_scale},
         ${profile_focal_point}, ${profile_scale}, ${sort_order}, ${is_published})
     `;
@@ -270,6 +297,8 @@ export async function saveDoctor(_prevState: any, formData: FormData) {
         bio_uk = ${bio_uk}, bio_ru = ${bio_ru}, bio_en = ${bio_en},
         education = ${JSON.stringify(education)}, certifications = ${JSON.stringify(certifications)},
         publications = COALESCE(${publications === null ? null : JSON.stringify(publications)}::jsonb, publications),
+        work_history = COALESCE(${work_history === null ? null : JSON.stringify(work_history)}::jsonb, work_history),
+        consultation_price = CASE WHEN ${hasPriceField} THEN ${consultation_price}::integer ELSE consultation_price END,
         photo_card = ${photo_card}, photo_full = ${photo_full}, photo_circle = ${photo_circle},
         card_position = ${card_position}, modal_position = ${modal_position},
         circle_focal_point = ${circle_focal_point}, circle_scale = ${circle_scale},

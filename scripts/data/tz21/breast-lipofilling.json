@@ -1,0 +1,561 @@
+{
+ "slug": "breast-lipofilling",
+ "related": [
+  "breast-augmentation",
+  "breast-lift",
+  "breast-shape-correction",
+  "liposuction"
+ ],
+ "h1": {
+  "uk": "Ліпофілінг грудей у Дніпрі",
+  "ru": "Липофилинг груди в Днепре",
+  "en": "Breast Lipofilling in Dnipro"
+ },
+ "title": {
+  "uk": "Ліпофілінг грудей",
+  "ru": "Липофилинг груди",
+  "en": "Breast Lipofilling"
+ },
+ "summary": {
+  "uk": "Ліпофілінг грудей у GENEVITY — збільшення грудей власним жиром, який забирають ліпосакцією з живота, боків чи стегон. Метод дає помірне, природне на дотик збільшення та корекцію форми без імплантата і потребує обстеження молочних залоз до та після операції.",
+  "ru": "Липофилинг груди в GENEVITY — увеличение груди собственным жиром, который забирают липосакцией с живота, боков или бёдер. Метод даёт умеренное, естественное на ощупь увеличение и коррекцию формы без импланта и требует обследования молочных желёз до и после операции.",
+  "en": "Breast lipofilling at GENEVITY augments the breasts with the patient's own fat, harvested by liposuction from the abdomen, flanks or thighs. It provides a moderate, natural-feeling increase and reshaping without an implant, and requires breast imaging before and after surgery."
+ },
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {
+     "uk": "Що таке ліпофілінг грудей і кому він підходить",
+     "ru": "Что такое липофилинг груди и кому он подходит",
+     "en": "What Is Breast Lipofilling and Who Is It For?"
+    },
+    "body": {
+     "uk": "Ліпофілінг грудей — це пересадка власної жирової тканини в молочні залози. Хірург забирає жир ліпосакцією з донорських зон, очищає його та вводить невеликими порціями в підшкірний шар і тканини навколо залози, поступово формуючи новий контур.\n\nГоловна відмінність від ендопротезування — масштаб змін. Ліпофілінг дає **помірне збільшення**: за один етап об'єм зазвичай зростає в межах половини — одного розміру, і частина пересадженого жиру згодом розсмоктується. Тому метод обирають ті, кому важливі природність і м'якість, а не значне збільшення.\n\nЛіпофілінг також використовують для точкової корекції: щоб вирівняти асиметрію, заповнити верхній полюс, згладити западини або замаскувати контури імплантата за тонких тканин. Він не підтягує опущені груди — за вираженого птозу потрібна підтяжка.\n\nОбов'язкова умова — достатня кількість власного жиру та обстеження молочних залоз перед операцією. Після неї потрібне регулярне спостереження, адже пересаджений жир може утворювати ущільнення, які важливо правильно інтерпретувати.",
+     "ru": "Липофилинг груди — это пересадка собственной жировой ткани в молочные железы. Хирург забирает жир липосакцией из донорских зон, очищает его и вводит небольшими порциями в подкожный слой и ткани вокруг железы, постепенно формируя новый контур.\n\nГлавное отличие от эндопротезирования — масштаб изменений. Липофилинг даёт **умеренное увеличение**: за один этап объём обычно возрастает в пределах половины — одного размера, и часть пересаженного жира со временем рассасывается. Поэтому метод выбирают те, кому важны естественность и мягкость, а не значительное увеличение.\n\nЛипофилинг также применяют для точечной коррекции: чтобы выровнять асимметрию, заполнить верхний полюс, сгладить впадины или замаскировать контуры импланта при тонких тканях. Он не подтягивает опущенную грудь — при выраженном птозе нужна подтяжка.\n\nОбязательное условие — достаточное количество собственного жира и обследование молочных желёз перед операцией. После неё необходимо регулярное наблюдение, поскольку пересаженный жир может образовывать уплотнения, которые важно правильно интерпретировать.",
+     "en": "Breast lipofilling is the transfer of the patient's own fat into the breasts. The surgeon harvests fat by liposuction from donor areas, purifies it and injects it in small portions into the subcutaneous layer and the tissue around the gland, gradually building a new contour.\n\nThe main difference from implant augmentation is the scale of change. Lipofilling provides a **moderate increase**: in one session the volume usually grows by about half to one cup size, and some of the transferred fat is later absorbed. The method therefore suits those who value a natural, soft result more than a substantial increase.\n\nLipofilling is also used for targeted correction: to even out asymmetry, fill the upper pole, smooth hollows or camouflage implant edges where the tissues are thin. It does not lift sagging breasts — marked ptosis calls for a breast lift.\n\nTwo conditions are essential: enough fat of one's own, and breast imaging before surgery. Afterwards, regular follow-up is needed, because transferred fat can form lumps that must be interpreted correctly."
+    },
+    "calloutBody": {
+     "uk": "Результат залежить від кількості донорського жиру, еластичності шкіри грудей, приживлення пересадженої тканини, стабільності ваги та дотримання рекомендацій у період відновлення.",
+     "ru": "Результат зависит от количества донорского жира, эластичности кожи груди, приживления пересаженной ткани, стабильности веса и соблюдения рекомендаций в период восстановления.",
+     "en": "The result depends on the amount of donor fat, the elasticity of the breast skin, how well the transferred tissue takes, weight stability and adherence to recommendations during recovery."
+    }
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {
+     "uk": "Показання до ліпофілінгу грудей",
+     "ru": "Показания к липофилингу груди",
+     "en": "Indications for Breast Lipofilling"
+    },
+    "indications": [
+     {
+      "uk": "Бажання помірно збільшити груди без імплантата.",
+      "ru": "Желание умеренно увеличить грудь без импланта.",
+      "en": "A wish for a moderate breast increase without an implant."
+     },
+     {
+      "uk": "Асиметрія молочних залоз.",
+      "ru": "Асимметрия молочных желёз.",
+      "en": "Breast asymmetry."
+     },
+     {
+      "uk": "Втрата об'єму у верхньому полюсі після вагітності, годування чи схуднення.",
+      "ru": "Потеря объёма в верхнем полюсе после беременности, кормления или похудения.",
+      "en": "Loss of upper-pole volume after pregnancy, breastfeeding or weight loss."
+     },
+     {
+      "uk": "Тонкі тканини, крізь які проглядаються або пальпуються контури імплантата.",
+      "ru": "Тонкие ткани, сквозь которые видны или прощупываются контуры импланта.",
+      "en": "Thin tissues through which implant edges are visible or palpable."
+     },
+     {
+      "uk": "Западини та нерівності контуру грудей, зокрема після попередніх втручань.",
+      "ru": "Впадины и неровности контура груди, в том числе после предыдущих вмешательств.",
+      "en": "Hollows and contour irregularities, including after previous surgery."
+     },
+     {
+      "uk": "Достатні запаси жиру в донорських зонах.",
+      "ru": "Достаточные запасы жира в донорских зонах.",
+      "en": "Adequate fat reserves in donor areas."
+     }
+    ],
+    "contraindicationsHeading": {
+     "uk": "Протипоказання до ліпофілінгу грудей",
+     "ru": "Противопоказания к липофилингу груди",
+     "en": "Contraindications for Breast Lipofilling"
+    },
+    "contraindications": [
+     {
+      "uk": "Новоутворення молочної залози або зміни, що потребують дообстеження.",
+      "ru": "Новообразования молочной железы или изменения, требующие дообследования.",
+      "en": "A breast lesion or changes that require further investigation."
+     },
+     {
+      "uk": "Недостатня кількість власного жиру для пересадки.",
+      "ru": "Недостаточное количество собственного жира для пересадки.",
+      "en": "Too little fat of one's own for transfer."
+     },
+     {
+      "uk": "Вагітність і період грудного вигодовування.",
+      "ru": "Беременность и период грудного вскармливания.",
+      "en": "Pregnancy and breastfeeding."
+     },
+     {
+      "uk": "Гострі інфекційні та запальні захворювання.",
+      "ru": "Острые инфекционные и воспалительные заболевания.",
+      "en": "Acute infectious and inflammatory conditions."
+     },
+     {
+      "uk": "Порушення згортання крові.",
+      "ru": "Нарушения свёртываемости крови.",
+      "en": "Blood clotting disorders."
+     },
+     {
+      "uk": "Неконтрольований цукровий діабет, декомпенсовані тяжкі соматичні захворювання.",
+      "ru": "Неконтролируемый сахарный диабет, декомпенсированные тяжёлые соматические заболевания.",
+      "en": "Uncontrolled diabetes and decompensated severe systemic conditions."
+     },
+     {
+      "uk": "Онкологічні захворювання в активній стадії.",
+      "ru": "Онкологические заболевания в активной стадии.",
+      "en": "Active cancer."
+     },
+     {
+      "uk": "Нестабільна маса тіла.",
+      "ru": "Нестабильная масса тела.",
+      "en": "Unstable weight."
+     },
+     {
+      "uk": "Очікування значного збільшення, якого неможливо досягти власним жиром.",
+      "ru": "Ожидание значительного увеличения, которого невозможно достичь собственным жиром.",
+      "en": "An expectation of a large increase that cannot be achieved with fat alone."
+     },
+     {
+      "uk": "Інші індивідуальні обмеження, встановлені лікарем.",
+      "ru": "Другие индивидуальные ограничения, установленные врачом.",
+      "en": "Other individual limitations determined by the doctor."
+     }
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {
+     "uk": "Як проходить ліпофілінг грудей",
+     "ru": "Как проходит липофилинг груди",
+     "en": "How Is Breast Lipofilling Performed?"
+    },
+    "steps": [
+     {
+      "title": {
+       "uk": "Консультація пластичного хірурга",
+       "ru": "Консультация пластического хирурга",
+       "en": "Consultation with a Plastic Surgeon"
+      },
+      "description": {
+       "uk": "Хірург оцінює форму, об'єм і симетрію грудей, еластичність шкіри, ступінь птозу та запаси жиру в донорських зонах. Пояснює, якого збільшення реально досягти, і чи не буде доцільнішим імплантат або підтяжка. Обговорюються очікування, обмеження та ризики.",
+       "ru": "Хирург оценивает форму, объём и симметрию груди, эластичность кожи, степень птоза и запасы жира в донорских зонах. Объясняет, какого увеличения реально достичь и не будет ли целесообразнее имплант или подтяжка. Обсуждаются ожидания, ограничения и риски.",
+       "en": "The surgeon assesses the shape, volume and symmetry of the breasts, skin elasticity, the degree of ptosis and the fat in donor areas. They explain what increase is realistic and whether an implant or a lift would be more appropriate. Expectations, limitations and risks are discussed."
+      }
+     },
+     {
+      "title": {
+       "uk": "Обстеження молочних залоз",
+       "ru": "Обследование молочных желёз",
+       "en": "Breast Imaging"
+      },
+      "description": {
+       "uk": "Перед операцією обов'язкове обстеження молочних залоз — ультразвукове дослідження, а за віковими або медичними показаннями й мамографія. Воно потрібне, щоб виключити зміни, які мають бути з'ясовані до втручання, і мати вихідні знімки для подальшого порівняння.",
+       "ru": "Перед операцией обязательно обследование молочных желёз — ультразвуковое исследование, а по возрастным или медицинским показаниям и маммография. Оно нужно, чтобы исключить изменения, которые должны быть выяснены до вмешательства, и иметь исходные снимки для последующего сравнения.",
+       "en": "Breast imaging is mandatory before surgery — ultrasound and, where age or medical history indicates, mammography. It excludes changes that must be clarified before any procedure and provides baseline images for later comparison."
+      }
+     },
+     {
+      "title": {
+       "uk": "Передопераційна підготовка",
+       "ru": "Предоперационная подготовка",
+       "en": "Preoperative Preparation"
+      },
+      "description": {
+       "uk": "Пацієнтка проходить лабораторні та інструментальні обстеження й консультацію анестезіолога. Лікар дає рекомендації щодо медикаментів, харчування та відмови від куріння.",
+       "ru": "Пациентка проходит лабораторные и инструментальные обследования и консультацию анестезиолога. Врач даёт рекомендации по медикаментам, питанию и отказу от курения.",
+       "en": "The patient undergoes laboratory and instrumental investigations and a consultation with an anaesthetist. The doctor advises on medication, diet and stopping smoking."
+      }
+     },
+     {
+      "title": {
+       "uk": "Забір жиру та пересадка в груди",
+       "ru": "Забор жира и пересадка в грудь",
+       "en": "Fat Harvesting and Transfer"
+      },
+      "description": {
+       "uk": "Операція зазвичай проводиться під загальною анестезією. Хірург виконує ліпосакцію донорських зон через невеликі проколи, очищає жир і вводить його тонкими канюлями численними тонкими «доріжками» в різних шарах. Таке розподілення покращує приживлення і знижує ризик ущільнень.",
+       "ru": "Операция обычно проводится под общей анестезией. Хирург выполняет липосакцию донорских зон через небольшие проколы, очищает жир и вводит его тонкими канюлями множеством тонких «дорожек» в разных слоях. Такое распределение улучшает приживление и снижает риск уплотнений.",
+       "en": "The operation is usually performed under general anaesthesia. The surgeon performs liposuction of the donor areas through small punctures, purifies the fat and injects it through fine cannulas in many thin threads at different levels. This distribution improves graft take and reduces the risk of lumps."
+      }
+     },
+     {
+      "title": {
+       "uk": "Спостереження та виписка",
+       "ru": "Наблюдение и выписка",
+       "en": "Monitoring and Discharge"
+      },
+      "description": {
+       "uk": "Після операції пацієнтка перебуває під медичним наглядом. Призначаються компресійна білизна на донорські зони, м'який бюстгальтер без кісточок і тиску на груди, знеболення та рекомендації щодо режиму.",
+       "ru": "После операции пациентка находится под медицинским наблюдением. Назначаются компрессионное бельё на донорские зоны, мягкий бюстгальтер без косточек и давления на грудь, обезболивание и рекомендации по режиму.",
+       "en": "After the operation the patient remains under medical supervision. A compression garment for the donor areas, a soft non-wired bra that does not press on the breasts, pain relief and guidance on the regimen are prescribed."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {
+     "uk": "Ліпофілінг чи імплантати: що обрати для збільшення грудей",
+     "ru": "Липофилинг или импланты: что выбрать для увеличения груди",
+     "en": "Lipofilling or Implants: Choosing a Method of Breast Augmentation"
+    },
+    "intro": {
+     "uk": "Ліпофілінг і ендопротезування не конкурують, а розв'язують різні задачі. Вирішальними є бажаний об'єм, запаси власного жиру, стан шкіри та ступінь опущення грудей.",
+     "ru": "Липофилинг и эндопротезирование не конкурируют, а решают разные задачи. Решающими являются желаемый объём, запасы собственного жира, состояние кожи и степень опущения груди.",
+     "en": "Lipofilling and implants do not compete; they solve different problems. The deciding factors are the desired volume, fat reserves, skin quality and the degree of breast sagging."
+    },
+    "uniqueHeading": {
+     "uk": "Особливості ліпофілінгу грудей",
+     "ru": "Особенности липофилинга груди",
+     "en": "What sets breast lipofilling apart"
+    },
+    "unique": [
+     {
+      "uk": "Власна тканина без імплантата",
+      "ru": "Собственная ткань без импланта",
+      "en": "The patient's own tissue, no implant"
+     },
+     {
+      "uk": "Природна м'якість і рухливість грудей",
+      "ru": "Естественная мягкость и подвижность груди",
+      "en": "Natural softness and movement"
+     },
+     {
+      "uk": "Точкова корекція асиметрії та контуру",
+      "ru": "Точечная коррекция асимметрии и контура",
+      "en": "Precise correction of asymmetry and contour"
+     },
+     {
+      "uk": "Одночасне моделювання донорських зон",
+      "ru": "Одновременное моделирование донорских зон",
+      "en": "Simultaneous contouring of donor areas"
+     },
+     {
+      "uk": "Без розрізу на грудях — лише проколи",
+      "ru": "Без разреза на груди — только проколы",
+      "en": "No incision on the breast — punctures only"
+     }
+    ],
+    "comparisonHeading": {
+     "uk": "Порівняння з альтернативами",
+     "ru": "Сравнение с альтернативами",
+     "en": "Compared with the alternatives"
+    },
+    "alternatives": [
+     {
+      "name": {
+       "uk": "Збільшення грудей імплантатами",
+       "ru": "Увеличение груди имплантами",
+       "en": "Breast augmentation with implants"
+      },
+      "theirs": {
+       "uk": "Дає значне й передбачуване збільшення за одну операцію незалежно від запасів жиру. Водночас це сторонній матеріал, розріз і потреба в періодичному контролі стану імплантатів.",
+       "ru": "Даёт значительное и предсказуемое увеличение за одну операцию независимо от запасов жира. При этом это посторонний материал, разрез и необходимость периодического контроля состояния имплантов.",
+       "en": "Provides a substantial, predictable increase in a single operation regardless of fat reserves. It does, however, involve foreign material, an incision and periodic monitoring of the implants."
+      },
+      "ours": {
+       "uk": "Ліпофілінг обходиться без імплантата і дає м'якший результат, але збільшення помірне і частина об'єму розсмоктується.",
+       "ru": "Липофилинг обходится без импланта и даёт более мягкий результат, но увеличение умеренное, и часть объёма рассасывается.",
+       "en": "Lipofilling avoids an implant and gives a softer result, but the increase is moderate and part of the volume is absorbed."
+      }
+     },
+     {
+      "name": {
+       "uk": "Підтяжка грудей",
+       "ru": "Подтяжка груди",
+       "en": "Breast lift"
+      },
+      "theirs": {
+       "uk": "Піднімає опущені груди, видаляє надлишок шкіри та змінює положення ареоли. Об'єму сама по собі не додає.",
+       "ru": "Поднимает опущенную грудь, удаляет избыток кожи и меняет положение ареолы. Объёма сама по себе не добавляет.",
+       "en": "Raises sagging breasts, removes excess skin and repositions the areola. On its own it adds no volume."
+      },
+      "ours": {
+       "uk": "Ліпофілінг додає об'єм, але не підтягує; за вираженого птозу методи поєднують або обирають підтяжку.",
+       "ru": "Липофилинг добавляет объём, но не подтягивает; при выраженном птозе методы сочетают или выбирают подтяжку.",
+       "en": "Lipofilling adds volume but does not lift; with marked ptosis the methods are combined or a lift is chosen instead."
+      }
+     },
+     {
+      "name": {
+       "uk": "Імплантат разом із ліпофілінгом",
+       "ru": "Имплант вместе с липофилингом",
+       "en": "Implant combined with lipofilling"
+      },
+      "theirs": {
+       "uk": "Імплантат забезпечує основний об'єм, а жир маскує його краї та згладжує перехід до грудної клітки. Підходить за тонких тканин і бажання суттєвого збільшення.",
+       "ru": "Имплант обеспечивает основной объём, а жир маскирует его края и сглаживает переход к грудной клетке. Подходит при тонких тканях и желании существенного увеличения.",
+       "en": "The implant provides the main volume while fat camouflages its edges and smooths the transition to the chest wall. It suits thin tissues and a wish for a substantial increase."
+      },
+      "ours": {
+       "uk": "Самостійний ліпофілінг доречний, коли достатньо помірного збільшення і важливо уникнути імплантата.",
+       "ru": "Самостоятельный липофилинг уместен, когда достаточно умеренного увеличения и важно избежать импланта.",
+       "en": "Lipofilling alone is appropriate when a moderate increase is enough and avoiding an implant matters."
+      }
+     }
+    ],
+    "conclusion": {
+     "uk": "Якщо мета — помірний об'єм і природність, а жиру достатньо, ліпофілінг є логічним вибором. Для значного збільшення або за малих запасів жиру імплантати чи комбінований підхід дадуть передбачуваніший результат — хірург допоможе зважити варіанти.",
+     "ru": "Если цель — умеренный объём и естественность, а жира достаточно, липофилинг — логичный выбор. Для значительного увеличения или при малых запасах жира импланты или комбинированный подход дадут более предсказуемый результат — хирург поможет взвесить варианты.",
+     "en": "If the goal is moderate volume and a natural look and there is enough fat, lipofilling is a logical choice. For a substantial increase, or where fat is scarce, implants or a combined approach give a more predictable result — the surgeon will help weigh the options."
+    }
+   }
+  },
+  {
+   "type": "bullets",
+   "data": {
+    "heading": {
+     "uk": "Що впливає на результат ліпофілінгу грудей",
+     "ru": "Что влияет на результат липофилинга груди",
+     "en": "What Affects the Result of Breast Lipofilling"
+    },
+    "items": [
+     {
+      "uk": "**Запаси донорського жиру** — Визначають, який об'єм можна пересадити за один етап.",
+      "ru": "**Запасы донорского жира** — Определяют, какой объём можно пересадить за один этап.",
+      "en": "**Donor fat reserves** — These determine how much volume can be transferred in one session."
+     },
+     {
+      "uk": "**Еластичність шкіри грудей** — Щільна шкіра обмежує об'єм, який можна безпечно ввести за раз.",
+      "ru": "**Эластичность кожи груди** — Плотная кожа ограничивает объём, который можно безопасно ввести за раз.",
+      "en": "**Breast skin elasticity** — Tight skin limits how much volume can safely be added at once."
+     },
+     {
+      "uk": "**Приживлення жиру** — Частина тканини розсмоктується в перші місяці; ступінь цього процесу індивідуальний.",
+      "ru": "**Приживление жира** — Часть ткани рассасывается в первые месяцы; степень этого процесса индивидуальна.",
+      "en": "**Graft take** — Part of the tissue is absorbed in the first months; the extent varies."
+     },
+     {
+      "uk": "**Відсутність тиску на груди** — Тугий одяг і сон на животі в перші тижні погіршують живлення пересадженого жиру.",
+      "ru": "**Отсутствие давления на грудь** — Тесная одежда и сон на животе в первые недели ухудшают питание пересаженного жира.",
+      "en": "**No pressure on the breasts** — Tight clothing and sleeping on the front in the first weeks impair nourishment of the graft."
+     },
+     {
+      "uk": "**Стабільна вага** — Пересаджений жир змінюється разом із загальною масою тіла.",
+      "ru": "**Стабильный вес** — Пересаженный жир меняется вместе с общей массой тела.",
+      "en": "**Stable weight** — Transferred fat changes with overall body weight."
+     },
+     {
+      "uk": "**Відмова від куріння** — Нікотин погіршує кровопостачання і знижує приживлення.",
+      "ru": "**Отказ от курения** — Никотин ухудшает кровоснабжение и снижает приживление.",
+      "en": "**Not smoking** — Nicotine impairs blood supply and reduces graft take."
+     }
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {
+     "uk": "Відновлення та спостереження після ліпофілінгу грудей",
+     "ru": "Восстановление и наблюдение после липофилинга груди",
+     "en": "Recovery and Follow-Up After Breast Lipofilling"
+    },
+    "steps": [
+     {
+      "title": {
+       "uk": "Перші 1–2 тижні",
+       "ru": "Первые 1–2 недели",
+       "en": "The First One to Two Weeks"
+      },
+      "description": {
+       "uk": "Набряк і синці найбільш виражені в донорських зонах; груди можуть бути чутливими й трохи збільшеними набряком. Рекомендують спати на спині, носити м'який бюстгальтер і компресійну білизну на донорських зонах. До легкої роботи часто повертаються через 1–2 тижні.",
+       "ru": "Отёк и синяки наиболее выражены в донорских зонах; грудь может быть чувствительной и слегка увеличенной отёком. Рекомендуют спать на спине, носить мягкий бюстгальтер и компрессионное бельё на донорских зонах. К лёгкой работе часто возвращаются через 1–2 недели.",
+       "en": "Swelling and bruising are most marked in the donor areas; the breasts may be tender and slightly enlarged by swelling. Sleeping on the back, a soft bra and a compression garment over the donor areas are recommended. Patients often return to light work after one to two weeks."
+      }
+     },
+     {
+      "title": {
+       "uk": "1–3 місяці",
+       "ru": "1–3 месяца",
+       "en": "One to Three Months"
+      },
+      "description": {
+       "uk": "Набряк поступово спадає, і частина пересадженого жиру розсмоктується. Фізичні навантаження відновлюють поступово, з дозволу лікаря, уникаючи тиску на груди.",
+       "ru": "Отёк постепенно уходит, и часть пересаженного жира рассасывается. Физические нагрузки восстанавливают постепенно, с разрешения врача, избегая давления на грудь.",
+       "en": "Swelling gradually settles and part of the transferred fat is absorbed. Physical activity is resumed gradually, with the doctor's approval, avoiding pressure on the breasts."
+      }
+     },
+     {
+      "title": {
+       "uk": "3–6 місяців: оцінка результату",
+       "ru": "3–6 месяцев: оценка результата",
+       "en": "Three to Six Months: Assessing the Result"
+      },
+      "description": {
+       "uk": "Об'єм стабілізується, і хірург оцінює остаточну форму. На цьому етапі обговорюють, чи потрібен повторний ліпофілінг для додаткового об'єму або вирівнювання.",
+       "ru": "Объём стабилизируется, и хирург оценивает окончательную форму. На этом этапе обсуждают, нужен ли повторный липофилинг для дополнительного объёма или выравнивания.",
+       "en": "The volume stabilises and the surgeon assesses the final shape. At this stage, the need for a second session to add volume or even out the result is discussed."
+      }
+     },
+     {
+      "title": {
+       "uk": "Контрольна візуалізація",
+       "ru": "Контрольная визуализация",
+       "en": "Follow-Up Imaging"
+      },
+      "description": {
+       "uk": "Через кілька місяців після операції рекомендують контрольне УЗД, а далі — регулярне обстеження за віковим графіком. Пересаджений жир може утворювати олійні кісти та кальцинати, тому радіолога завжди варто повідомляти про перенесений ліпофілінг.",
+       "ru": "Через несколько месяцев после операции рекомендуют контрольное УЗИ, а далее — регулярное обследование по возрастному графику. Пересаженный жир может образовывать масляные кисты и кальцинаты, поэтому радиолога всегда стоит сообщать о перенесённом липофилинге.",
+       "en": "A follow-up ultrasound is recommended a few months after surgery, followed by regular imaging according to the age-appropriate schedule. Transferred fat can form oil cysts and calcifications, so the radiologist should always be told about previous lipofilling."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {
+     "uk": "Ліпофілінг грудей, як і будь-яке хірургічне втручання, має ризики. Серед них — набряк і гематоми, інфекції, нерівності контуру в донорських зонах, асиметрія, олійні кісти, ділянки жирового некрозу та кальцинати, які потребують диференціації під час обстеження, а також розсмоктування більшої частини об'єму, ніж очікувалося. Усі суттєві ризики обговорюються до операції.",
+     "ru": "Липофилинг груди, как и любое хирургическое вмешательство, имеет риски. Среди них — отёк и гематомы, инфекции, неровности контура в донорских зонах, асимметрия, масляные кисты, участки жирового некроза и кальцинаты, требующие дифференциации при обследовании, а также рассасывание большей части объёма, чем ожидалось. Все существенные риски обсуждаются до операции.",
+     "en": "Breast lipofilling, like any surgical procedure, carries risks. These include swelling and haematoma, infection, contour irregularities in the donor areas, asymmetry, oil cysts, areas of fat necrosis and calcifications that need to be distinguished on imaging, and absorption of more volume than expected. All material risks are discussed before the operation."
+    }
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "info",
+    "body": {
+     "uk": "Ліпофілінг грудей планується лише після обстеження молочних залоз. На консультації пластичний хірург оцінює запаси жиру, стан шкіри та форму грудей, пояснює реалістичне збільшення й порівнює ліпофілінг з імплантатами та підтяжкою. Остаточне рішення ухвалюється після обстеження.",
+     "ru": "Липофилинг груди планируется только после обследования молочных желёз. На консультации пластический хирург оценивает запасы жира, состояние кожи и форму груди, объясняет реалистичное увеличение и сравнивает липофилинг с имплантами и подтяжкой. Окончательное решение принимается после обследования.",
+     "en": "Breast lipofilling is planned only after breast imaging. At the consultation the plastic surgeon assesses fat reserves, skin quality and breast shape, explains the realistic increase and compares lipofilling with implants and a lift. The final decision is made after assessment."
+    }
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {
+    "uk": "На скільки можна збільшити груди власним жиром?",
+    "ru": "Насколько можно увеличить грудь собственным жиром?",
+    "en": "How Much Can the Breasts Be Enlarged with Fat?"
+   },
+   "answer": {
+    "uk": "Збільшення помірне: за один етап зазвичай у межах половини — одного розміру з урахуванням розсмоктування частини жиру. Конкретний прогноз залежить від запасів жиру та еластичності шкіри і обговорюється на консультації.",
+    "ru": "Увеличение умеренное: за один этап обычно в пределах половины — одного размера с учётом рассасывания части жира. Конкретный прогноз зависит от запасов жира и эластичности кожи и обсуждается на консультации.",
+    "en": "The increase is moderate: usually about half to one cup size per session, allowing for partial absorption. The specific forecast depends on fat reserves and skin elasticity and is discussed at the consultation."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи потрібна повторна процедура?",
+    "ru": "Нужна ли повторная процедура?",
+    "en": "Is a Second Session Needed?"
+   },
+   "answer": {
+    "uk": "Не завжди. Якщо після стабілізації результату хочеться більшого об'єму або кращої симетрії, повторний ліпофілінг можливий — зазвичай не раніше ніж через кілька місяців.",
+    "ru": "Не всегда. Если после стабилизации результата хочется большего объёма или лучшей симметрии, повторный липофилинг возможен — обычно не ранее чем через несколько месяцев.",
+    "en": "Not always. If more volume or better symmetry is wanted once the result has stabilised, a further session is possible — usually no sooner than several months later."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи заважає ліпофілінг обстеженню молочних залоз?",
+    "ru": "Мешает ли липофилинг обследованию молочных желёз?",
+    "en": "Does Lipofilling Interfere with Breast Screening?"
+   },
+   "answer": {
+    "uk": "Пересаджений жир може утворювати олійні кісти та кальцинати, видимі на знімках. Досвідчений радіолог зазвичай відрізняє їх від інших змін, особливо якщо знає про операцію та має вихідні знімки. Тому обстеження до операції та контроль після неї обов'язкові.",
+    "ru": "Пересаженный жир может образовывать масляные кисты и кальцинаты, видимые на снимках. Опытный радиолог обычно отличает их от других изменений, особенно если знает об операции и имеет исходные снимки. Поэтому обследование до операции и контроль после неё обязательны.",
+    "en": "Transferred fat can form oil cysts and calcifications that show on imaging. An experienced radiologist can usually distinguish them from other changes, particularly if they know about the operation and have baseline images. Imaging before surgery and follow-up afterwards are therefore essential."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи можна зробити ліпофілінг, якщо я худа?",
+    "ru": "Можно ли сделать липофилинг, если я худая?",
+    "en": "Can I Have Lipofilling If I Am Slim?"
+   },
+   "answer": {
+    "uk": "Для ліпофілінгу потрібна достатня кількість жиру в донорських зонах. За малих запасів можливе лише невелике збільшення, і хірург може запропонувати імплантати або комбінований підхід.",
+    "ru": "Для липофилинга нужно достаточное количество жира в донорских зонах. При малых запасах возможно лишь небольшое увеличение, и хирург может предложить импланты или комбинированный подход.",
+    "en": "Lipofilling needs enough fat in the donor areas. With little fat, only a small increase is possible, and the surgeon may suggest implants or a combined approach."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи підтягне ліпофілінг опущені груди?",
+    "ru": "Подтянет ли липофилинг опущенную грудь?",
+    "en": "Will Lipofilling Lift Sagging Breasts?"
+   },
+   "answer": {
+    "uk": "Ні. Ліпофілінг додає об'єм і може трохи покращити наповненість верхнього полюса, але не змінює положення ареоли та не прибирає надлишок шкіри. За вираженого опущення потрібна підтяжка грудей.",
+    "ru": "Нет. Липофилинг добавляет объём и может немного улучшить наполненность верхнего полюса, но не меняет положение ареолы и не убирает избыток кожи. При выраженном опущении нужна подтяжка груди.",
+    "en": "No. Lipofilling adds volume and can slightly improve upper-pole fullness, but it does not reposition the areola or remove excess skin. Marked sagging requires a breast lift."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи можна годувати грудьми після ліпофілінгу?",
+    "ru": "Можно ли кормить грудью после липофилинга?",
+    "en": "Is Breastfeeding Possible After Lipofilling?"
+   },
+   "answer": {
+    "uk": "Жир вводять навколо залози, не втручаючись у протоки, тому зазвичай ліпофілінг не розглядають як перешкоду для годування. Водночас вагітність і лактація змінюють груди, тому операцію доцільно планувати після їх завершення.",
+    "ru": "Жир вводят вокруг железы, не затрагивая протоки, поэтому обычно липофилинг не рассматривают как препятствие для кормления. Вместе с тем беременность и лактация меняют грудь, поэтому операцию целесообразно планировать после их завершения.",
+    "en": "Fat is placed around the gland without involving the ducts, so lipofilling is not generally regarded as an obstacle to breastfeeding. Pregnancy and lactation do change the breasts, however, so it is sensible to plan surgery once they are over."
+   }
+  },
+  {
+   "question": {
+    "uk": "Чи боляче відновлюватися?",
+    "ru": "Больно ли восстанавливаться?",
+    "en": "Is the Recovery Painful?"
+   },
+   "answer": {
+    "uk": "Операція проводиться під анестезією. Найбільший дискомфорт після неї зазвичай відчувається в донорських зонах, а не в грудях. Він поступово зменшується протягом 1–2 тижнів і контролюється знеболенням.",
+    "ru": "Операция проводится под анестезией. Наибольший дискомфорт после неё обычно ощущается в донорских зонах, а не в груди. Он постепенно уменьшается в течение 1–2 недель и контролируется обезболиванием.",
+    "en": "The operation is performed under anaesthesia. Afterwards, most discomfort is usually felt in the donor areas rather than the breasts. It eases over one to two weeks and is managed with pain relief."
+   }
+  },
+  {
+   "question": {
+    "uk": "Як довго зберігається результат?",
+    "ru": "Как долго сохраняется результат?",
+    "en": "How Long Does the Result Last?"
+   },
+   "answer": {
+    "uk": "Жир, що прижився за перші місяці, зазвичай залишається надовго і поводиться як власна тканина. Водночас груди змінюються з віком, після вагітності та коливань ваги, і ці процеси ліпофілінг не зупиняє.",
+    "ru": "Жир, прижившийся за первые месяцы, обычно остаётся надолго и ведёт себя как собственная ткань. При этом грудь меняется с возрастом, после беременности и колебаний веса, и эти процессы липофилинг не останавливает.",
+    "en": "Fat that has taken within the first months usually remains long term and behaves like the patient's own tissue. The breasts still change with age, pregnancy and weight fluctuation, and lipofilling does not stop these processes."
+   }
+  },
+  {
+   "question": {
+    "uk": "Скільки коштує ліпофілінг грудей у Дніпрі?",
+    "ru": "Сколько стоит липофилинг груди в Днепре?",
+    "en": "How Much Does Breast Lipofilling Cost in Dnipro?"
+   },
+   "answer": {
+    "uk": "Вартість залежить від кількості донорських зон, обсягу пересадженого жиру, поєднання з іншими втручаннями, виду анестезії та обстежень. Точний кошторис формується після консультації пластичного хірурга.",
+    "ru": "Стоимость зависит от количества донорских зон, объёма пересаженного жира, сочетания с другими вмешательствами, вида анестезии и обследований. Точная смета формируется после консультации пластического хирурга.",
+    "en": "The cost depends on the number of donor areas, the volume of fat transferred, any combined procedures, the anaesthesia and the investigations. An exact estimate is prepared after a consultation with the plastic surgeon."
+   }
+  }
+ ]
+}

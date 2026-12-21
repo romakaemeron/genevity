@@ -53,6 +53,9 @@ export interface DoctorReview {
   rating: number;
   reviewText: string;
   reviewedAt: string;
+  /** Page of the service the review is about (via doctor_reviews.service_id),
+   *  so the procedure tag can link to it. Absent on service-page reviews. */
+  serviceHref?: string | null;
 }
 
 /** A review shown on a service page — a DoctorReview plus the doctor who
@@ -437,6 +440,9 @@ export interface ServiceData {
   /** Drafts awaiting review are served `noindex, nofollow` and kept out of
    *  the sitemap until an editor clears the flag in /admin. */
   seoNoindex?: boolean;
+  /** Long-form SEO copy supplied by the agency (task 3), rendered as the
+   *  `seoText` block. Per-locale only — never falls back to Ukrainian. */
+  seoText?: { heading: string | null; body: string } | null;
   sections: ContentSection[];
   faq: FaqItemData[];
   relatedDoctors: DoctorItem[];

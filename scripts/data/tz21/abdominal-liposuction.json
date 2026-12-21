@@ -1,0 +1,624 @@
+{
+  "slug": "abdominal-liposuction",
+  "related": [
+    "liposuction",
+    "abdominoplasty",
+    "diastasis-correction",
+    "flank-liposuction"
+  ],
+  "h1": {
+    "uk": "Ліпосакція живота в Дніпрі",
+    "ru": "Липосакция живота в Днепре",
+    "en": "Abdominal liposuction in Dnipro"
+  },
+  "title": {
+    "uk": "Ліпосакція живота",
+    "ru": "Липосакция живота",
+    "en": "Abdominal liposuction"
+  },
+  "summary": {
+    "uk": "Ліпосакція живота в GENEVITY — хірургічне видалення підшкірного жиру над пупком, під ним і по середній лінії, який зберігається попри стабільну вагу. Операція підходить, коли шкіра живота пружна, а м'язи передньої черевної стінки не розійшлися. Надлишок шкіри та діастаз вона не виправляє — для цього існують інші втручання.",
+    "ru": "Липосакция живота в GENEVITY — хирургическое удаление подкожного жира над пупком, под ним и по средней линии, который сохраняется при стабильном весе. Операция подходит, когда кожа живота упругая, а мышцы передней брюшной стенки не разошлись. Избыток кожи и диастаз она не устраняет — для этого существуют другие вмешательства.",
+    "en": "Abdominal liposuction at GENEVITY is the surgical removal of subcutaneous fat above and below the navel and along the midline that persists despite a stable weight. It suits patients whose abdominal skin is still firm and whose abdominal wall muscles have not separated. It does not correct excess skin or diastasis — other operations exist for that."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке ліпосакція живота і кому вона підходить",
+          "ru": "Что такое липосакция живота и кому она подходит",
+          "en": "What abdominal liposuction is and who it suits"
+        },
+        "body": {
+          "uk": "Живіт — одна з зон, де жир відкладається найнаполегливіше. Навіть за нормальної ваги нижня частина живота нерідко зберігає «валик», а над пупком з'являється м'яка округлість, яку не змінюють ні тренування на прес, ні дієта.\n\n**Ліпосакція живота** видаляє саме цей підшкірний шар. Через кілька проколів довжиною в кілька міліметрів — зазвичай у пупку та в лінії білизни — хірург канюлею рівномірно зменшує товщину жиру й моделює плавний перехід від живота до талії.\n\nНайкраще операція підходить людям зі стабільною вагою, пружною шкірою та без вираженого розходження прямих м'язів живота. Часто це жінки, які давно відновилися після пологів, і чоловіки з локальним відкладенням жиру внизу живота.",
+          "ru": "Живот — одна из зон, где жир откладывается наиболее упорно. Даже при нормальном весе нижняя часть живота часто сохраняет «валик», а над пупком появляется мягкая округлость, на которую не влияют ни упражнения на пресс, ни диета.\n\n**Липосакция живота** удаляет именно этот подкожный слой. Через несколько проколов длиной в несколько миллиметров — обычно в пупке и по линии белья — хирург канюлей равномерно уменьшает толщину жира и формирует плавный переход от живота к талии.\n\nЛучше всего операция подходит людям со стабильным весом, упругой кожей и без выраженного расхождения прямых мышц живота. Чаще всего это женщины, которые давно восстановились после родов, и мужчины с локальными отложениями жира внизу живота.",
+          "en": "The abdomen is one of the areas where fat is most stubborn. Even at a normal weight, the lower abdomen often keeps a soft roll, and a rounded fullness can appear above the navel that neither core training nor diet will shift.\n\n**Abdominal liposuction** removes exactly this subcutaneous layer. Through a few incisions only millimetres long — usually in the navel and along the underwear line — the surgeon uses a cannula to reduce the fat evenly and shape a smooth transition from the abdomen to the waist.\n\nThe operation is best suited to people with a stable weight, firm skin and no marked separation of the rectus muscles. Typically these are women who recovered from pregnancy some time ago, and men with a localised fat deposit in the lower abdomen."
+        },
+        "calloutBody": {
+          "uk": "Ліпосакція живота змінює товщину жирового шару, але не скорочує розтягнуту шкіру, не зшиває м'язи й не прибирає розтяжки. Якщо після пологів або схуднення шкіра провисає складкою, хірург запропонує розглянути абдомінопластику.",
+          "ru": "Липосакция живота меняет толщину жирового слоя, но не сокращает растянутую кожу, не сшивает мышцы и не убирает растяжки. Если после родов или похудения кожа нависает складкой, хирург предложит рассмотреть абдоминопластику.",
+          "en": "Abdominal liposuction changes the thickness of the fat layer, but it does not tighten stretched skin, repair the muscles or remove stretch marks. If the skin hangs in a fold after pregnancy or weight loss, the surgeon will suggest considering an abdominoplasty."
+        }
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Підшкірний і вісцеральний жир: що можна видалити з живота",
+          "ru": "Подкожный и висцеральный жир: что можно удалить с живота",
+          "en": "Subcutaneous and visceral fat: what can be removed from the abdomen"
+        },
+        "body": {
+          "uk": "Об'єм живота складається з двох різних видів жиру. **Підшкірний** лежить між шкірою та м'язами — його можна захопити пальцями в складку, і саме з ним працює ліпосакція. **Вісцеральний** розташований глибше, за м'язовою стінкою, навколо внутрішніх органів. Його неможливо видалити ліпосакцією, і саме він робить живіт щільним і «твердим» на дотик.\n\nНа консультації хірург оцінює співвідношення цих шарів: просить напружити прес, захоплює складку шкіри з жиром у кількох точках, за потреби призначає УЗД передньої черевної стінки. Якщо основну частину об'єму дає вісцеральний жир, операція помітно не змінить силует — тут ефективніші зміни харчування, фізична активність і, за показаннями, обстеження в ендокринолога.\n\nПід час огляду також перевіряють, чи немає пупкової грижі або грижі білої лінії. Їх виявлення змінює план: грижу не можна залишати без уваги, а ліпосакція в цій зоні без попередньої оцінки може бути небезпечною.",
+          "ru": "Объём живота формируют два разных вида жира. **Подкожный** лежит между кожей и мышцами — его можно захватить пальцами в складку, и именно с ним работает липосакция. **Висцеральный** расположен глубже, за мышечной стенкой, вокруг внутренних органов. Его невозможно удалить липосакцией, и именно он делает живот плотным и «твёрдым» на ощупь.\n\nНа консультации хирург оценивает соотношение этих слоёв: просит напрячь пресс, захватывает кожно-жировую складку в нескольких точках, при необходимости назначает УЗИ передней брюшной стенки. Если основную часть объёма даёт висцеральный жир, операция заметно не изменит силуэт — здесь эффективнее изменения питания, физическая активность и, по показаниям, обследование у эндокринолога.\n\nПри осмотре также проверяют, нет ли пупочной грыжи или грыжи белой линии. Их обнаружение меняет план: грыжу нельзя оставлять без внимания, а липосакция в этой зоне без предварительной оценки может быть опасной.",
+          "en": "Abdominal volume is made up of two different kinds of fat. **Subcutaneous** fat lies between the skin and the muscles — you can pinch it into a fold, and this is the fat liposuction treats. **Visceral** fat lies deeper, behind the muscle wall and around the internal organs. Liposuction cannot remove it, and it is what makes the abdomen feel firm and hard to the touch.\n\nAt the consultation the surgeon assesses the balance between these layers: they ask you to tense your abdominal muscles, pinch the skin and fat at several points and, if needed, order an ultrasound of the abdominal wall. If most of the volume comes from visceral fat, the operation will not change the silhouette much — diet, physical activity and, where indicated, an endocrinology assessment are more effective here.\n\nThe examination also checks for an umbilical hernia or a hernia of the linea alba. Finding one changes the plan: a hernia should not be left unaddressed, and liposuction in this area without a prior assessment can be unsafe."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Показання до ліпосакції живота",
+          "ru": "Показания к липосакции живота",
+          "en": "Indications for abdominal liposuction"
+        },
+        "indications": [
+          {
+            "uk": "Локальний жир над пупком або внизу живота, стійкий до дієти й тренувань.",
+            "ru": "Локальные отложения жира над пупком или внизу живота, устойчивые к диете и тренировкам.",
+            "en": "Localised fat above the navel or in the lower abdomen that resists diet and exercise."
+          },
+          {
+            "uk": "«Валик» у нижній частині живота за стабільної нормальної ваги.",
+            "ru": "«Валик» в нижней части живота при стабильном нормальном весе.",
+            "en": "A lower-abdominal roll at a stable, normal weight."
+          },
+          {
+            "uk": "Пружна шкіра без вираженого надлишку та провисання.",
+            "ru": "Упругая кожа без выраженного избытка и нависания.",
+            "en": "Firm skin without significant excess or overhang."
+          },
+          {
+            "uk": "Нечіткий перехід від живота до талії та боків.",
+            "ru": "Нечёткий переход от живота к талии и бокам.",
+            "en": "A poorly defined transition from the abdomen to the waist and flanks."
+          },
+          {
+            "uk": "Бажання підкреслити рельєф м'язів за тонкого жирового шару.",
+            "ru": "Желание подчеркнуть рельеф мышц при тонком жировом слое.",
+            "en": "A wish to bring out muscle definition where the fat layer is already thin."
+          },
+          {
+            "uk": "Доповнення до абдомінопластики для моделювання контуру.",
+            "ru": "Дополнение к абдоминопластике для моделирования контура.",
+            "en": "An addition to abdominoplasty to refine the contour."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Протипоказання та обмеження",
+          "ru": "Противопоказания и ограничения",
+          "en": "Contraindications and limitations"
+        },
+        "contraindications": [
+          {
+            "uk": "Надлишок шкіри, що звисає складкою, або виражені розтяжки як основна проблема.",
+            "ru": "Избыток кожи, нависающий складкой, или выраженные растяжки как основная проблема.",
+            "en": "Excess skin hanging in a fold, or prominent stretch marks as the main concern."
+          },
+          {
+            "uk": "Діастаз прямих м'язів живота, що потребує хірургічного відновлення.",
+            "ru": "Диастаз прямых мышц живота, требующий хирургического восстановления.",
+            "en": "Rectus diastasis that requires surgical repair."
+          },
+          {
+            "uk": "Пупкова грижа або грижа білої лінії без попереднього лікування.",
+            "ru": "Пупочная грыжа или грыжа белой линии без предварительного лечения.",
+            "en": "An untreated umbilical hernia or hernia of the linea alba."
+          },
+          {
+            "uk": "Переважання вісцерального жиру в об'ємі живота.",
+            "ru": "Преобладание висцерального жира в объёме живота.",
+            "en": "Visceral fat making up most of the abdominal volume."
+          },
+          {
+            "uk": "Вагітність, грудне вигодовування, нещодавні пологи.",
+            "ru": "Беременность, грудное вскармливание, недавние роды.",
+            "en": "Pregnancy, breastfeeding or a recent delivery."
+          },
+          {
+            "uk": "Нестабільна вага або активне схуднення.",
+            "ru": "Нестабильный вес или активное снижение веса.",
+            "en": "An unstable weight or active weight loss."
+          },
+          {
+            "uk": "Порушення згортання крові, тромбози в анамнезі без підготовки.",
+            "ru": "Нарушения свёртываемости крови, тромбозы в анамнезе без подготовки.",
+            "en": "Clotting disorders, or a history of thrombosis without appropriate preparation."
+          },
+          {
+            "uk": "Гострі інфекції, декомпенсовані хронічні захворювання, неконтрольований діабет.",
+            "ru": "Острые инфекции, декомпенсированные хронические заболевания, неконтролируемый диабет.",
+            "en": "Acute infections, decompensated chronic conditions or uncontrolled diabetes."
+          },
+          {
+            "uk": "Інші обмеження, які лікар визначає після обстеження.",
+            "ru": "Другие ограничения, которые врач определяет после обследования.",
+            "en": "Other limitations identified by the doctor after examination."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить ліпосакція живота",
+          "ru": "Как проходит липосакция живота",
+          "en": "How abdominal liposuction is performed"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Консультація та огляд живота",
+              "ru": "Консультация и осмотр живота",
+              "en": "Consultation and abdominal examination"
+            },
+            "description": {
+              "uk": "Хірург оцінює товщину жиру у верхній і нижній частинах живота, пружність шкіри, наявність розтяжок, рубців після кесаревого розтину чи інших операцій. Окремо перевіряє ширину білої лінії та пупкове кільце. Обговорюєте, чи планується вагітність: вона може змінити результат.",
+              "ru": "Хирург оценивает толщину жира в верхней и нижней частях живота, упругость кожи, наличие растяжек, рубцов после кесарева сечения или других операций. Отдельно проверяет ширину белой линии и пупочное кольцо. Обсуждаете, планируется ли беременность: она может изменить результат.",
+              "en": "The surgeon assesses the fat thickness in the upper and lower abdomen, skin firmness, stretch marks, and any scars from a caesarean section or other surgery. They also check the width of the linea alba and the umbilical ring. You will discuss whether you plan a pregnancy, as it may alter the result."
+            }
+          },
+          {
+            "title": {
+              "uk": "Обстеження та розмітка",
+              "ru": "Обследование и разметка",
+              "en": "Tests and marking"
+            },
+            "description": {
+              "uk": "Перед операцією потрібні аналізи, ЕКГ, консультація анестезіолога, а за показаннями — УЗД черевної стінки. У день операції хірург розмічає зони в положенні стоячи: так видно реальний розподіл жиру, який змінюється, коли людина лягає.",
+              "ru": "Перед операцией нужны анализы, ЭКГ, консультация анестезиолога, а по показаниям — УЗИ брюшной стенки. В день операции хирург размечает зоны в положении стоя: так виден реальный рельеф жира, который меняется, когда человек ложится.",
+              "en": "Before surgery you will need blood tests, an ECG, an anaesthetic assessment and, where indicated, an ultrasound of the abdominal wall. On the day, the surgeon marks the areas while you stand, because the fat distribution changes once you lie down."
+            }
+          },
+          {
+            "title": {
+              "uk": "Анестезія",
+              "ru": "Анестезия",
+              "en": "Anaesthesia"
+            },
+            "description": {
+              "uk": "Ліпосакцію живота найчастіше виконують під загальною анестезією, особливо в поєднанні з боками. За невеликого обсягу можливе місцеве знеболення із седацією. Вид анестезії обирають разом з анестезіологом.",
+              "ru": "Липосакцию живота чаще всего выполняют под общей анестезией, особенно в сочетании с боками. При небольшом объёме возможно местное обезболивание с седацией. Вид анестезии выбирают вместе с анестезиологом.",
+              "en": "Abdominal liposuction is most often performed under general anaesthesia, particularly when combined with the flanks. For a small volume, local anaesthesia with sedation may be an option. The type of anaesthesia is chosen together with the anaesthetist."
+            }
+          },
+          {
+            "title": {
+              "uk": "Операція",
+              "ru": "Операция",
+              "en": "The operation"
+            },
+            "description": {
+              "uk": "Через проколи в пупку та над лобком у тканини вводять розчин, що зменшує кровотечу. Потім хірург віялоподібними рухами канюлі видаляє жир із глибшого шару, залишаючи рівномірний захисний шар під шкірою. Над пупком працюють обережніше: тут шкіра тонша, і надмірне видалення дає нерівності. Тривалість — зазвичай 1–2 години залежно від обсягу.",
+              "ru": "Через проколы в пупке и над лобком в ткани вводят раствор, уменьшающий кровоточивость. Затем хирург веерными движениями канюли удаляет жир из более глубокого слоя, оставляя равномерный защитный слой под кожей. Над пупком работают осторожнее: здесь кожа тоньше, и чрезмерное удаление даёт неровности. Длительность — обычно 1–2 часа в зависимости от объёма.",
+              "en": "Through incisions in the navel and above the pubic area, a solution that reduces bleeding is infiltrated into the tissues. The surgeon then removes fat from the deeper layer with fan-shaped cannula strokes, leaving an even protective layer beneath the skin. The area above the navel is treated more conservatively: the skin there is thinner and over-resection causes irregularities. The operation usually takes 1–2 hours, depending on volume."
+            }
+          },
+          {
+            "title": {
+              "uk": "Компресія та виписка",
+              "ru": "Компрессия и выписка",
+              "en": "Compression and discharge"
+            },
+            "description": {
+              "uk": "Ще в операційній вдягають компресійну білизну з високою посадкою, що повністю охоплює живіт і талію; іноді під неї кладуть м'які прокладки для рівномірного тиску. Після спостереження в стаціонарі, зазвичай до наступного дня, пацієнта виписують з рекомендаціями та графіком оглядів.",
+              "ru": "Ещё в операционной надевают компрессионное бельё с высокой посадкой, полностью охватывающее живот и талию; иногда под него кладут мягкие прокладки для равномерного давления. После наблюдения в стационаре, обычно до следующего дня, пациента выписывают с рекомендациями и графиком осмотров.",
+              "en": "A high-waisted compression garment covering the whole abdomen and waist is put on while you are still in theatre; soft foam pads are sometimes placed underneath for even pressure. After observation in the day unit, usually until the next day, you are discharged with instructions and a follow-up schedule."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "Ліпосакція живота чи інший метод",
+          "ru": "Липосакция живота или другой метод",
+          "en": "Abdominal liposuction or another option"
+        },
+        "intro": {
+          "uk": "Невдоволення животом має різні причини: жир, надлишок шкіри, розходження м'язів або їх поєднання. Від причини залежить, який метод дасть результат, тому порівнюємо чесно.",
+          "ru": "Недовольство животом имеет разные причины: жир, избыток кожи, расхождение мышц или их сочетание. От причины зависит, какой метод даст результат, поэтому сравниваем честно.",
+          "en": "Dissatisfaction with the abdomen has different causes: fat, excess skin, separated muscles or a combination. The cause determines which method will work, so we compare them honestly."
+        },
+        "uniqueHeading": {
+          "uk": "Чим особлива ліпосакція живота",
+          "ru": "Чем особенна липосакция живота",
+          "en": "What sets abdominal liposuction apart"
+        },
+        "unique": [
+          {
+            "uk": "Працює через проколи без довгого рубця внизу живота",
+            "ru": "Работает через проколы без длинного рубца внизу живота",
+            "en": "Uses small incisions with no long lower-abdominal scar"
+          },
+          {
+            "uk": "Зменшує підшкірний жир, стійкий до дієти й тренувань",
+            "ru": "Уменьшает подкожный жир, устойчивый к диете и тренировкам",
+            "en": "Reduces subcutaneous fat that resists diet and exercise"
+          },
+          {
+            "uk": "Дозволяє одночасно змоделювати перехід до талії та боків",
+            "ru": "Позволяет одновременно сформировать переход к талии и бокам",
+            "en": "Allows the transition to the waist and flanks to be shaped at the same time"
+          },
+          {
+            "uk": "Відновлення коротше, ніж після операцій з видаленням шкіри",
+            "ru": "Восстановление короче, чем после операций с удалением кожи",
+            "en": "Recovery is shorter than after operations that remove skin"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з альтернативами",
+          "ru": "Сравнение с альтернативами",
+          "en": "Compared with the alternatives"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Абдомінопластика",
+              "ru": "Абдоминопластика",
+              "en": "Abdominoplasty"
+            },
+            "theirs": {
+              "uk": "Видаляє надлишок шкіри та жиру внизу живота, за потреби зшиває м'язи й переміщує пупок. Залишає рубець у лінії білизни, відновлення довше.",
+              "ru": "Удаляет избыток кожи и жира внизу живота, при необходимости сшивает мышцы и перемещает пупок. Оставляет рубец по линии белья, восстановление дольше.",
+              "en": "Removes excess skin and fat from the lower abdomen, repairs the muscles if needed and repositions the navel. It leaves a scar along the underwear line and recovery takes longer."
+            },
+            "ours": {
+              "uk": "Ліпосакція підходить за пружної шкіри: без довгого рубця, але й без підтяжки. Якщо шкіра звисає, абдомінопластика — правильніший вибір.",
+              "ru": "Липосакция подходит при упругой коже: без длинного рубца, но и без подтяжки. Если кожа нависает, абдоминопластика — более правильный выбор.",
+              "en": "Liposuction suits firm skin: no long scar, but no tightening either. If the skin overhangs, abdominoplasty is the better choice."
+            }
+          },
+          {
+            "name": {
+              "uk": "Корекція діастазу",
+              "ru": "Коррекция диастаза",
+              "en": "Diastasis correction"
+            },
+            "theirs": {
+              "uk": "Відновлює зближення прямих м'язів живота, які розійшлися після вагітності, і зміцнює черевну стінку.",
+              "ru": "Восстанавливает сближение прямых мышц живота, разошедшихся после беременности, и укрепляет брюшную стенку.",
+              "en": "Brings back together the rectus muscles that separated during pregnancy and strengthens the abdominal wall."
+            },
+            "ours": {
+              "uk": "Ліпосакція не впливає на м'язи. Якщо живіт «випинає» через діастаз, видалення жиру цього не прибере — потрібна корекція діастазу, іноді разом з ліпосакцією.",
+              "ru": "Липосакция не влияет на мышцы. Если живот «выпирает» из-за диастаза, удаление жира этого не уберёт — нужна коррекция диастаза, иногда вместе с липосакцией.",
+              "en": "Liposuction does not affect the muscles. If the abdomen bulges because of diastasis, removing fat will not fix it — diastasis correction is needed, sometimes combined with liposuction."
+            }
+          },
+          {
+            "name": {
+              "uk": "Апаратні методи корекції фігури",
+              "ru": "Аппаратные методы коррекции фигуры",
+              "en": "Non-surgical body contouring devices"
+            },
+            "theirs": {
+              "uk": "Без розрізів і з мінімальним відновленням, але потребують курсу процедур і дають помірне зменшення жиру.",
+              "ru": "Без разрезов и с минимальным восстановлением, но требуют курса процедур и дают умеренное уменьшение жира.",
+              "en": "No incisions and minimal downtime, but they require a course of sessions and produce a moderate fat reduction."
+            },
+            "ours": {
+              "uk": "Ліпосакція дає більш виражений результат за одне втручання. За тонкого жирового шару апаратні методи можуть бути розумнішим вибором.",
+              "ru": "Липосакция даёт более выраженный результат за одно вмешательство. При тонком жировом слое аппаратные методы могут быть разумнее.",
+              "en": "Liposuction gives a more pronounced result in a single procedure. Where the fat layer is thin, devices may be the more sensible choice."
+            }
+          },
+          {
+            "name": {
+              "uk": "Харчування та тренування",
+              "ru": "Питание и тренировки",
+              "en": "Diet and exercise"
+            },
+            "theirs": {
+              "uk": "Зменшують загальну масу тіла та вісцеральний жир, покращують тонус м'язів. Локальний «валик» унизу живота часто зберігається.",
+              "ru": "Снижают общую массу тела и висцеральный жир, улучшают тонус мышц. Локальный «валик» внизу живота часто сохраняется.",
+              "en": "Reduce overall body weight and visceral fat and improve muscle tone. A localised lower-abdominal roll often remains."
+            },
+            "ours": {
+              "uk": "Ліпосакція не замінює схуднення, а працює з тим, що лишилося за стабільної ваги. Активний спосіб життя допомагає зберегти результат.",
+              "ru": "Липосакция не заменяет похудение, а работает с тем, что осталось при стабильном весе. Активный образ жизни помогает сохранить результат.",
+              "en": "Liposuction does not replace weight loss; it addresses what remains at a stable weight. An active lifestyle helps maintain the result."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Нерідко найкращий результат дає поєднання методів, наприклад ліпосакція боків разом з абдомінопластикою. План складає хірург після огляду.",
+          "ru": "Нередко лучший результат даёт сочетание методов, например липосакция боков вместе с абдоминопластикой. План составляет хирург после осмотра.",
+          "en": "Often the best result comes from combining methods, such as flank liposuction together with an abdominoplasty. The surgeon draws up the plan after the examination."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що впливає на результат ліпосакції живота",
+          "ru": "Что влияет на результат липосакции живота",
+          "en": "What affects the result of abdominal liposuction"
+        },
+        "items": [
+          {
+            "uk": "**Еластичність шкіри** — чим пружніша шкіра, тим краще вона скорочується після видалення об'єму.",
+            "ru": "**Эластичность кожи** — чем упруже кожа, тем лучше она сокращается после удаления объёма.",
+            "en": "**Skin elasticity** — the firmer the skin, the better it contracts once the volume has been removed."
+          },
+          {
+            "uk": "**Частка вісцерального жиру** — його ліпосакція не видаляє, тому за переважання глибокого жиру зміни будуть скромнішими.",
+            "ru": "**Доля висцерального жира** — его липосакция не удаляет, поэтому при преобладании глубокого жира изменения будут скромнее.",
+            "en": "**The proportion of visceral fat** — liposuction does not remove it, so where deep fat predominates the change will be more modest."
+          },
+          {
+            "uk": "**Стан м'язів** — за діастазу живіт може залишатися опуклим навіть після видалення жиру.",
+            "ru": "**Состояние мышц** — при диастазе живот может оставаться выпуклым даже после удаления жира.",
+            "en": "**Muscle condition** — with diastasis the abdomen may still bulge after fat removal."
+          },
+          {
+            "uk": "**Рубці після операцій** — рубець після кесаревого розтину може фіксувати тканини й утворювати «сходинку».",
+            "ru": "**Рубцы после операций** — рубец после кесарева сечения может фиксировать ткани и образовывать «ступеньку».",
+            "en": "**Previous surgical scars** — a caesarean scar can tether the tissues and create a step."
+          },
+          {
+            "uk": "**Поєднання з боками** — оброблений окремо живіт на тлі повних боків може виглядати непропорційно.",
+            "ru": "**Сочетание с боками** — обработанный отдельно живот на фоне полных боков может выглядеть непропорционально.",
+            "en": "**Treating the flanks as well** — an abdomen treated on its own can look out of proportion next to full flanks."
+          },
+          {
+            "uk": "**Носіння компресії та стабільна вага** після операції.",
+            "ru": "**Ношение компрессии и стабильный вес** после операции.",
+            "en": "**Wearing compression and keeping a stable weight** after surgery."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Відновлення після ліпосакції живота",
+          "ru": "Восстановление после липосакции живота",
+          "en": "Recovery after abdominal liposuction"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Перші 3–5 днів",
+              "ru": "Первые 3–5 дней",
+              "en": "Days 1–5"
+            },
+            "description": {
+              "uk": "Живіт набряклий і чутливий, біль контролюється призначеними препаратами. З проколів може виділятися рідина — це очікувано в перші дні. Ходити потрібно вже в день операції: це знижує ризик тромбозу. Компресію знімають лише для душу, коли лікар дозволить.",
+              "ru": "Живот отёчный и чувствительный, боль контролируется назначенными препаратами. Из проколов может выделяться жидкость — это ожидаемо в первые дни. Ходить нужно уже в день операции: это снижает риск тромбоза. Компрессию снимают только для душа, когда врач разрешит.",
+              "en": "The abdomen is swollen and tender, and pain is managed with prescribed medication. Fluid may leak from the incisions — this is expected in the first days. You should walk on the day of surgery to lower the risk of thrombosis. Compression is removed only to shower, once the doctor allows it."
+            }
+          },
+          {
+            "title": {
+              "uk": "1–2 тижні",
+              "ru": "1–2 недели",
+              "en": "Weeks 1–2"
+            },
+            "description": {
+              "uk": "Більшість пацієнтів повертаються до сидячої роботи приблизно через тиждень. Синці поступово світлішають, з'являються ущільнення під шкірою — вони розсмоктуються протягом кількох тижнів. Нахили й підйом тяжкого поки обмежені.",
+              "ru": "Большинство пациентов возвращаются к сидячей работе примерно через неделю. Синяки постепенно светлеют, под кожей появляются уплотнения — они рассасываются в течение нескольких недель. Наклоны и подъём тяжестей пока ограничены.",
+              "en": "Most patients return to desk work after about a week. Bruising gradually fades, and firm areas may form under the skin — these soften over several weeks. Bending and heavy lifting are still restricted."
+            }
+          },
+          {
+            "title": {
+              "uk": "3–6 тижнів",
+              "ru": "3–6 недель",
+              "en": "Weeks 3–6"
+            },
+            "description": {
+              "uk": "Компресійну білизну зазвичай носять 4–6 тижнів — точний термін визначає хірург. Поступово повертаються легкі тренування; навантаження на прес — пізніше й лише після дозволу лікаря.",
+              "ru": "Компрессионное бельё обычно носят 4–6 недель — точный срок определяет хирург. Постепенно возвращаются лёгкие тренировки; нагрузки на пресс — позже и только после разрешения врача.",
+              "en": "The compression garment is usually worn for 4–6 weeks; the surgeon sets the exact period. Light exercise is gradually reintroduced; abdominal training comes later and only with the doctor's approval."
+            }
+          },
+          {
+            "title": {
+              "uk": "3–6 місяців",
+              "ru": "3–6 месяцев",
+              "en": "Months 3–6"
+            },
+            "description": {
+              "uk": "Залишковий набряк унизу живота спадає найдовше. Остаточний контур оцінюють зазвичай не раніше ніж через 3–6 місяців. Чутливість шкіри, якщо вона змінилася, як правило, поступово відновлюється.",
+              "ru": "Остаточный отёк внизу живота спадает дольше всего. Окончательный контур оценивают обычно не раньше чем через 3–6 месяцев. Чувствительность кожи, если она изменилась, как правило, постепенно восстанавливается.",
+              "en": "Residual swelling in the lower abdomen takes longest to settle. The final contour is usually assessed no earlier than 3–6 months. Any change in skin sensation generally recovers gradually."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Ризики, які обговорюємо на консультації",
+          "ru": "Риски, которые обсуждаем на консультации",
+          "en": "Risks we discuss at the consultation"
+        },
+        "items": [
+          {
+            "uk": "Серома — скупчення рідини внизу живота, яке іноді потребує пункції.",
+            "ru": "Серома — скопление жидкости внизу живота, которое иногда требует пункции.",
+            "en": "Seroma — a collection of fluid in the lower abdomen that sometimes needs draining."
+          },
+          {
+            "uk": "Нерівності контуру, особливо над пупком, де шкіра тонша.",
+            "ru": "Неровности контура, особенно над пупком, где кожа тоньше.",
+            "en": "Contour irregularities, particularly above the navel where the skin is thinner."
+          },
+          {
+            "uk": "Тривалий набряк і ущільнення тканин.",
+            "ru": "Длительный отёк и уплотнения тканей.",
+            "en": "Prolonged swelling and firm areas in the tissues."
+          },
+          {
+            "uk": "Тимчасові зміни чутливості шкіри живота.",
+            "ru": "Временные изменения чувствительности кожи живота.",
+            "en": "Temporary changes in abdominal skin sensation."
+          },
+          {
+            "uk": "Гематоми, інфекція, пігментація в місцях проколів.",
+            "ru": "Гематомы, инфекция, пигментация в местах проколов.",
+            "en": "Haematoma, infection and pigmentation at the incision sites."
+          },
+          {
+            "uk": "Тромботичні ускладнення — для їх профілактики важлива рання активність.",
+            "ru": "Тромботические осложнения — для их профилактики важна ранняя активность.",
+            "en": "Thrombotic complications — early mobility is important to prevent them."
+          },
+          {
+            "uk": "Рідко — пошкодження черевної стінки, тому важливо заздалегідь виключити грижу.",
+            "ru": "Редко — повреждение брюшной стенки, поэтому важно заранее исключить грыжу.",
+            "en": "Rarely, injury to the abdominal wall, which is why a hernia must be ruled out beforehand."
+          },
+          {
+            "uk": "Асиметрія або потреба в повторній корекції.",
+            "ru": "Асимметрия или необходимость повторной коррекции.",
+            "en": "Asymmetry or the need for revision surgery."
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "Перший крок — консультація пластичного хірурга в GENEVITY. Лікар визначить, що формує об'єм вашого живота — жир, шкіра чи м'язи, — і чесно скаже, чи дасть ліпосакція той результат, на який ви розраховуєте, або варто розглянути інший метод.",
+          "ru": "Первый шаг — консультация пластического хирурга в GENEVITY. Врач определит, что формирует объём вашего живота — жир, кожа или мышцы, — и честно скажет, даст ли липосакция тот результат, на который вы рассчитываете, или стоит рассмотреть другой метод.",
+          "en": "The first step is a consultation with a plastic surgeon at GENEVITY. The doctor will work out what creates your abdominal volume — fat, skin or muscle — and tell you honestly whether liposuction will give the result you are hoping for, or whether another method is worth considering."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує ліпосакція живота в Дніпрі?",
+        "ru": "Сколько стоит липосакция живота в Днепре?",
+        "en": "How much does abdominal liposuction cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість залежить від площі та кількості зон (лише живіт чи разом з боками), обсягу жиру, виду анестезії, переліку обстежень і тривалості перебування в стаціонарі. Точну вартість хірург визначає після консультації та огляду.",
+        "ru": "Стоимость зависит от площади и количества зон (только живот или вместе с боками), объёма жира, вида анестезии, перечня обследований и длительности пребывания в стационаре. Точную стоимость хирург определяет после консультации и осмотра.",
+        "en": "The cost depends on the size and number of areas (the abdomen alone or with the flanks), the volume of fat, the type of anaesthesia, the tests required and the length of the hospital stay. The surgeon sets the exact cost after the consultation and examination."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи прибере ліпосакція живіт після пологів?",
+        "ru": "Уберёт ли липосакция живот после родов?",
+        "en": "Will liposuction get rid of my post-pregnancy tummy?"
+      },
+      "answer": {
+        "uk": "Лише якщо причина — жир, а шкіра та м'язи відновилися. Після вагітності часто залишаються розтягнута шкіра й діастаз, на які ліпосакція не впливає. Тоді розглядають абдомінопластику або корекцію діастазу. Операцію зазвичай планують не раніше ніж через кілька місяців після завершення грудного вигодовування.",
+        "ru": "Только если причина — жир, а кожа и мышцы восстановились. После беременности часто остаются растянутая кожа и диастаз, на которые липосакция не влияет. Тогда рассматривают абдоминопластику или коррекцию диастаза. Операцию обычно планируют не раньше чем через несколько месяцев после окончания грудного вскармливания.",
+        "en": "Only if the cause is fat and the skin and muscles have recovered. After pregnancy, stretched skin and diastasis often remain, and liposuction does not affect them. In that case abdominoplasty or diastasis correction is considered. Surgery is usually planned no earlier than several months after breastfeeding ends."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи буде боляче?",
+        "ru": "Будет ли больно?",
+        "en": "Will it hurt?"
+      },
+      "answer": {
+        "uk": "Під час операції ви не відчуваєте болю завдяки анестезії. Після неї живіт болить приблизно як після інтенсивного тренування на прес, особливо під час вставання з ліжка. Перші дні дискомфорт контролюють знеболювальними, далі він поступово стихає.",
+        "ru": "Во время операции вы не чувствуете боли благодаря анестезии. После неё живот болит примерно как после интенсивной тренировки пресса, особенно при вставании с кровати. Первые дни дискомфорт контролируют обезболивающими, затем он постепенно стихает.",
+        "en": "You will not feel pain during the operation thanks to the anaesthesia. Afterwards the abdomen feels sore, rather like after an intense core workout, especially when getting out of bed. In the first days the discomfort is managed with painkillers, and it eases gradually."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли можна повернутися до роботи та спорту?",
+        "ru": "Когда можно вернуться к работе и спорту?",
+        "en": "When can I return to work and exercise?"
+      },
+      "answer": {
+        "uk": "До сидячої роботи зазвичай повертаються приблизно через тиждень. Легкі кардіотренування можливі через 3–4 тижні, вправи на прес і силові навантаження — пізніше, за дозволом хірурга.",
+        "ru": "К сидячей работе обычно возвращаются примерно через неделю. Лёгкие кардиотренировки возможны через 3–4 недели, упражнения на пресс и силовые нагрузки — позже, с разрешения хирурга.",
+        "en": "Most people return to desk work after about a week. Light cardio is usually possible after 3–4 weeks; abdominal and strength training come later, with the surgeon's approval."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли буде видно результат?",
+        "ru": "Когда будет виден результат?",
+        "en": "When will I see the result?"
+      },
+      "answer": {
+        "uk": "Перші зміни помітні вже через кілька тижнів, коли спадає основний набряк. Низ живота набрякає найдовше, тому остаточний контур оцінюють через 3–6 місяців.",
+        "ru": "Первые изменения заметны уже через несколько недель, когда спадает основной отёк. Низ живота отекает дольше всего, поэтому окончательный контур оценивают через 3–6 месяцев.",
+        "en": "The first changes are visible after a few weeks, once the main swelling subsides. The lower abdomen stays swollen longest, so the final contour is assessed at 3–6 months."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи залишаються шрами?",
+        "ru": "Остаются ли шрамы?",
+        "en": "Will there be scars?"
+      },
+      "answer": {
+        "uk": "Проколи мають довжину кілька міліметрів і розташовуються в пупку та в лінії білизни. Зазвичай вони стають малопомітними, проте характер загоєння індивідуальний, і повністю безслідний результат гарантувати не можна.",
+        "ru": "Проколы длиной несколько миллиметров располагаются в пупке и по линии белья. Обычно они становятся малозаметными, однако характер заживления индивидуален, и полностью бесследный результат гарантировать нельзя.",
+        "en": "The incisions are a few millimetres long and placed in the navel and along the underwear line. They usually become discreet, but healing varies between people and a completely invisible result cannot be guaranteed."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна після ліпосакції живота вагітніти?",
+        "ru": "Можно ли беременеть после липосакции живота?",
+        "en": "Can I get pregnant after abdominal liposuction?"
+      },
+      "answer": {
+        "uk": "Так, операція не впливає на здатність виносити дитину. Але вагітність розтягує шкіру й м'язи і може змінити отриманий контур. Якщо ви плануєте дітей найближчим часом, це варто обговорити з хірургом до операції.",
+        "ru": "Да, операция не влияет на способность выносить ребёнка. Но беременность растягивает кожу и мышцы и может изменить полученный контур. Если вы планируете детей в ближайшее время, это стоит обсудить с хирургом до операции.",
+        "en": "Yes, the operation does not affect your ability to carry a pregnancy. However, pregnancy stretches the skin and muscles and may change the contour achieved. If you plan to have children soon, discuss this with the surgeon before surgery."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна поєднати ліпосакцію живота з іншими операціями?",
+        "ru": "Можно ли совместить липосакцию живота с другими операциями?",
+        "en": "Can abdominal liposuction be combined with other procedures?"
+      },
+      "answer": {
+        "uk": "Найчастіше живіт поєднують з ліпосакцією боків — так силует виглядає пропорційніше. Також можливе поєднання з абдомінопластикою, корекцією діастазу або операціями на грудях. Обсяг одного втручання обмежують міркування безпеки, тому рішення ухвалює хірург разом з анестезіологом.",
+        "ru": "Чаще всего живот сочетают с липосакцией боков — так силуэт выглядит пропорциональнее. Также возможно сочетание с абдоминопластикой, коррекцией диастаза или операциями на груди. Объём одного вмешательства ограничен соображениями безопасности, поэтому решение принимает хирург вместе с анестезиологом.",
+        "en": "The abdomen is most often combined with flank liposuction, which gives a more balanced silhouette. It can also be combined with abdominoplasty, diastasis correction or breast surgery. Safety limits how much can be done in one operation, so the surgeon decides together with the anaesthetist."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи повернеться жир на живіт?",
+        "ru": "Вернётся ли жир на живот?",
+        "en": "Will the fat come back on my abdomen?"
+      },
+      "answer": {
+        "uk": "Видалені жирові клітини не відновлюються. Однак за набору ваги збільшуються ті, що залишилися, а також жир в інших зонах і вісцеральний жир. Тому результат тривалий лише за стабільної ваги.",
+        "ru": "Удалённые жировые клетки не восстанавливаются. Однако при наборе веса увеличиваются оставшиеся, а также жир в других зонах и висцеральный жир. Поэтому результат долговечен только при стабильном весе.",
+        "en": "The fat cells removed do not regrow. However, if you gain weight, the remaining cells enlarge, as do fat in other areas and visceral fat. The result therefore lasts only with a stable weight."
+      }
+    }
+  ]
+}

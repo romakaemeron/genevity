@@ -6,12 +6,12 @@ import MegaMenuHeader from "@/components/layout/MegaMenuHeader";
 import DoctorProfilePage from "@/components/pages/DoctorProfilePage";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { JsonLdBreadcrumbList } from "@/components/seo/JsonLdBreadcrumbList";
-import { medicalSpecialtyFor } from "@/lib/medical-specialty";
 import { setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
-import { postalAddress } from "@/lib/schema-address";
 
 export const revalidate = 86400;
+
+const EXPERIENCE_WORD: Record<string, string> = { ua: "досвід", ru: "опыт", en: "experience" };
 
 export async function generateStaticParams() {
   const slugs = await getAllDoctorSlugs();
@@ -65,55 +65,36 @@ export default async function DoctorPage({
   const photoUrl = photo
     ? photo.startsWith("http") ? photo : `https://genevity.com.ua${photo}`
     : null;
-  const description = doctor.seoDescription || doctor.bio.slice(0, 200);
-  const specialty = medicalSpecialtyFor(doctor.role); // valid schema.org MedicalSpecialty enum
+  const description = doctor.experience
+    ? `${doctor.role}, ${EXPERIENCE_WORD[locale] ?? EXPERIENCE_WORD.ua} ${doctor.experience}`
+    : doctor.role;
 
-  // Single @graph per Технічне завдання №7: ProfilePage + Person/Physician
-  // (valid medicalSpecialty enum, worksFor → #organization) + MedicalOrganization.
-  const person: Record<string, unknown> = {
-    "@type": ["Person", "Physician"],
-    "@id": `${doctorUrl}#person`,
-    name: doctor.name,
-    description,
-    url: doctorUrl,
-    ...(photoUrl ? { image: photoUrl } : {}),
-    jobTitle: doctor.role,
-    ...(specialty ? { medicalSpecialty: specialty } : {}),
-    worksFor: { "@id": "https://genevity.com.ua/#organization" },
-    ...(doctor.education.length > 0 ? {
-      alumniOf: doctor.education.map((e) => ({ "@type": "EducationalOrganization", name: e.institution })),
-    } : {}),
-    ...(doctor.certifications.length > 0 ? {
-      hasCredential: doctor.certifications.map((c) => ({
-        "@type": "EducationalOccupationalCredential",
-        name: c.title,
-        credentialCategory: "certification",
-        ...(c.issuer ? { recognizedBy: { "@type": "Organization", name: c.issuer } } : {}),
-        ...(c.year ? { dateCreated: String(c.year) } : {}),
-      })),
-    } : {}),
-    ...(doctor.reviews.length > 0 ? {
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: (doctor.reviews.reduce((s, r) => s + r.rating, 0) / doctor.reviews.length).toFixed(1),
-        ratingCount: doctor.reviews.length,
-        bestRating: 5,
-        worstRating: 1,
-      },
-      review: doctor.reviews.map((r) => ({
-        "@type": "Review",
-        reviewBody: r.reviewText,
-        datePublished: r.reviewedAt,
-        author: { "@type": "Person", name: r.reviewerName },
-        reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 },
-      })),
-    } : {}),
-  };
+  // Doctor-page optimisation §7: ProfilePage → Person only.
+  //  - `Person`, not `Physician`: Physician is a MedicalBusiness → LocalBusiness
+  //    subtype, which made Google report a "Local business" on every doctor page.
+  //  - No MedicalOrganization node: the clinic is described once, on the home
+  //    page (#organization); here it is only referenced from worksFor.
+  //  - No AggregateRating / Review: Google shows no stars for Person, and
+  //    self-hosted reviews of the clinic's own staff are not eligible anyway.
+  //    The reviews stay on the page as plain content.
+  const credentials = [
+    ...doctor.education.map((e) => ({
+      "@type": "EducationalOccupationalCredential",
+      name: [e.degree, e.institution].filter(Boolean).join(", "),
+      credentialCategory: "degree",
+      ...(e.year != null && String(e.year).trim() ? { dateCreated: String(e.year) } : {}),
+    })),
+    ...doctor.certifications.map((c) => ({
+      "@type": "EducationalOccupationalCredential",
+      name: c.title,
+      credentialCategory: "certificate",
+      ...(c.issuer ? { recognizedBy: { "@type": "Organization", name: c.issuer } } : {}),
+      ...(c.year ? { dateCreated: String(c.year) } : {}),
+    })),
+  ];
 
-  // ТЗ #15 §1 — each listed publication becomes a CreativeWork authored by the
-  // doctor, so the scientific-activity block is machine-readable and not just
-  // on-page text. Entries without a primary-source URL are still emitted; the
-  // `@id` falls back to a page-scoped fragment so the node stays addressable.
+  // ТЗ #15 §1 — scientific publications stay machine-readable, authored by
+  // the doctor (subjectOf). Entries without a URL get a page-scoped @id.
   const publicationNodes = doctor.publications.map((p, i) => ({
     "@type": p.kind === "profile" ? "WebPage" : "ScholarlyArticle",
     "@id": p.url || `${doctorUrl}#publication-${i + 1}`,
@@ -121,27 +102,32 @@ export default async function DoctorPage({
     ...(p.url ? { url: p.url } : {}),
     ...(p.source ? { isPartOf: { "@type": "Periodical", name: p.source } } : {}),
     ...(/^\d{4}$/.test(p.year) ? { datePublished: p.year } : {}),
-    author: { "@id": `${doctorUrl}#person` },
   }));
 
-  if (publicationNodes.length > 0) {
-    person.subjectOf = publicationNodes.map((n) => ({ "@id": n["@id"] }));
-  }
+  const person: Record<string, unknown> = {
+    "@type": "Person",
+    "@id": `${doctorUrl}#person`,
+    name: doctor.name,
+    url: doctorUrl,
+    jobTitle: doctor.role,
+    ...(photoUrl ? { image: photoUrl } : {}),
+    description,
+    ...(doctor.specialties.length > 0 ? { knowsAbout: doctor.specialties } : {}),
+    ...(doctor.education.length > 0 ? {
+      alumniOf: doctor.education
+        .filter((e) => e.institution)
+        .map((e) => ({ "@type": "EducationalOrganization", name: e.institution })),
+    } : {}),
+    ...(credentials.length > 0 ? { hasCredential: credentials } : {}),
+    ...(publicationNodes.length > 0 ? { subjectOf: publicationNodes } : {}),
+    worksFor: { "@id": "https://genevity.com.ua/#organization" },
+  };
 
   const graph = {
     "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "ProfilePage", url: doctorUrl, mainEntity: { "@id": `${doctorUrl}#person` } },
-      person,
-      ...publicationNodes,
-      {
-        "@type": "MedicalOrganization",
-        "@id": "https://genevity.com.ua/#organization",
-        name: "GENEVITY",
-        url: "https://genevity.com.ua/",
-        address: postalAddress(locale, { region: false }),
-      },
-    ],
+    "@type": "ProfilePage",
+    url: doctorUrl,
+    mainEntity: person,
   };
 
   const localePrefix = locale === "ua" ? "" : `/${locale}`;

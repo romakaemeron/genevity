@@ -53,6 +53,10 @@ interface Page {
   seoNoindex?: boolean;
   /** Sibling slugs for the "Related services" block, in order. */
   related: string[];
+  /** Doctor slugs for the "Doctors" block; defaults to the two plastic surgeons. */
+  doctors?: string[];
+  /** Medical-reviewer doctor slug; defaults to detsyk-dmytro. */
+  reviewer?: string;
   beforeAfter?: BeforeAfter;
   h1: Loc; title: Loc; summary: Loc;
   seoTitle: Loc; seoDescription: Loc;
@@ -73,17 +77,20 @@ async function main(sql: postgres.TransactionSql) {
   const [cat] = await sql`SELECT id FROM service_categories WHERE slug = ${content.categorySlug}`;
   if (!cat) throw new Error(`category "${content.categorySlug}" not found`);
 
-  // Every page is reviewed by the senior plastic surgeon — the E-E-A-T byline
-  // the service template renders under the H1.
-  const [reviewer] = await sql`
-    SELECT id FROM doctors WHERE slug = 'detsyk-dmytro' AND is_published = true
+  // Default byline and doctors: the senior plastic surgeon reviews, both
+  // plastic surgeons perform. A page may override either (ТЗ #21: the nasal
+  // pages add the ENT surgeon, intimate filler goes to the gynaecologist).
+  const DEFAULT_DOCTORS = ["detsyk-dmytro", "harmash-serhii"];
+  const wanted = new Set<string>(["detsyk-dmytro", ...DEFAULT_DOCTORS]);
+  for (const p of content.pages) {
+    (p.doctors ?? []).forEach((d) => wanted.add(d));
+    if (p.reviewer) wanted.add(p.reviewer);
+  }
+  const docRows = await sql`
+    SELECT id, slug FROM doctors WHERE slug IN ${sql([...wanted])} AND is_published = true
   `;
-  const surgeons = await sql`
-    SELECT id, slug FROM doctors
-    WHERE slug IN ('detsyk-dmytro', 'harmash-serhii') AND is_published = true
-    ORDER BY slug = 'detsyk-dmytro' DESC
-  `;
-  if (!reviewer || surgeons.length !== 2) throw new Error("expected both published surgeons");
+  const doctorId = new Map(docRows.map((d) => [d.slug as string, d.id as string]));
+  for (const slug of wanted) if (!doctorId.has(slug)) throw new Error(`doctor "${slug}" missing or unpublished`);
 
   const ids: Record<string, string> = {};
 
@@ -101,7 +108,7 @@ async function main(sql: postgres.TransactionSql) {
         ${p.summary.uk}, ${p.summary.ru}, ${p.summary.en}, ${p.heroImage},
         ${p.seoTitle.uk}, ${p.seoTitle.ru}, ${p.seoTitle.en},
         ${p.seoDescription.uk}, ${p.seoDescription.ru}, ${p.seoDescription.en},
-        ${p.sortOrder}, ${reviewer.id}, now(), ${p.seoNoindex ?? false}
+        ${p.sortOrder}, ${doctorId.get(p.reviewer ?? "detsyk-dmytro")!}, now(), ${p.seoNoindex ?? false}
       )
       ON CONFLICT (slug, category_id) DO UPDATE SET
         title_uk = EXCLUDED.title_uk, title_ru = EXCLUDED.title_ru, title_en = EXCLUDED.title_en,
@@ -147,10 +154,10 @@ async function main(sql: postgres.TransactionSql) {
       `;
     }
 
-    for (const [i, d] of surgeons.entries()) {
+    for (const [i, slug] of (p.doctors ?? DEFAULT_DOCTORS).entries()) {
       await sql`
         INSERT INTO service_doctors (service_id, doctor_id, sort_order)
-        VALUES (${row.id}, ${d.id}, ${i})
+        VALUES (${row.id}, ${doctorId.get(slug)!}, ${i})
       `;
     }
 

@@ -47,7 +47,35 @@ function localizeReviewer(name: string, l: string): string {
 export interface EducationEntry {
   institution_uk: string; institution_ru: string; institution_en: string;
   degree_uk: string; degree_ru: string; degree_en: string;
-  year: number;
+  /** A single year (2003) or a span ("1994–2000"). */
+  year: number | string | null;
+}
+/**
+ * One workplace in the doctor's career chronology ("Досвід роботи").
+ * `period` is free text so it can read "2013–2020" or "з 2020".
+ */
+export interface WorkHistoryEntry {
+  period: string;
+  place_uk: string; place_ru?: string; place_en?: string;
+  role_uk?: string; role_ru?: string; role_en?: string;
+}
+export interface WorkHistoryView { period: string; place: string; role: string }
+
+function resolveWorkHistory(raw: unknown, l: string): WorkHistoryView[] {
+  if (!Array.isArray(raw)) return [];
+  const out: WorkHistoryView[] = [];
+  for (const item of raw) {
+    if (!item || typeof item !== "object") continue;
+    const e = item as Record<string, unknown>;
+    const place = String(e[`place_${l}`] || e.place_uk || "").trim();
+    if (!place) continue;
+    out.push({
+      period: String(e.period ?? "").trim(),
+      place,
+      role: String(e[`role_${l}`] || e.role_uk || "").trim(),
+    });
+  }
+  return out;
 }
 export interface CertEntry {
   title_uk: string; title_ru: string; title_en: string;
@@ -155,6 +183,10 @@ export interface DoctorProfileData {
   certificateImages: CertificateImage[];
   /** ТЗ #15 §1 — scientific publications, locale-resolved and link-sanitized. */
   publications: PublicationView[];
+  /** Career chronology, oldest first as entered in admin. */
+  workHistory: WorkHistoryView[];
+  /** First-consultation price in UAH; null hides the "від N грн" badge. */
+  consultationPrice: number | null;
   services: { slug: string; categorySlug: string; title: string }[];
   reviews: DoctorReview[];
   seoTitle: string | null;
@@ -178,14 +210,17 @@ export async function getDoctorBySlug(locale: string, slug: string): Promise<Doc
     ORDER BY sd.sort_order
   `,
     sql`
-    SELECT id, reviewer_name,
-      procedure_tag, procedure_tag_ru, procedure_tag_en,
-      rating,
-      review_text, review_text_ru, review_text_en,
-      reviewed_at::text AS reviewed_at
-    FROM doctor_reviews
-    WHERE doctor_id = ${r.id} AND is_published = true
-    ORDER BY sort_order, reviewed_at DESC
+    SELECT dr.id, dr.reviewer_name,
+      dr.procedure_tag, dr.procedure_tag_ru, dr.procedure_tag_en,
+      dr.rating,
+      dr.review_text, dr.review_text_ru, dr.review_text_en,
+      dr.reviewed_at::text AS reviewed_at,
+      s.slug AS service_slug, c.slug AS service_category_slug
+    FROM doctor_reviews dr
+    LEFT JOIN services s ON s.id = dr.service_id
+    LEFT JOIN service_categories c ON c.id = s.category_id
+    WHERE dr.doctor_id = ${r.id} AND dr.is_published = true
+    ORDER BY dr.sort_order, dr.reviewed_at DESC
   `,
   ]);
 
@@ -221,6 +256,9 @@ export async function getDoctorBySlug(locale: string, slug: string): Promise<Doc
       alt: ci[`alt_${l}` as keyof CertificateImage] as string || ci.alt_uk,
     })) as CertificateImage[],
     publications: resolvePublications(r.publications, l),
+    workHistory: resolveWorkHistory(r.work_history, l),
+    consultationPrice:
+      typeof r.consultation_price === "number" && r.consultation_price > 0 ? r.consultation_price : null,
     reviews: reviewRows.map((rv) => {
       const pick = (uk: unknown, ru: unknown, en: unknown) => {
         if (l === "ru") return (ru as string) || (uk as string) || "";
@@ -234,6 +272,12 @@ export async function getDoctorBySlug(locale: string, slug: string): Promise<Doc
         rating: rv.rating as number,
         reviewText: pick(rv.review_text, rv.review_text_ru, rv.review_text_en),
         reviewedAt: rv.reviewed_at as string,
+        // Hub services (slug === category) live at /services/<category>.
+        serviceHref: rv.service_slug
+          ? rv.service_slug === rv.service_category_slug
+            ? `/services/${rv.service_category_slug}`
+            : `/services/${rv.service_category_slug}/${rv.service_slug}`
+          : null,
       };
     }),
     services: serviceRows.map((s) => ({

@@ -184,15 +184,48 @@ export async function saveService(_prevState: any, formData: FormData) {
   }
 }
 
+/** Fixed (non-section) block keys the service template renders. Mirrors
+ *  SERVICE_FIXED_BLOCKS in ServiceDetailTemplate — `beforeAfter` and `reviews`
+ *  were missing here, so saving a layout silently dropped them. */
+const SERVICE_BLOCK_KEYS = [
+  "faq", "beforeAfter", "reviews", "doctors", "equipment", "certificates",
+  "relatedServices", "seoText", "finalCTA",
+];
+
+/**
+ * Task 3 — the agency's SEO copy for one service, edited on its own tab so it
+ * never round-trips through the big Content form.
+ */
+export async function saveServiceSeoText(
+  serviceId: string,
+  input: { heading: { uk: string; ru: string; en: string }; body: { uk: string; ru: string; en: string } },
+) {
+  await requireSession();
+  const clean = (v: unknown) => (typeof v === "string" && v.trim() ? v.trim() : null);
+  await sql`
+    UPDATE services SET
+      seo_text_heading_uk = ${clean(input.heading.uk)},
+      seo_text_heading_ru = ${clean(input.heading.ru)},
+      seo_text_heading_en = ${clean(input.heading.en)},
+      seo_text_uk = ${clean(input.body.uk)},
+      seo_text_ru = ${clean(input.body.ru)},
+      seo_text_en = ${clean(input.body.en)},
+      updated_at = now()
+    WHERE id = ${serviceId}
+  `;
+  revalidatePath("/", "layout");
+  return { ok: true };
+}
+
 /**
  * Persist an admin-chosen block order for a service detail page. Valid entries:
- *   - one of the fixed keys: faq | doctors | equipment | certificates | relatedServices | finalCTA
+ *   - one of the fixed keys in SERVICE_BLOCK_KEYS
  *   - section:<uuid> — references an individual content_sections row
  * Unknown keys are filtered defensively before write; template also re-validates.
  */
 export async function saveServiceBlockOrder(serviceId: string, order: string[]) {
   await requireSession();
-  const FIXED = new Set(["faq", "doctors", "equipment", "certificates", "relatedServices", "finalCTA"]);
+  const FIXED = new Set(SERVICE_BLOCK_KEYS);
   const cleaned = order.filter((k) => FIXED.has(k) || k.startsWith("section:"));
   await sql`UPDATE services SET block_order = ${cleaned} WHERE id = ${serviceId}`;
   revalidatePath("/");
@@ -206,7 +239,7 @@ export async function saveServiceBlockOrder(serviceId: string, order: string[]) 
  */
 export async function applyLayoutToAllServices(templateOrder: string[], skipServiceId?: string) {
   await requireSession();
-  const FIXED = new Set(["faq", "doctors", "equipment", "certificates", "relatedServices", "finalCTA"]);
+  const FIXED = new Set(SERVICE_BLOCK_KEYS);
 
   // Build structural pattern: collapse all section:* into a single __S__ marker
   const pattern: string[] = [];

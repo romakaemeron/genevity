@@ -14,6 +14,7 @@ import BlockOrderEditor, { type BlockDef } from "../../_components/block-order-e
 import ServiceOverridesEditor from "../../_components/service-overrides-editor";
 import FinalCtaEditor from "../../_components/final-cta-editor";
 import BeforeAfterEditor from "../../_components/before-after-editor";
+import SeoTextEditor from "./seo-text-editor";
 import { serviceBeforeAfterKey, type BeforeAfterCaseInput } from "@/lib/db/before-after-keys";
 import { FormDirtyTracker } from "../../_components/unsaved-changes";
 import Button from "@/components/ui/Button";
@@ -44,7 +45,7 @@ interface Props {
   };
 }
 
-type Tab = "meta" | "seo" | "sections" | "faq" | "beforeAfter" | "relations" | "layout";
+type Tab = "meta" | "seo" | "seoText" | "sections" | "faq" | "beforeAfter" | "relations" | "layout";
 
 export default function ServiceForm({
   service: svc, categories,
@@ -60,6 +61,7 @@ export default function ServiceForm({
   const tabs: { key: Tab; label: string; show: boolean }[] = [
     { key: "meta", label: "Content", show: true },
     { key: "seo", label: "SEO", show: !isNew },
+    { key: "seoText", label: "SEO text", show: !isNew },
     { key: "sections", label: `Sections (${sections.length})`, show: !isNew },
     { key: "faq", label: `FAQ (${faq.length})`, show: !isNew },
     { key: "beforeAfter", label: `Before / After (${beforeAfterCases.length})`, show: !isNew },
@@ -358,6 +360,23 @@ export default function ServiceForm({
         );
       })()}
 
+      {tab === "seoText" && !isNew && (
+        <div className="p-8">
+          <p className="body-m text-muted mb-6 max-w-2xl">
+            Long-form SEO copy for this service, supplied by the SEO agency. It renders as its own
+            block (by default just before the final booking CTA), with the full text in the page
+            HTML and a «Читати далі» toggle for long texts.
+          </p>
+          <SeoTextEditor
+            serviceId={svc.id}
+            initial={{
+              heading: { uk: svc.seo_text_heading_uk ?? "", ru: svc.seo_text_heading_ru ?? "", en: svc.seo_text_heading_en ?? "" },
+              body: { uk: svc.seo_text_uk ?? "", ru: svc.seo_text_ru ?? "", en: svc.seo_text_en ?? "" },
+            }}
+          />
+        </div>
+      )}
+
       {tab === "faq" && !isNew && (
         <div className="p-8">
           <p className="body-m text-muted mb-6">Frequently asked questions shown at the bottom of the service page.</p>
@@ -482,6 +501,7 @@ function buildServiceBlocks(
     { key: "equipment",       label: "Related equipment",      description: "Devices used for this procedure. Managed on the Relations tab.",                   hasContent: relations.equipmentIds.length > 0 },
     { key: "certificates",    label: "Equipment certificates", description: "Conformity certificates of the linked devices. Managed on each Equipment page.",   hasContent: relations.equipmentIds.length > 0 },
     { key: "relatedServices", label: "Related services",       description: '"Also interesting" grid of other services. Managed on the Relations tab.',         hasContent: relations.relatedServiceIds.length > 0 },
+    { key: "seoText",         label: "SEO text",               description: "Agency SEO copy. Managed on the SEO text tab.",                                    hasContent: Boolean(svc.seo_text_uk || svc.seo_text_ru || svc.seo_text_en) },
     { key: "finalCTA",        label: "Final booking CTA",      description: "Closing call-to-action card with the Book button.",                               hasContent: true },
   ];
 }
