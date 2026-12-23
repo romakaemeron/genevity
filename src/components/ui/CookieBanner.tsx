@@ -87,6 +87,7 @@ export default function CookieBanner({ lang }: { lang: string }) {
       aria-label={t.label}
       /* bottom-40 on small screens sits the card above the floating call
          button; on desktop the centred max-width keeps both corners free. */
+      data-cookie-banner
       className="grid-enter motion-reduce:animate-none fixed inset-x-4 bottom-40 sm:inset-x-0 sm:bottom-6 z-[9999] sm:mx-auto sm:w-full sm:max-w-[720px] sm:px-6"
     >
       <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 rounded-[var(--radius-card)] bg-champagne border border-black-10 shadow-[0_12px_36px_-16px_rgba(42,37,32,0.28)] px-5 py-4 sm:px-6 sm:py-5">

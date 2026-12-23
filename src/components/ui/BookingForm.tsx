@@ -223,6 +223,15 @@ export default function BookingForm({
           rightImageFocalPoint: d.rightImageFocalPoint,
           rightImageScale: d.rightImageScale,
         })),
+        // A free-text interest handed in by the caller (a promo pop-up, a blog
+        // promo banner) matches no catalogue entry, so the select would hide it.
+        // Listing it keeps it visible and removable.
+        ...(initialInterest &&
+        !initialInterest.includes(":") &&
+        !options.services.some((s) => s.value === initialInterest) &&
+        !options.doctors.some((d) => d.value === initialInterest)
+          ? [{ value: initialInterest, label: initialInterest, group: "service" }]
+          : []),
       ]
     : [];
 
