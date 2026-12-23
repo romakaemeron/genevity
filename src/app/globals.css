@@ -1062,6 +1062,18 @@ body.nav-open #bingc-active {
   display: none !important;
 }
 
+/* Same while a promo pop-up is open (PromoPopup sets the class): the widgets
+   and the cookie banner sit above any z-index the pop-up could use. */
+body.promo-popup-open .genevity-ai-widget,
+body.promo-popup-open #bingc-phone-button,
+body.promo-popup-open #bingc-passive,
+body.promo-popup-open #bingc-active,
+body.promo-popup-open #bwc-widget-action,
+body.promo-popup-open #bwc-chat-cloud-message,
+body.promo-popup-open [data-cookie-banner] {
+  display: none !important;
+}
+
 /* Keep the Binotel GetCall button always visible on the public site.
    Binotel's theme stylesheet hides it once an impression cap is reached;
    this ID+!important rule overrides that class-based hide. In /admin the
