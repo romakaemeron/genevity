@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import Footer from "@/components/layout/Footer";
 import CookieBanner from "@/components/ui/CookieBanner";
+import PromoPopupLoader from "@/components/ui/PromoPopupLoader";
+import { getActivePopups } from "@/lib/db/queries/popups";
 import RootHtml, { htmlLang } from "@/components/layout/RootHtml";
 import ImageProtection from "@/components/ui/ImageProtection";
 import { WebSiteSchema } from "@/components/seo/WebSiteSchema";
@@ -107,10 +109,11 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
 
-  const [messages, legalDocs, settings] = await Promise.all([
+  const [messages, legalDocs, settings, popups] = await Promise.all([
     getMessages(),
     getLegalDocs(locale),
     getSiteSettingsData(locale),
+    getActivePopups(locale),
   ]);
 
   return (
@@ -131,6 +134,7 @@ export default async function LocaleLayout({
           <main>{children}</main>
           <Footer legalDocs={legalDocs} settings={settings} />
           <CookieBanner lang={htmlLang(locale)} />
+          <PromoPopupLoader popups={popups} />
         </SiteSettingsProvider>
       </NextIntlClientProvider>
     </RootHtml>

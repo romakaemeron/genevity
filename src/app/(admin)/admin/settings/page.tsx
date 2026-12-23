@@ -56,6 +56,11 @@ export default async function SettingsPage() {
             title={t.settingsPage.promotions}
             subtitle={t.settingsPage.promotionsDesc}
           />
+          <AdminListItem
+            href="/admin/settings/popups"
+            title={t.settingsPage.popups}
+            subtitle={t.settingsPage.popupsDesc}
+          />
         </AdminList>
       </div>
 

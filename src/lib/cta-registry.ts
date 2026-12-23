@@ -34,6 +34,7 @@ export const CTA_REGISTRY: readonly CtaRegistryEntry[] = [
   { key: "megamenu",               group: "Homepage & navigation", label: "Top navigation (desktop)",      description: "CTA in the sticky site header." },
   { key: "megamenuMobile",         group: "Homepage & navigation", label: "Top navigation (mobile menu)",  description: "CTA shown inside the mobile hamburger panel." },
   { key: "homepagePromotions",     group: "Homepage & navigation", label: "Homepage — promotions card",    description: "Booking CTA on an \"Акції\" card that has no landing page of its own (ТЗ #16 §1.2)." },
+  { key: "promoPopup",             group: "Homepage & navigation", label: "Site pop-up",                   description: "Booking form opened from a promo pop-up (gift certificates, seasonal offers) that has no link of its own." },
   { key: "homepageFinal",          group: "Homepage & navigation", label: "Homepage — final CTA banner",   description: "Inline booking form in the closing banner above the footer (ТЗ #16 §1.3)." },
 
   // Service pages
