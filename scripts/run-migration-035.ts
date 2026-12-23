@@ -1,6 +1,6 @@
 /**
  * Site-wide promo pop-ups table.
- * Run: npx tsx scripts/run-migration-034.ts
+ * Run: npx tsx scripts/run-migration-035.ts
  */
 import postgres from "postgres";
 import * as fs from "fs";
@@ -17,9 +17,9 @@ const sql = postgres(env.DATABASE_URL!);
 
 async function run() {
   const migration = fs.readFileSync(
-    path.resolve(__dirname, "migrations/034_site_popups.sql"), "utf-8");
+    path.resolve(__dirname, "migrations/035_site_popups.sql"), "utf-8");
   await sql.unsafe(migration);
-  console.log("✓ Migration 034 applied: site_popups");
+  console.log("✓ Migration 035 applied: site_popups");
 
   const tables = await sql`
     SELECT table_name FROM information_schema.tables
