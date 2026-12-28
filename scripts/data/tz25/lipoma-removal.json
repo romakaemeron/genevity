@@ -1,0 +1,194 @@
+{
+  "slug": "lipoma-removal",
+  "related": ["diagnostics/plastic-surgeon", "diagnostics/dermatologist", "plastic-surgery/keratoma-removal"],
+  "h1": {"uk": "Видалення ліпоми в Дніпрі", "ru": "Удаление липомы в Днепре", "en": "Lipoma Removal in Dnipro"},
+  "title": {"uk": "Видалення ліпоми", "ru": "Удаление липомы", "en": "Lipoma removal"},
+  "summary": {
+    "uk": "Видалення ліпоми (жировика) — невелика хірургічна операція, під час якої лікар прибирає доброякісне утворення з жирової тканини разом із його капсулою. У GENEVITY хірург спершу оглядає утворення й визначає, чи потрібні додаткові обстеження. Спосіб видалення залежить від розміру, глибини та розташування ліпоми.",
+    "ru": "Удаление липомы (жировика) — небольшая хирургическая операция, при которой врач убирает доброкачественное образование из жировой ткани вместе с его капсулой. В GENEVITY хирург сначала осматривает образование и определяет, нужны ли дополнительные обследования. Способ удаления зависит от размера, глубины и расположения липомы.",
+    "en": "Lipoma removal is a minor operation in which a surgeon takes out a benign fatty lump together with its capsule. At GENEVITY, the surgeon first examines the lump and decides whether further tests are needed. The technique depends on the size, depth and location of the lipoma."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке ліпома і чому її називають жировиком", "ru": "Что такое липома и почему ее называют жировиком", "en": "What a lipoma is and why it is called a fatty lump"},
+        "body": {
+          "uk": "Ліпома — доброякісне утворення зі зрілих жирових клітин, зазвичай оточене тонкою капсулою. Найчастіше вона розташована під шкірою на спині, плечах, шиї, стегнах або животі. На дотик це м'який рухомий вузлик, який здебільшого не болить і росте повільно.\n\nТочна причина появи ліпом не завжди зрозуміла. Певну роль відіграє спадковість: у деяких людей утворюється кілька або багато жировиків. Вони трапляються за будь-якої ваги, а схуднення зазвичай не змушує їх зникнути.\n\nУ побуті жировиком називають не лише ліпому, а й **епідермальну кісту, або атерому**. Це інше утворення: воно містить кератин, часто має темну цятку в центрі й може запалюватися. Тактика лікування відрізняється, тому починати варто з огляду, а не з вибору методу.\n\nНевелику типову ліпому, що не турбує, не обов'язково видаляти. За нею можна спостерігати. Мазі, компреси та масаж не розсмоктують жировик, а спроби видавити чи проколоти його вдома можуть призвести до інфекції.",
+          "ru": "Липома — доброкачественное образование из зрелых жировых клеток, обычно окруженное тонкой капсулой. Чаще всего она расположена под кожей на спине, плечах, шее, бедрах или животе. На ощупь это мягкий подвижный узелок, который в основном не болит и растет медленно.\n\nТочная причина появления липом не всегда понятна. Определенную роль играет наследственность: у некоторых людей образуется несколько или много жировиков. Они встречаются при любом весе, а похудение обычно не заставляет их исчезнуть.\n\nВ быту жировиком называют не только липому, но и **эпидермальную кисту, или атерому**. Это другое образование: оно содержит кератин, часто имеет темную точку в центре и может воспаляться. Тактика лечения отличается, поэтому начинать стоит с осмотра, а не с выбора метода.\n\nНебольшую типичную липому, которая не беспокоит, не обязательно удалять. За ней можно наблюдать. Мази, компрессы и массаж не рассасывают жировик, а попытки выдавить или проколоть его дома могут привести к инфекции.",
+          "en": "A lipoma is a benign growth of mature fat cells, usually enclosed in a thin capsule. It most often sits beneath the skin of the back, shoulders, neck, thighs or abdomen. To the touch, it is a soft, mobile lump that is generally painless and grows slowly.\n\nThe exact cause is not always clear. Heredity plays a part, and some people develop several or many lipomas. They occur at any body weight, and losing weight does not usually make them disappear.\n\nThe everyday term \"fatty lump\" is sometimes also used for an **epidermoid cyst**. This is a different growth: it contains keratin, often has a dark central point and can become inflamed. Treatment differs too, so the first step is an examination rather than choosing a method.\n\nA small, typical lipoma that causes no trouble does not have to be removed and can simply be monitored. Ointments, compresses and massage do not dissolve it, while attempts to squeeze or puncture it at home can cause infection."
+        },
+        "calloutBody": {
+          "uk": "Більшість ліпом безпечні. Огляд потрібен, щоб підтвердити, що це саме жировик, і вирішити, чи є сенс його видаляти.",
+          "ru": "Большинство липом безопасны. Осмотр нужен, чтобы подтвердить, что это именно жировик, и решить, есть ли смысл его удалять.",
+          "en": "Most lipomas are harmless. An examination confirms that the lump really is one and helps you decide whether removal is worthwhile."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли варто обговорити видалення жировика", "ru": "Когда стоит обсудить удаление жировика", "en": "When to discuss removing a fatty lump"},
+        "indications": [
+          {"uk": "утворення збільшується або змінює щільність;", "ru": "образование увеличивается или меняет плотность;", "en": "the lump is growing or changing in firmness;"},
+          {"uk": "жировик болить або тисне на сусідні тканини чи нерв;", "ru": "жировик болит или давит на соседние ткани либо нерв;", "en": "it is painful or presses on nearby tissue or a nerve;"},
+          {"uk": "він натирається одягом, ременем чи бретелькою;", "ru": "он натирается одеждой, ремнем или бретелькой;", "en": "clothing, a belt or a strap rubs against it;"},
+          {"uk": "ліпома обмежує рух або заважає лежати чи сидіти;", "ru": "липома ограничивает движение или мешает лежать либо сидеть;", "en": "it restricts movement or makes lying or sitting uncomfortable;"},
+          {"uk": "діагноз потрібно підтвердити гістологічно;", "ru": "диагноз нужно подтвердить гистологически;", "en": "the diagnosis needs to be confirmed by histology;"},
+          {"uk": "утворення помітне й турбує вас естетично.", "ru": "образование заметно и беспокоит вас эстетически.", "en": "it is visible and its appearance bothers you."}
+        ],
+        "contraindicationsHeading": {"uk": "Коли операцію відкладають або планують окремо", "ru": "Когда операцию откладывают или планируют отдельно", "en": "When surgery is postponed or planned separately"},
+        "contraindications": [
+          {"uk": "гостра інфекція або підвищена температура;", "ru": "острая инфекция или повышенная температура;", "en": "acute infection or fever;"},
+          {"uk": "запалення чи пошкодження шкіри в місці майбутнього розрізу;", "ru": "воспаление или повреждение кожи в месте будущего разреза;", "en": "inflamed or broken skin at the planned incision site;"},
+          {"uk": "порушення згортання крові або прийом антикоагулянтів без погодженого плану;", "ru": "нарушения свертываемости крови или прием антикоагулянтов без согласованного плана;", "en": "a bleeding disorder, or anticoagulant use without an agreed plan;"},
+          {"uk": "декомпенсований діабет чи інші тяжкі хронічні захворювання;", "ru": "декомпенсированный диабет или другие тяжелые хронические заболевания;", "en": "poorly controlled diabetes or another severe chronic condition;"},
+          {"uk": "алергія на місцеві анестетики — потрібен інший план знеболення;", "ru": "аллергия на местные анестетики — нужен другой план обезболивания;", "en": "allergy to local anaesthetics, which calls for a different anaesthetic plan;"},
+          {"uk": "вагітність: планове видалення зазвичай переносять, якщо немає медичної потреби.", "ru": "беременность: плановое удаление обычно переносят, если нет медицинской необходимости.", "en": "pregnancy: elective removal is usually deferred unless medically necessary."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить хірургічне видалення ліпоми", "ru": "Как проходит хирургическое удаление липомы", "en": "How surgical lipoma removal is performed"},
+        "steps": [
+          {
+            "title": {"uk": "Огляд хірурга", "ru": "Осмотр хирурга", "en": "Examination by a surgeon"},
+            "description": {"uk": "Лікар з'ясовує, коли з'явився вузлик і чи змінювався він, оцінює розмір, рухомість, щільність і глибину. Розкажіть про ліки, алергію та схильність до грубих рубців.", "ru": "Врач выясняет, когда появился узелок и менялся ли он, оценивает размер, подвижность, плотность и глубину. Расскажите о лекарствах, аллергии и склонности к грубым рубцам.", "en": "The surgeon asks when the lump appeared and whether it has changed, then assesses its size, mobility, firmness and depth. Mention any medicines, allergies or tendency to form raised scars."}
+          },
+          {
+            "title": {"uk": "Обстеження за показаннями", "ru": "Обследование по показаниям", "en": "Tests where indicated"},
+            "description": {"uk": "Для типового поверхневого жировика часто достатньо огляду та УЗД м'яких тканин. Якщо утворення велике, глибоке або нетипове, може знадобитися МРТ чи біопсія до операції.", "ru": "Для типичного поверхностного жировика часто достаточно осмотра и УЗИ мягких тканей. Если образование большое, глубокое или нетипичное, может понадобиться МРТ или биопсия до операции.", "en": "Examination and soft-tissue ultrasound are often enough for a typical superficial lipoma. A large, deep or unusual lump may need an MRI scan or biopsy before surgery."}
+          },
+          {
+            "title": {"uk": "Знеболення", "ru": "Обезболивание", "en": "Anaesthesia"},
+            "description": {"uk": "Шкіру обробляють антисептиком. Невеликі ліпоми зазвичай видаляють під місцевою анестезією: ви при свідомості, але болю в зоні операції не відчуваєте.", "ru": "Кожу обрабатывают антисептиком. Небольшие липомы обычно удаляют под местной анестезией: вы в сознании, но боли в зоне операции не чувствуете.", "en": "The skin is cleaned with antiseptic. Small lipomas are usually removed under local anaesthetic, so you are awake but should not feel pain in the area."}
+          },
+          {
+            "title": {"uk": "Видалення разом із капсулою", "ru": "Удаление вместе с капсулой", "en": "Removal with the capsule"},
+            "description": {"uk": "Хірург робить розріз, за можливості вздовж природних ліній шкіри, відокремлює ліпому від навколишніх тканин і виймає її. Повне видалення з капсулою знижує ймовірність повторного росту.", "ru": "Хирург делает разрез, по возможности вдоль естественных линий кожи, отделяет липому от окружающих тканей и извлекает ее. Полное удаление с капсулой снижает вероятность повторного роста.", "en": "The surgeon makes an incision, along natural skin lines where possible, separates the lipoma from surrounding tissue and lifts it out. Complete removal with the capsule lowers the chance of regrowth."}
+          },
+          {
+            "title": {"uk": "Шви та гістологія", "ru": "Швы и гистология", "en": "Stitches and histology"},
+            "description": {"uk": "Рану зашивають і закривають пов'язкою. Видалену тканину за рішенням лікаря направляють на гістологічне дослідження, яке остаточно підтверджує характер утворення.", "ru": "Рану зашивают и закрывают повязкой. Удаленную ткань по решению врача направляют на гистологическое исследование, которое окончательно подтверждает характер образования.", "en": "The wound is stitched and covered with a dressing. Where the doctor considers it appropriate, the tissue is sent for histology, which gives definitive confirmation of what the lump was."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "Не відкладайте огляд, якщо утворення швидко росте, стало твердим або нерухомим, болить, розташоване глибоко чи має розмір понад 5 см. Те саме стосується вузлика, який знову з'явився після видалення. Такі ознаки не означають злоякісний процес, але потребують обстеження **до** операції.",
+          "ru": "Не откладывайте осмотр, если образование быстро растет, стало твердым или неподвижным, болит, расположено глубоко или имеет размер более 5 см. То же касается узелка, который снова появился после удаления. Такие признаки не означают злокачественный процесс, но требуют обследования **до** операции.",
+          "en": "Arrange an examination without delay if a lump is growing quickly, has become hard or fixed, is painful, lies deep or measures more than 5 cm. The same applies to a lump that has returned after removal. These features do not mean that it is malignant, but they call for investigation **before** surgery."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Чому жировик видаляють хірургічно", "ru": "Почему жировик удаляют хирургически", "en": "Why fatty lumps are removed surgically"},
+        "intro": {"uk": "Ліпома має капсулу, тому важливо не просто зменшити її об'єм, а прибрати утворення повністю. Саме це дає змогу зробити хірургічний метод.", "ru": "Липома имеет капсулу, поэтому важно не просто уменьшить ее объем, а убрать образование полностью. Именно это позволяет сделать хирургический метод.", "en": "Because a lipoma has a capsule, the aim is to remove the whole growth rather than merely reduce its volume. Surgical excision makes this possible."},
+        "uniqueHeading": {"uk": "Що дає хірургічне видалення", "ru": "Что дает хирургическое удаление", "en": "What surgical removal offers"},
+        "unique": [
+          {"uk": "Можливість видалити вузол разом із капсулою", "ru": "Возможность удалить узел вместе с капсулой", "en": "The lump can be removed together with its capsule"},
+          {"uk": "Цілий зразок тканини для гістології", "ru": "Цельный образец ткани для гистологии", "en": "An intact tissue sample is available for histology"},
+          {"uk": "Прямий контроль судин і навколишніх структур", "ru": "Прямой контроль сосудов и окружающих структур", "en": "Vessels and surrounding structures are under direct view"},
+          {"uk": "Невисока ймовірність рецидиву після повного видалення", "ru": "Невысокая вероятность рецидива после полного удаления", "en": "Recurrence is uncommon after complete removal"}
+        ],
+        "comparisonHeading": {"uk": "Інші варіанти", "ru": "Другие варианты", "en": "Other options"},
+        "alternatives": [
+          {
+            "name": {"uk": "Спостереження", "ru": "Наблюдение", "en": "Monitoring"},
+            "theirs": {"uk": "Доречне, якщо діагноз зрозумілий, ліпома не росте й не заважає. Рубця не буде, але утворення залишиться.", "ru": "Уместно, если диагноз понятен, липома не растет и не мешает. Рубца не будет, но образование останется.", "en": "Suitable when the diagnosis is clear and the lipoma is neither growing nor troublesome. There is no scar, but the lump remains."},
+            "ours": {"uk": "Операцію обирають за наявності симптомів, росту, сумнівів у діагнозі або за вашим бажанням.", "ru": "Операцию выбирают при наличии симптомов, роста, сомнений в диагнозе или по вашему желанию.", "en": "Surgery is chosen for symptoms, growth, diagnostic doubt or personal preference."}
+          },
+          {
+            "name": {"uk": "Ліпосакція ліпоми", "ru": "Липосакция липомы", "en": "Liposuction of a lipoma"},
+            "theirs": {"uk": "Дає змогу зробити менший розріз, але капсула чи частина тканини може залишитися, що підвищує ризик рецидиву.", "ru": "Позволяет сделать меньший разрез, но капсула или часть ткани может остаться, что повышает риск рецидива.", "en": "Allows a smaller incision, but the capsule or some tissue may be left behind, increasing the risk of recurrence."},
+            "ours": {"uk": "Висічення залишає рубець, зате дозволяє видалити вузол цілим і дослідити його.", "ru": "Иссечение оставляет рубец, зато позволяет удалить узел целиком и исследовать его.", "en": "Excision leaves a scar but allows the lump to be removed whole and examined."}
+          },
+          {
+            "name": {"uk": "Мазі та домашні засоби", "ru": "Мази и домашние средства", "en": "Ointments and home remedies"},
+            "theirs": {"uk": "Не мають доведеної здатності усувати ліпому, можуть спричинити подразнення або опік.", "ru": "Не имеют доказанной способности устранять липому, могут вызвать раздражение или ожог.", "en": "Have no proven ability to clear a lipoma and may irritate or burn the skin."},
+            "ours": {"uk": "Хірург працює безпосередньо з утворенням після встановлення діагнозу.", "ru": "Хирург работает непосредственно с образованием после установления диагноза.", "en": "The surgeon treats the growth directly once it has been diagnosed."}
+          }
+        ],
+        "conclusion": {"uk": "Якщо жировик маленький і не турбує, рішення не поспішати цілком обґрунтоване. Якщо він росте або заважає, видалити невелике утворення зазвичай простіше, ніж велике.", "ru": "Если жировик маленький и не беспокоит, решение не спешить вполне обоснованно. Если он растет или мешает, удалить небольшое образование обычно проще, чем большое.", "en": "If the lump is small and causes no trouble, waiting is entirely reasonable. If it is growing or getting in the way, a small lipoma is usually simpler to remove than a large one."}
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Загоєння та рубець після видалення ліпоми", "ru": "Заживление и рубец после удаления липомы", "en": "Healing and scarring after lipoma removal"},
+        "body": {
+          "uk": "Після видалення невеликої ліпоми додому зазвичай повертаються того самого дня. Помірна болючість, набряк і синець можуть триматися кілька днів. До легкої роботи часто можна повернутися наступного дня або через кілька днів — залежно від зони та навантаження.\n\nШви, які не розсмоктуються, найчастіше знімають через 7–14 днів. На обличчі це роблять раніше, на спині чи кінцівках — пізніше. Великі порожнини після видалення можуть накопичувати рідину, тому іноді хірург залишає дренаж або призначає додатковий огляд.\n\n**Будь-який розріз залишає рубець.** Його довжина залежить від розміру ліпоми та еластичності шкіри. Спочатку він рожевий і щільний, а протягом 6–12 місяців зазвичай світлішає та м'якшає. На плечах, грудях і верхній частині спини ризик помітнішого рубця вищий. Якщо раніше у вас утворювалися келоїди, скажіть про це до операції.",
+          "ru": "После удаления небольшой липомы домой обычно возвращаются в тот же день. Умеренная болезненность, отек и синяк могут держаться несколько дней. К легкой работе часто можно вернуться на следующий день или через несколько дней — в зависимости от зоны и нагрузки.\n\nНерассасывающиеся швы чаще всего снимают через 7–14 дней. На лице это делают раньше, на спине или конечностях — позже. Большие полости после удаления могут накапливать жидкость, поэтому иногда хирург оставляет дренаж или назначает дополнительный осмотр.\n\n**Любой разрез оставляет рубец.** Его длина зависит от размера липомы и эластичности кожи. Сначала он розовый и плотный, а в течение 6–12 месяцев обычно светлеет и становится мягче. На плечах, груди и верхней части спины риск более заметного рубца выше. Если раньше у вас образовывались келоиды, скажите об этом до операции.",
+          "en": "After removal of a small lipoma, you can usually go home the same day. Mild soreness, swelling and bruising may last several days. Many people return to light work the next day or within a few days, depending on the site and physical demands.\n\nNon-dissolving stitches are generally taken out after 7–14 days, earlier on the face and later on the back or limbs. Fluid can collect in the space left by a large lipoma, so the surgeon may place a drain or arrange an extra check-up.\n\n**Every incision leaves a scar.** Its length depends on the size of the lipoma and the elasticity of the skin. It is pink and firm at first, then usually fades and softens over 6–12 months. The shoulders, chest and upper back are more prone to noticeable scars. Tell the surgeon beforehand if you have ever developed keloids."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Догляд після видалення жировика", "ru": "Уход после удаления жировика", "en": "Aftercare following fatty lump removal"},
+        "items": [
+          {"uk": "тримайте пов'язку сухою стільки, скільки порадив хірург;", "ru": "держите повязку сухой столько, сколько посоветовал хирург;", "en": "keep the dressing dry for as long as the surgeon advises;"},
+          {"uk": "уникайте навантажень, які розтягують шкіру навколо шва;", "ru": "избегайте нагрузок, которые растягивают кожу вокруг шва;", "en": "avoid activity that stretches the skin around the stitches;"},
+          {"uk": "відкладіть басейн, лазню та ванну до загоєння рани;", "ru": "отложите бассейн, баню и ванну до заживления раны;", "en": "wait until the wound has healed before using a pool, sauna or bath;"},
+          {"uk": "не знімайте шви й кірочки самостійно;", "ru": "не снимайте швы и корочки самостоятельно;", "en": "do not remove stitches or scabs yourself;"},
+          {"uk": "після загоєння захищайте рубець від сонця;", "ru": "после заживления защищайте рубец от солнца;", "en": "protect the healed scar from the sun;"},
+          {"uk": "зверніться до лікаря при кровотечі, наростанні болю, почервоніння чи набряку, появі гною або температури.", "ru": "обратитесь к врачу при кровотечении, нарастании боли, покраснения или отека, появлении гноя или температуры.", "en": "contact your doctor about bleeding, increasing pain, redness or swelling, pus or fever."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "На консультацію візьміть результати попередніх УЗД чи МРТ, гістологічні висновки та перелік ліків. Якщо маєте давні фото утворення, вони допоможуть оцінити, чи змінилося воно. Після огляду хірург пояснить, чи потрібна операція, яким може бути рубець і які дослідження варто зробити.",
+          "ru": "На консультацию возьмите результаты предыдущих УЗИ или МРТ, гистологические заключения и перечень лекарств. Если есть давние фото образования, они помогут оценить, изменилось ли оно. После осмотра хирург объяснит, нужна ли операция, каким может быть рубец и какие исследования стоит сделать.",
+          "en": "Bring previous ultrasound, MRI or histology reports and a list of your medicines to the consultation. Older photographs can help show whether the lump has changed. After the examination, the surgeon will explain whether surgery is needed, what scar to expect and which tests are advisable."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує видалення ліпоми в Дніпрі?", "ru": "Сколько стоит удаление липомы в Днепре?", "en": "How much does lipoma removal cost in Dnipro?"},
+      "answer": {"uk": "Вартість насамперед залежить від розміру ліпоми. Гістологічне та інші дослідження обговорюють окремо. Актуальні ціни є на сторінці «Ціни», а після огляду хірург уточнить обсяг операції.", "ru": "Стоимость прежде всего зависит от размера липомы. Гистологическое и другие исследования обсуждают отдельно. Актуальные цены есть на странице «Цены», а после осмотра хирург уточнит объем операции.", "en": "The cost depends primarily on the size of the lipoma. Histology and other tests are discussed separately. Current prices are on the \"Prices\" page, and the surgeon will confirm the extent of surgery after examining you."}
+    },
+    {
+      "question": {"uk": "Чи обов'язково видаляти жировик?", "ru": "Обязательно ли удалять жировик?", "en": "Does a fatty lump have to be removed?"},
+      "answer": {"uk": "Ні. Якщо діагноз не викликає сумнівів, а ліпома не росте й не турбує, за нею можна спостерігати. Видалення розглядають через біль, ріст, тиск, нетиповий вигляд або естетичний дискомфорт.", "ru": "Нет. Если диагноз не вызывает сомнений, а липома не растет и не беспокоит, за ней можно наблюдать. Удаление рассматривают из-за боли, роста, давления, нетипичного вида или эстетического дискомфорта.", "en": "No. If the diagnosis is clear and the lipoma is neither growing nor troublesome, it can be monitored. Removal is considered for pain, growth, pressure, unusual features or concerns about appearance."}
+    },
+    {
+      "question": {"uk": "Чи боляче видаляти ліпому?", "ru": "Больно ли удалять липому?", "en": "Does lipoma removal hurt?"},
+      "answer": {"uk": "Найвідчутнішим зазвичай є укол анестетика. Далі можливе відчуття дотику або тиску, але не гострого болю. Після операції помірний дискомфорт знімають засобами, які порадить лікар.", "ru": "Самым ощутимым обычно бывает укол анестетика. Дальше возможно ощущение прикосновения или давления, но не острой боли. После операции умеренный дискомфорт снимают средствами, которые посоветует врач.", "en": "The anaesthetic injection is usually the most noticeable part. After that you may feel touch or pressure, but not sharp pain. Mild discomfort afterwards can be managed with pain relief recommended by your doctor."}
+    },
+    {
+      "question": {"uk": "Чи може ліпома переродитися на рак?", "ru": "Может ли липома переродиться в рак?", "en": "Can a lipoma turn into cancer?"},
+      "answer": {"uk": "Звичайна ліпома доброякісна, і її злоякісне переродження вважають украй рідкісним. Важливіше інше: деякі злоякісні пухлини м'яких тканин можуть зовні нагадувати жировик. Тому великі, глибокі, щільні чи швидкорослі утворення обстежують до видалення.", "ru": "Обычная липома доброкачественная, и ее злокачественное перерождение считают крайне редким. Важнее другое: некоторые злокачественные опухоли мягких тканей могут внешне напоминать жировик. Поэтому большие, глубокие, плотные или быстрорастущие образования обследуют до удаления.", "en": "An ordinary lipoma is benign, and malignant change is considered extremely rare. More importantly, some soft-tissue cancers can resemble a lipoma. That is why large, deep, firm or fast-growing lumps are investigated before removal."}
+    },
+    {
+      "question": {"uk": "Чим ліпома відрізняється від атероми?", "ru": "Чем липома отличается от атеромы?", "en": "What is the difference between a lipoma and an epidermoid cyst?"},
+      "answer": {"uk": "Ліпома складається з жирової тканини, м'яка й зазвичай легко зміщується. Атерома, або епідермальна кіста, містить кератин, пов'язана зі шкірою, часто має цятку в центрі та може запалюватися. Обидві в побуті називають жировиками.", "ru": "Липома состоит из жировой ткани, мягкая и обычно легко смещается. Атерома, или эпидермальная киста, содержит кератин, связана с кожей, часто имеет точку в центре и может воспаляться. Обе в быту называют жировиками.", "en": "A lipoma is made of fat, feels soft and usually moves easily. An epidermoid cyst contains keratin, is attached to the skin, often has a central point and can become inflamed. In everyday speech, both may be called fatty lumps."}
+    },
+    {
+      "question": {"uk": "Чи може жировик вирости знову?", "ru": "Может ли жировик вырасти снова?", "en": "Can a fatty lump grow back?"},
+      "answer": {"uk": "Після повного видалення рецидиви нечасті, але можливі, особливо якщо частина тканини залишилася. Крім того, за спадкової схильності нові ліпоми можуть з'являтися в інших місцях.", "ru": "После полного удаления рецидивы нечасты, но возможны, особенно если часть ткани осталась. Кроме того, при наследственной склонности новые липомы могут появляться в других местах.", "en": "Recurrence is uncommon after complete removal but remains possible, particularly if some tissue is left behind. People with an inherited tendency may also develop new lipomas elsewhere."}
+    },
+    {
+      "question": {"uk": "Чи можна видалити ліпому лазером або без розрізу?", "ru": "Можно ли удалить липому лазером или без разреза?", "en": "Can a lipoma be removed by laser or without an incision?"},
+      "answer": {"uk": "Ліпома лежить під шкірою, тому для її повного видалення потрібен доступ. У GENEVITY ліпоми видаляють хірургічно: це дає змогу прибрати капсулу та зберегти тканину для дослідження.", "ru": "Липома лежит под кожей, поэтому для ее полного удаления нужен доступ. В GENEVITY липомы удаляют хирургически: это позволяет убрать капсулу и сохранить ткань для исследования.", "en": "A lipoma lies beneath the skin, so complete removal requires an opening. At GENEVITY lipomas are removed surgically, which allows the capsule to be taken out and the tissue preserved for testing."}
+    },
+    {
+      "question": {"uk": "Чи можна видалити кілька ліпом одночасно?", "ru": "Можно ли удалить несколько липом одновременно?", "en": "Can several lipomas be removed at once?"},
+      "answer": {"uk": "Іноді так, якщо вони невеликі та зручно розташовані. Хірург враховує загальну дозу анестетика, кількість ран і умови загоєння, тому може запропонувати кілька етапів.", "ru": "Иногда да, если они небольшие и удобно расположены. Хирург учитывает общую дозу анестетика, количество ран и условия заживления, поэтому может предложить несколько этапов.", "en": "Sometimes, if they are small and conveniently placed. The surgeon considers the total dose of anaesthetic, the number of wounds and how they will heal, and may suggest doing it in stages."}
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+ "slug": "pregnancy-care",
+ "related": [
+  "gynaecology/gynaecology",
+  "diagnostics/pelvic-ultrasound",
+  "diagnostics/reproductologist",
+  "diagnostics/ultrasound"
+ ],
+ "h1": {"uk": "Ведення вагітності в Дніпрі", "ru": "Ведение беременности в Днепре", "en": "Pregnancy Care in Dnipro"},
+ "title": {"uk": "Ведення вагітності", "ru": "Ведение беременности", "en": "Pregnancy care"},
+ "summary": {"uk": "Ведення вагітності в GENEVITY — це спостереження в акушера-гінеколога, УЗД та аналізи в одному центрі. Лікар складає план за триместрами з урахуванням вашого здоров'я та перебігу вагітності. Центр працює амбулаторно, а пологи відбуваються в обраному вами пологовому будинку.", "ru": "Ведение беременности в GENEVITY — это наблюдение у акушера-гинеколога, УЗИ и анализы в одном центре. Врач составляет план по триместрам с учетом вашего здоровья и течения беременности. Центр работает амбулаторно, а роды проходят в выбранном вами роддоме.", "en": "Pregnancy care at GENEVITY brings together monitoring by an obstetrician-gynaecologist, ultrasound and laboratory tests in one centre. The doctor plans each trimester around your health and the course of your pregnancy. We are an outpatient centre, and the birth takes place at the maternity hospital you choose."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що таке ведення вагітності", "ru": "Что такое ведение беременности", "en": "What pregnancy care involves"},
+    "body": {"uk": "Ведення вагітності — це планове спостереження в акушера-гінеколога від першого звернення до пологів. Лікар стежить за самопочуттям жінки та розвитком дитини, вчасно призначає УЗД й аналізи та пояснює, що відбувається на кожному етапі.\n\nПерший візит бажано запланувати, щойно тест став позитивним або після затримки менструації, краще до 10–12 тижнів. Так лікар встигне уточнити термін, переглянути ліки та запропонувати скринінг першого триместру.\n\nРегулярні огляди допомагають:\n- помітити підвищення тиску, анемію, інфекцію або порушення обміну глюкози;\n- оцінити ріст дитини та розташування плаценти;\n- вирішити, коли потрібна консультація іншого спеціаліста;\n- підготуватися до пологів і відновлення.\n\nСпостереження знижує ризик пропустити ускладнення, але не може виключити їх повністю. Тому між візитами важливо знати, з якими симптомами звертатися одразу.", "ru": "Ведение беременности — это плановое наблюдение у акушера-гинеколога от первого обращения до родов. Врач следит за самочувствием женщины и развитием ребенка, своевременно назначает УЗИ и анализы и объясняет, что происходит на каждом этапе.\n\nПервый визит желательно запланировать, как только тест стал положительным или после задержки менструации, лучше до 10–12 недель. Так врач успеет уточнить срок, пересмотреть лекарства и предложить скрининг первого триместра.\n\nРегулярные осмотры помогают:\n- заметить повышение давления, анемию, инфекцию или нарушение обмена глюкозы;\n- оценить рост ребенка и расположение плаценты;\n- решить, когда нужна консультация другого специалиста;\n- подготовиться к родам и восстановлению.\n\nНаблюдение снижает риск пропустить осложнения, но не может исключить их полностью. Поэтому между визитами важно знать, с какими симптомами обращаться сразу.", "en": "Pregnancy care is planned monitoring by an obstetrician-gynaecologist from your first visit until the birth. The doctor follows your health and your baby's development, arranges scans and tests at the right time, and explains what is happening at each stage.\n\nIt is best to book the first visit once a test is positive or your period is late, ideally before 10–12 weeks. This leaves time to confirm your dates, review your medicines and offer first-trimester screening.\n\nRegular check-ups help to:\n- notice raised blood pressure, anaemia, infection or changes in glucose metabolism;\n- assess the baby's growth and the position of the placenta;\n- decide when another specialist should be involved;\n- prepare for the birth and recovery.\n\nMonitoring lowers the risk of missing a complication, but it cannot rule one out completely. That is why it matters to know which symptoms need prompt attention between visits."},
+    "calloutBody": {"uk": "У GENEVITY консультації акушера-гінеколога, УЗД та лабораторні аналізи доступні в одному центрі. Ми працюємо амбулаторно й не приймаємо пологи: вони відбуваються в пологовому будинку, який обираєте ви.", "ru": "В GENEVITY консультации акушера-гинеколога, УЗИ и лабораторные анализы доступны в одном центре. Мы работаем амбулаторно и не принимаем роды: они проходят в роддоме, который выбираете вы.", "en": "At GENEVITY, obstetrician-gynaecologist appointments, ultrasound and laboratory tests are available in one centre. We are an outpatient clinic and do not deliver babies: the birth takes place at a maternity hospital of your choice."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли звернутися до акушера-гінеколога", "ru": "Когда обратиться к акушеру-гинекологу", "en": "When to see an obstetrician-gynaecologist"},
+    "indications": [
+     {"uk": "позитивний тест або затримка менструації;", "ru": "положительный тест или задержка менструации;", "en": "a positive test or a late period;"},
+     {"uk": "планування вагітності та підготовка до неї;", "ru": "планирование беременности и подготовка к ней;", "en": "planning and preparing for a pregnancy;"},
+     {"uk": "потреба змінити лікаря або продовжити спостереження після переїзду;", "ru": "необходимость сменить врача или продолжить наблюдение после переезда;", "en": "changing doctor or continuing care after a move;"},
+     {"uk": "вагітність після лікування безпліддя;", "ru": "беременность после лечения бесплодия;", "en": "pregnancy after fertility treatment;"},
+     {"uk": "викидні, передчасні пологи або кесарів розтин у минулому;", "ru": "выкидыши, преждевременные роды или кесарево сечение в прошлом;", "en": "previous miscarriage, premature birth or caesarean section;"},
+     {"uk": "хронічні хвороби або постійний прийом ліків;", "ru": "хронические болезни или постоянный прием лекарств;", "en": "a long-term condition or regular medication;"},
+     {"uk": "потреба в другій думці щодо результатів УЗД чи аналізів.", "ru": "потребность во втором мнении по результатам УЗИ или анализов.", "en": "a second opinion on scan or test results."}
+    ],
+    "contraindicationsHeading": {"uk": "Коли амбулаторного спостереження недостатньо", "ru": "Когда амбулаторного наблюдения недостаточно", "en": "When outpatient care is not enough"},
+    "contraindications": [
+     {"uk": "кровотеча, підтікання вод або регулярні перейми до терміну;", "ru": "кровотечение, подтекание вод или регулярные схватки до срока;", "en": "bleeding, leaking waters or regular contractions before term;"},
+     {"uk": "прееклампсія чи значне підвищення артеріального тиску;", "ru": "преэклампсия или значительное повышение артериального давления;", "en": "pre-eclampsia or markedly raised blood pressure;"},
+     {"uk": "нестримне блювання зі зневодненням;", "ru": "неукротимая рвота с обезвоживанием;", "en": "severe vomiting with dehydration;"},
+     {"uk": "виражена затримка росту плода або підозра на складну ваду розвитку;", "ru": "выраженная задержка роста плода или подозрение на сложный порок развития;", "en": "marked fetal growth restriction or a suspected complex anomaly;"},
+     {"uk": "тяжкі хвороби серця, нирок чи інших органів, які потребують команди спеціалізованого закладу;", "ru": "тяжелые болезни сердца, почек или других органов, требующие команды специализированного учреждения;", "en": "serious heart, kidney or other disease that needs a specialist hospital team;"},
+     {"uk": "окремі випадки багатоплідної вагітності, зокрема зі спільною плацентою.", "ru": "отдельные случаи многоплодной беременности, в частности с общей плацентой.", "en": "some multiple pregnancies, particularly those sharing one placenta."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить спостереження за триместрами", "ru": "Как проходит наблюдение по триместрам", "en": "How care unfolds by trimester"},
+    "steps": [
+     {
+      "title": {"uk": "Перший візит", "ru": "Первый визит", "en": "First visit"},
+      "description": {"uk": "Лікар з'ясовує перебіг попередніх вагітностей, хвороби, ліки та сімейну історію. Вимірює тиск, вагу й зріст, уточнює термін, призначає базові аналізи та за потреби раннє УЗД.", "ru": "Врач выясняет течение предыдущих беременностей, болезни, лекарства и семейную историю. Измеряет давление, вес и рост, уточняет срок, назначает базовые анализы и при необходимости раннее УЗИ.", "en": "The doctor asks about earlier pregnancies, illnesses, medicines and family history, measures blood pressure, weight and height, works out your dates, and arranges baseline tests and an early scan if needed."}
+     },
+     {
+      "title": {"uk": "Перший триместр", "ru": "Первый триместр", "en": "First trimester"},
+      "description": {"uk": "Обговорюєте нудоту, харчування, фолієву кислоту та пренатальний скринінг. УЗД першого триместру зазвичай проводять від 11 тижнів до 13 тижнів і 6 днів.", "ru": "Обсуждаете тошноту, питание, фолиевую кислоту и пренатальный скрининг. УЗИ первого триместра обычно проводят от 11 недель до 13 недель и 6 дней.", "en": "You discuss nausea, diet, folic acid and prenatal screening. The first-trimester scan is usually done between 11 weeks and 13 weeks 6 days."}
+     },
+     {
+      "title": {"uk": "Другий триместр", "ru": "Второй триместр", "en": "Second trimester"},
+      "description": {"uk": "Приблизно на 18–21-му тижні проводять детальне УЗД анатомії плода. На 24–28-му тижні зазвичай перевіряють обмін глюкози, а також повторюють частину аналізів.", "ru": "Примерно на 18–21-й неделе проводят детальное УЗИ анатомии плода. На 24–28-й неделе обычно проверяют обмен глюкозы, а также повторяют часть анализов.", "en": "A detailed anatomy scan takes place at around 18–21 weeks. Glucose metabolism is usually checked at 24–28 weeks, and some blood tests are repeated."}
+     },
+     {
+      "title": {"uk": "Третій триместр", "ru": "Третий триместр", "en": "Third trimester"},
+      "description": {"uk": "Візити частішають. Лікар стежить за тиском, рухами й положенням дитини, висотою дна матки. Додаткове УЗД та оцінку стану плода призначають за показаннями.", "ru": "Визиты становятся чаще. Врач следит за давлением, движениями и положением ребенка, высотой дна матки. Дополнительное УЗИ и оценку состояния плода назначают по показаниям.", "en": "Visits become more frequent. The doctor follows blood pressure, the baby's movements and position, and the height of the uterus. Extra scans and fetal checks are arranged when indicated."}
+     },
+     {
+      "title": {"uk": "Підготовка до пологів", "ru": "Подготовка к родам", "en": "Preparing for the birth"},
+      "description": {"uk": "Обговорюєте вибір пологового будинку, ознаки початку пологів, знеболення та документи. План узгоджують із закладом, де ви народжуватимете.", "ru": "Обсуждаете выбор роддома, признаки начала родов, обезболивание и документы. План согласуют с учреждением, где вы будете рожать.", "en": "You talk through the choice of maternity hospital, signs of labour, pain relief and paperwork. The plan is agreed with the hospital where you will give birth."}
+     },
+     {
+      "title": {"uk": "Після пологів", "ru": "После родов", "en": "After the birth"},
+      "description": {"uk": "На післяпологовому огляді лікар оцінює загоєння, настрій, грудне вигодовування, роботу м'язів тазового дна та обговорює контрацепцію.", "ru": "На послеродовом осмотре врач оценивает заживление, настроение, грудное вскармливание, работу мышц тазового дна и обсуждает контрацепцию.", "en": "At the postnatal check the doctor reviews healing, mood, breastfeeding and pelvic floor function, and discusses contraception."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "УЗД та аналізи під час вагітності", "ru": "УЗИ и анализы во время беременности", "en": "Scans and tests in pregnancy"},
+    "body": {"uk": "Перелік обстежень залежить від терміну, стану здоров'я та чинних медичних стандартів. Зазвичай на початку вагітності призначають:\n\n- загальний аналіз крові та сечі;\n- групу крові й резус-фактор, а також антитіла до еритроцитів;\n- обстеження на ВІЛ, сифіліс і гепатит В;\n- глюкозу крові;\n- за показаннями — гормони щитоподібної залози, феритин, посів сечі та мазки.\n\n**Пренатальний скринінг** оцінює ймовірність окремих хромосомних порушень. Він поєднує УЗД з аналізом крові й не встановлює діагноз. За високого ризику пропонують генетичну консультацію та діагностичні методи, рішення про які приймаєте ви.\n\n**УЗД** допомагає уточнити термін, кількість плодів, анатомію, ріст, плаценту та кількість вод. Навіть детальне дослідження не виявляє всіх вад розвитку. Діагностичне УЗД вважають безпечним за медичними показаннями, але робити його надто часто лише «для спокою» не потрібно.\n\nЖінкам із негативним резус-фактором лікар окремо пояснить профілактику резус-конфлікту. Антирезусний імуноглобулін зазвичай розглядають близько 28 тижнів, після пологів резус-позитивної дитини та в ситуаціях із ризиком змішування крові.", "ru": "Перечень обследований зависит от срока, состояния здоровья и действующих медицинских стандартов. Обычно в начале беременности назначают:\n\n- общий анализ крови и мочи;\n- группу крови и резус-фактор, а также антитела к эритроцитам;\n- обследование на ВИЧ, сифилис и гепатит В;\n- глюкозу крови;\n- по показаниям — гормоны щитовидной железы, ферритин, посев мочи и мазки.\n\n**Пренатальный скрининг** оценивает вероятность отдельных хромосомных нарушений. Он сочетает УЗИ с анализом крови и не устанавливает диагноз. При высоком риске предлагают генетическую консультацию и диагностические методы, решение о которых принимаете вы.\n\n**УЗИ** помогает уточнить срок, количество плодов, анатомию, рост, плаценту и количество вод. Даже детальное исследование не выявляет все пороки развития. Диагностическое УЗИ считают безопасным по медицинским показаниям, но делать его слишком часто только «для спокойствия» не нужно.\n\nЖенщинам с отрицательным резус-фактором врач отдельно объяснит профилактику резус-конфликта. Антирезусный иммуноглобулин обычно рассматривают около 28 недель, после родов резус-положительного ребенка и в ситуациях с риском смешивания крови.", "en": "The tests you need depend on your stage of pregnancy, your health and current medical standards. Early in pregnancy they usually include:\n\n- a full blood count and urine test;\n- blood group, Rh factor and red cell antibodies;\n- tests for HIV, syphilis and hepatitis B;\n- blood glucose;\n- thyroid hormones, ferritin, urine culture and swabs where indicated.\n\n**Prenatal screening** estimates the likelihood of certain chromosomal conditions. It combines ultrasound with a blood test and does not give a diagnosis. If the chance is high, genetic counselling and diagnostic tests are offered, and the decision is yours.\n\n**Ultrasound** helps to establish dates, the number of babies, anatomy, growth, the placenta and the amount of fluid. Even a detailed scan does not detect every anomaly. Diagnostic ultrasound is considered safe when there is a medical reason, but very frequent scans purely for reassurance are unnecessary.\n\nIf you are Rh-negative, the doctor will explain how sensitisation is prevented. Anti-D immunoglobulin is usually considered at around 28 weeks, after the birth of an Rh-positive baby, and in situations where blood may mix."}
+   }
+  },
+  {
+   "type": "bullets",
+   "data": {
+    "heading": {"uk": "Щоденні рекомендації для вагітних", "ru": "Повседневные рекомендации для беременных", "en": "Everyday advice during pregnancy"},
+    "items": [
+     {"uk": "фолієва кислота: зазвичай 400 мкг на добу до зачаття та до 12 тижнів; іншу дозу визначає лікар;", "ru": "фолиевая кислота: обычно 400 мкг в сутки до зачатия и до 12 недель; другую дозу определяет врач;", "en": "folic acid: usually 400 micrograms a day before conception and until 12 weeks; a doctor decides if you need a different dose;"},
+     {"uk": "не скасовуйте й не починайте ліки, вітаміни чи рослинні засоби без консультації;", "ru": "не отменяйте и не начинайте лекарства, витамины или растительные средства без консультации;", "en": "do not stop or start medicines, vitamins or herbal products without advice;"},
+     {"uk": "повністю відмовтеся від алкоголю та куріння, обмежте кофеїн приблизно до 200 мг на добу;", "ru": "полностью откажитесь от алкоголя и курения, ограничьте кофеин примерно до 200 мг в сутки;", "en": "avoid alcohol and smoking completely, and limit caffeine to about 200 mg a day;"},
+     {"uk": "не їжте сире м'ясо, сиру рибу та непастеризовані молочні продукти;", "ru": "не ешьте сырое мясо, сырую рыбу и непастеризованные молочные продукты;", "en": "do not eat raw meat, raw fish or unpasteurised dairy products;"},
+     {"uk": "якщо немає протипоказань, підтримуйте помірну активність: ходьбу, плавання, вправи для вагітних;", "ru": "если нет противопоказаний, поддерживайте умеренную активность: ходьбу, плавание, упражнения для беременных;", "en": "unless advised otherwise, stay moderately active with walking, swimming or antenatal exercise;"},
+     {"uk": "обговоріть вакцинацію, зокрема проти грипу та кашлюку;", "ru": "обсудите вакцинацию, в частности против гриппа и коклюша;", "en": "discuss vaccination, including against flu and whooping cough;"},
+     {"uk": "у третьому триместрі звертайте увагу на звичний ритм рухів дитини.", "ru": "в третьем триместре обращайте внимание на привычный ритм движений ребенка.", "en": "in the third trimester, get to know your baby's usual pattern of movement."}
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Ведення вагітності з підвищеним ризиком", "ru": "Ведение беременности с повышенным риском", "en": "Care when there are additional risks"},
+    "body": {"uk": "Гіпертензія, діабет, хвороби щитоподібної залози, тромбози або ускладнення минулих вагітностей не означають, що нинішня обов'язково буде складною. Вони означають, що план спостереження має бути докладнішим.\n\nАкушер-гінеколог може частіше призначати візити, додати аналізи та УЗД, залучити терапевта, ендокринолога чи іншого лікаря. Вік понад 35 років також враховують, але його оцінюють разом зі станом здоров'я.\n\nЯкщо ризик потребує можливостей стаціонару або перинатального центру, лікар пояснить причину й порадить продовжити спостереження там. Краще зробити це завчасно, щоб команда майбутніх пологів знала вашу історію.", "ru": "Гипертензия, диабет, болезни щитовидной железы, тромбозы или осложнения прошлых беременностей не означают, что нынешняя обязательно будет сложной. Они означают, что план наблюдения должен быть подробнее.\n\nАкушер-гинеколог может чаще назначать визиты, добавить анализы и УЗИ, привлечь терапевта, эндокринолога или другого врача. Возраст старше 35 лет также учитывают, но его оценивают вместе с состоянием здоровья.\n\nЕсли риск требует возможностей стационара или перинатального центра, врач объяснит причину и посоветует продолжить наблюдение там. Лучше сделать это заранее, чтобы команда будущих родов знала вашу историю.", "en": "High blood pressure, diabetes, thyroid disease, a history of clots or complications in an earlier pregnancy do not mean that this one is bound to be difficult. They mean your care plan needs more detail.\n\nThe obstetrician-gynaecologist may see you more often, add tests and scans, and involve a general physician, endocrinologist or other doctor. Being over 35 is also taken into account, alongside your overall health.\n\nIf the risk calls for a hospital or perinatal centre, the doctor will explain why and advise you to continue your care there. It is better to do this in good time, so that the team at your birth knows your history."}
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {"uk": "Кровотеча, сильний біль у животі, підтікання вод, сильний головний біль із порушенням зору, раптовий набряк обличчя, судоми, висока температура, задишка або помітне зменшення рухів дитини потребують негайної допомоги. Не чекайте планового візиту: телефонуйте 103 або їдьте до пологового будинку.", "ru": "Кровотечение, сильная боль в животе, подтекание вод, сильная головная боль с нарушением зрения, внезапный отек лица, судороги, высокая температура, одышка или заметное уменьшение движений ребенка требуют немедленной помощи. Не ждите планового визита: звоните 103 или поезжайте в роддом.", "en": "Bleeding, severe abdominal pain, leaking waters, a severe headache with visual disturbance, sudden facial swelling, seizures, a high temperature, breathlessness or a clear reduction in your baby's movements need immediate help. Do not wait for a planned visit: call 103 or go to a maternity hospital."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує ведення вагітності в Дніпрі?", "ru": "Сколько стоит ведение беременности в Днепре?", "en": "How much does pregnancy care cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від терміну, на якому ви звернулися, кількості консультацій, потрібних УЗД та аналізів. Актуальні ціни на окремі послуги є на сторінці «Ціни». Після першого візиту лікар окреслить орієнтовний план обстежень.", "ru": "Стоимость зависит от срока, на котором вы обратились, количества консультаций, необходимых УЗИ и анализов. Актуальные цены на отдельные услуги есть на странице «Цены». После первого визита врач обозначит ориентировочный план обследований.", "en": "It depends on how far along you are when you start, the number of appointments, and the scans and tests you need. Current prices for individual services are on the Prices page. After the first visit, the doctor will outline a likely schedule of tests."}
+  },
+  {
+   "question": {"uk": "Коли ставати на облік по вагітності?", "ru": "Когда становиться на учет по беременности?", "en": "When should I start pregnancy care?"},
+   "answer": {"uk": "Бажано звернутися до 10–12 тижнів. Якщо термін уже більший, не відкладайте: лікар оцінить наявні результати та складе план із поточного етапу.", "ru": "Желательно обратиться до 10–12 недель. Если срок уже больше, не откладывайте: врач оценит имеющиеся результаты и составит план с текущего этапа.", "en": "Ideally before 10–12 weeks. If you are further along, do not put it off: the doctor will review any results you have and plan your care from that point."}
+  },
+  {
+   "question": {"uk": "Чи приймають у GENEVITY пологи?", "ru": "Принимают ли в GENEVITY роды?", "en": "Does GENEVITY deliver babies?"},
+   "answer": {"uk": "Ні. GENEVITY — амбулаторний центр. Ми проводимо консультації, УЗД та аналізи, а пологи відбуваються в пологовому будинку за вашим вибором. Його краще обрати й відвідати заздалегідь.", "ru": "Нет. GENEVITY — амбулаторный центр. Мы проводим консультации, УЗИ и анализы, а роды проходят в роддоме по вашему выбору. Его лучше выбрать и посетить заранее.", "en": "No. GENEVITY is an outpatient centre. We provide appointments, scans and tests, while the birth takes place at a maternity hospital you choose. It is best to select and visit it in advance."}
+  },
+  {
+   "question": {"uk": "Як часто потрібно відвідувати акушера-гінеколога?", "ru": "Как часто нужно посещать акушера-гинеколога?", "en": "How often will I see the obstetrician-gynaecologist?"},
+   "answer": {"uk": "ВООЗ рекомендує щонайменше вісім контактів із медичними фахівцями за вагітність. На початку візити рідші, ближче до пологів — частіші. За супутніх хвороб або ускладнень графік буде індивідуальним.", "ru": "ВОЗ рекомендует не менее восьми контактов с медицинскими специалистами за беременность. В начале визиты реже, ближе к родам — чаще. При сопутствующих болезнях или осложнениях график будет индивидуальным.", "en": "The WHO recommends at least eight contacts with health professionals during pregnancy. Visits are less frequent early on and closer together towards the birth. With other conditions or complications, the schedule is tailored to you."}
+  },
+  {
+   "question": {"uk": "Що взяти на перший прийом?", "ru": "Что взять на первый прием?", "en": "What should I bring to the first appointment?"},
+   "answer": {"uk": "Документ, що посвідчує особу, дату останньої менструації, попередні УЗД та аналізи, виписки про минулі вагітності, список ліків і добавок. Також запишіть запитання, щоб нічого не забути.", "ru": "Документ, удостоверяющий личность, дату последней менструации, предыдущие УЗИ и анализы, выписки о прошлых беременностях, список лекарств и добавок. Также запишите вопросы, чтобы ничего не забыть.", "en": "Bring identification, the date of your last period, earlier scans and test results, records of past pregnancies, and a list of medicines and supplements. Write down your questions too, so that nothing is forgotten."}
+  },
+  {
+   "question": {"uk": "Скільки УЗД потрібно зробити за вагітність?", "ru": "Сколько УЗИ нужно сделать за беременность?", "en": "How many scans will I need?"},
+   "answer": {"uk": "За неускладненого перебігу основними є два: в 11–13 тижнів і 6 днів та приблизно у 18–21 тиждень. Раннє УЗД або дослідження в третьому триместрі призначають, коли на це є медична причина.", "ru": "При неосложненном течении основных два: в 11–13 недель и 6 дней и примерно в 18–21 неделю. Раннее УЗИ или исследование в третьем триместре назначают, когда для этого есть медицинская причина.", "en": "In an uncomplicated pregnancy there are two main scans: between 11 weeks and 13 weeks 6 days, and at around 18–21 weeks. An early or third-trimester scan is arranged when there is a medical reason."}
+  },
+  {
+   "question": {"uk": "Чи можна перейти до GENEVITY посеред вагітності?", "ru": "Можно ли перейти в GENEVITY посреди беременности?", "en": "Can I transfer to GENEVITY part-way through?"},
+   "answer": {"uk": "Так, запишіться на консультацію й візьміть усі результати. Лікар перевірить, що вже зроблено, та визначить подальші кроки. Якщо ваш стан потребує стаціонару, він порадить відповідний заклад.", "ru": "Да, запишитесь на консультацию и возьмите все результаты. Врач проверит, что уже сделано, и определит дальнейшие шаги. Если ваше состояние требует стационара, он посоветует соответствующее учреждение.", "en": "Yes. Book a consultation and bring all your results. The doctor will check what has been done and set the next steps. If your condition calls for hospital care, they will advise where to go."}
+  },
+  {
+   "question": {"uk": "Чи видають обмінну карту та лікарняний?", "ru": "Выдают ли обменную карту и больничный?", "en": "Will I receive maternity records and a sick note?"},
+   "answer": {"uk": "Порядок оформлення медичних документів і листка непрацездатності краще уточнити в адміністратора до першого візиту. Також запитайте в обраному пологовому будинку, які документи й результати йому потрібні.", "ru": "Порядок оформления медицинских документов и листка нетрудоспособности лучше уточнить у администратора до первого визита. Также спросите в выбранном роддоме, какие документы и результаты ему нужны.", "en": "Please ask our administrator before the first visit how medical records and certificates of incapacity for work are handled. Check with your chosen maternity hospital, too, which documents and results it requires."}
+  }
+ ]
+}

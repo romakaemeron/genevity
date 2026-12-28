@@ -1,0 +1,200 @@
+{
+  "slug": "condyloma-removal",
+  "related": ["gynaecology/gynaecology", "diagnostics/dermatologist", "apparatus-cosmetology/acupulse-co2"],
+  "h1": {"uk": "Видалення кондилом у Дніпрі", "ru": "Удаление кондилом в Днепре", "en": "Condyloma Removal in Dnipro"},
+  "title": {"uk": "Видалення кондилом", "ru": "Удаление кондилом", "en": "Condyloma removal"},
+  "summary": {
+    "uk": "Видалення кондилом — процедура, під час якої лікар прибирає доброякісні розростання шкіри чи слизової, спричинені вірусом папіломи людини. У GENEVITY допомагають жінкам і чоловікам із кондиломами вульви, піхви, періанальної ділянки та інших інтимних зон. Процедура усуває видимі утворення, але не сам вірус, тому повторна поява можлива.",
+    "ru": "Удаление кондилом — процедура, при которой врач убирает доброкачественные разрастания кожи или слизистой, вызванные вирусом папилломы человека. В GENEVITY помогают женщинам и мужчинам с кондиломами вульвы, влагалища, перианальной области и других интимных зон. Процедура устраняет видимые образования, но не сам вирус, поэтому повторное появление возможно.",
+    "en": "Condyloma removal is a procedure in which a doctor takes off benign growths of the skin or mucosa caused by the human papillomavirus. GENEVITY helps women and men with condylomas of the vulva, vagina, perianal area and other intimate zones. Treatment clears visible growths but not the virus itself, so they may return."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке гострокінцеві кондиломи", "ru": "Что такое остроконечные кондиломы", "en": "What genital warts are"},
+        "body": {
+          "uk": "Гострокінцеві кондиломи, або генітальні бородавки, — м'які вирости тілесного, рожевого чи коричнюватого кольору. Вони бувають поодинокими або зливаються в групи, що нагадують цвітну капусту. Часто кондиломи не болять, але можуть свербіти, кровити від тертя або спричиняти дискомфорт.\n\nЇх викликає вірус папіломи людини (ВПЛ). Приблизно 90% випадків пов'язані з типами 6 та 11, які належать до низького онкогенного ризику. Водночас людина може мати кілька типів вірусу, тому кондиломи не замінюють і не скасовують планового скринінгу.\n\nВПЛ передається переважно під час інтимного контакту шкіри зі шкірою або слизовою, не лише при проникному сексі. Від зараження до появи виростів минають тижні, місяці, а іноді й довше. **За кондиломами неможливо визначити, коли саме і від кого передався вірус.** Вони не свідчать про невірність чи недостатню гігієну.\n\nЧастина кондилом зникає самостійно, інші залишаються без змін або збільшуються. Лікування обирають з огляду на симптоми, кількість і розташування утворень та ваші побажання.",
+          "ru": "Остроконечные кондиломы, или генитальные бородавки, — мягкие выросты телесного, розового или коричневатого цвета. Они бывают одиночными или сливаются в группы, напоминающие цветную капусту. Часто кондиломы не болят, но могут зудеть, кровоточить от трения или вызывать дискомфорт.\n\nИх вызывает вирус папилломы человека (ВПЧ). Примерно 90% случаев связаны с типами 6 и 11, которые относятся к низкому онкогенному риску. В то же время у человека может быть несколько типов вируса, поэтому кондиломы не заменяют и не отменяют планового скрининга.\n\nВПЧ передается преимущественно при интимном контакте кожи с кожей или слизистой, не только при проникающем сексе. От заражения до появления выростов проходят недели, месяцы, а иногда и больше. **По кондиломам невозможно определить, когда именно и от кого передался вирус.** Они не говорят о неверности или недостаточной гигиене.\n\nЧасть кондилом исчезает самостоятельно, другие остаются без изменений или увеличиваются. Лечение выбирают с учетом симптомов, количества и расположения образований и ваших пожеланий.",
+          "en": "Condylomata acuminata, commonly called genital warts, are soft growths that may be skin-coloured, pink or brownish. They can appear singly or merge into clusters resembling a cauliflower. Many are painless, but they may itch, bleed when rubbed or feel uncomfortable.\n\nThey are caused by the human papillomavirus (HPV). Around 90% of cases are linked to types 6 and 11, which carry a low cancer risk. A person can have more than one HPV type, however, so having warts neither replaces nor rules out routine screening.\n\nHPV is passed on mainly through intimate contact between skin or mucosa, not only through penetrative sex. Growths may appear weeks, months or sometimes longer after infection. **Condylomas cannot show when the virus was acquired or from whom.** They are not a sign of infidelity or poor hygiene.\n\nSome condylomas disappear on their own, while others stay the same or grow. Treatment is chosen according to symptoms, the number and location of growths, and your preferences."
+        },
+        "calloutBody": {
+          "uk": "ВПЛ — одна з найпоширеніших інфекцій, що передаються статевим шляхом. Звернення з кондиломами — звичайна медична ситуація. Огляд і розмова з лікарем конфіденційні.",
+          "ru": "ВПЧ — одна из самых распространенных инфекций, передающихся половым путем. Обращение с кондиломами — обычная медицинская ситуация. Осмотр и разговор с врачом конфиденциальны.",
+          "en": "HPV is one of the most common sexually transmitted infections. Seeking help for condylomas is an ordinary medical matter. Your examination and conversation with the doctor are confidential."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли звертатися щодо видалення кондилом", "ru": "Когда обращаться по поводу удаления кондилом", "en": "When to seek condyloma removal"},
+        "indications": [
+          {"uk": "нові вирости на вульві, у піхві, на статевому члені, мошонці чи в паху;", "ru": "новые выросты на вульве, во влагалище, на половом члене, мошонке или в паху;", "en": "new growths on the vulva, in the vagina, on the penis or scrotum, or in the groin;"},
+          {"uk": "утворення навколо ануса;", "ru": "образования вокруг ануса;", "en": "growths around the anus;"},
+          {"uk": "свербіж, печіння, кровоточивість або травмування білизною;", "ru": "зуд, жжение, кровоточивость или травмирование бельем;", "en": "itching, burning, bleeding or rubbing against underwear;"},
+          {"uk": "збільшення кількості чи розміру кондилом;", "ru": "увеличение количества или размера кондилом;", "en": "condylomas increasing in number or size;"},
+          {"uk": "повторна поява після попереднього лікування;", "ru": "повторное появление после предыдущего лечения;", "en": "growths returning after earlier treatment;"},
+          {"uk": "психологічний або інтимний дискомфорт.", "ru": "психологический или интимный дискомфорт.", "en": "emotional or intimate discomfort."}
+        ],
+        "contraindicationsHeading": {"uk": "Коли потрібні обстеження або інший план", "ru": "Когда нужны обследования или другой план", "en": "When tests or a different plan are needed"},
+        "contraindications": [
+          {"uk": "нетипове, пігментоване, тверде, виразкове утворення чи підозра на злоякісний процес — спершу потрібна біопсія;", "ru": "нетипичное, пигментированное, твердое, изъязвленное образование или подозрение на злокачественный процесс — сначала нужна биопсия;", "en": "an unusual, pigmented, hard or ulcerated growth, or suspected malignancy, which requires a biopsy first;"},
+          {"uk": "гостре запалення, гнійна інфекція або активний герпес у зоні процедури;", "ru": "острое воспаление, гнойная инфекция или активный герпес в зоне процедуры;", "en": "acute inflammation, purulent infection or active herpes in the treatment area;"},
+          {"uk": "вагітність — потребу, метод і термін лікування визначають разом з акушером-гінекологом;", "ru": "беременность — необходимость, метод и срок лечения определяют вместе с акушером-гинекологом;", "en": "pregnancy, when the need, method and timing are decided with an obstetrician-gynaecologist;"},
+          {"uk": "порушення згортання крові або прийом антикоагулянтів;", "ru": "нарушения свертываемости крови или прием антикоагулянтов;", "en": "a bleeding disorder or anticoagulant use;"},
+          {"uk": "імунодефіцит або прийом імуносупресивних ліків;", "ru": "иммунодефицит или прием иммуносупрессивных лекарств;", "en": "immunodeficiency or use of immunosuppressive medicines;"},
+          {"uk": "алергія на місцеві анестетики;", "ru": "аллергия на местные анестетики;", "en": "allergy to local anaesthetics;"},
+          {"uk": "декомпенсовані хронічні захворювання, що впливають на загоєння.", "ru": "декомпенсированные хронические заболевания, влияющие на заживление.", "en": "poorly controlled chronic conditions that affect healing."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить видалення кондилом", "ru": "Как проходит удаление кондилом", "en": "How condylomas are removed"},
+        "steps": [
+          {
+            "title": {"uk": "Конфіденційна консультація", "ru": "Конфиденциальная консультация", "en": "Confidential consultation"},
+            "description": {"uk": "Лікар запитує, коли з'явилися утворення, чи було лікування, які ліки ви приймаєте. Розповідайте лише те, що важливо для здоров'я; ви можете поставити запитання до початку огляду.", "ru": "Врач спрашивает, когда появились образования, было ли лечение, какие лекарства вы принимаете. Рассказывайте только то, что важно для здоровья; вы можете задать вопросы до начала осмотра.", "en": "The doctor asks when the growths appeared, whether they have been treated and which medicines you take. You need only share what matters to your health, and you can ask questions before the examination starts."}
+          },
+          {
+            "title": {"uk": "Огляд і обстеження", "ru": "Осмотр и обследование", "en": "Examination and tests"},
+            "description": {"uk": "Діагноз часто встановлюють візуально. За показаннями оглядають піхву, шийку матки чи анальний канал, призначають тести на інші інфекції, а нетипове утворення досліджують гістологічно.", "ru": "Диагноз часто устанавливают визуально. По показаниям осматривают влагалище, шейку матки или анальный канал, назначают тесты на другие инфекции, а нетипичное образование исследуют гистологически.", "en": "Diagnosis is often made by sight. Where indicated, the vagina, cervix or anal canal is examined, tests for other infections are arranged and any unusual growth is sent for histology."}
+          },
+          {
+            "title": {"uk": "Вибір методу та знеболення", "ru": "Выбор метода и обезболивание", "en": "Choosing the method and anaesthesia"},
+            "description": {"uk": "Метод залежить від зони, розміру та кількості кондилом. Чутливу ділянку знеболюють: зазвичай місцевим анестетиком у вигляді крему, спрею або уколу.", "ru": "Метод зависит от зоны, размера и количества кондилом. Чувствительный участок обезболивают: обычно местным анестетиком в виде крема, спрея или укола.", "en": "The method depends on the location, size and number of condylomas. The sensitive area is numbed, usually with a local anaesthetic cream, spray or injection."}
+          },
+          {
+            "title": {"uk": "Видалення утворень", "ru": "Удаление образований", "en": "Removing the growths"},
+            "description": {"uk": "Лікар прибирає видимі кондиломи, намагаючись зберегти навколишню здорову тканину. Якщо їх багато або вони розташовані в різних зонах, лікування можуть розділити на етапи.", "ru": "Врач убирает видимые кондиломы, стараясь сохранить окружающую здоровую ткань. Если их много или они расположены в разных зонах, лечение могут разделить на этапы.", "en": "The doctor removes visible condylomas while aiming to preserve healthy tissue around them. If there are many, or several areas are affected, treatment may be staged."}
+          },
+          {
+            "title": {"uk": "Догляд і контроль", "ru": "Уход и контроль", "en": "Aftercare and follow-up"},
+            "description": {"uk": "Ви отримуєте рекомендації щодо гігієни, знеболення та статевого спокою. На контролі лікар оцінює загоєння й перевіряє, чи не з'явилися нові вирости.", "ru": "Вы получаете рекомендации по гигиене, обезболиванию и половому покою. На контроле врач оценивает заживление и проверяет, не появились ли новые выросты.", "en": "You receive advice on hygiene, pain relief and when to avoid sex. At follow-up, the doctor checks healing and looks for any new growths."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Кондиломи в різних інтимних зонах", "ru": "Кондиломы в разных интимных зонах", "en": "Condylomas in different intimate areas"},
+        "body": {
+          "uk": "У GENEVITY можна звернутися з кондиломами будь-якої інтимної зони. Розташування впливає на обсяг огляду, знеболення та вибір спеціаліста.\n\n- **Вульва й піхва.** Гінеколог оглядає зовнішні ділянки, а за показаннями — піхву та шийку матки. Дрібні однорідні сосочки біля входу в піхву можуть бути варіантом норми, а не ознакою ВПЛ.\n- **Статевий член, мошонка, пах.** Кондиломи відрізняють від перлинних папул, контагіозного молюска та інших змін. За виростів біля отвору сечівника або порушення сечовипускання потрібен уролог.\n- **Періанальна ділянка.** Кондиломи тут можуть з'являтися і без анального сексу. За кровотечі, болю чи виростів у глибині анального каналу може знадобитися огляд проктолога.\n\nНе кожен виріст в інтимній зоні є кондиломою. Наприклад, широкі кондиломи виникають при сифілісі, і їх лікують антибіотиками, а не видаленням. Тому лікар може запропонувати аналізи до процедури.",
+          "ru": "В GENEVITY можно обратиться с кондиломами любой интимной зоны. Расположение влияет на объем осмотра, обезболивание и выбор специалиста.\n\n- **Вульва и влагалище.** Гинеколог осматривает наружные участки, а по показаниям — влагалище и шейку матки. Мелкие однородные сосочки у входа во влагалище могут быть вариантом нормы, а не признаком ВПЧ.\n- **Половой член, мошонка, пах.** Кондиломы отличают от жемчужных папул, контагиозного моллюска и других изменений. При выростах возле отверстия уретры или нарушении мочеиспускания нужен уролог.\n- **Перианальная область.** Кондиломы здесь могут появляться и без анального секса. При кровотечении, боли или выростах в глубине анального канала может понадобиться осмотр проктолога.\n\nНе каждый вырост в интимной зоне является кондиломой. Например, широкие кондиломы возникают при сифилисе, и их лечат антибиотиками, а не удалением. Поэтому врач может предложить анализы до процедуры.",
+          "en": "You can come to GENEVITY with condylomas in any intimate area. Their location affects the extent of the examination, the type of anaesthetic and which specialist you see.\n\n- **Vulva and vagina.** A gynaecologist examines the external area and, where indicated, the vagina and cervix. Small, uniform projections near the vaginal opening can be a normal variation rather than a sign of HPV.\n- **Penis, scrotum and groin.** Condylomas are distinguished from pearly papules, molluscum contagiosum and other changes. Growths near the urethral opening or problems passing urine call for a urologist.\n- **Perianal area.** Condylomas can appear here without anal sex. Bleeding, pain or growths deeper in the anal canal may require a colorectal specialist.\n\nNot every growth in the intimate area is a genital wart. Condylomata lata, for example, occur in syphilis and are treated with antibiotics rather than removal. The doctor may therefore suggest tests before the procedure."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Методи лікування гострокінцевих кондилом", "ru": "Методы лечения остроконечных кондилом", "en": "Treatment options for genital warts"},
+        "intro": {"uk": "Жоден метод не усуває ВПЛ з організму та не виключає рецидиву. Вибір спирається на розташування, кількість кондилом, вагітність, стан імунітету й попередній досвід лікування.", "ru": "Ни один метод не устраняет ВПЧ из организма и не исключает рецидива. Выбор опирается на расположение, количество кондилом, беременность, состояние иммунитета и предыдущий опыт лечения.", "en": "No method clears HPV from the body or rules out recurrence. The choice depends on the location and number of condylomas, pregnancy, immune status and any previous treatment."},
+        "uniqueHeading": {"uk": "Що дає видалення в лікаря", "ru": "Что дает удаление у врача", "en": "What removal by a doctor offers"},
+        "unique": [
+          {"uk": "Огляд, який допомагає відрізнити кондиломи від схожих змін", "ru": "Осмотр, который помогает отличить кондиломы от похожих изменений", "en": "An examination to distinguish condylomas from similar changes"},
+          {"uk": "Усунення видимих утворень у день процедури", "ru": "Устранение видимых образований в день процедуры", "en": "Visible growths are cleared on the day of the procedure"},
+          {"uk": "Знеболення чутливої зони", "ru": "Обезболивание чувствительной зоны", "en": "Pain relief for a sensitive area"},
+          {"uk": "Можливість дослідити тканину, якщо діагноз сумнівний", "ru": "Возможность исследовать ткань, если диагноз сомнительный", "en": "The option to test tissue if the diagnosis is uncertain"}
+        ],
+        "comparisonHeading": {"uk": "Чим відрізняються підходи", "ru": "Чем отличаются подходы", "en": "How the approaches differ"},
+        "alternatives": [
+          {
+            "name": {"uk": "Місцеві препарати за призначенням", "ru": "Местные препараты по назначению", "en": "Prescribed topical medicines"},
+            "theirs": {"uk": "Їх можна застосовувати вдома на окремих зовнішніх ділянках. Лікування триває тижнями й може подразнювати шкіру; частина засобів протипоказана при вагітності.", "ru": "Их можно применять дома на отдельных наружных участках. Лечение длится неделями и может раздражать кожу; часть средств противопоказана при беременности.", "en": "These can be used at home on certain external areas. Treatment takes weeks and may irritate the skin, and some products are contraindicated in pregnancy."},
+            "ours": {"uk": "Процедура прибирає видимі вирости швидше, але залишає ранки, які мають загоїтися.", "ru": "Процедура убирает видимые выросты быстрее, но оставляет ранки, которые должны зажить.", "en": "A procedure clears visible growths sooner but leaves small wounds that need to heal."}
+          },
+          {
+            "name": {"uk": "Кріотерапія", "ru": "Криотерапия", "en": "Cryotherapy"},
+            "theirs": {"uk": "Утворення заморожують, часто за кілька візитів. Можливі біль, пухирі та тимчасова зміна кольору шкіри.", "ru": "Образования замораживают, часто за несколько визитов. Возможны боль, пузыри и временное изменение цвета кожи.", "en": "Growths are frozen, often over several visits. Pain, blistering and temporary changes in skin colour may occur."},
+            "ours": {"uk": "Лазерне або хірургічне видалення може бути доречнішим для великих чи численних кондилом.", "ru": "Лазерное или хирургическое удаление может быть уместнее для больших или множественных кондилом.", "en": "Laser or surgical removal may be more suitable for large or numerous condylomas."}
+          },
+          {
+            "name": {"uk": "Спостереження", "ru": "Наблюдение", "en": "Monitoring"},
+            "theirs": {"uk": "Можливе, якщо діагноз ясний, а утворення не турбують. Вони можуть зникнути самі, залишитися або збільшитися.", "ru": "Возможно, если диагноз ясен, а образования не беспокоят. Они могут исчезнуть сами, остаться или увеличиться.", "en": "An option when the diagnosis is clear and the growths are not troublesome. They may disappear, stay the same or grow."},
+            "ours": {"uk": "Видалення обирають, коли є симптоми, ріст або бажання не чекати.", "ru": "Удаление выбирают, когда есть симптомы, рост или желание не ждать.", "en": "Removal is chosen for symptoms, growth or a preference not to wait."}
+          }
+        ],
+        "conclusion": {"uk": "Не використовуйте на статевих органах засоби від звичайних бородавок на руках чи стопах: вони можуть спричинити хімічний опік. Метод варто обирати після огляду.", "ru": "Не используйте на половых органах средства от обычных бородавок на руках или стопах: они могут вызвать химический ожог. Метод стоит выбирать после осмотра.", "en": "Do not use products for ordinary hand or foot warts on the genitals, as they can cause a chemical burn. A method should be chosen after an examination."}
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "Після видалення ВПЛ може залишатися в клітинах навколишньої шкіри чи слизової. Нові кондиломи найчастіше з'являються протягом перших місяців. Це не обов'язково означає помилку в лікуванні або нове зараження. У багатьох людей імунна система з часом пригнічує вірус, але точно передбачити цей термін неможливо.",
+          "ru": "После удаления ВПЧ может оставаться в клетках окружающей кожи или слизистой. Новые кондиломы чаще всего появляются в течение первых месяцев. Это не обязательно означает ошибку в лечении или новое заражение. У многих людей иммунная система со временем подавляет вирус, но точно предсказать этот срок нельзя.",
+          "en": "After removal, HPV may remain in cells of the surrounding skin or mucosa. New condylomas most often appear within the first few months. This does not necessarily mean that treatment failed or that you have been infected again. In many people the immune system suppresses the virus over time, but the timescale cannot be predicted precisely."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Відновлення після видалення кондилом", "ru": "Восстановление после удаления кондилом", "en": "Recovery after condyloma removal"},
+        "items": [
+          {"uk": "невеликі ранки часто загоюються за 1–3 тижні, великі ділянки можуть потребувати більше часу;", "ru": "небольшие ранки часто заживают за 1–3 недели, большие участки могут потребовать больше времени;", "en": "small wounds often heal in 1–3 weeks, while larger areas may take longer;"},
+          {"uk": "обережно мийте зону водою, промокайте, а не тріть;", "ru": "осторожно мойте зону водой, промакивайте, а не трите;", "en": "wash the area gently with water and pat it dry rather than rubbing;"},
+          {"uk": "носіть вільну бавовняну білизну;", "ru": "носите свободное хлопковое белье;", "en": "wear loose cotton underwear;"},
+          {"uk": "утримайтеся від статевих контактів до повного загоєння;", "ru": "воздержитесь от половых контактов до полного заживления;", "en": "avoid sexual contact until fully healed;"},
+          {"uk": "тимчасово відкладіть басейн, сауну, депіляцію та інтенсивний спорт;", "ru": "временно отложите бассейн, сауну, депиляцию и интенсивный спорт;", "en": "postpone swimming, saunas, hair removal and strenuous exercise for the time being;"},
+          {"uk": "після процедури в періанальній зоні подбайте про м'які випорожнення: пийте достатньо води та їжте клітковину;", "ru": "после процедуры в перианальной зоне позаботьтесь о мягком стуле: пейте достаточно воды и ешьте клетчатку;", "en": "after perianal treatment, keep stools soft with enough fluids and fibre;"},
+          {"uk": "зверніться до лікаря при значній кровотечі, наростанні болю чи набряку, гної, температурі або утрудненому сечовипусканні.", "ru": "обратитесь к врачу при значительном кровотечении, нарастании боли или отека, гное, температуре или затрудненном мочеиспускании.", "en": "contact a doctor about heavy bleeding, increasing pain or swelling, pus, fever or difficulty passing urine."}
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Партнер, скринінг і профілактика ВПЛ", "ru": "Партнер, скрининг и профилактика ВПЧ", "en": "Partners, screening and HPV prevention"},
+        "body": {
+          "uk": "Партнерам із виростами або симптомами варто пройти огляд. Якщо видимих змін немає, лікування від самого ВПЛ не призначають, але лікар може порадити перевірку на інші інфекції, що передаються статевим шляхом. Поговорити з партнером легше, пам'ятаючи: вірус дуже поширений і може довго не проявлятися.\n\nЖінкам важливо проходити скринінг раку шийки матки відповідно до віку та рекомендацій гінеколога. Наявність кондилом сама по собі не означає рак або передраковий стан. Людям з імунодефіцитом чи змінами в анальному каналі може знадобитися окремий план спостереження.\n\nПрезерватив знижує ризик передавання, але не захищає повністю, бо не закриває всю шкіру. Вакцинація проти ВПЛ запобігає інфікуванню типами, що входять до вакцини. Вона **не лікує наявні кондиломи**, проте може захистити від типів, з якими організм ще не контактував. Доцільність щеплення у вашому віці обговоріть із лікарем.",
+          "ru": "Партнерам с выростами или симптомами стоит пройти осмотр. Если видимых изменений нет, лечение от самого ВПЧ не назначают, но врач может посоветовать проверку на другие инфекции, передающиеся половым путем. Поговорить с партнером легче, помня: вирус очень распространен и может долго не проявляться.\n\nЖенщинам важно проходить скрининг рака шейки матки в соответствии с возрастом и рекомендациями гинеколога. Наличие кондилом само по себе не означает рак или предраковое состояние. Людям с иммунодефицитом или изменениями в анальном канале может понадобиться отдельный план наблюдения.\n\nПрезерватив снижает риск передачи, но не защищает полностью, так как не закрывает всю кожу. Вакцинация против ВПЧ предотвращает инфицирование типами, входящими в вакцину. Она **не лечит имеющиеся кондиломы**, но может защитить от типов, с которыми организм еще не контактировал. Целесообразность прививки в вашем возрасте обсудите с врачом.",
+          "en": "Partners with growths or symptoms should be examined. If there are no visible changes, HPV itself is not treated, but a doctor may suggest testing for other sexually transmitted infections. It can help to remember when talking to a partner that the virus is very common and may stay silent for a long time.\n\nWomen should attend cervical screening according to their age and gynaecologist's advice. Condylomas alone do not mean cancer or a precancerous condition. People with immunodeficiency or changes in the anal canal may need a separate follow-up plan.\n\nCondoms lower the risk of transmission but do not protect completely because they do not cover all the skin. HPV vaccination prevents infection with the types included in the vaccine. It **does not treat existing condylomas**, but it may protect against types you have not yet encountered. Discuss with your doctor whether vaccination is worthwhile at your age."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує видалення кондилом у Дніпрі?", "ru": "Сколько стоит удаление кондилом в Днепре?", "en": "How much does condyloma removal cost in Dnipro?"},
+      "answer": {"uk": "Вартість залежить від кількості, розміру та розташування кондилом, обраного методу й знеболення. Аналізи або гістологію обговорюють окремо. Актуальні ціни наведені на сторінці «Ціни».", "ru": "Стоимость зависит от количества, размера и расположения кондилом, выбранного метода и обезболивания. Анализы или гистологию обсуждают отдельно. Актуальные цены указаны на странице «Цены».", "en": "The cost depends on the number, size and location of the condylomas, the chosen method and the anaesthetic. Tests and histology are discussed separately. Current prices are on the \"Prices\" page."}
+    },
+    {
+      "question": {"uk": "Чи боляче видаляти кондиломи?", "ru": "Больно ли удалять кондиломы?", "en": "Is condyloma removal painful?"},
+      "answer": {"uk": "Перед процедурою зону знеболюють. Ви можете відчути введення анестетика, дотик або тепло. Після завершення дії анестезії можливі печіння й болючість протягом кількох днів.", "ru": "Перед процедурой зону обезболивают. Вы можете почувствовать введение анестетика, прикосновение или тепло. После окончания действия анестезии возможны жжение и болезненность в течение нескольких дней.", "en": "The area is numbed beforehand. You may feel the anaesthetic being given, touch or warmth. Once it wears off, stinging and soreness can last several days."}
+    },
+    {
+      "question": {"uk": "Чи зникне ВПЛ після видалення гострокінцевих кондилом?", "ru": "Исчезнет ли ВПЧ после удаления остроконечных кондилом?", "en": "Will HPV go away once genital warts are removed?"},
+      "answer": {"uk": "Видалення прибирає вирости, але не усуває вірус. Найчастіше імунна система з часом сама пригнічує ВПЛ. Препарату з доведеною здатністю повністю вивести вірус з організму наразі немає.", "ru": "Удаление убирает выросты, но не устраняет вирус. Чаще всего иммунная система со временем сама подавляет ВПЧ. Препарата с доказанной способностью полностью вывести вирус из организма пока нет.", "en": "Removal clears the growths but not the virus. In most cases the immune system suppresses HPV over time. There is currently no medicine proven to eliminate the virus from the body completely."}
+    },
+    {
+      "question": {"uk": "Чи можуть кондиломи з'явитися знову?", "ru": "Могут ли кондиломы появиться снова?", "en": "Can condylomas come back?"},
+      "answer": {"uk": "Так, рецидив можливий після будь-якого методу, найчастіше в перші місяці. Куріння та ослаблений імунітет можуть підвищувати ризик. Якщо з'явилися нові вирости, краще прийти на огляд, поки вони невеликі.", "ru": "Да, рецидив возможен после любого метода, чаще всего в первые месяцы. Курение и ослабленный иммунитет могут повышать риск. Если появились новые выросты, лучше прийти на осмотр, пока они небольшие.", "en": "Yes, recurrence is possible after any method, most often in the first few months. Smoking and weakened immunity may increase the risk. If new growths appear, it is easier to have them checked while they are small."}
+    },
+    {
+      "question": {"uk": "Чи перетворюються кондиломи на рак?", "ru": "Превращаются ли кондиломы в рак?", "en": "Do condylomas turn into cancer?"},
+      "answer": {"uk": "Зазвичай їх спричиняють типи ВПЛ низького онкогенного ризику, тому переродження трапляється дуже рідко. Проте тверді, виразкові, пігментовані або стійкі до лікування утворення потребують біопсії. Плановий скринінг залишається важливим.", "ru": "Обычно их вызывают типы ВПЧ низкого онкогенного риска, поэтому перерождение случается очень редко. Однако твердые, изъязвленные, пигментированные или устойчивые к лечению образования требуют биопсии. Плановый скрининг остается важным.", "en": "They are usually caused by low-risk HPV types, so malignant change is very rare. Hard, ulcerated, pigmented or treatment-resistant growths do need a biopsy, however. Routine screening remains important."}
+    },
+    {
+      "question": {"uk": "Чи потрібно обстежувати партнера?", "ru": "Нужно ли обследовать партнера?", "en": "Does my partner need to be examined?"},
+      "answer": {"uk": "Огляд доцільний, якщо в партнера є вирости чи скарги або потрібна перевірка на інші інфекції. Позитивний тест на ВПЛ без проявів зазвичай не потребує противірусного лікування.", "ru": "Осмотр целесообразен, если у партнера есть выросты или жалобы либо нужна проверка на другие инфекции. Положительный тест на ВПЧ без проявлений обычно не требует противовирусного лечения.", "en": "An examination is worthwhile if your partner has growths or symptoms, or needs testing for other infections. A positive HPV test without visible signs does not usually require antiviral treatment."}
+    },
+    {
+      "question": {"uk": "Чи можна видаляти кондиломи під час вагітності?", "ru": "Можно ли удалять кондиломы во время беременности?", "en": "Can condylomas be removed during pregnancy?"},
+      "answer": {"uk": "Іноді це роблять, якщо кондиломи ростуть, кровлять або заважають. Частина препаратів вагітним протипоказана, тому метод і термін визначає акушер-гінеколог. Нерідко після пологів утворення зменшуються самостійно.", "ru": "Иногда это делают, если кондиломы растут, кровоточат или мешают. Часть препаратов беременным противопоказана, поэтому метод и срок определяет акушер-гинеколог. Нередко после родов образования уменьшаются самостоятельно.", "en": "This is sometimes done if they are growing, bleeding or causing problems. Some medicines are contraindicated in pregnancy, so the obstetrician-gynaecologist decides on the method and timing. Growths often shrink on their own after birth."}
+    },
+    {
+      "question": {"uk": "Коли можна повернутися до статевого життя?", "ru": "Когда можно вернуться к половой жизни?", "en": "When can I have sex again?"},
+      "answer": {"uk": "Після повного загоєння, коли немає ран, кровоточивості та болю. Орієнтовно це може зайняти кілька тижнів, а точний термін лікар назве на контролі. Презерватив зменшує, але не усуває ризик передавання ВПЛ.", "ru": "После полного заживления, когда нет ран, кровоточивости и боли. Ориентировочно это может занять несколько недель, а точный срок врач назовет на контроле. Презерватив уменьшает, но не устраняет риск передачи ВПЧ.", "en": "Once everything has healed and there are no wounds, bleeding or pain. This may take several weeks, and the doctor will confirm the timing at follow-up. Condoms reduce but do not remove the risk of passing on HPV."}
+    },
+    {
+      "question": {"uk": "До якого лікаря звертатися з кондиломами?", "ru": "К какому врачу обращаться с кондиломами?", "en": "Which doctor should I see about condylomas?"},
+      "answer": {"uk": "Жінкам зручно почати з гінеколога, чоловікам — з дерматолога або уролога. За розташування в анальному каналі може знадобитися проктолог. Якщо не впевнені, адміністратор підкаже, до кого записатися; докладно описувати проблему телефоном не обов'язково.", "ru": "Женщинам удобно начать с гинеколога, мужчинам — с дерматолога или уролога. При расположении в анальном канале может понадобиться проктолог. Если не уверены, администратор подскажет, к кому записаться; подробно описывать проблему по телефону не обязательно.", "en": "Women can start with a gynaecologist, and men with a dermatologist or urologist. Growths in the anal canal may need a colorectal specialist. If you are unsure, reception can point you to the right doctor, and you need not describe the problem in detail over the phone."}
+    }
+  ]
+}

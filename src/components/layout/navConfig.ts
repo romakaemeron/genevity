@@ -253,6 +253,28 @@ const R = {
 
   intimateWhitening: "/services/intimate-rejuvenation/intimate-whitening",
   gynaecology:       "/services/gynaecology",
+
+  // ТЗ #25 pages
+  diagThyroid:            "/services/diagnostics/thyroid-ultrasound",
+  diagBreast:             "/services/diagnostics/breast-ultrasound",
+  diagAbdominal:          "/services/diagnostics/abdominal-ultrasound",
+  diagPelvic:             "/services/diagnostics/pelvic-ultrasound",
+  diagKidney:             "/services/diagnostics/kidney-bladder-ultrasound",
+  diagEcho:               "/services/diagnostics/echocardiography",
+  diagLegDoppler:         "/services/diagnostics/leg-vessel-doppler",
+  pregnancyCare:          "/services/gynaecology/pregnancy-care",
+  injectableDissolving:   "/services/injectable-cosmetology/filler-dissolving",
+  injectableMesobotox:    "/services/injectable-cosmetology/mesobotox",
+  apparatusShockwave:     "/services/apparatus-cosmetology/shockwave-therapy",
+  apparatusPresso:        "/services/apparatus-cosmetology/pressotherapy",
+  plasticSmartLipo:       "/services/plastic-surgery/smart-lipo",
+  plasticLipoma:          "/services/plastic-surgery/lipoma-removal",
+  plasticKeratoma:        "/services/plastic-surgery/keratoma-removal",
+  plasticCondyloma:       "/services/plastic-surgery/condyloma-removal",
+  laserDeepBikini:        "/services/laser-hair-removal/laser-deep-bikini",
+  laserUpperLip:          "/services/laser-hair-removal/laser-upper-lip",
+  lymphMassage:           "/services/longevity/lymphatic-drainage-massage",
+  medicalPedicure:        "/services/podology/medical-pedicure",
 };
 
 
@@ -264,7 +286,9 @@ const injectable: NavCategory = {
   href: R.injectable,
   items: [
     { key: "botulinum", label: L("Ботулінотерапія", "Ботулинотерапия", "Botulinum therapy"), href: R.injectableBotulinum },
+    { key: "nav-mesobotox", label: L("Мезоботокс", "Мезоботокс", "Mesobotox"), href: R.injectableMesobotox },
     { key: "contour", label: L("Контурна пластика", "Контурная пластика", "Dermal fillers"), href: R.injectableContour },
+    { key: "nav-filler-dissolving", label: L("Розчинення філерів", "Растворение филлеров", "Filler dissolving"), href: R.injectableDissolving },
     { key: "bioreval", label: L("Біоревіталізація", "Биоревитализация", "Biorevitalisation"), href: R.injectableBioreval },
     { key: "meso", label: L("Мезотерапія", "Мезотерапия", "Mesotherapy"), href: R.injectableMeso },
     { key: "prp", label: L("PRP-терапія", "PRP-терапия", "PRP therapy"), href: R.injectablePrp },
@@ -331,6 +355,8 @@ const apparatusBodyNav: NavCategory = {
     { key: "exion-body",            label: L("EXION Body",            "EXION Body",            "EXION Body"),            href: R.apparatusExionBody },
     { key: "m22",                   label: L("M22 Stellar Black",     "M22 Stellar Black",     "M22 Stellar Black"),     href: R.apparatusM22 },
     { key: "splendor-x",            label: L("Splendor X",            "Splendor X",            "Splendor X"),            href: R.apparatusSplendorX },
+    { key: "nav-pressotherapy", label: L("Пресотерапія", "Прессотерапия", "Pressotherapy"), href: R.apparatusPresso },
+    { key: "nav-shockwave", label: L("Ударно-хвильова терапія", "Ударно-волновая терапия", "Shockwave therapy"), href: R.apparatusShockwave },
   ],
 };
 
@@ -380,9 +406,11 @@ const laser: NavCategory = {
     { key: "men", label: L("Чоловіча лазерна епіляція", "Мужская лазерная эпиляция", "For men"), href: R.laserMen },
     { key: "women", label: L("Жіноча лазерна епіляція", "Женская лазерная эпиляция", "For women"), href: R.laserWomen },
     { key: "bikini", label: L("Епіляція бікіні", "Эпиляция бикини", "Bikini"), href: R.laserBikini },
+    { key: "nav-laser-deep-bikini", label: L("Епіляція глибокого бікіні", "Эпиляция глубокого бикини", "Deep bikini"), href: R.laserDeepBikini },
     { key: "legs", label: L("Епіляція ніг", "Эпиляция ног", "Legs"), href: R.laserLegs },
     { key: "nav-laser-abdomen", label: L("Епіляція живота", "Эпиляция живота", "Abdomen"), href: R.laserAbdomen },
     { key: "nav-laser-face", label: L("Епіляція обличчя", "Эпиляция лица", "Face"), href: R.laserFace },
+    { key: "nav-laser-upper-lip", label: L("Епіляція верхньої губи", "Эпиляция верхней губы", "Upper lip"), href: R.laserUpperLip },
     { key: "nav-laser-underarms", label: L("Епіляція пахв", "Эпиляция подмышек", "Underarms"), href: R.laserUnderarms },
     { key: "nav-laser-arms", label: L("Епіляція рук", "Эпиляция рук", "Arms"), href: R.laserArms },
     { key: "nav-laser-back", label: L("Епіляція спини", "Эпиляция спины", "Back"), href: R.laserBack },
@@ -400,6 +428,7 @@ const longevity: NavCategory = {
     { key: "iv-therapy", label: L("IV-терапія", "IV-терапия", "IV therapy"), href: R.longevityIv },
     { key: "nutraceuticals", label: L("Нутрицевтика", "Нутрицевтика", "Nutraceuticals"), href: R.longevityNutraceuticals },
     { key: "exosome-iv-drip", label: L("Крапельниця з екзосомами", "Капельница с экзосомами", "Exosome IV drip"), href: R.longevityExosomeIv },
+    { key: "nav-lymph-massage", label: L("Лімфодренажний масаж", "Лимфодренажный массаж", "Lymphatic drainage massage"), href: R.lymphMassage },
   ],
 };
 
@@ -424,6 +453,13 @@ const diagnosticsNav: NavCategory = {
   items: [
     { key: "bioimpedance",             label: L("InBody (склад тіла)",   "InBody (состав тела)",   "InBody (body composition)"), href: R.diagBioimpedance },
     { key: "ultrasound",               label: L("УЗД",                   "УЗИ",                    "Ultrasound"),                href: R.diagUltrasound },
+    { key: "nav-us-thyroid", label: L("УЗД щитоподібної залози", "УЗИ щитовидной железы", "Thyroid ultrasound"), href: R.diagThyroid },
+    { key: "nav-us-breast", label: L("УЗД молочних залоз", "УЗИ молочных желез", "Breast ultrasound"), href: R.diagBreast },
+    { key: "nav-us-abdominal", label: L("УЗД черевної порожнини", "УЗИ брюшной полости", "Abdominal ultrasound"), href: R.diagAbdominal },
+    { key: "nav-us-pelvic", label: L("УЗД малого тазу", "УЗИ малого таза", "Pelvic ultrasound"), href: R.diagPelvic },
+    { key: "nav-us-kidney", label: L("УЗД нирок і сечового міхура", "УЗИ почек и мочевого пузыря", "Kidney and bladder ultrasound"), href: R.diagKidney },
+    { key: "nav-echocardiography", label: L("Ехокардіографія", "Эхокардиография", "Echocardiography"), href: R.diagEcho },
+    { key: "nav-leg-doppler", label: L("Доплерографія судин ніг", "Допплерография сосудов ног", "Leg vessel Doppler"), href: R.diagLegDoppler },
     { key: "ultrasound-diagnostician", label: L("Лікар УЗД",            "Врач УЗД",               "Ultrasound Doctor"),         href: R.diagUltrasoundDiagnostician },
   ],
 };
@@ -505,6 +541,7 @@ const plasticBody: NavCategory = {
   items: [
     { key: "plastic-abdominoplasty",   label: L("Абдомінопластика", "Абдоминопластика", "Abdominoplasty"),                                    href: R.plasticAbdominoplasty },
     { key: "plastic-liposuction",      label: L("Ліпосакція", "Липосакция", "Liposuction"),                                                   href: R.plasticLiposuction },
+    { key: "plastic-smart-lipo", label: L("Лазерний ліполіз Smart Lipo", "Лазерный липолиз Smart Lipo", "Smart Lipo laser lipolysis"), href: R.plasticSmartLipo },
     { key: "plastic-body-contouring",  label: L("Корекція контурів тіла", "Коррекция контуров тела", "Body contouring"),                      href: R.plasticBodyContouring },
     { key: "plastic-post-weight-loss", label: L("Контурна пластика після схуднення", "Контурная пластика после похудения", "After weight loss"), href: R.plasticPostWeightLoss },
     { key: "plastic-diastasis",        label: L("Корекція діастазу", "Коррекция диастаза", "Diastasis correction"),                           href: R.plasticDiastasis },
@@ -555,7 +592,12 @@ const plasticIntimate: NavCategory = {
 const extraServices: NavLeaf[] = [
   { key: "care", label: L("Доглядові процедури", "Уходовые процедуры", "Skincare treatments"), href: R.skincare },
   { key: "podology", label: L("Подологія", "Подология", "Podology"), href: R.podology },
+    { key: "nav-medical-pedicure", label: L("Медичний педикюр", "Медицинский педикюр", "Medical pedicure"), href: R.medicalPedicure },
   { key: "nav-gynaecology", label: L("Гінекологія", "Гинекология", "Gynaecology"), href: R.gynaecology },
+    { key: "nav-pregnancy-care", label: L("Ведення вагітності", "Ведение беременности", "Pregnancy care"), href: R.pregnancyCare },
+    { key: "nav-lipoma", label: L("Видалення ліпоми", "Удаление липомы", "Lipoma removal"), href: R.plasticLipoma },
+    { key: "nav-keratoma", label: L("Видалення кератоми", "Удаление кератомы", "Keratoma removal"), href: R.plasticKeratoma },
+    { key: "nav-condyloma", label: L("Видалення кондилом", "Удаление кондилом", "Condyloma removal"), href: R.plasticCondyloma },
   { key: "plastic", label: L("Пластична хірургія", "Пластическая хирургия", "Plastic surgery"), href: R.plastic },
 ];
 

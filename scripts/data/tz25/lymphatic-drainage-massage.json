@@ -1,0 +1,178 @@
+{
+ "slug": "lymphatic-drainage-massage",
+ "related": [
+  "apparatus-cosmetology/pressotherapy",
+  "apparatus-cosmetology/body",
+  "diagnostics/leg-vessel-doppler",
+  "diagnostics/endocrinologist"
+ ],
+ "h1": {"uk": "Лімфодренажний масаж у Дніпрі", "ru": "Лимфодренажный массаж в Днепре", "en": "Lymphatic Drainage Massage in Dnipro"},
+ "title": {"uk": "Лімфодренажний масаж", "ru": "Лимфодренажный массаж", "en": "Lymphatic drainage massage"},
+ "summary": {"uk": "Лімфодренажний масаж у GENEVITY — м'яка ручна техніка, яка підтримує відтік рідини з тканин і допомагає зменшити набряклість та відчуття важкості. Його проводить фахівець з масажу та відновлення. Ефект тимчасовий і залежить від причини набряку, тому стійкі або раптові набряки спершу має оцінити лікар.", "ru": "Лимфодренажный массаж в GENEVITY — мягкая ручная техника, которая поддерживает отток жидкости из тканей и помогает уменьшить отечность и ощущение тяжести. Его проводит специалист по массажу и восстановлению. Эффект временный и зависит от причины отека, поэтому стойкие или внезапные отеки сначала должен оценить врач.", "en": "Lymphatic drainage massage at GENEVITY is a gentle manual technique that supports the movement of fluid out of the tissues and can ease puffiness and heaviness. It is carried out by a massage and recovery specialist. The effect is temporary and depends on the cause of the swelling, so persistent or sudden swelling should be assessed by a doctor first."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Лімфодренаж тіла: що відбувається під час масажу", "ru": "Лимфодренаж тела: что происходит во время массажа", "en": "Body lymphatic drainage: what the massage does"},
+    "body": {"uk": "Лімфодренажний масаж працює з рідиною, а не з м'язами. З дрібних судин у тканини постійно виходить трохи рідини. Більша її частина повертається в кровотік, зокрема через лімфатичну систему. Коли ви довго сидите, мало рухаєтеся чи перегрілися, відтік сповільнюється — і надвечір сліди від шкарпеток стають глибшими.\n\nЛімфатичні судини лежать зокрема просто під шкірою. Щоб на них вплинути, сильний тиск не потрібен. Фахівець виконує повільні ритмічні рухи з легким розтягуванням шкіри в напрямку лімфатичних вузлів. Зазвичай спершу працюють ближче до тулуба, а потім переходять до ніг чи рук, щоб рідині було куди рухатися.\n\nПісля сеансу багато хто відчуває легкість, а набряклість на певний час зменшується. Іноді частіше хочеться до вбиральні.\n\nЧесно про межі методу: масаж **не спалює жир, не «виводить токсини»** і не лікує хворобу, через яку виник набряк. Зменшення об'ємів після сеансу — це рідина, і вона може повернутися.", "ru": "Лимфодренажный массаж работает с жидкостью, а не с мышцами. Из мелких сосудов в ткани постоянно выходит немного жидкости. Большая ее часть возвращается в кровоток, в том числе через лимфатическую систему. Когда вы долго сидите, мало двигаетесь или перегрелись, отток замедляется — и к вечеру следы от носков становятся глубже.\n\nЛимфатические сосуды лежат в том числе прямо под кожей. Чтобы на них повлиять, сильное давление не нужно. Специалист выполняет медленные ритмичные движения с легким растяжением кожи в направлении лимфатических узлов. Обычно сначала работают ближе к туловищу, а затем переходят к ногам или рукам, чтобы жидкости было куда двигаться.\n\nПосле сеанса многие чувствуют легкость, а отечность на некоторое время уменьшается. Иногда чаще хочется в туалет.\n\nЧестно о границах метода: массаж **не сжигает жир, не «выводит токсины»** и не лечит болезнь, из-за которой возник отек. Уменьшение объемов после сеанса — это жидкость, и она может вернуться.", "en": "Lymphatic drainage massage works with fluid, not muscle. A little fluid constantly passes from small blood vessels into the tissues. Most of it finds its way back to the bloodstream, partly through the lymphatic system. When you sit for hours, move little or get overheated, that return slows down, and by evening your sock marks are deeper.\n\nMany lymphatic vessels lie just beneath the skin, so firm pressure is not needed to reach them. The specialist uses slow, rhythmic movements that gently stretch the skin towards the lymph nodes. Work usually begins closer to the trunk and then moves to the legs or arms, so the fluid has somewhere to go.\n\nMany people feel lighter afterwards, and puffiness eases for a while. You may also need the toilet more often.\n\nTo be clear about the limits: the massage **does not burn fat or flush out toxins**, and it does not treat the condition behind the swelling. Any loss of volume after a session is fluid, and it can come back."},
+    "calloutBody": {"uk": "Лімфодренажний масаж не повинен бути болісним. Якщо після процедури лишаються синці, тиск був завеликим для цієї техніки. Скажіть фахівцю одразу, щойно відчуєте дискомфорт.", "ru": "Лимфодренажный массаж не должен быть болезненным. Если после процедуры остаются синяки, давление было слишком сильным для этой техники. Скажите специалисту сразу, как только почувствуете дискомфорт.", "en": "Lymphatic drainage should not hurt. If a session leaves bruises, the pressure was too strong for this technique. Tell the specialist as soon as anything feels uncomfortable."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли доречний лімфодренажний масаж", "ru": "Когда уместен лимфодренажный массаж", "en": "When lymphatic drainage massage can help"},
+    "indications": [
+     {"uk": "набряклість ніг надвечір після сидячої або стоячої роботи;", "ru": "отечность ног к вечеру после сидячей или стоячей работы;", "en": "puffy legs by evening after a day of sitting or standing;"},
+     {"uk": "відчуття важкості в тілі за малорухливого способу життя;", "ru": "ощущение тяжести в теле при малоподвижном образе жизни;", "en": "a heavy feeling in the body linked to a sedentary routine;"},
+     {"uk": "набряклість після перельоту чи тривалої поїздки, якщо лікар не підозрює тромбоз;", "ru": "отечность после перелета или длительной поездки, если врач не подозревает тромбоз;", "en": "puffiness after a flight or long journey, provided a doctor does not suspect a clot;"},
+     {"uk": "схильність до затримки рідини перед менструацією;", "ru": "склонность к задержке жидкости перед менструацией;", "en": "a tendency to retain fluid before a period;"},
+     {"uk": "відновлення після операції — лише з дозволу хірурга;", "ru": "восстановление после операции — только с разрешения хирурга;", "en": "recovery after surgery, only with the surgeon's approval;"},
+     {"uk": "потреба в спокійному, неінтенсивному масажі.", "ru": "потребность в спокойном, неинтенсивном массаже.", "en": "a preference for calm, light-touch massage."}
+    ],
+    "contraindicationsHeading": {"uk": "Протипоказання до масажу", "ru": "Противопоказания к массажу", "en": "Contraindications"},
+    "contraindications": [
+     {"uk": "тромбоз глибоких вен, тромбофлебіт або підозра на них;", "ru": "тромбоз глубоких вен, тромбофлебит или подозрение на них;", "en": "deep vein thrombosis, thrombophlebitis, or suspicion of either;"},
+     {"uk": "гостра інфекція, підвищена температура;", "ru": "острая инфекция, повышенная температура;", "en": "acute infection or fever;"},
+     {"uk": "бешиха, гнійні чи інші запалення шкіри;", "ru": "рожа, гнойные или другие воспаления кожи;", "en": "erysipelas, cellulitis or other skin infection;"},
+     {"uk": "декомпенсована серцева недостатність;", "ru": "декомпенсированная сердечная недостаточность;", "en": "decompensated heart failure;"},
+     {"uk": "тяжкі порушення роботи нирок або печінки з набряками;", "ru": "тяжелые нарушения работы почек или печени с отеками;", "en": "severe kidney or liver disease causing swelling;"},
+     {"uk": "активне онкологічне захворювання без дозволу лікаря;", "ru": "активное онкологическое заболевание без разрешения врача;", "en": "active cancer without the treating doctor's approval;"},
+     {"uk": "відкриті рани та свіжі шви в ділянці роботи;", "ru": "открытые раны и свежие швы в области работы;", "en": "open wounds or fresh stitches in the area;"},
+     {"uk": "вагітність — тільки після погодження з акушером-гінекологом.", "ru": "беременность — только после согласования с акушером-гинекологом.", "en": "pregnancy, unless your obstetrician-gynaecologist agrees."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить ручний лімфодренаж", "ru": "Как проходит ручной лимфодренаж", "en": "How a manual lymphatic drainage session works"},
+    "steps": [
+     {
+      "title": {"uk": "Коротке опитування", "ru": "Короткий опрос", "en": "A few questions first"},
+      "description": {"uk": "Фахівець запитує, де й коли з'являється набряк, чи він однаковий з обох боків, які є захворювання, ліки та операції. Якщо щось насторожує, спершу порадять лікаря.", "ru": "Специалист спрашивает, где и когда появляется отек, одинаков ли он с обеих сторон, какие есть заболевания, лекарства и операции. Если что-то настораживает, сначала посоветуют врача.", "en": "The specialist asks where and when the swelling appears, whether both sides are alike, and about conditions, medicines and operations. If anything is concerning, you will be advised to see a doctor first."}
+     },
+     {
+      "title": {"uk": "Вибір ділянок", "ru": "Выбор зон", "en": "Choosing the areas"},
+      "description": {"uk": "Ви разом визначаєте, на чому зосередитися: на ногах, животі, руках чи тілі загалом.", "ru": "Вы вместе определяете, на чем сосредоточиться: на ногах, животе, руках или теле в целом.", "en": "Together you decide what to focus on: legs, abdomen, arms or the body as a whole."}
+     },
+     {
+      "title": {"uk": "Підготовка відтоку", "ru": "Подготовка оттока", "en": "Preparing the pathways"},
+      "description": {"uk": "Ви лягаєте в зручне положення. Масаж починають м'якими рухами біля великих груп лімфатичних вузлів і поєднують зі спокійним диханням.", "ru": "Вы ложитесь в удобное положение. Массаж начинают мягкими движениями возле крупных групп лимфатических узлов и сочетают со спокойным дыханием.", "en": "You lie in a comfortable position. The massage begins with soft movements near the main groups of lymph nodes, combined with calm breathing."}
+     },
+     {
+      "title": {"uk": "Основна частина", "ru": "Основная часть", "en": "Main part"},
+      "description": {"uk": "Повільні повторювані рухи спрямовують рідину від стоп до стегон або від кистей до пахв. Тиск залишається легким, шкіра не червоніє так, як після інтенсивного масажу.", "ru": "Медленные повторяющиеся движения направляют жидкость от стоп к бедрам или от кистей к подмышкам. Давление остается легким, кожа не краснеет так, как после интенсивного массажа.", "en": "Slow, repeated movements guide fluid from the feet towards the thighs, or from the hands towards the armpits. Pressure stays light, and the skin does not redden as it does after deep massage."}
+     },
+     {
+      "title": {"uk": "Завершення", "ru": "Завершение", "en": "Finishing"},
+      "description": {"uk": "Кілька хвилин варто полежати, а потім підвестися без поспіху. Фахівець розповість, як підтримати ефект удома й чи є сенс у наступних сеансах.", "ru": "Несколько минут стоит полежать, а затем подняться без спешки. Специалист расскажет, как поддержать эффект дома и есть ли смысл в следующих сеансах.", "en": "Rest for a few minutes, then get up slowly. The specialist will explain how to maintain the effect at home and whether further sessions make sense."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Набряк: коли спершу потрібен лікар, а не масаж", "ru": "Отек: когда сначала нужен врач, а не массаж", "en": "Swelling: when to see a doctor before a massage"},
+    "body": {"uk": "Набряк — це симптом. Іноді він пов'язаний зі спекою чи довгим сидінням, а іноді — з венами, серцем, нирками, щитоподібною залозою або ліками, наприклад деякими препаратами від тиску. Масаж може приховати прояв, але причину треба знайти.\n\n**Зверніться по медичну допомогу невідкладно**, якщо:\n\n- раптово набрякла одна нога, вона болить, тепла чи почервоніла;\n- разом із набряком з'явилися задишка, біль у грудях або кашель із кров'ю;\n- шкіра гаряча й червона, піднялася температура.\n\n**Заплануйте консультацію**, якщо набряк тримається тижнями, поступово наростає, після натискання пальцем лишається ямка або набрякають обличчя й повіки.\n\nЗалежно від ситуації лікар може призначити доплерографію судин ніг, УЗД, аналізи крові та сечі. За діагностованої лімфедеми ручний дренаж буває частиною комплексної протинабрякової терапії разом із компресією, вправами й доглядом за шкірою. **Сам по собі масаж лімфедему не лікує.**", "ru": "Отек — это симптом. Иногда он связан с жарой или долгим сидением, а иногда — с венами, сердцем, почками, щитовидной железой или лекарствами, например некоторыми препаратами от давления. Массаж может скрыть проявление, но причину нужно найти.\n\n**Обратитесь за медицинской помощью неотложно**, если:\n\n- внезапно отекла одна нога, она болит, горячая на ощупь или покраснела;\n- вместе с отеком появились одышка, боль в груди или кашель с кровью;\n- кожа горячая и красная, поднялась температура.\n\n**Запланируйте консультацию**, если отек держится неделями, постепенно нарастает, после нажатия пальцем остается ямка или отекают лицо и веки.\n\nВ зависимости от ситуации врач может назначить допплерографию сосудов ног, УЗИ, анализы крови и мочи. При диагностированной лимфедеме ручной дренаж бывает частью комплексной противоотечной терапии вместе с компрессией, упражнениями и уходом за кожей. **Сам по себе массаж лимфедему не лечит.**", "en": "Swelling is a symptom. Sometimes heat or long hours of sitting are to blame; sometimes it is the veins, heart, kidneys, thyroid or a medicine, such as certain blood pressure tablets. Massage may mask the sign, but the cause still needs to be found.\n\n**Seek urgent medical help** if:\n\n- one leg suddenly swells and is painful, warm or red;\n- swelling comes with breathlessness, chest pain or coughing up blood;\n- the skin is hot and red and you have a fever.\n\n**Book a consultation** if swelling lasts for weeks, slowly increases, leaves a dent when pressed, or affects the face and eyelids.\n\nDepending on the picture, a doctor may order a leg Doppler scan, other ultrasound, or blood and urine tests. In diagnosed lymphoedema, manual drainage can form part of complex decongestive therapy alongside compression, exercise and skin care. **Massage on its own does not treat lymphoedema.**"}
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {"uk": "Ручний лімфодренаж, пресотерапія чи класичний масаж", "ru": "Ручной лимфодренаж, прессотерапия или классический массаж", "en": "Manual drainage, pressotherapy or classic massage"},
+    "intro": {"uk": "Ці процедури часто плутають. Вони різняться силою тиску, метою та тим, наскільки їх можна підлаштувати під людину.", "ru": "Эти процедуры часто путают. Они различаются силой давления, целью и тем, насколько их можно подстроить под человека.", "en": "These treatments are often confused. They differ in pressure, purpose and how far they can be adapted to the individual."},
+    "uniqueHeading": {"uk": "Особливості ручної техніки", "ru": "Особенности ручной техники", "en": "What the manual technique offers"},
+    "unique": [
+     {"uk": "Легкий тиск, який змінюють за вашими відчуттями", "ru": "Легкое давление, которое меняют по вашим ощущениям", "en": "Light pressure, adjusted to how it feels"},
+     {"uk": "Можна обійти чутливу ділянку або приділити більше уваги одній зоні", "ru": "Можно обойти чувствительный участок или уделить больше внимания одной зоне", "en": "A tender spot can be avoided, or one area given more time"},
+     {"uk": "Працює з ногами, руками, животом, а не лише з кінцівками", "ru": "Работает с ногами, руками, животом, а не только с конечностями", "en": "Covers the abdomen as well as the legs and arms"},
+     {"uk": "Спокійний темп, який сприяє розслабленню", "ru": "Спокойный темп, который способствует расслаблению", "en": "An unhurried pace that helps you relax"}
+    ],
+    "comparisonHeading": {"uk": "Чим відрізняються інші методи", "ru": "Чем отличаются другие методы", "en": "How the other options differ"},
+    "alternatives": [
+     {
+      "name": {"uk": "Пресотерапія", "ru": "Прессотерапия", "en": "Pressotherapy"},
+      "theirs": {"uk": "Апарат послідовно наповнює повітрям секції манжет і стискає кінцівки в заданому режимі. Тиск рівномірний і повторюваний.", "ru": "Аппарат последовательно наполняет воздухом секции манжет и сжимает конечности в заданном режиме. Давление равномерное и повторяемое.", "en": "A device inflates the chambers of a garment in sequence, compressing the limbs to a set programme. Pressure is even and repeatable."},
+      "ours": {"uk": "Руки фахівця відчувають тканини й змінюють напрямок рухів. Обидва методи можуть доповнювати один одного, якщо немає протипоказань.", "ru": "Руки специалиста чувствуют ткани и меняют направление движений. Оба метода могут дополнять друг друга, если нет противопоказаний.", "en": "A specialist's hands sense the tissue and change direction as needed. The two can complement each other if there are no contraindications."}
+     },
+     {
+      "name": {"uk": "Класичний масаж", "ru": "Классический массаж", "en": "Classic massage"},
+      "theirs": {"uk": "Інтенсивніше розминає м'язи, доречний за їхнього напруження та втоми.", "ru": "Интенсивнее разминает мышцы, уместен при их напряжении и усталости.", "en": "Works the muscles more firmly and suits tension and fatigue."},
+      "ours": {"uk": "Лімфодренаж м'якший і спрямований на рідину в тканинах. М'язові затиски він не опрацьовує.", "ru": "Лимфодренаж мягче и направлен на жидкость в тканях. Мышечные зажимы он не прорабатывает.", "en": "Lymphatic drainage is softer and targets fluid in the tissues. It does not work out muscle knots."}
+     },
+     {
+      "name": {"uk": "Компресійний трикотаж", "ru": "Компрессионный трикотаж", "en": "Compression stockings"},
+      "theirs": {"uk": "Підтримує вени протягом дня. Клас компресії підбирає лікар, зокрема при варикозі.", "ru": "Поддерживает вены в течение дня. Класс компрессии подбирает врач, в том числе при варикозе.", "en": "Support the veins throughout the day. A doctor chooses the compression class, for example with varicose veins."},
+      "ours": {"uk": "Масаж дає короткочасне полегшення й не замінює призначеної компресії.", "ru": "Массаж дает кратковременное облегчение и не заменяет назначенную компрессию.", "en": "Massage brings short-term relief and does not replace prescribed compression."}
+     }
+    ],
+    "conclusion": {"uk": "Якщо потрібна м'яка процедура з увагою до відчуттів, підійде ручний масаж. Якщо зручніший апаратний формат, розгляньте пресотерапію. При варикозі чи незрозумілому набряку почніть із лікаря.", "ru": "Если нужна мягкая процедура с вниманием к ощущениям, подойдет ручной массаж. Если удобнее аппаратный формат, рассмотрите прессотерапию. При варикозе или непонятном отеке начните с врача.", "en": "If you want something gentle and responsive, choose manual massage. If a device-based format suits you better, consider pressotherapy. With varicose veins or unexplained swelling, start with a doctor."}
+   }
+  },
+  {
+   "type": "bullets",
+   "data": {
+    "heading": {"uk": "Підготовка та як зберегти відчуття легкості", "ru": "Подготовка и как сохранить ощущение легкости", "en": "Preparing, and keeping that lighter feeling"},
+    "items": [
+     {"uk": "не їсти щільно безпосередньо перед сеансом;", "ru": "не есть плотно непосредственно перед сеансом;", "en": "avoid a heavy meal just before the session;"},
+     {"uk": "не наносити жирні креми чи олії на тіло;", "ru": "не наносить жирные кремы или масла на тело;", "en": "do not apply rich creams or oils to the body;"},
+     {"uk": "перенести візит, якщо ви застудилися або підвищилася температура;", "ru": "перенести визит, если вы простудились или поднялась температура;", "en": "reschedule if you have a cold or a fever;"},
+     {"uk": "після масажу пити воду за відчуттям спраги, якщо лікар не обмежив рідину;", "ru": "после массажа пить воду по ощущению жажды, если врач не ограничил жидкость;", "en": "afterwards, drink to thirst unless a doctor has restricted your fluids;"},
+     {"uk": "того дня прогулятися, а алкоголь і сауну відкласти;", "ru": "в этот день прогуляться, а алкоголь и сауну отложить;", "en": "take a walk that day and leave alcohol and saunas for another time;"},
+     {"uk": "вставати й ходити кілька хвилин щогодини, якщо робота сидяча;", "ru": "вставать и ходить несколько минут каждый час, если работа сидячая;", "en": "if you have a desk job, get up and walk for a few minutes every hour;"},
+     {"uk": "зменшити кількість солоної їжі та піднімати ноги під час відпочинку.", "ru": "уменьшить количество соленой еды и поднимать ноги во время отдыха.", "en": "cut down on salty food and raise your legs when resting."}
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Скільки сеансів лімфодренажного масажу потрібно", "ru": "Сколько сеансов лимфодренажного массажа нужно", "en": "How many lymphatic drainage sessions you may need"},
+    "body": {"uk": "Легкість часто відчувається вже після першого сеансу, але тримається по-різному: від кількох годин до кількох днів. Багато залежить від причини набряку, спеки, харчування та рухливості.\n\nЄдиної кількості процедур для всіх немає. Розумно почати з одного-двох візитів і подивитися на реакцію. Якщо стає легше, фахівець запропонує графік. Якщо після кількох сеансів змін немає, варто не продовжувати курс, а з'ясувати, звідки береться набряк.\n\nПісля ліпосакції та інших операцій терміни, ділянки й інтенсивність визначає хірург. Починати масаж самостійно, без його дозволу, не слід.\n\nЩодо целюліту очікування мають бути помірними. Шкіра може тимчасово виглядати рівнішою завдяки меншій набряклості, проте структура підшкірної клітковини не змінюється.", "ru": "Легкость часто ощущается уже после первого сеанса, но держится по-разному: от нескольких часов до нескольких дней. Многое зависит от причины отека, жары, питания и подвижности.\n\nЕдиного количества процедур для всех нет. Разумно начать с одного-двух визитов и посмотреть на реакцию. Если становится легче, специалист предложит график. Если после нескольких сеансов изменений нет, стоит не продолжать курс, а выяснить, откуда берется отек.\n\nПосле липосакции и других операций сроки, зоны и интенсивность определяет хирург. Начинать массаж самостоятельно, без его разрешения, не следует.\n\nВ отношении целлюлита ожидания должны быть умеренными. Кожа может временно выглядеть ровнее благодаря меньшей отечности, однако структура подкожной клетчатки не меняется.", "en": "You may feel lighter after the very first session, but how long this lasts varies from a few hours to a few days. Much depends on the cause of the swelling, the weather, your diet and how active you are.\n\nThere is no set number for everyone. It is sensible to start with one or two visits and see how you respond. If it helps, the specialist will suggest a schedule. If nothing changes after several sessions, the better step is to find out where the swelling comes from, not to carry on.\n\nAfter liposuction or other surgery, the surgeon decides on timing, areas and intensity. Do not start massage without their approval.\n\nKeep expectations of cellulite modest. Skin may look smoother for a while because there is less puffiness, but the structure of the tissue beneath it does not change."}
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {"uk": "Набряк лише однієї ноги, що з'явився раптово й супроводжується болем, може бути ознакою тромбозу. У такому разі масаж робити не можна: спочатку потрібен огляд лікаря й обстеження вен.", "ru": "Отек только одной ноги, который появился внезапно и сопровождается болью, может быть признаком тромбоза. В таком случае массаж делать нельзя: сначала нужен осмотр врача и обследование вен.", "en": "Sudden, painful swelling in one leg only may be a sign of a blood clot. Massage must not be done in this situation: you need a medical examination and a vein scan first."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує лімфодренажний масаж у Дніпрі?", "ru": "Сколько стоит лимфодренажный массаж в Днепре?", "en": "How much does lymphatic drainage massage cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від обсягу роботи та кількості сеансів. Актуальні ціни дивіться на сторінці «Ціни», а деталі можна уточнити під час запису.", "ru": "Стоимость зависит от объема работы и количества сеансов. Актуальные цены смотрите на странице «Цены», а детали можно уточнить при записи.", "en": "The cost depends on how much of the body is treated and the number of sessions. See the Prices page for current prices, and ask about details when booking."}
+  },
+  {
+   "question": {"uk": "Чи допомагає лімфодренажний масаж схуднути?", "ru": "Помогает ли лимфодренажный массаж похудеть?", "en": "Does lymphatic drainage help with weight loss?"},
+   "answer": {"uk": "Ні. Обхват ніг чи живота може трохи зменшитися завдяки рідині, але кількість жиру лишається тією самою. Для зниження ваги потрібні харчування, рух і, за потреби, консультація ендокринолога.", "ru": "Нет. Обхват ног или живота может немного уменьшиться за счет жидкости, но количество жира остается прежним. Для снижения веса нужны питание, движение и, при необходимости, консультация эндокринолога.", "en": "No. Your legs or abdomen may measure slightly less because of fluid, but the amount of fat stays the same. Weight loss calls for changes in diet and activity and, where needed, a consultation with an endocrinologist."}
+  },
+  {
+   "question": {"uk": "Чи боляче під час процедури?", "ru": "Больно ли во время процедуры?", "en": "Is it painful?"},
+   "answer": {"uk": "Ні, рухи легкі й повільні. Біль, сильний тиск або синці для цієї техніки не характерні. Якщо якась ділянка болить від дотику, повідомте про це до початку.", "ru": "Нет, движения легкие и медленные. Боль, сильное давление или синяки для этой техники не характерны. Если какой-то участок болит от прикосновения, сообщите об этом до начала.", "en": "No, the movements are light and slow. Pain, heavy pressure and bruising are not typical of this technique. If any area is tender to touch, say so before you begin."}
+  },
+  {
+   "question": {"uk": "Чи можна робити масаж при варикозі?", "ru": "Можно ли делать массаж при варикозе?", "en": "Can I have it with varicose veins?"},
+   "answer": {"uk": "Залежить від стану вен. Спершу варто пройти огляд і доплерографію, щоб виключити тромбоз. Якщо лікар не заперечує, фахівець працює м'яко й обходить розширені вени.", "ru": "Зависит от состояния вен. Сначала стоит пройти осмотр и допплерографию, чтобы исключить тромбоз. Если врач не возражает, специалист работает мягко и обходит расширенные вены.", "en": "It depends on the state of your veins. Have an examination and a Doppler scan first to rule out a clot. If the doctor has no objection, the specialist works gently and avoids the enlarged veins."}
+  },
+  {
+   "question": {"uk": "Чи можна робити лімфодренаж під час вагітності?", "ru": "Можно ли делать лимфодренаж во время беременности?", "en": "Is it safe during pregnancy?"},
+   "answer": {"uk": "Лише після дозволу акушера-гінеколога. Набряки в цей період бувають звичайними, але раптовий набряк обличчя й рук, головний біль або порушення зору можуть вказувати на прееклампсію та потребують негайного звернення до лікаря.", "ru": "Только после разрешения акушера-гинеколога. Отеки в этот период бывают обычными, но внезапный отек лица и рук, головная боль или нарушение зрения могут указывать на преэклампсию и требуют немедленного обращения к врачу.", "en": "Only with your obstetrician-gynaecologist's approval. Some swelling is common in pregnancy, but sudden swelling of the face and hands, headache or disturbed vision can point to pre-eclampsia and need immediate medical attention."}
+  },
+  {
+   "question": {"uk": "Коли можна починати масаж після ліпосакції?", "ru": "Когда можно начинать массаж после липосакции?", "en": "When can I start after liposuction?"},
+   "answer": {"uk": "Термін називає хірург, який вас оперував, після огляду. Він залежить від обсягу втручання, стану швів і перебігу загоєння. Візьміть його рекомендації із собою.", "ru": "Срок называет хирург, который вас оперировал, после осмотра. Он зависит от объема вмешательства, состояния швов и течения заживления. Возьмите его рекомендации с собой.", "en": "Your operating surgeon will tell you after an examination. It depends on the extent of surgery, your stitches and how healing is going. Bring their recommendations with you."}
+  },
+  {
+   "question": {"uk": "Що краще: ручний лімфодренаж чи пресотерапія?", "ru": "Что лучше: ручной лимфодренаж или прессотерапия?", "en": "Which is better, manual drainage or pressotherapy?"},
+   "answer": {"uk": "Однозначно кращого методу немає. Ручний масаж гнучкіший і м'якший, апарат дає рівномірну компресію. Вибір залежить від ділянки, відчуттів і протипоказань, які для обох процедур багато в чому збігаються.", "ru": "Однозначно лучшего метода нет. Ручной массаж гибче и мягче, аппарат дает равномерную компрессию. Выбор зависит от зоны, ощущений и противопоказаний, которые для обеих процедур во многом совпадают.", "en": "Neither is better across the board. Manual massage is softer and more adaptable, while the device gives even compression. The choice depends on the area, how it feels and contraindications, which largely overlap."}
+  },
+  {
+   "question": {"uk": "Чи є побічні ефекти?", "ru": "Есть ли побочные эффекты?", "en": "Are there any side effects?"},
+   "answer": {"uk": "Зазвичай масаж переноситься добре. Інколи після нього відчувають втому, легке запаморочення при різкому вставанні або частіше ходять до вбиральні. Якщо набряк посилився чи з'явився біль, зверніться до лікаря.", "ru": "Обычно массаж переносится хорошо. Иногда после него чувствуют усталость, легкое головокружение при резком вставании или чаще ходят в туалет. Если отек усилился или появилась боль, обратитесь к врачу.", "en": "It is usually well tolerated. Some people feel tired, slightly dizzy if they stand up quickly, or pass urine more often. If swelling increases or pain develops, see a doctor."}
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "keratoma-removal",
+  "related": ["diagnostics/dermatologist", "apparatus-cosmetology/acupulse-co2", "plastic-surgery/lipoma-removal"],
+  "h1": {"uk": "Видалення кератоми в Дніпрі", "ru": "Удаление кератомы в Днепре", "en": "Keratoma Removal in Dnipro"},
+  "title": {"uk": "Видалення кератоми", "ru": "Удаление кератомы", "en": "Keratoma removal"},
+  "summary": {
+    "uk": "Видалення кератоми — процедура, під час якої лікар прибирає ороговіле новоутворення шкіри хірургічно або CO₂-лазером AcuPulse. У GENEVITY їй завжди передує огляд із дерматоскопією, адже кератоми бувають різними й іноді схожі на інші утворення. Якщо вигляд викликає сумнів, тканину направляють на гістологію, а не випаровують лазером.",
+    "ru": "Удаление кератомы — процедура, при которой врач убирает ороговевшее новообразование кожи хирургически или CO₂-лазером AcuPulse. В GENEVITY ей всегда предшествует осмотр с дерматоскопией, ведь кератомы бывают разными и иногда похожи на другие образования. Если вид вызывает сомнение, ткань направляют на гистологию, а не выпаривают лазером.",
+    "en": "Keratoma removal is a procedure in which a doctor takes off a keratinised skin growth surgically or with the AcuPulse CO₂ laser. At GENEVITY it is always preceded by an examination with dermatoscopy, because keratomas vary and can resemble other growths. If a lesion looks uncertain, tissue is sent for histology rather than vaporised with a laser."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке кератома на шкірі", "ru": "Что такое кератома на коже", "en": "What a skin keratoma is"},
+        "body": {
+          "uk": "Кератома — загальна назва утворень, у яких клітини верхнього шару шкіри надмірно розростаються та ороговівають. Вона може мати вигляд плями, шорсткої бляшки або горбика від світло-бежевого до темно-коричневого кольору.\n\nНайпоширеніша — **себорейна кератома**, або себорейний кератоз. Вона доброякісна, не заразна й частіше з'являється після 40–50 років. Її поверхня нерідко здається восковою, ніби приклеєною до шкіри. Кількість таких утворень із віком може збільшуватися.\n\n**Актинічна, або сонячна, кератома** — інший стан. Вона виникає на відкритих ділянках через тривалий вплив ультрафіолету: на обличчі, вухах, шкірі голови, тильному боці кистей. Її вважають передраковою зміною: більшість вогнищ не переходить у рак, але їх потрібно лікувати або спостерігати під контролем дерматолога.\n\nІноді на поверхні формується щільний конусоподібний виступ — **шкірний ріг**. Під ним може бути як доброякісна, так і злоякісна зміна, тому важливо дослідити його основу.",
+          "ru": "Кератома — общее название образований, в которых клетки верхнего слоя кожи чрезмерно разрастаются и ороговевают. Она может иметь вид пятна, шероховатой бляшки или бугорка от светло-бежевого до темно-коричневого цвета.\n\nСамая распространенная — **себорейная кератома**, или себорейный кератоз. Она доброкачественная, не заразная и чаще появляется после 40–50 лет. Ее поверхность нередко кажется восковой, будто приклеенной к коже. Количество таких образований с возрастом может увеличиваться.\n\n**Актиническая, или солнечная, кератома** — другое состояние. Она возникает на открытых участках из-за длительного воздействия ультрафиолета: на лице, ушах, коже головы, тыльной стороне кистей. Ее считают предраковым изменением: большинство очагов не переходит в рак, но их нужно лечить или наблюдать под контролем дерматолога.\n\nИногда на поверхности формируется плотный конусовидный выступ — **кожный рог**. Под ним может быть как доброкачественное, так и злокачественное изменение, поэтому важно исследовать его основание.",
+          "en": "Keratoma is a general term for growths in which cells of the upper skin layer multiply excessively and become keratinised. It may look like a patch, a rough plaque or a raised bump, ranging from light beige to dark brown.\n\nThe most common type is a **seborrhoeic keratosis**. It is benign, not contagious and more likely to appear after the age of 40–50. The surface often looks waxy, as though stuck on to the skin. The number of these growths may increase with age.\n\nAn **actinic, or solar, keratosis** is a different condition. It develops after prolonged ultraviolet exposure on the face, ears, scalp or backs of the hands. It is regarded as a precancerous change: most lesions do not become cancer, but they should be treated or monitored under a dermatologist's care.\n\nSometimes a hard, cone-shaped projection known as a **cutaneous horn** forms on the surface. The change beneath it can be benign or malignant, so its base needs to be examined."
+        },
+        "calloutBody": {
+          "uk": "Слово «кератома» описує вигляд, а не остаточний діагноз. Спочатку лікар визначає тип утворення, і лише потім — чи потрібно його видаляти та яким способом.",
+          "ru": "Слово «кератома» описывает вид, а не окончательный диагноз. Сначала врач определяет тип образования, и только потом — нужно ли его удалять и каким способом.",
+          "en": "The word \"keratoma\" describes an appearance rather than a final diagnosis. The doctor first identifies the type of growth, then decides whether and how it should be removed."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли розглядають видалення кератоми", "ru": "Когда рассматривают удаление кератомы", "en": "When keratoma removal is considered"},
+        "indications": [
+          {"uk": "утворення чіпляється за одяг, прикраси або травмується під час гоління;", "ru": "образование цепляется за одежду, украшения или травмируется при бритье;", "en": "the growth catches on clothing or jewellery, or is injured by shaving;"},
+          {"uk": "свербіж, подразнення чи повторне запалення;", "ru": "зуд, раздражение или повторное воспаление;", "en": "itching, irritation or repeated inflammation;"},
+          {"uk": "актинічна кератома, яку дерматолог рекомендує лікувати;", "ru": "актиническая кератома, которую дерматолог рекомендует лечить;", "en": "an actinic keratosis that the dermatologist recommends treating;"},
+          {"uk": "потреба отримати тканину для уточнення діагнозу;", "ru": "необходимость получить ткань для уточнения диагноза;", "en": "a need for tissue to clarify the diagnosis;"},
+          {"uk": "косметичний дискомфорт через утворення на обличчі, шиї чи тілі.", "ru": "косметический дискомфорт из-за образования на лице, шее или теле.", "en": "concern about the appearance of a growth on the face, neck or body."}
+        ],
+        "contraindicationsHeading": {"uk": "Коли процедуру відкладають або змінюють метод", "ru": "Когда процедуру откладывают или меняют метод", "en": "When treatment is postponed or the method changed"},
+        "contraindications": [
+          {"uk": "підозра на злоякісний процес — лазерне випаровування не застосовують до встановлення діагнозу;", "ru": "подозрение на злокачественный процесс — лазерное выпаривание не применяют до установления диагноза;", "en": "suspected malignancy: laser vaporisation is not used until a diagnosis has been made;"},
+          {"uk": "бактеріальна інфекція або активний герпес у зоні процедури;", "ru": "бактериальная инфекция или активный герпес в зоне процедуры;", "en": "bacterial infection or active herpes in the treatment area;"},
+          {"uk": "свіжа засмага чи сонячний опік, особливо перед лазером;", "ru": "свежий загар или солнечный ожог, особенно перед лазером;", "en": "a recent tan or sunburn, particularly before laser treatment;"},
+          {"uk": "схильність до келоїдних рубців;", "ru": "склонность к келоидным рубцам;", "en": "a tendency to develop keloid scars;"},
+          {"uk": "порушення згортання крові або прийом антикоагулянтів без погодження з лікарем;", "ru": "нарушения свертываемости крови или прием антикоагулянтов без согласования с врачом;", "en": "a bleeding disorder, or anticoagulant use that has not been discussed with the doctor;"},
+          {"uk": "декомпенсований діабет та інші стани, що погіршують загоєння;", "ru": "декомпенсированный диабет и другие состояния, ухудшающие заживление;", "en": "poorly controlled diabetes and other conditions that impair healing;"},
+          {"uk": "прийом ізотретиноїну зараз або нещодавно — термін процедури визначає лікар.", "ru": "прием изотретиноина сейчас или недавно — срок процедуры определяет врач.", "en": "current or recent isotretinoin use, in which case the doctor decides on timing."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить видалення кератоми", "ru": "Как проходит удаление кератомы", "en": "How a keratoma is removed"},
+        "steps": [
+          {
+            "title": {"uk": "Огляд і дерматоскопія", "ru": "Осмотр и дерматоскопия", "en": "Examination and dermatoscopy"},
+            "description": {"uk": "Лікар розглядає утворення під збільшенням зі спеціальним освітленням. Це безболісно й допомагає побачити структури, непомітні неозброєним оком.", "ru": "Врач рассматривает образование под увеличением со специальным освещением. Это безболезненно и помогает увидеть структуры, незаметные невооруженным глазом.", "en": "The doctor views the growth under magnification and specialised lighting. This is painless and reveals structures that cannot be seen with the naked eye."}
+          },
+          {
+            "title": {"uk": "Вибір методу", "ru": "Выбор метода", "en": "Choosing the method"},
+            "description": {"uk": "Якщо ознаки типові, можна обговорити лазер. Якщо є сумнів, лікар планує біопсію або хірургічне видалення з гістологічним дослідженням.", "ru": "Если признаки типичны, можно обсудить лазер. Если есть сомнение, врач планирует биопсию или хирургическое удаление с гистологическим исследованием.", "en": "If the features are typical, laser treatment can be discussed. If there is doubt, the doctor plans a biopsy or surgical removal with histology."}
+          },
+          {
+            "title": {"uk": "Підготовка та знеболення", "ru": "Подготовка и обезболивание", "en": "Preparation and anaesthesia"},
+            "description": {"uk": "Шкіру очищають і зазвичай застосовують місцеву анестезію. Під час роботи лазером очі захищають спеціальними окулярами чи щитками.", "ru": "Кожу очищают и обычно применяют местную анестезию. Во время работы лазером глаза защищают специальными очками или щитками.", "en": "The skin is cleaned and local anaesthetic is usually given. During laser treatment, the eyes are protected with special goggles or shields."}
+          },
+          {
+            "title": {"uk": "Видалення", "ru": "Удаление", "en": "Removal"},
+            "description": {"uk": "CO₂-лазер пошарово випаровує змінену тканину. За хірургічного методу лікар зрізає або висікає утворення, а за потреби накладає шви.", "ru": "CO₂-лазер послойно выпаривает измененную ткань. При хирургическом методе врач срезает или иссекает образование, а при необходимости накладывает швы.", "en": "The CO₂ laser vaporises the affected tissue layer by layer. With surgery, the doctor shaves off or excises the growth and closes the wound with stitches if needed."}
+          },
+          {
+            "title": {"uk": "Захист рани й подальший план", "ru": "Защита раны и дальнейший план", "en": "Wound protection and follow-up"},
+            "description": {"uk": "На ділянку наносять захисний засіб або пов'язку. Лікар пояснює догляд, а якщо матеріал направлено на гістологію — коли обговорити результат.", "ru": "На участок наносят защитное средство или повязку. Врач объясняет уход, а если материал направлен на гистологию — когда обсудить результат.", "en": "A protective ointment or dressing is applied. The doctor explains aftercare and, if tissue has been sent for histology, when to discuss the result."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "Покажіть утворення лікарю найближчим часом, якщо воно змінює форму чи колір, швидко росте, кровить без травми, болить або не загоюється. Привід для огляду — також раптова поява багатьох кератом. Ці ознаки не є діагнозом, але в такій ситуації **не можна починати з лазерного чи домашнього видалення**: тканина для дослідження буде втрачена.",
+          "ru": "Покажите образование врачу в ближайшее время, если оно меняет форму или цвет, быстро растет, кровоточит без травмы, болит или не заживает. Повод для осмотра — также внезапное появление множества кератом. Эти признаки не являются диагнозом, но в такой ситуации **нельзя начинать с лазерного или домашнего удаления**: ткань для исследования будет утрачена.",
+          "en": "Have a growth checked promptly if it changes shape or colour, grows quickly, bleeds without injury, hurts or does not heal. The sudden appearance of many keratomas is also a reason for an examination. These signs are not a diagnosis, but **laser or home removal should not be the first step**, because tissue needed for testing would be lost."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Лазер чи хірургічне видалення кератоми", "ru": "Лазер или хирургическое удаление кератомы", "en": "Laser or surgical keratoma removal"},
+        "intro": {"uk": "Вибір визначає насамперед діагноз. Розмір, товщина, розташування та особливості загоєння враховують уже після нього.", "ru": "Выбор определяет прежде всего диагноз. Размер, толщину, расположение и особенности заживления учитывают уже после него.", "en": "Diagnosis comes first when choosing a method. Size, thickness, location and the way you heal are considered after that."},
+        "uniqueHeading": {"uk": "Коли доречний CO₂-лазер AcuPulse", "ru": "Когда уместен CO₂-лазер AcuPulse", "en": "When the AcuPulse CO₂ laser is appropriate"},
+        "unique": [
+          {"uk": "Утворення має типові доброякісні ознаки за даними дерматоскопії", "ru": "Образование имеет типичные доброкачественные признаки по данным дерматоскопии", "en": "Dermatoscopy shows typical benign features"},
+          {"uk": "Кератома поверхнева й не потребує глибокого висічення", "ru": "Кератома поверхностная и не требует глубокого иссечения", "en": "The keratoma is superficial and does not need deep excision"},
+          {"uk": "Важливо контролювати глибину впливу шар за шаром", "ru": "Важно контролировать глубину воздействия слой за слоем", "en": "Layer-by-layer control of treatment depth is important"},
+          {"uk": "Потрібно обробити кілька невеликих утворень", "ru": "Нужно обработать несколько небольших образований", "en": "Several small growths need to be treated"}
+        ],
+        "comparisonHeading": {"uk": "Порівняння методів", "ru": "Сравнение методов", "en": "Comparing the methods"},
+        "alternatives": [
+          {
+            "name": {"uk": "Хірургічне видалення", "ru": "Хирургическое удаление", "en": "Surgical removal"},
+            "theirs": {"uk": "Зберігає тканину для гістології та підходить для сумнівних або глибших утворень. Після висічення залишається лінійний рубець.", "ru": "Сохраняет ткань для гистологии и подходит для сомнительных или более глубоких образований. После иссечения остается линейный рубец.", "en": "Preserves tissue for histology and suits uncertain or deeper lesions. Excision leaves a linear scar."},
+            "ours": {"uk": "Лазер зазвичай не потребує швів, але випарувану тканину вже не дослідити.", "ru": "Лазер обычно не требует швов, но выпаренную ткань уже не исследовать.", "en": "Laser treatment does not usually need stitches, but vaporised tissue cannot be examined."}
+          },
+          {
+            "name": {"uk": "Кріодеструкція", "ru": "Криодеструкция", "en": "Cryotherapy"},
+            "theirs": {"uk": "Руйнує тканину холодом, часто застосовується при кератозах. Можливі пухир, світла або темна пляма; матеріалу для гістології немає.", "ru": "Разрушает ткань холодом, часто применяется при кератозах. Возможны пузырь, светлое или темное пятно; материала для гистологии нет.", "en": "Destroys tissue by freezing and is commonly used for keratoses. Blistering or a lighter or darker mark may follow, and no sample is available for histology."},
+            "ours": {"uk": "Лазер дає змогу бачити глибину видалення безпосередньо під час роботи.", "ru": "Лазер позволяет видеть глубину удаления непосредственно во время работы.", "en": "With the laser, the doctor can see the depth of removal while working."}
+          },
+          {
+            "name": {"uk": "Препарати для шкіри", "ru": "Препараты для кожи", "en": "Topical medicines"},
+            "theirs": {"uk": "При актинічних кератомах дерматолог може призначити місцеву терапію, зокрема коли вогнищ багато. Для себорейних її можливості обмежені.", "ru": "При актинических кератомах дерматолог может назначить местную терапию, в частности когда очагов много. Для себорейных ее возможности ограничены.", "en": "For actinic keratoses, a dermatologist may prescribe topical treatment, particularly when there are many lesions. Its role in seborrhoeic keratosis is limited."},
+            "ours": {"uk": "Фізичне видалення діє на конкретне утворення, але не лікує всю пошкоджену сонцем ділянку.", "ru": "Физическое удаление действует на конкретное образование, но не лечит всю поврежденную солнцем область.", "en": "Physical removal treats an individual growth but not the whole area of sun-damaged skin."}
+          }
+        ],
+        "conclusion": {"uk": "Типову себорейну кератому можна й не видаляти, якщо вона не турбує. За актинічної кератоми або сумнівного утворення рішення не варто зводити до косметики: план має скласти лікар.", "ru": "Типичную себорейную кератому можно и не удалять, если она не беспокоит. При актинической кератоме или сомнительном образовании решение не стоит сводить к косметике: план должен составить врач.", "en": "A typical seborrhoeic keratosis can be left alone if it causes no trouble. An actinic keratosis or uncertain lesion is not simply a cosmetic matter and needs a plan from a doctor."}
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Загоєння шкіри після видалення кератоми", "ru": "Заживление кожи после удаления кератомы", "en": "Skin healing after keratoma removal"},
+        "body": {
+          "uk": "Після лазера залишається поверхнева ранка, на якій утворюється кірочка. На обличчі шкіра часто відновлюється приблизно за 1–2 тижні, на тулубі й ногах може знадобитися більше часу. Рожевий відтінок інколи зберігається кілька тижнів або місяців.\n\nПісля хірургічного висічення термін залежить від розміру рани. Якщо накладено шви, їх знімають у день, визначений лікарем. Рубець дозріває поступово, а його вигляд залежить від зони, глибини втручання та індивідуальних властивостей шкіри.\n\nМожливі почервоніння, набряк, кровоточивість, інфекція, рубець, світла чи темна пляма. Ризик зміни пігментації вищий у людей зі смаглявою шкірою та за раннього перебування на сонці.\n\nУтворення на тому самому місці іноді з'являється знову. Видалення також не запобігає появі нових кератом на інших ділянках. Після лікування актинічної кератоми потрібні регулярні огляди шкіри та щоденний захист від ультрафіолету.",
+          "ru": "После лазера остается поверхностная ранка, на которой образуется корочка. На лице кожа часто восстанавливается примерно за 1–2 недели, на туловище и ногах может понадобиться больше времени. Розовый оттенок иногда сохраняется несколько недель или месяцев.\n\nПосле хирургического иссечения срок зависит от размера раны. Если наложены швы, их снимают в день, определенный врачом. Рубец созревает постепенно, а его вид зависит от зоны, глубины вмешательства и индивидуальных свойств кожи.\n\nВозможны покраснение, отек, кровоточивость, инфекция, рубец, светлое или темное пятно. Риск изменения пигментации выше у людей со смуглой кожей и при раннем пребывании на солнце.\n\nОбразование на том же месте иногда появляется снова. Удаление также не предотвращает появление новых кератом на других участках. После лечения актинической кератомы нужны регулярные осмотры кожи и ежедневная защита от ультрафиолета.",
+          "en": "Laser treatment leaves a superficial wound that forms a crust. Facial skin often heals in around 1–2 weeks, while the trunk and legs may take longer. A pink tone sometimes persists for several weeks or months.\n\nAfter surgical excision, healing time depends on the size of the wound. Any stitches are removed on the date set by the doctor. The scar matures gradually, and its appearance depends on location, depth and your individual skin.\n\nRedness, swelling, bleeding, infection, scarring and lighter or darker marks are possible. Pigment changes are more likely in darker skin and with early sun exposure.\n\nA growth can occasionally return in the same place. Removal does not prevent new keratomas elsewhere either. After treatment for actinic keratosis, regular skin checks and daily ultraviolet protection are important."
+        }
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Як доглядати за шкірою після процедури", "ru": "Как ухаживать за кожей после процедуры", "en": "Caring for your skin after treatment"},
+        "items": [
+          {"uk": "очищайте ранку та наносьте засоби так, як порадив лікар;", "ru": "очищайте ранку и наносите средства так, как посоветовал врач;", "en": "clean the wound and apply products as your doctor advises;"},
+          {"uk": "не знімайте кірочку — вона має відійти самостійно;", "ru": "не снимайте корочку — она должна отойти самостоятельно;", "en": "do not pick the crust; let it come away naturally;"},
+          {"uk": "до загоєння уникайте сауни, басейну та тертя одягом;", "ru": "до заживления избегайте сауны, бассейна и трения одеждой;", "en": "avoid saunas, swimming pools and friction from clothing until healed;"},
+          {"uk": "не використовуйте скраби, кислоти та ретиноїди на цій ділянці без дозволу лікаря;", "ru": "не используйте скрабы, кислоты и ретиноиды на этом участке без разрешения врача;", "en": "do not use scrubs, acids or retinoids on the area without your doctor's approval;"},
+          {"uk": "після загоєння щодня наносьте засіб із SPF 30–50;", "ru": "после заживления ежедневно наносите средство с SPF 30–50;", "en": "once healed, apply SPF 30–50 every day;"},
+          {"uk": "зв'яжіться з лікарем, якщо наростають біль, набряк чи почервоніння, з'явився гній або рана не гоїться.", "ru": "свяжитесь с врачом, если нарастают боль, отек или покраснение, появился гной или рана не заживает.", "en": "contact your doctor if pain, swelling or redness increases, pus appears or the wound does not heal."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {
+          "uk": "Перед оглядом не наносьте на утворення тональний крем, пігментні чи припікальні засоби: вони ускладнюють дерматоскопію. Якщо раніше робили біопсію або видалення, візьміть висновок із собою. За один візит варто показати лікарю й інші плями, які змінилися.",
+          "ru": "Перед осмотром не наносите на образование тональный крем, пигментные или прижигающие средства: они затрудняют дерматоскопию. Если раньше делали биопсию или удаление, возьмите заключение с собой. За один визит стоит показать врачу и другие пятна, которые изменились.",
+          "en": "Before your appointment, do not apply foundation, coloured products or caustic preparations to the growth, as they make dermatoscopy harder. Bring the report from any earlier biopsy or removal. It is worth showing the doctor any other marks that have changed during the same visit."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує видалення кератоми в Дніпрі?", "ru": "Сколько стоит удаление кератомы в Днепре?", "en": "How much does keratoma removal cost in Dnipro?"},
+      "answer": {"uk": "Вартість залежить від методу, розміру, кількості та розташування утворень, а також від потреби в гістології. Актуальні ціни вказані на сторінці «Ціни», остаточний план лікар складає після огляду.", "ru": "Стоимость зависит от метода, размера, количества и расположения образований, а также от необходимости гистологии. Актуальные цены указаны на странице «Цены», окончательный план врач составляет после осмотра.", "en": "The cost depends on the method, the size, number and location of the growths, and whether histology is needed. Current prices are on the \"Prices\" page, and the doctor finalises the plan after examining you."}
+    },
+    {
+      "question": {"uk": "Чи небезпечна кератома?", "ru": "Опасна ли кератома?", "en": "Is a keratoma dangerous?"},
+      "answer": {"uk": "Себорейна кератома доброякісна. Актинічну вважають передраковою, хоча більшість таких вогнищ не стає раком. Відрізнити їх за фото чи самостійно складно, тому потрібен огляд.", "ru": "Себорейная кератома доброкачественная. Актиническую считают предраковой, хотя большинство таких очагов не становится раком. Отличить их по фото или самостоятельно сложно, поэтому нужен осмотр.", "en": "A seborrhoeic keratosis is benign. An actinic keratosis is considered precancerous, although most do not become cancer. They can be hard to tell apart from a photograph or on your own, so an examination is needed."}
+    },
+    {
+      "question": {"uk": "Чи завжди потрібна гістологія?", "ru": "Всегда ли нужна гистология?", "en": "Is histology always necessary?"},
+      "answer": {"uk": "Не завжди. Якщо дерматоскопічна картина типова, лікар може обрати метод без забору тканини. За будь-якого сумніву потрібна біопсія або хірургічне видалення зі збереженням матеріалу.", "ru": "Не всегда. Если дерматоскопическая картина типична, врач может выбрать метод без забора ткани. При любом сомнении нужна биопсия или хирургическое удаление с сохранением материала.", "en": "Not always. If the dermatoscopic appearance is typical, the doctor may choose a method that does not collect tissue. If there is any doubt, a biopsy or surgical removal that preserves the sample is needed."}
+    },
+    {
+      "question": {"uk": "Чи боляче видаляти кератому лазером?", "ru": "Больно ли удалять кератому лазером?", "en": "Is laser keratoma removal painful?"},
+      "answer": {"uk": "Зазвичай ділянку знеболюють, тому відчутним може бути лише введення анестетика. Після процедури можливе легке печіння протягом кількох годин або днів.", "ru": "Обычно участок обезболивают, поэтому ощутимым может быть только введение анестетика. После процедуры возможно легкое жжение в течение нескольких часов или дней.", "en": "The area is usually numbed, so the anaesthetic injection may be the only part you notice. Mild stinging can follow for several hours or days."}
+    },
+    {
+      "question": {"uk": "Чи залишиться слід після видалення кератоми?", "ru": "Останется ли след после удаления кератомы?", "en": "Will keratoma removal leave a mark?"},
+      "answer": {"uk": "Після поверхневого лазерного видалення слід може бути малопомітним, але можливі рубець чи зміна кольору. Висічення завжди залишає рубець. Захист від сонця та дбайливий догляд знижують ризик пігментації.", "ru": "После поверхностного лазерного удаления след может быть малозаметным, но возможны рубец или изменение цвета. Иссечение всегда оставляет рубец. Защита от солнца и бережный уход снижают риск пигментации.", "en": "A mark may be faint after superficial laser removal, although scarring or a colour change is possible. Excision always leaves a scar. Sun protection and gentle care reduce the risk of pigmentation."}
+    },
+    {
+      "question": {"uk": "Чи можна видалити кератому на обличчі?", "ru": "Можно ли удалить кератому на лице?", "en": "Can a facial keratoma be removed?"},
+      "answer": {"uk": "Так, після дерматоскопії. На обличчі особливо важливо точно встановити діагноз, адже сонячні зміни тут трапляються часто. Для утворень біля очей може знадобитися окремий план або консультація офтальмолога.", "ru": "Да, после дерматоскопии. На лице особенно важно точно установить диагноз, ведь солнечные изменения здесь встречаются часто. Для образований возле глаз может понадобиться отдельный план или консультация офтальмолога.", "en": "Yes, after dermatoscopy. An accurate diagnosis is particularly important on the face, where sun-related changes are common. Growths near the eyes may need a separate plan or an ophthalmologist's opinion."}
+    },
+    {
+      "question": {"uk": "Чи можна прибрати кератому вдома?", "ru": "Можно ли убрать кератому дома?", "en": "Can I remove a keratoma at home?"},
+      "answer": {"uk": "Не варто зрізати її або застосовувати кислоти та припікальні засоби. Це може спричинити опік, інфекцію чи рубець, а головне — завадити вчасно встановити правильний діагноз.", "ru": "Не стоит срезать ее или применять кислоты и прижигающие средства. Это может вызвать ожог, инфекцию или рубец, а главное — помешать вовремя установить правильный диагноз.", "en": "It is best not to cut it or use acids or caustic products. These can cause burns, infection or scarring and, more importantly, delay the correct diagnosis."}
+    },
+    {
+      "question": {"uk": "Чи з'являться кератоми знову?", "ru": "Появятся ли кератомы снова?", "en": "Will keratomas come back?"},
+      "answer": {"uk": "Повторна поява на тому самому місці можлива, хоча після повного видалення трапляється не завжди. Нові утворення можуть виникати через вік, спадковість або накопичений вплив сонця.", "ru": "Повторное появление на том же месте возможно, хотя после полного удаления случается не всегда. Новые образования могут возникать из-за возраста, наследственности или накопленного воздействия солнца.", "en": "One can return in the same place, although this does not always happen after complete removal. New growths may appear because of age, heredity or cumulative sun exposure."}
+    }
+  ]
+}

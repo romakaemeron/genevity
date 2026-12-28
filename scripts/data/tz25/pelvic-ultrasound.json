@@ -1,0 +1,180 @@
+{
+ "slug": "pelvic-ultrasound",
+ "related": [
+  "gynaecology/gynaecology",
+  "diagnostics/reproductologist",
+  "diagnostics/breast-ultrasound",
+  "gynaecology/pregnancy-care"
+ ],
+ "h1": {"uk": "УЗД малого тазу в Дніпрі", "ru": "УЗИ малого таза в Днепре", "en": "Pelvic Ultrasound in Dnipro"},
+ "title": {"uk": "УЗД малого тазу", "ru": "УЗИ малого таза", "en": "Pelvic ultrasound"},
+ "summary": {"uk": "УЗД малого тазу в GENEVITY — гінекологічне ультразвукове дослідження матки, ендометрію та яєчників. Його виконують через живіт, трансвагінально або обома способами, залежно від мети обстеження. Записатися можна без направлення, а висновок лікаря ви отримаєте в день візиту.", "ru": "УЗИ малого таза в GENEVITY — гинекологическое ультразвуковое исследование матки, эндометрия и яичников. Его выполняют через живот, трансвагинально или обоими способами, в зависимости от цели обследования. Записаться можно без направления, а заключение врача вы получите в день визита.", "en": "A pelvic ultrasound at GENEVITY is a gynaecological scan of the uterus, endometrium and ovaries. It is done through the abdomen, transvaginally or both ways, depending on what needs to be assessed. No referral is needed, and you receive the doctor's report on the day of your visit."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що таке УЗД малого тазу", "ru": "Что такое УЗИ малого таза", "en": "What a pelvic ultrasound is"},
+    "body": {"uk": "УЗД малого тазу у жінок, або гінекологічне УЗД, показує матку, ендометрій, яєчники та простір навколо них у реальному часі. Датчик надсилає ультразвукові хвилі, вони відбиваються від тканин, а апарат перетворює відлуння на зображення. Іонізуючого випромінювання тут немає, тому дослідження можна повторювати, коли для цього є медична причина.\n\nПід час огляду лікар оцінює:\n- **матку** — розташування, розміри, будову м'язового шару, наявність міоматозних вузлів;\n- **ендометрій** — товщину та структуру з урахуванням дня циклу;\n- **яєчники** — розміри, фолікули, жовте тіло, кісти чи інші утворення;\n- **шийку матки та позаматковий простір** — видимі зміни та наявність вільної рідини.\n\nМаткові труби без змін на звичайному УЗД зазвичай не видно. Їх помічають, коли вони розширені або заповнені рідиною.", "ru": "УЗИ малого таза у женщин, или гинекологическое УЗИ, показывает матку, эндометрий, яичники и пространство вокруг них в реальном времени. Датчик посылает ультразвуковые волны, они отражаются от тканей, а аппарат превращает эхо в изображение. Ионизирующего излучения здесь нет, поэтому исследование можно повторять, когда для этого есть медицинская причина.\n\nВо время осмотра врач оценивает:\n- **матку** — расположение, размеры, строение мышечного слоя, наличие миоматозных узлов;\n- **эндометрий** — толщину и структуру с учетом дня цикла;\n- **яичники** — размеры, фолликулы, желтое тело, кисты и другие образования;\n- **шейку матки и пространство вокруг матки** — видимые изменения и наличие свободной жидкости.\n\nНеизмененные маточные трубы на обычном УЗИ, как правило, не видны. Их замечают, когда они расширены или заполнены жидкостью.", "en": "A pelvic ultrasound, also called a gynaecological ultrasound, shows the uterus, endometrium, ovaries and the space around them in real time. The probe sends out sound waves, the tissues reflect them, and the machine turns the echoes into an image. There is no ionising radiation, so the scan can be repeated whenever there is a medical reason to do so.\n\nDuring the scan the doctor assesses:\n- **the uterus**: its position, size, muscle layer and any fibroids;\n- **the endometrium**: its thickness and structure in relation to the day of your cycle;\n- **the ovaries**: their size, follicles, corpus luteum, cysts or other masses;\n- **the cervix and surrounding space**: visible changes and any free fluid.\n\nHealthy fallopian tubes are not usually visible on a standard scan. They are noticed when they are dilated or filled with fluid."},
+    "calloutBody": {"uk": "У GENEVITY дослідження виконують на апараті експертного класу GE LOGIQ E10. Направлення для запису не потрібне, а висновок лікаря ви отримуєте в день візиту.", "ru": "В GENEVITY исследование выполняют на аппарате экспертного класса GE LOGIQ E10. Направление для записи не нужно, а заключение врача вы получаете в день визита.", "en": "At GENEVITY the scan is carried out on an expert-class GE LOGIQ E10 machine. You can book without a referral, and you receive the doctor's report on the day of your visit."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли варто зробити гінекологічне УЗД", "ru": "Когда стоит сделать гинекологическое УЗИ", "en": "When a gynaecological ultrasound is useful"},
+    "indications": [
+     {"uk": "нерегулярні, дуже рясні або болючі менструації;", "ru": "нерегулярные, очень обильные или болезненные менструации;", "en": "irregular, very heavy or painful periods;"},
+     {"uk": "кров'янисті виділення між менструаціями або після статевого контакту;", "ru": "кровянистые выделения между менструациями или после полового контакта;", "en": "bleeding between periods or after sex;"},
+     {"uk": "будь-яка кровотеча після настання менопаузи;", "ru": "любое кровотечение после наступления менопаузы;", "en": "any bleeding after the menopause;"},
+     {"uk": "біль або відчуття тиску внизу живота;", "ru": "боль или ощущение давления внизу живота;", "en": "pain or a feeling of pressure in the lower abdomen;"},
+     {"uk": "підозра на кісту яєчника, міому, поліп чи ендометріоз;", "ru": "подозрение на кисту яичника, миому, полип или эндометриоз;", "en": "suspected ovarian cyst, fibroid, polyp or endometriosis;"},
+     {"uk": "планування вагітності, обстеження при безплідді, спостереження за ростом фолікулів;", "ru": "планирование беременности, обследование при бесплодии, наблюдение за ростом фолликулов;", "en": "planning a pregnancy, fertility investigations or follicle tracking;"},
+     {"uk": "підтвердження вагітності на ранньому терміні та її розташування в матці;", "ru": "подтверждение беременности на раннем сроке и ее расположения в матке;", "en": "confirming an early pregnancy and its location in the uterus;"},
+     {"uk": "контроль положення внутрішньоматкової спіралі або динаміки раніше виявлених змін.", "ru": "контроль положения внутриматочной спирали или динамики ранее выявленных изменений.", "en": "checking the position of a coil (IUD) or following up earlier findings."}
+    ],
+    "contraindicationsHeading": {"uk": "Підготовка до УЗД малого тазу", "ru": "Подготовка к УЗИ малого таза", "en": "Preparing for a pelvic ultrasound"},
+    "contraindications": [
+     {"uk": "трансабдомінальне УЗД: потрібен наповнений сечовий міхур, для цього орієнтовно за годину випийте близько 1 л негазованої води й не ходіть до туалету;", "ru": "трансабдоминальное УЗИ: нужен наполненный мочевой пузырь, для этого примерно за час выпейте около 1 л негазированной воды и не ходите в туалет;", "en": "transabdominal scan: you need a full bladder, so drink about 1 litre of still water roughly an hour beforehand and do not go to the toilet;"},
+     {"uk": "трансвагінальне УЗД: сечовий міхур спорожніть безпосередньо перед оглядом;", "ru": "трансвагинальное УЗИ: мочевой пузырь опорожните непосредственно перед осмотром;", "en": "transvaginal scan: empty your bladder just before the examination;"},
+     {"uk": "якщо планують обидва способи, прийдіть з наповненим міхуром: спершу проведуть огляд через живіт;", "ru": "если планируют оба способа, приходите с наполненным пузырем: сначала проведут осмотр через живот;", "en": "if both are planned, arrive with a full bladder, as the abdominal part comes first;"},
+     {"uk": "за схильності до здуття за день-два обмежте бобові, капусту та газовані напої;", "ru": "при склонности к вздутию за день-два ограничьте бобовые, капусту и газированные напитки;", "en": "if you tend to feel bloated, cut down on pulses, cabbage and fizzy drinks for a day or two;"},
+     {"uk": "візьміть попередні висновки УЗД і згадайте дату першого дня останньої менструації;", "ru": "возьмите предыдущие заключения УЗИ и вспомните дату первого дня последней менструации;", "en": "bring earlier scan reports and note the first day of your last period;"},
+     {"uk": "заздалегідь повідомте про алергію на латекс, вагітність або якщо ви не мали статевих контактів.", "ru": "заранее сообщите об аллергии на латекс, беременности или если у вас не было половых контактов.", "en": "tell us in advance about a latex allergy, a pregnancy, or if you have never had penetrative sex."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить УЗД органів малого тазу", "ru": "Как проходит УЗИ органов малого таза", "en": "What happens during the scan"},
+    "steps": [
+     {
+      "title": {"uk": "Коротка розмова", "ru": "Краткая беседа", "en": "A short conversation"},
+      "description": {"uk": "Лікар запитує про скарги, день циклу, вагітності, операції та ліки, зокрема гормональні. Від цього залежить, як трактувати товщину ендометрію й вигляд яєчників.", "ru": "Врач спрашивает о жалобах, дне цикла, беременностях, операциях и препаратах, в том числе гормональных. От этого зависит, как трактовать толщину эндометрия и вид яичников.", "en": "The doctor asks about your symptoms, cycle day, pregnancies, operations and medicines, including hormones. These details affect how the endometrium and ovaries are interpreted."}
+     },
+     {
+      "title": {"uk": "Вибір способу", "ru": "Выбор способа", "en": "Choosing the approach"},
+      "description": {"uk": "Разом визначаєте, чи потрібен огляд через живіт, вагінальним датчиком або обома способами. Трансвагінальну частину проводять лише за вашою згодою.", "ru": "Вместе определяете, нужен осмотр через живот, вагинальным датчиком или обоими способами. Трансвагинальную часть проводят только с вашего согласия.", "en": "Together you decide on an abdominal scan, a vaginal scan or both. The transvaginal part is carried out only with your consent."}
+     },
+     {
+      "title": {"uk": "Огляд через живіт", "ru": "Осмотр через живот", "en": "Abdominal part"},
+      "description": {"uk": "Ви лежите на спині, на нижню частину живота наносять гель. Лікар веде датчиком по шкірі; через повний міхур можливе відчуття тиску.", "ru": "Вы лежите на спине, на нижнюю часть живота наносят гель. Врач ведет датчиком по коже; из-за полного пузыря возможно ощущение давления.", "en": "You lie on your back and gel is applied to your lower abdomen. The doctor moves the probe over the skin; with a full bladder you may feel some pressure."}
+     },
+     {
+      "title": {"uk": "Трансвагінальний огляд", "ru": "Трансвагинальный осмотр", "en": "Transvaginal part"},
+      "description": {"uk": "Тонкий датчик у одноразовому чохлі з гелем обережно вводять у піхву. Зазвичай це не боляче. Якщо неприємно, скажіть: лікар змінить положення датчика або зупиниться.", "ru": "Тонкий датчик в одноразовом чехле с гелем осторожно вводят во влагалище. Обычно это не больно. Если неприятно, скажите: врач изменит положение датчика или остановится.", "en": "A slim probe in a disposable cover with gel is gently placed in the vagina. It is not usually painful. If it is uncomfortable, say so and the doctor will adjust the probe or stop."}
+     },
+     {
+      "title": {"uk": "Вимірювання", "ru": "Измерения", "en": "Measurements"},
+      "description": {"uk": "Лікар вимірює матку, ендометрій і яєчники, описує знайдені утворення, а за потреби оцінює кровотік у них за допомогою доплера.", "ru": "Врач измеряет матку, эндометрий и яичники, описывает найденные образования, а при необходимости оценивает кровоток в них с помощью допплера.", "en": "The doctor measures the uterus, endometrium and ovaries, describes any findings and, where needed, uses Doppler to assess blood flow within them."}
+     },
+     {
+      "title": {"uk": "Висновок", "ru": "Заключение", "en": "The report"},
+      "description": {"uk": "У день візиту ви отримуєте письмовий висновок. З ним варто звернутися до гінеколога, який зіставить картину зі скаргами, оглядом та аналізами.", "ru": "В день визита вы получаете письменное заключение. С ним стоит обратиться к гинекологу, который сопоставит картину с жалобами, осмотром и анализами.", "en": "You receive a written report on the day. Take it to a gynaecologist, who will read it alongside your symptoms, examination and tests."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {"uk": "Трансабдомінальне чи трансвагінальне УЗД", "ru": "Трансабдоминальное или трансвагинальное УЗИ", "en": "Transabdominal or transvaginal ultrasound"},
+    "intro": {"uk": "Обидва способи показують ті самі органи, але з різної відстані. У GENEVITY доступні трансабдомінальне, трансвагінальне та поєднане дослідження.", "ru": "Оба способа показывают одни и те же органы, но с разного расстояния. В GENEVITY доступны трансабдоминальное, трансвагинальное и комбинированное исследование.", "en": "Both approaches show the same organs from different distances. GENEVITY offers transabdominal, transvaginal and combined scans."},
+    "uniqueHeading": {"uk": "Коли поєднують два способи", "ru": "Когда сочетают два способа", "en": "When the two are combined"},
+    "unique": [
+     {"uk": "Потрібен і загальний огляд таза, і детальна оцінка ендометрію та яєчників", "ru": "Нужен и общий обзор таза, и детальная оценка эндометрия и яичников", "en": "You need both an overview of the pelvis and a close look at the endometrium and ovaries"},
+     {"uk": "Матка збільшена або вузли виходять за межі поля огляду вагінального датчика", "ru": "Матка увеличена или узлы выходят за пределы поля обзора вагинального датчика", "en": "The uterus is enlarged or fibroids extend beyond the view of the vaginal probe"},
+     {"uk": "Яєчники розташовані високо й погано видимі одним зі способів", "ru": "Яичники расположены высоко и плохо видны одним из способов", "en": "The ovaries sit high and are hard to see with one approach alone"}
+    ],
+    "comparisonHeading": {"uk": "Порівняння методів", "ru": "Сравнение методов", "en": "How the methods compare"},
+    "alternatives": [
+     {
+      "name": {"uk": "Трансабдомінальне УЗД", "ru": "Трансабдоминальное УЗИ", "en": "Transabdominal ultrasound"},
+      "theirs": {"uk": "Датчик рухається по шкірі живота. Дає широкий огляд, підходить жінкам, які не мали статевих контактів. Потребує повного міхура, а дрібні деталі видно гірше.", "ru": "Датчик движется по коже живота. Дает широкий обзор, подходит женщинам, у которых не было половых контактов. Требует полного пузыря, а мелкие детали видны хуже.", "en": "The probe moves over the abdomen. It gives a wide view and suits women who have never had penetrative sex. It needs a full bladder and shows less fine detail."},
+      "ours": {"uk": "Обираємо для великих утворень, загального огляду або коли вагінальний датчик не підходить чи небажаний.", "ru": "Выбираем для крупных образований, общего обзора или когда вагинальный датчик не подходит либо нежелателен.", "en": "Chosen for larger masses, a general overview, or when a vaginal probe is unsuitable or unwanted."}
+     },
+     {
+      "name": {"uk": "Трансвагінальне УЗД", "ru": "Трансвагинальное УЗИ", "en": "Transvaginal ultrasound"},
+      "theirs": {"uk": "Датчик розташований ближче до матки та яєчників, тому зображення зазвичай чіткіше. Наповнювати міхур не потрібно.", "ru": "Датчик расположен ближе к матке и яичникам, поэтому изображение обычно четче. Наполнять пузырь не нужно.", "en": "The probe sits closer to the uterus and ovaries, so the image is usually sharper. No full bladder is needed."},
+      "ours": {"uk": "Обираємо для оцінки ендометрію, фолікулів, невеликих кіст і вагітності на ранньому терміні.", "ru": "Выбираем для оценки эндометрия, фолликулов, небольших кист и беременности на раннем сроке.", "en": "Chosen to assess the endometrium, follicles, small cysts and early pregnancy."}
+     },
+     {
+      "name": {"uk": "МРТ малого тазу", "ru": "МРТ малого таза", "en": "Pelvic MRI"},
+      "theirs": {"uk": "Детально показує м'які тканини, глибокий ендометріоз і поширення утворень. Довше триває і має власні обмеження.", "ru": "Детально показывает мягкие ткани, глубокий эндометриоз и распространение образований. Длится дольше и имеет собственные ограничения.", "en": "Shows soft tissue, deep endometriosis and the extent of a mass in detail. It takes longer and has its own restrictions."},
+      "ours": {"uk": "УЗД зазвичай роблять першим. МРТ лікар радить, якщо після нього залишаються питання.", "ru": "УЗИ обычно делают первым. МРТ врач советует, если после него остаются вопросы.", "en": "Ultrasound usually comes first. A doctor suggests MRI if questions remain afterwards."}
+     }
+    ],
+    "conclusion": {"uk": "Спосіб залежить від вашого запитання, анатомії та комфорту. Якщо не знаєте, на який запис орієнтуватися, скажіть адміністратору про мету обстеження, а остаточно спосіб визначить лікар перед оглядом.", "ru": "Способ зависит от вашего вопроса, анатомии и комфорта. Если не знаете, на какой вариант записываться, скажите администратору о цели обследования, а окончательно способ определит врач перед осмотром.", "en": "The approach depends on the clinical question, your anatomy and your comfort. If you are unsure which to book, tell our administrator why you need the scan; the doctor will settle the method before it starts."}
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "На який день циклу робити УЗД малого тазу", "ru": "На какой день цикла делать УЗИ малого таза", "en": "The best day of your cycle for a pelvic scan"},
+    "body": {"uk": "Для планового огляду зазвичай обирають **5–10-й день циклу**, рахуючи від першого дня менструації. У цей час ендометрій тонкий, тому поліпи та інші зміни порожнини матки помітніші, а жовте тіло попереднього циклу рідше ускладнює оцінку яєчників.\n\nІнколи потрібні інші дні:\n- спостереження за овуляцією проводять кілька разів за графіком, який складає лікар;\n- ендометрій перед плануванням вагітності можуть оцінювати у другій фазі;\n- кісту, схожу на функціональну, часто перевіряють повторно через кілька тижнів або циклів;\n- після менопаузи день не має значення, а на менопаузальній гормональній терапії його краще узгодити.\n\nЗа гострого болю, незвичної кровотечі або підозри на вагітність чекати «правильного» дня не треба. Менструація також не є перешкодою для огляду, хоча оцінити ендометрій буде складніше.", "ru": "Для планового осмотра обычно выбирают **5–10-й день цикла**, считая от первого дня менструации. В это время эндометрий тонкий, поэтому полипы и другие изменения полости матки заметнее, а желтое тело предыдущего цикла реже затрудняет оценку яичников.\n\nИногда нужны другие дни:\n- наблюдение за овуляцией проводят несколько раз по графику, который составляет врач;\n- эндометрий перед планированием беременности могут оценивать во второй фазе;\n- кисту, похожую на функциональную, часто проверяют повторно через несколько недель или циклов;\n- после менопаузы день не важен, а на менопаузальной гормональной терапии его лучше согласовать.\n\nПри острой боли, необычном кровотечении или подозрении на беременность ждать «правильного» дня не нужно. Менструация тоже не препятствует осмотру, хотя оценить эндометрий будет сложнее.", "en": "For a routine check, **days 5–10 of the cycle** are usually preferred, counting from the first day of your period. The endometrium is thin then, so polyps and other changes in the uterine cavity stand out, and the previous cycle's corpus luteum is less likely to complicate the view of the ovaries.\n\nOther days are sometimes needed:\n- ovulation tracking involves several scans on a schedule set by your doctor;\n- the endometrium may be assessed in the second half of the cycle when you are planning a pregnancy;\n- a cyst that looks functional is often rechecked after a few weeks or cycles;\n- after the menopause the day does not matter, although it is worth agreeing the timing if you take HRT.\n\nWith acute pain, unusual bleeding or a possible pregnancy, there is no need to wait for the \"right\" day. A period does not prevent the scan either, though the endometrium is harder to assess."}
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що можна побачити і де межі методу", "ru": "Что можно увидеть и где границы метода", "en": "What the scan can show, and its limits"},
+    "body": {"uk": "Гінекологічне УЗД добре показує міоматозні вузли, багато видів кіст, потовщення ендометрію, ознаки поліпа, рідину в порожнині таза та розташування спіралі. Проте висновок описує зображення, а діагноз встановлює лікар за сукупністю даних.\n\nВарто знати про обмеження:\n- УЗД **не замінює** ПАП-тест, тест на ВПЛ і кольпоскопію: передракові зміни шийки матки на ньому не видно;\n- нормальна картина не виключає ендометріоз, особливо поверхневий;\n- прохідність маткових труб звичайне УЗД не визначає;\n- природу утворення остаточно встановлює гістологія, коли вона потрібна;\n- «полікістозна» структура яєчників сама по собі ще не означає синдром полікістозних яєчників.\n\nКісти часто бувають частиною звичайного циклу й зникають самостійно. Якщо знахідка потребує уваги, лікар запропонує повторне УЗД, аналізи, гістероскопію, біопсію або МРТ.", "ru": "Гинекологическое УЗИ хорошо показывает миоматозные узлы, многие виды кист, утолщение эндометрия, признаки полипа, жидкость в полости таза и расположение спирали. Однако заключение описывает изображение, а диагноз ставит врач по совокупности данных.\n\nСтоит знать об ограничениях:\n- УЗИ **не заменяет** ПАП-тест, тест на ВПЧ и кольпоскопию: предраковые изменения шейки матки на нем не видны;\n- нормальная картина не исключает эндометриоз, особенно поверхностный;\n- проходимость маточных труб обычное УЗИ не определяет;\n- природу образования окончательно устанавливает гистология, когда она нужна;\n- «поликистозная» структура яичников сама по себе еще не означает синдром поликистозных яичников.\n\nКисты часто бывают частью обычного цикла и исчезают самостоятельно. Если находка требует внимания, врач предложит повторное УЗИ, анализы, гистероскопию, биопсию или МРТ.", "en": "A gynaecological ultrasound is good at showing fibroids, many types of cyst, a thickened endometrium, signs of a polyp, fluid in the pelvis and the position of a coil. The report describes an image, however; a diagnosis is made by a doctor from the full picture.\n\nIt helps to know the limits:\n- the scan **does not replace** a cervical smear, an HPV test or colposcopy, as it cannot show precancerous changes of the cervix;\n- a normal scan does not rule out endometriosis, especially the superficial form;\n- a standard scan does not show whether the fallopian tubes are open;\n- where the nature of a mass has to be established, histology gives the final answer;\n- ovaries with a \"polycystic\" appearance do not by themselves mean polycystic ovary syndrome.\n\nCysts are often part of a normal cycle and disappear on their own. If a finding needs attention, a doctor may suggest a repeat scan, blood tests, hysteroscopy, a biopsy or MRI."}
+   }
+  },
+  {
+   "type": "bullets",
+   "data": {
+    "heading": {"uk": "Що взяти до уваги після УЗД", "ru": "Что учесть после УЗИ", "en": "After your pelvic ultrasound"},
+    "items": [
+     {"uk": "відновлення не потрібне: одразу можна повертатися до звичних справ;", "ru": "восстановление не нужно: сразу можно возвращаться к обычным делам;", "en": "no recovery time is needed, so you can go straight back to your day;"},
+     {"uk": "після трансвагінального огляду можуть бути виділення від залишків гелю, це нормально;", "ru": "после трансвагинального осмотра возможны выделения из-за остатков геля, это нормально;", "en": "after a transvaginal scan you may notice some discharge from leftover gel, which is normal;"},
+     {"uk": "зберігайте висновок: порівняння розмірів у динаміці часто інформативніше за одну цифру;", "ru": "храните заключение: сравнение размеров в динамике часто информативнее одной цифры;", "en": "keep the report, as a comparison over time often says more than a single measurement;"},
+     {"uk": "для контролю намагайтеся приходити приблизно в той самий день циклу, якщо лікар не порадив інакше;", "ru": "для контроля старайтесь приходить примерно в тот же день цикла, если врач не посоветовал иначе;", "en": "for follow-up scans, aim for about the same cycle day unless advised otherwise;"},
+     {"uk": "не починайте й не скасовуйте гормональні препарати лише на підставі висновку УЗД;", "ru": "не начинайте и не отменяйте гормональные препараты только на основании заключения УЗИ;", "en": "do not start or stop hormones on the basis of the scan report alone;"},
+     {"uk": "за потреби аналізи можна здати у власній лабораторії центру, а результати обговорити з гінекологом.", "ru": "при необходимости анализы можно сдать в собственной лаборатории центра, а результаты обсудить с гинекологом.", "en": "if tests are needed, they can be done in our own laboratory and discussed with a gynaecologist."}
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {"uk": "Раптовий сильний біль унизу живота, непритомність, рясна кровотеча або біль із кров'янистими виділеннями за можливої вагітності потребують невідкладної допомоги. У такій ситуації телефонуйте 103 або звертайтеся до лікарні, а не чекайте планового УЗД.", "ru": "Внезапная сильная боль внизу живота, обморок, обильное кровотечение или боль с кровянистыми выделениями при возможной беременности требуют неотложной помощи. В такой ситуации звоните 103 или обращайтесь в больницу, а не ждите планового УЗИ.", "en": "Sudden severe lower abdominal pain, fainting, heavy bleeding, or pain with bleeding when you might be pregnant all need emergency care. Call 103 or go to hospital rather than waiting for a planned scan."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує УЗД малого тазу в Дніпрі?", "ru": "Сколько стоит УЗИ малого таза в Днепре?", "en": "How much does a pelvic ultrasound cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від способу: трансабдомінальне, трансвагінальне або поєднане дослідження. Актуальні ціни опубліковані на сторінці «Ціни», а адміністратор підкаже, який варіант відповідає вашому запиту.", "ru": "Стоимость зависит от способа: трансабдоминальное, трансвагинальное или комбинированное исследование. Актуальные цены опубликованы на странице «Цены», а администратор подскажет, какой вариант соответствует вашему запросу.", "en": "It depends on the type of scan: transabdominal, transvaginal or combined. Current prices are on the Prices page, and our administrator can tell you which option fits your request."}
+  },
+  {
+   "question": {"uk": "Чи потрібне направлення на гінекологічне УЗД?", "ru": "Нужно ли направление на гинекологическое УЗИ?", "en": "Do I need a referral?"},
+   "answer": {"uk": "Ні, записатися можна без направлення. Якщо гінеколог уже дав його, візьміть із собою: чітке клінічне запитання допомагає зосередитися на головному.", "ru": "Нет, записаться можно без направления. Если гинеколог уже дал его, возьмите с собой: четкий клинический вопрос помогает сосредоточиться на главном.", "en": "No, you can book without one. If your gynaecologist has given you a referral, bring it along, as a clear clinical question helps focus the scan."}
+  },
+  {
+   "question": {"uk": "Чи боляче робити трансвагінальне УЗД?", "ru": "Больно ли делать трансвагинальное УЗИ?", "en": "Is a transvaginal ultrasound painful?"},
+   "answer": {"uk": "Зазвичай ні, хоча можливий легкий тиск. Дискомфорт буває сильнішим при запаленні, ендометріозі, сухості або напруженні м'язів. Попередьте лікаря: огляд можна зробити повільніше, зупинити або замінити трансабдомінальним.", "ru": "Обычно нет, хотя возможно легкое давление. Дискомфорт бывает сильнее при воспалении, эндометриозе, сухости или напряжении мышц. Предупредите врача: осмотр можно сделать медленнее, остановить или заменить трансабдоминальным.", "en": "Usually not, though you may feel slight pressure. It can be more uncomfortable with inflammation, endometriosis, dryness or muscle tension. Tell the doctor: the scan can be slowed down, stopped or replaced with an abdominal one."}
+  },
+  {
+   "question": {"uk": "Чи можна робити УЗД під час менструації?", "ru": "Можно ли делать УЗИ во время менструации?", "en": "Can I have the scan during my period?"},
+   "answer": {"uk": "Так, це не шкідливо. Для планової оцінки краще прийти після її завершення, приблизно на 5–10-й день циклу. Якщо турбує сильний біль або надмірна кровотеча, відкладати огляд через менструацію не слід.", "ru": "Да, это не вредно. Для плановой оценки лучше прийти после ее окончания, примерно на 5–10-й день цикла. Если беспокоит сильная боль или чрезмерное кровотечение, откладывать осмотр из-за менструации не следует.", "en": "Yes, it does no harm. For a routine check it is better to come afterwards, around days 5–10 of the cycle. If you have severe pain or excessive bleeding, do not postpone the scan because of your period."}
+  },
+  {
+   "question": {"uk": "Чи видно вагітність на УЗД малого тазу?", "ru": "Видна ли беременность на УЗИ малого таза?", "en": "Can a pelvic ultrasound show a pregnancy?"},
+   "answer": {"uk": "Трансвагінально плідне яйце зазвичай видно приблизно з 5-го тижня від першого дня останньої менструації, а серцебиття — орієнтовно з 6-го. За пізньої овуляції ці терміни зсуваються, тому лікар може порадити повторне УЗД або аналіз на ХГЛ у динаміці.", "ru": "Трансвагинально плодное яйцо обычно видно примерно с 5-й недели от первого дня последней менструации, а сердцебиение — ориентировочно с 6-й. При поздней овуляции эти сроки сдвигаются, поэтому врач может посоветовать повторное УЗИ или анализ на ХГЧ в динамике.", "en": "On a transvaginal scan the gestational sac is usually visible from around week 5 after the first day of your last period, and a heartbeat from around week 6. Late ovulation shifts these dates, so a repeat scan or serial hCG tests may be advised."}
+  },
+  {
+   "question": {"uk": "Чи безпечне трансвагінальне УЗД при вагітності?", "ru": "Безопасно ли трансвагинальное УЗИ при беременности?", "en": "Is a transvaginal scan safe in pregnancy?"},
+   "answer": {"uk": "Його широко застосовують на ранніх термінах, і зв'язку з викиднем не виявлено. Як і будь-яке УЗД під час вагітності, його проводять за медичними показаннями. Якщо є кровотеча або підтікання вод, повідомте про це до початку огляду.", "ru": "Его широко применяют на ранних сроках, и связи с выкидышем не выявлено. Как и любое УЗИ при беременности, его проводят по медицинским показаниям. Если есть кровотечение или подтекание вод, сообщите об этом до начала осмотра.", "en": "It is widely used in early pregnancy and has not been shown to cause miscarriage. Like any scan in pregnancy, it is done for a medical reason. If you have bleeding or leaking fluid, say so before the examination starts."}
+  },
+  {
+   "question": {"uk": "Чи можна пройти обстеження, якщо не було статевих контактів?", "ru": "Можно ли пройти обследование, если не было половых контактов?", "en": "Can I be scanned if I have never had sex?"},
+   "answer": {"uk": "Так, у такому разі виконують трансабдомінальне УЗД з наповненим сечовим міхуром. Попередьте про це під час запису, щоб правильно підготуватися.", "ru": "Да, в таком случае выполняют трансабдоминальное УЗИ с наполненным мочевым пузырем. Предупредите об этом при записи, чтобы правильно подготовиться.", "en": "Yes. In that case a transabdominal scan is done with a full bladder. Mention it when booking so that you can prepare properly."}
+  },
+  {
+   "question": {"uk": "Коли буде готовий висновок УЗД?", "ru": "Когда будет готово заключение УЗИ?", "en": "When will I get my report?"},
+   "answer": {"uk": "Висновок лікаря ви отримуєте в день візиту. Лікар УЗД пояснить, що побачив, а план лікування, якщо він потрібен, визначає гінеколог.", "ru": "Заключение врача вы получаете в день визита. Врач УЗИ объяснит, что увидел, а план лечения, если он нужен, определяет гинеколог.", "en": "You receive the doctor's report on the day of your visit. The scanning doctor explains what was seen, and any treatment plan is made by a gynaecologist."}
+  }
+ ]
+}

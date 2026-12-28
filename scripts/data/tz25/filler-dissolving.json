@@ -1,0 +1,187 @@
+{
+  "slug": "filler-dissolving",
+  "related": [
+    "injectable-cosmetology/contour-plasty",
+    "injectable-cosmetology/lip-augmentation",
+    "injectable-cosmetology/juvederm",
+    "injectable-cosmetology/biorevitalisation"
+  ],
+  "h1": {"uk": "Розчинення філерів у Дніпрі", "ru": "Растворение филлеров в Днепре", "en": "Filler Dissolving in Dnipro"},
+  "title": {"uk": "Розчинення філерів", "ru": "Растворение филлеров", "en": "Filler dissolving"},
+  "summary": {"uk": "Розчинення філерів у GENEVITY — це видалення філера гіалуронідазою, ферментом, який розщеплює гіалуронову кислоту. Процедуру розглядають, коли після контурної пластики губ чи обличчя залишилися надлишок об'єму, нерівності або асиметрія. Метод діє лише на гіалуронові філери, тому спершу лікар з'ясовує, який препарат вам вводили.", "ru": "Растворение филлеров в GENEVITY — это удаление филлера гиалуронидазой, ферментом, который расщепляет гиалуроновую кислоту. Процедуру рассматривают, когда после контурной пластики губ или лица остались избыток объема, неровности или асимметрия. Метод действует только на гиалуроновые филлеры, поэтому сначала врач выясняет, какой препарат вам вводили.", "en": "Filler dissolving at GENEVITY means removing filler with hyaluronidase, an enzyme that breaks down hyaluronic acid. It is considered when lip or face filler has left excess volume, unevenness or asymmetry. The method works only on hyaluronic acid fillers, so the doctor first establishes which product you were given."},
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке розчинення філерів гіалуронідазою", "ru": "Что такое растворение филлеров гиалуронидазой", "en": "What dissolving filler with hyaluronidase involves"},
+        "body": {"uk": "Розчинення філерів — це ін'єкційна процедура, під час якої лікар вводить гіалуронідазу безпосередньо в ділянку з гелем. Фермент розриває зв'язки в молекулах гіалуронової кислоти, гель втрачає структуру, а продукти його розпаду організм поступово виводить.\n\nНевдалий результат контурної пластики не завжди означає, що філер треба прибирати повністю. Іноді досить зменшити об'єм в одній точці, а іноді — просто зачекати, доки мине набряк. Тому рішення починається з огляду, а не з ін'єкції.\n\n**Що важливо знати наперед:**\n- гіалуронідаза не розчиняє силікон, біополімери, гідроксиапатит кальцію, полімолочну кислоту та власний жир;\n- фермент може тимчасово вплинути і на власну гіалуронову кислоту шкіри в місці введення;\n- точно передбачити, скільки гелю розчиниться за один візит, неможливо.", "ru": "Растворение филлеров — это инъекционная процедура, при которой врач вводит гиалуронидазу непосредственно в участок с гелем. Фермент разрывает связи в молекулах гиалуроновой кислоты, гель теряет структуру, а продукты его распада организм постепенно выводит.\n\nНеудачный результат контурной пластики не всегда означает, что филлер нужно убирать полностью. Иногда достаточно уменьшить объем в одной точке, а иногда — просто подождать, пока сойдет отек. Поэтому решение начинается с осмотра, а не с инъекции.\n\n**Что важно знать заранее:**\n- гиалуронидаза не растворяет силикон, биополимеры, гидроксиапатит кальция, полимолочную кислоту и собственный жир;\n- фермент может временно повлиять и на собственную гиалуроновую кислоту кожи в месте введения;\n- точно предсказать, сколько геля растворится за один визит, невозможно.", "en": "Filler dissolving is an injectable procedure in which the doctor places hyaluronidase directly into the area containing the gel. The enzyme breaks the bonds within hyaluronic acid molecules, the gel loses its structure and the body gradually clears what remains.\n\nA disappointing filler result does not always mean that all of it has to go. Sometimes it is enough to reduce the volume at one point, and sometimes the right step is simply to wait for swelling to settle. That is why the decision starts with an examination, not an injection.\n\n**What to know in advance:**\n- hyaluronidase does not dissolve silicone, biopolymers, calcium hydroxylapatite, poly-L-lactic acid or your own transferred fat;\n- the enzyme may also temporarily affect the skin's own hyaluronic acid where it is injected;\n- it is not possible to predict exactly how much gel will dissolve in one visit."},
+        "calloutBody": {"uk": "Якщо збереглися паспорт препарату, наклейка зі шприца або виписка з іншої клініки, візьміть їх на консультацію. Назва філера, дата введення та приблизний об'єм допоможуть лікарю обрати тактику.", "ru": "Если сохранились паспорт препарата, наклейка от шприца или выписка из другой клиники, возьмите их на консультацию. Название филлера, дата введения и примерный объем помогут врачу выбрать тактику.", "en": "If you still have the product card, the syringe label or notes from another clinic, bring them to the consultation. The name of the filler, the date and the approximate volume will help the doctor choose an approach."}
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли розглядають видалення філера", "ru": "Когда рассматривают удаление филлера", "en": "When filler removal may be considered"},
+        "indications": [
+          {"uk": "надлишковий об'єм губ, вилиць, підборіддя чи інших зон обличчя;", "ru": "избыточный объем губ, скул, подбородка или других зон лица;", "en": "too much volume in the lips, cheeks, chin or other areas of the face;"},
+          {"uk": "помітна асиметрія, яка зберігається після того, як минув набряк;", "ru": "заметная асимметрия, которая сохраняется после того, как сошел отек;", "en": "visible asymmetry that remains once swelling has gone;"},
+          {"uk": "нерівності, валики або грудочки гелю під шкірою;", "ru": "неровности, валики или комочки геля под кожей;", "en": "unevenness, ridges or lumps of gel under the skin;"},
+          {"uk": "зміщення філера за межі контуру губ;", "ru": "смещение филлера за пределы контура губ;", "en": "filler that has moved beyond the border of the lips;"},
+          {"uk": "синюватий відтінок шкіри над поверхнево введеним гелем (ефект Тіндаля);", "ru": "синеватый оттенок кожи над поверхностно введенным гелем (эффект Тиндаля);", "en": "a bluish tint over gel placed too superficially (the Tyndall effect);"},
+          {"uk": "підготовка до нової контурної пластики, якщо старий гель заважає корекції;", "ru": "подготовка к новой контурной пластике, если старый гель мешает коррекции;", "en": "preparation for new filler when old gel gets in the way of correction;"},
+          {"uk": "порушення кровотоку після введення гіалуронового філера — це невідкладний стан, у якому лікар діє одразу.", "ru": "нарушение кровотока после введения гиалуронового филлера — это неотложное состояние, при котором врач действует сразу.", "en": "impaired blood flow after hyaluronic acid filler, which is an emergency the doctor treats at once."}
+        ],
+        "contraindicationsHeading": {"uk": "Протипоказання та обмеження", "ru": "Противопоказания и ограничения", "en": "Contraindications and precautions"},
+        "contraindications": [
+          {"uk": "алергія на гіалуронідазу або допоміжні компоненти препарату;", "ru": "аллергия на гиалуронидазу или вспомогательные компоненты препарата;", "en": "allergy to hyaluronidase or any other ingredient of the product;"},
+          {"uk": "алергія на отруту бджіл чи ос, особливо тяжкі реакції в минулому: можлива перехресна чутливість;", "ru": "аллергия на яд пчел или ос, особенно тяжелые реакции в прошлом: возможна перекрестная чувствительность;", "en": "allergy to bee or wasp venom, especially a past severe reaction, as cross-sensitivity is possible;"},
+          {"uk": "гостра інфекція, герпес або запалення в зоні введення: фермент може сприяти їх поширенню;", "ru": "острая инфекция, герпес или воспаление в зоне введения: фермент может способствовать их распространению;", "en": "acute infection, a cold sore or inflammation in the area, which the enzyme may help to spread;"},
+          {"uk": "вагітність і грудне вигодовування: планову естетичну корекцію зазвичай відкладають;", "ru": "беременность и грудное вскармливание: плановую эстетическую коррекцию обычно откладывают;", "en": "pregnancy and breastfeeding, when elective aesthetic correction is usually postponed;"},
+          {"uk": "загострення хронічних хвороб і тяжкі алергічні реакції в анамнезі: рішення ухвалює лікар;", "ru": "обострение хронических болезней и тяжелые аллергические реакции в анамнезе: решение принимает врач;", "en": "a flare-up of a chronic illness or a history of severe allergic reactions, which the doctor assesses individually;"},
+          {"uk": "прийом препаратів, що впливають на згортання крові: про них треба попередити, але не скасовувати самостійно.", "ru": "прием препаратов, влияющих на свертывание крови: о них нужно предупредить, но не отменять самостоятельно.", "en": "medicines that affect clotting: tell the doctor about them, but do not stop them on your own."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить розчинення філерів", "ru": "Как проходит растворение филлеров", "en": "How filler dissolving is carried out"},
+        "steps": [
+          {
+            "title": {"uk": "Консультація та огляд", "ru": "Консультация и осмотр", "en": "Consultation and examination"},
+            "description": {"uk": "Лікар оглядає та промацує ділянку, розпитує про попередні ін'єкції та алергії. Мета — зрозуміти, чи причина справді у філері й чи він гіалуроновий.", "ru": "Врач осматривает и прощупывает участок, расспрашивает о предыдущих инъекциях и аллергиях. Цель — понять, действительно ли причина в филлере и гиалуроновый ли он.", "en": "The doctor examines and feels the area and asks about previous injections and allergies. The aim is to establish whether filler is really the cause and whether it is hyaluronic acid."}
+          },
+          {
+            "title": {"uk": "Оцінка ризику алергії", "ru": "Оценка риска аллергии", "en": "Assessing allergy risk"},
+            "description": {"uk": "Перед плановою процедурою лікар може провести шкірну пробу з малою кількістю ферменту. Негативна проба знижує ризик, але не виключає реакцію повністю.", "ru": "Перед плановой процедурой врач может провести кожную пробу с малым количеством фермента. Отрицательная проба снижает риск, но не исключает реакцию полностью.", "en": "Before a planned procedure the doctor may carry out a skin test with a small amount of the enzyme. A negative test lowers the risk but does not rule out a reaction completely."}
+          },
+          {
+            "title": {"uk": "План корекції", "ru": "План коррекции", "en": "Planning the correction"},
+            "description": {"uk": "Ви погоджуєте, що саме змінювати: прибрати весь гель чи зменшити об'єм в окремих точках. Лікар розмічає зони та за потреби робить фото для порівняння.", "ru": "Вы согласовываете, что именно менять: убрать весь гель или уменьшить объем в отдельных точках. Врач размечает зоны и при необходимости делает фото для сравнения.", "en": "You agree on what to change: remove all the gel or reduce volume at specific points. The doctor marks the areas and may take photographs for comparison."}
+          },
+          {
+            "title": {"uk": "Введення гіалуронідази", "ru": "Введение гиалуронидазы", "en": "Injecting hyaluronidase"},
+            "description": {"uk": "Шкіру обробляють антисептиком, за потреби знеболюють. Фермент вводять тонкою голкою в ділянку філера; можливі печіння та відчуття розпирання.", "ru": "Кожу обрабатывают антисептиком, при необходимости обезболивают. Фермент вводят тонкой иглой в область филлера; возможны жжение и чувство распирания.", "en": "The skin is cleansed with antiseptic and numbed if needed. The enzyme is injected into the filler with a fine needle; you may feel stinging and pressure."}
+          },
+          {
+            "title": {"uk": "Спостереження", "ru": "Наблюдение", "en": "Observation"},
+            "description": {"uk": "Після ін'єкцій ви залишаєтеся під наглядом, щоб лікар міг вчасно помітити алергічну реакцію, і отримуєте рекомендації з догляду.", "ru": "После инъекций вы остаетесь под наблюдением, чтобы врач мог вовремя заметить аллергическую реакцию, и получаете рекомендации по уходу.", "en": "After the injections you stay under observation so that any allergic reaction is noticed promptly, and you are given aftercare advice."}
+          },
+          {
+            "title": {"uk": "Контрольний огляд", "ru": "Контрольный осмотр", "en": "Review"},
+            "description": {"uk": "Коли набряк спаде, лікар оцінює, скільки гелю залишилося, і вирішує, чи потрібне повторне введення.", "ru": "Когда отек спадет, врач оценивает, сколько геля осталось, и решает, нужно ли повторное введение.", "en": "Once swelling has settled, the doctor assesses how much gel remains and decides whether another treatment is needed."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Коли видно результат після гіалуронідази", "ru": "Когда виден результат после гиалуронидазы", "en": "When results appear after hyaluronidase"},
+        "body": {"uk": "Гіалуронідаза починає діяти швидко: м'якшим гель часто стає вже в перші години. Основні зміни зазвичай помітні протягом 24–48 годин, але саме тоді зону може приховувати набряк. Тому підсумок оцінюють пізніше, часто приблизно через два тижні.\n\nШвидкість залежить від щільності гелю, його об'єму, глибини та часу, який минув після введення. Щільні філери або великі об'єми можуть потребувати кількох візитів.\n\n**Після розчинення** губи чи інша зона можуть здатися пласкішими, ніж ви пам'ятаєте. Частково це зникнення гелю, частково — тимчасові зміни тканин. Якщо філер довго розтягував шкіру, вона не завжди одразу повертається до попереднього вигляду.", "ru": "Гиалуронидаза начинает действовать быстро: мягче гель часто становится уже в первые часы. Основные изменения обычно заметны в течение 24–48 часов, но именно тогда зону может скрывать отек. Поэтому итог оценивают позже, часто примерно через две недели.\n\nСкорость зависит от плотности геля, его объема, глубины и времени, прошедшего после введения. Плотные филлеры или большие объемы могут потребовать нескольких визитов.\n\n**После растворения** губы или другая зона могут показаться более плоскими, чем вы помните. Отчасти это исчезновение геля, отчасти — временные изменения тканей. Если филлер долго растягивал кожу, она не всегда сразу возвращается к прежнему виду.", "en": "Hyaluronidase starts working quickly, and the gel often softens within the first few hours. Most of the change is usually visible within 24–48 hours, but this is also when swelling can mask the area. The outcome is therefore judged later, often at around two weeks.\n\nThe pace depends on the density of the gel, its volume and depth, and how long ago it was placed. Dense fillers or large volumes may need more than one visit.\n\n**After dissolving**, the lips or another area may look flatter than you remember. Part of this is the loss of gel and part is temporary change in the tissue. If filler has stretched the skin for a long time, it does not always return to its earlier appearance straight away."}
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Розчинити філер, зачекати чи скоригувати", "ru": "Растворить филлер, подождать или скорректировать", "en": "Dissolve the filler, wait or adjust it"},
+        "intro": {"uk": "Гіалуронідаза — не єдиний шлях після невдалої контурної пластики. Вибір залежить від складу препарату, вираженості проблеми та часу після ін'єкцій.", "ru": "Гиалуронидаза — не единственный путь после неудачной контурной пластики. Выбор зависит от состава препарата, выраженности проблемы и времени после инъекций.", "en": "Hyaluronidase is not the only route after an unsuccessful filler treatment. The choice depends on the product, how marked the problem is and how long ago the injections were."},
+        "uniqueHeading": {"uk": "Що дає розчинення гіалуронідазою", "ru": "Что дает растворение гиалуронидазой", "en": "What hyaluronidase offers"},
+        "unique": [
+          {"uk": "Вплив саме на гіалуроновий гель у вибраній ділянці", "ru": "Воздействие именно на гиалуроновый гель в выбранном участке", "en": "Action on hyaluronic acid gel in the chosen area"},
+          {"uk": "Можливість зменшити об'єм частково, а не лише прибрати все", "ru": "Возможность уменьшить объем частично, а не только убрать все", "en": "The option of reducing volume partly rather than removing it all"},
+          {"uk": "Корекція без розрізів і швів", "ru": "Коррекция без разрезов и швов", "en": "Correction without incisions or stitches"},
+          {"uk": "Перші зміни протягом годин або днів, а не місяців", "ru": "Первые изменения в течение часов или дней, а не месяцев", "en": "First changes within hours or days rather than months"}
+        ],
+        "comparisonHeading": {"uk": "Порівняння з іншими варіантами", "ru": "Сравнение с другими вариантами", "en": "Compared with other options"},
+        "alternatives": [
+          {
+            "name": {"uk": "Очікування природного розсмоктування", "ru": "Ожидание естественного рассасывания", "en": "Waiting for natural breakdown"},
+            "theirs": {"uk": "Не потребує втручання та підходить, якщо недолік незначний. Проте гель може зберігатися багато місяців, інколи довше.", "ru": "Не требует вмешательства и подходит, если недостаток незначительный. Однако гель может сохраняться много месяцев, иногда дольше.", "en": "Needs no intervention and suits minor concerns. However, gel can persist for many months and sometimes longer."},
+            "ours": {"uk": "Фермент скорочує цей час, але додає ризики ін'єкції та алергії.", "ru": "Фермент сокращает это время, но добавляет риски инъекции и аллергии.", "en": "The enzyme shortens this time but adds the risks of injection and allergy."}
+          },
+          {
+            "name": {"uk": "Додаткове введення філера", "ru": "Дополнительное введение филлера", "en": "Adding more filler"},
+            "theirs": {"uk": "Може вирівняти легку асиметрію, коли об'єму бракує з одного боку.", "ru": "Может выровнять легкую асимметрию, когда объема не хватает с одной стороны.", "en": "Can even out mild asymmetry when one side lacks volume."},
+            "ours": {"uk": "Якщо гелю вже забагато або він змістився, логічніше спершу зменшити його кількість.", "ru": "Если геля уже слишком много или он сместился, логичнее сначала уменьшить его количество.", "en": "If there is already too much gel, or it has moved, reducing it first makes more sense."}
+          },
+          {
+            "name": {"uk": "Хірургічне видалення", "ru": "Хирургическое удаление", "en": "Surgical removal"},
+            "theirs": {"uk": "Його можуть розглядати для негіалуронових матеріалів або ущільнень, що не реагують на фермент. Це операція з рубцем і відновленням.", "ru": "Его могут рассматривать для негиалуроновых материалов или уплотнений, не реагирующих на фермент. Это операция с рубцом и восстановлением.", "en": "May be considered for materials other than hyaluronic acid or for lumps that do not respond to the enzyme. It is an operation with a scar and recovery."},
+            "ours": {"uk": "Для гіалуронових філерів зазвичай починають з ін'єкцій ферменту.", "ru": "Для гиалуроновых филлеров обычно начинают с инъекций фермента.", "en": "For hyaluronic acid fillers, enzyme injections are usually tried first."}
+          }
+        ],
+        "conclusion": {"uk": "Якщо філер гіалуроновий і справді заважає, гіалуронідаза дає змогу скоригувати результат прицільно. Якщо склад невідомий, лікар може порадити ультразвукове дослідження м'яких тканин або консультацію хірурга.", "ru": "Если филлер гиалуроновый и действительно мешает, гиалуронидаза позволяет скорректировать результат прицельно. Если состав неизвестен, врач может посоветовать ультразвуковое исследование мягких тканей или консультацию хирурга.", "en": "If the filler is hyaluronic acid and is genuinely causing a problem, hyaluronidase allows targeted correction. If its composition is unknown, the doctor may suggest a soft-tissue ultrasound or a surgical opinion."}
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Догляд після розчинення філера", "ru": "Уход после растворения филлера", "en": "Aftercare following filler dissolving"},
+        "items": [
+          {"uk": "не масажуйте зону, якщо лікар не дав такої рекомендації;", "ru": "не массируйте зону, если врач не дал такой рекомендации;", "en": "do not massage the area unless the doctor has told you to;"},
+          {"uk": "у день процедури не наносьте декоративну косметику на місця уколів;", "ru": "в день процедуры не наносите декоративную косметику на места уколов;", "en": "keep make-up off the injection sites on the day of treatment;"},
+          {"uk": "кілька днів уникайте сауни, басейну та інтенсивних тренувань;", "ru": "несколько дней избегайте сауны, бассейна и интенсивных тренировок;", "en": "avoid saunas, swimming pools and strenuous exercise for a few days;"},
+          {"uk": "прикладайте прохолодний компрес через тканину, якщо це дозволив лікар;", "ru": "прикладывайте прохладный компресс через ткань, если это разрешил врач;", "en": "use a cool compress wrapped in cloth if the doctor has approved it;"},
+          {"uk": "не плануйте процедуру напередодні важливої події: набряк і синці можливі;", "ru": "не планируйте процедуру накануне важного события: возможны отек и синяки;", "en": "do not book treatment just before an important event, as swelling and bruising are possible;"},
+          {"uk": "прийдіть на контрольний огляд, навіть якщо результат вас влаштовує.", "ru": "придите на контрольный осмотр, даже если результат вас устраивает.", "en": "attend the review even if you are happy with the result."}
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Можливі побічні ефекти гіалуронідази", "ru": "Возможные побочные эффекты гиалуронидазы", "en": "Possible side effects of hyaluronidase"},
+        "items": [
+          {"uk": "набряк, почервоніння та болючість, які зазвичай минають за кілька днів;", "ru": "отек, покраснение и болезненность, которые обычно проходят за несколько дней;", "en": "swelling, redness and tenderness, usually settling within a few days;"},
+          {"uk": "синці в місцях уколів;", "ru": "синяки в местах уколов;", "en": "bruising at the injection sites;"},
+          {"uk": "менший об'єм, ніж ви очікували, або залишкова нерівність;", "ru": "меньший объем, чем вы ожидали, или остаточная неровность;", "en": "less volume than you expected, or some remaining unevenness;"},
+          {"uk": "неповне розчинення гелю, що потребує повторного візиту;", "ru": "неполное растворение геля, требующее повторного визита;", "en": "incomplete dissolving that calls for another visit;"},
+          {"uk": "свербіж, кропив'янка або виражений набряк як прояви алергії;", "ru": "зуд, крапивница или выраженный отек как проявления аллергии;", "en": "itching, hives or marked swelling as signs of allergy;"},
+          {"uk": "рідко — тяжка алергічна реакція, яка потребує невідкладної допомоги.", "ru": "редко — тяжелая аллергическая реакция, требующая неотложной помощи.", "en": "rarely, a severe allergic reaction that needs emergency care."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {"uk": "Якщо після введення філера з'явився сильний або наростаючий біль, збліднення чи мармуровий малюнок шкіри, не чекайте планового запису: негайно зв'яжіться з лікарем, який проводив ін'єкцію. За порушення зору, слабкості в кінцівках, утрудненого дихання або набряку язика чи горла телефонуйте 103 або 112.", "ru": "Если после введения филлера появилась сильная или нарастающая боль, побледнение или мраморный рисунок кожи, не ждите планового приема: немедленно свяжитесь с врачом, который проводил инъекцию. При нарушении зрения, слабости в конечностях, затрудненном дыхании или отеке языка либо горла звоните 103 или 112.", "en": "If severe or increasing pain, blanching or a mottled skin pattern appears after filler, do not wait for a routine appointment: contact the doctor who injected it immediately. For any change in vision, limb weakness, difficulty breathing or swelling of the tongue or throat, call 103 or 112."}
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує розчинення філерів у Дніпрі?", "ru": "Сколько стоит растворение филлеров в Днепре?", "en": "How much does filler dissolving cost in Dnipro?"},
+      "answer": {"uk": "Вартість залежить від зони, кількості гелю, потрібної дози ферменту та кількості візитів. Актуальні ціни вказані на сторінці «Ціни», а план корекції лікар визначає після огляду.", "ru": "Стоимость зависит от зоны, количества геля, необходимой дозы фермента и числа визитов. Актуальные цены указаны на странице «Цены», а план коррекции врач определяет после осмотра.", "en": "The cost depends on the area, the amount of gel, the dose of enzyme and the number of visits. Current prices are on the Prices page, and the doctor sets the correction plan after examining you."}
+    },
+    {
+      "question": {"uk": "Чи можна розчинити будь-який філер?", "ru": "Можно ли растворить любой филлер?", "en": "Can any filler be dissolved?"},
+      "answer": {"uk": "Ні. Гіалуронідаза діє лише на препарати гіалуронової кислоти. Для силікону, біополімерів чи гідроксиапатиту кальцію потрібна інша тактика.", "ru": "Нет. Гиалуронидаза действует только на препараты гиалуроновой кислоты. Для силикона, биополимеров или гидроксиапатита кальция нужна другая тактика.", "en": "No. Hyaluronidase works only on hyaluronic acid products. Silicone, biopolymers and calcium hydroxylapatite need a different approach."}
+    },
+    {
+      "question": {"uk": "Чи боляче розчиняти філер у губах?", "ru": "Больно ли растворять филлер в губах?", "en": "Does dissolving lip filler hurt?"},
+      "answer": {"uk": "Губи чутливі, тому можливі печіння та розпирання під час введення. Відчуття зазвичай короткі; спосіб знеболення лікар обирає з урахуванням алергій.", "ru": "Губы чувствительны, поэтому возможны жжение и распирание во время введения. Ощущения обычно короткие; способ обезболивания врач выбирает с учетом аллергий.", "en": "Lips are sensitive, so you may feel stinging and pressure during the injections. This is usually brief, and the doctor chooses the numbing method with your allergies in mind."}
+    },
+    {
+      "question": {"uk": "Скільки процедур потрібно?", "ru": "Сколько процедур нужно?", "en": "How many treatments are needed?"},
+      "answer": {"uk": "Іноді достатньо однієї, але щільний гель або великий об'єм може потребувати повторного введення. Рішення ухвалюють після того, як спаде набряк.", "ru": "Иногда достаточно одной, но плотный гель или большой объем может потребовать повторного введения. Решение принимают после того, как спадет отек.", "en": "Sometimes one is enough, but dense gel or a large volume may need a repeat. The decision is made once swelling has gone down."}
+    },
+    {
+      "question": {"uk": "Коли можна знову вводити філер?", "ru": "Когда можно снова вводить филлер?", "en": "When can I have filler again?"},
+      "answer": {"uk": "Зазвичай радять почекати щонайменше близько двох тижнів, а інколи довше: тканини мають заспокоїтися, а фермент — припинити дію. Термін визначає лікар на огляді.", "ru": "Обычно советуют подождать не менее двух недель, а иногда дольше: ткани должны успокоиться, а фермент — прекратить действие. Срок определяет врач на осмотре.", "en": "The usual advice is to wait at least about two weeks, and sometimes longer, so that the tissue settles and the enzyme is no longer active. The doctor confirms timing at review."}
+    },
+    {
+      "question": {"uk": "Чи зникне моя власна гіалуронова кислота?", "ru": "Исчезнет ли моя собственная гиалуроновая кислота?", "en": "Will my own hyaluronic acid disappear?"},
+      "answer": {"uk": "Фермент може тимчасово зменшити її кількість у зоні введення. Організм постійно синтезує нову, тому цей вплив зазвичай минущий.", "ru": "Фермент может временно уменьшить ее количество в зоне введения. Организм постоянно синтезирует новую, поэтому это влияние обычно проходящее.", "en": "The enzyme may temporarily reduce it where it is injected. The body makes hyaluronic acid continually, so this effect is usually short-lived."}
+    },
+    {
+      "question": {"uk": "Чи можна розчинити філер, введений в іншій клініці?", "ru": "Можно ли растворить филлер, введенный в другой клинике?", "en": "Can you dissolve filler injected at another clinic?"},
+      "answer": {"uk": "Так, якщо огляд і дані про препарат вказують на гіалуронову кислоту й немає протипоказань. Візьміть із собою всі документи про попередню процедуру.", "ru": "Да, если осмотр и данные о препарате указывают на гиалуроновую кислоту и нет противопоказаний. Возьмите с собой все документы о предыдущей процедуре.", "en": "Yes, if the examination and product details point to hyaluronic acid and there are no contraindications. Bring any records of the earlier treatment."}
+    },
+    {
+      "question": {"uk": "Чи можна розчинити філер удома кремом або масажем?", "ru": "Можно ли растворить филлер дома кремом или массажем?", "en": "Can I dissolve filler at home with a cream or massage?"},
+      "answer": {"uk": "Ні. Креми не доставляють фермент до гелю в потрібній кількості, а сильний масаж може травмувати тканини. Гіалуронідазу має вводити лікар, готовий надати допомогу в разі алергії.", "ru": "Нет. Кремы не доставляют фермент к гелю в нужном количестве, а сильный массаж может травмировать ткани. Гиалуронидазу должен вводить врач, готовый оказать помощь при аллергии.", "en": "No. Creams do not deliver enough enzyme to the gel, and vigorous massage can injure the tissue. Hyaluronidase should be injected by a doctor prepared to treat an allergic reaction."}
+    }
+  ]
+}

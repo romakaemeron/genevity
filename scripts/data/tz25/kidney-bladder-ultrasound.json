@@ -1,0 +1,483 @@
+{
+  "slug": "kidney-bladder-ultrasound",
+  "related": [
+    "diagnostics/ultrasound",
+    "diagnostics/abdominal-ultrasound",
+    "diagnostics/pelvic-ultrasound",
+    "diagnostics/therapist"
+  ],
+  "h1": {
+    "uk": "УЗД нирок і сечового міхура в Дніпрі",
+    "ru": "УЗИ почек и мочевого пузыря в Днепре",
+    "en": "Kidney and Bladder Ultrasound in Dnipro"
+  },
+  "title": {
+    "uk": "УЗД нирок і сечового міхура",
+    "ru": "УЗИ почек и мочевого пузыря",
+    "en": "Kidney and bladder ultrasound"
+  },
+  "summary": {
+    "uk": "УЗД нирок і сечового міхура в GENEVITY допомагає оцінити будову сечовидільної системи, виявити камені, кісти та порушення відтоку сечі. Дослідження проводять на апараті експертного класу GE LOGIQ E10 з наповненим сечовим міхуром. Висновок лікаря ви отримуєте в день візиту.",
+    "ru": "УЗИ почек и мочевого пузыря в GENEVITY помогает оценить строение мочевыделительной системы, выявить камни, кисты и нарушения оттока мочи. Исследование проводят на аппарате экспертного класса GE LOGIQ E10 с наполненным мочевым пузырем. Заключение врача вы получаете в день визита.",
+    "en": "A kidney and bladder ultrasound at GENEVITY helps assess the structure of the urinary system and detect stones, cysts and problems with urine drainage. It is carried out on an expert-class GE LOGIQ E10 system with a full bladder. You receive the doctor's report on the day of your visit."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке УЗД нирок і сечового міхура",
+          "ru": "Что такое УЗИ почек и мочевого пузыря",
+          "en": "What a kidney and bladder ultrasound is"
+        },
+        "body": {
+          "uk": "УЗД нирок і сечового міхура — обстеження сечовидільної системи, під час якого лікар простежує шлях сечі: від нирок, де вона утворюється, до міхура, де накопичується.\n\nУ нирках оцінюють розміри, товщину робочого шару (паренхіми) та стан порожнин, у яких збирається сеча. Якщо порожнини розширені, це може вказувати на перешкоду відтоку. У наповненому міхурі добре видно стінку, камені та утворення, що виступають у просвіт.\n\nСечоводи — тонкі трубки між нирками та міхуром — у нормі на УЗД майже не помітні. Їх видно, коли вони розширені, тому камінь у середній частині сечоводу метод може пропустити.\n\n**УЗД описує анатомію, але не вимірює функцію нирок.** Наскільки добре вони фільтрують кров, показують аналізи: креатинін із розрахунком ШКФ і дослідження сечі на білок. Нормальне УЗД не виключає хронічної хвороби нирок.",
+          "ru": "УЗИ почек и мочевого пузыря — обследование мочевыделительной системы, при котором врач прослеживает путь мочи: от почек, где она образуется, до пузыря, где накапливается.\n\nВ почках оценивают размеры, толщину рабочего слоя (паренхимы) и состояние полостей, в которых собирается моча. Если полости расширены, это может указывать на препятствие оттоку. В наполненном пузыре хорошо видны стенка, камни и образования, выступающие в просвет.\n\nМочеточники — тонкие трубки между почками и пузырем — в норме на УЗИ почти не заметны. Их видно, когда они расширены, поэтому камень в средней части мочеточника метод может пропустить.\n\n**УЗИ описывает анатомию, но не измеряет функцию почек.** Насколько хорошо они фильтруют кровь, показывают анализы: креатинин с расчетом СКФ и исследование мочи на белок. Нормальное УЗИ не исключает хронической болезни почек.",
+          "en": "A kidney and bladder ultrasound examines the urinary system by following the path of urine, from the kidneys where it is made to the bladder where it is stored.\n\nIn the kidneys, the doctor assesses size, the thickness of the working tissue (parenchyma) and the spaces where urine collects. If these spaces are widened, something may be blocking the flow. A full bladder gives a clear view of its wall, any stones and any growths projecting inwards.\n\nThe ureters, the narrow tubes linking kidneys and bladder, are barely visible on a normal scan. They show up when widened, so a stone in the middle part of a ureter can be missed.\n\n**Ultrasound describes anatomy but does not measure kidney function.** How well the kidneys filter the blood is shown by tests: creatinine with an eGFR calculation, and a urine check for protein. A normal scan does not rule out chronic kidney disease."
+        },
+        "calloutBody": {
+          "uk": "Аналізи крові та сечі можна здати у власній лабораторії GENEVITY. Разом із висновком УЗД вони дають лікарю повнішу картину, ніж кожне дослідження окремо.",
+          "ru": "Анализы крови и мочи можно сдать в собственной лаборатории GENEVITY. Вместе с заключением УЗИ они дают врачу более полную картину, чем каждое исследование отдельно.",
+          "en": "Blood and urine tests can be done in GENEVITY's own laboratory. Together with the ultrasound report they give the doctor a fuller picture than either one alone."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Коли потрібне УЗД нирок",
+          "ru": "Когда нужно УЗИ почек",
+          "en": "When a kidney scan is needed"
+        },
+        "indications": [
+          {
+            "uk": "біль у попереку або боці, зокрема нападами;",
+            "ru": "боль в пояснице или боку, в том числе приступами;",
+            "en": "pain in the lower back or side, including pain that comes in waves;"
+          },
+          {
+            "uk": "часте, болюче або утруднене сечовипускання;",
+            "ru": "частое, болезненное или затрудненное мочеиспускание;",
+            "en": "frequent, painful or difficult urination;"
+          },
+          {
+            "uk": "кров у сечі, навіть якщо вона з'явилася один раз;",
+            "ru": "кровь в моче, даже если она появилась один раз;",
+            "en": "blood in the urine, even if it has appeared only once;"
+          },
+          {
+            "uk": "білок, лейкоцити чи інші зміни в аналізі сечі, підвищений креатинін;",
+            "ru": "белок, лейкоциты или другие изменения в анализе мочи, повышенный креатинин;",
+            "en": "protein, white cells or other changes in a urine test, or raised creatinine;"
+          },
+          {
+            "uk": "повторні інфекції сечових шляхів;",
+            "ru": "повторные инфекции мочевых путей;",
+            "en": "recurrent urinary tract infections;"
+          },
+          {
+            "uk": "контроль каменів, кіст чи розширення порожнин нирок;",
+            "ru": "контроль камней, кист или расширения полостей почек;",
+            "en": "follow-up of stones, cysts or widened kidney spaces;"
+          },
+          {
+            "uk": "артеріальна гіпертензія або діабет, якщо обстеження призначив лікар;",
+            "ru": "артериальная гипертензия или диабет, если обследование назначил врач;",
+            "en": "high blood pressure or diabetes, where a doctor has advised the scan;"
+          },
+          {
+            "uk": "відчуття неповного спорожнення сечового міхура;",
+            "ru": "ощущение неполного опорожнения мочевого пузыря;",
+            "en": "a feeling that the bladder does not empty completely;"
+          },
+          {
+            "uk": "полікістоз нирок у близьких родичів.",
+            "ru": "поликистоз почек у близких родственников.",
+            "en": "polycystic kidney disease in a close relative."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Підготовка до обстеження",
+          "ru": "Подготовка к обследованию",
+          "en": "Preparing for the examination"
+        },
+        "contraindications": [
+          {
+            "uk": "приблизно за годину до УЗД випийте близько 1 л негазованої води;",
+            "ru": "примерно за час до УЗИ выпейте около 1 л негазированной воды;",
+            "en": "about an hour before the scan, drink roughly 1 litre of still water;"
+          },
+          {
+            "uk": "не спорожнюйте сечовий міхур до дослідження: він має бути наповнений;",
+            "ru": "не опорожняйте мочевой пузырь до исследования: он должен быть наполнен;",
+            "en": "do not empty your bladder before the scan, as it needs to be full;"
+          },
+          {
+            "uk": "помірного позиву достатньо, терпіти сильний біль не треба: повідомте адміністратора;",
+            "ru": "умеренного позыва достаточно, терпеть сильную боль не нужно: сообщите администратору;",
+            "en": "a moderate urge is enough; do not endure severe discomfort, and tell reception instead;"
+          },
+          {
+            "uk": "якщо через хворобу серця чи нирок вам обмежили рідину, спершу узгодьте об'єм води з лікарем;",
+            "ru": "если из-за болезни сердца или почек вам ограничили жидкость, сначала согласуйте объем воды с врачом;",
+            "en": "if your fluids are restricted because of heart or kidney disease, agree the amount with your doctor first;"
+          },
+          {
+            "uk": "голодувати не потрібно, якщо того ж дня не заплановано УЗД черевної порожнини;",
+            "ru": "голодать не нужно, если в тот же день не запланировано УЗИ брюшной полости;",
+            "en": "there is no need to fast unless an abdominal scan is planned for the same day;"
+          },
+          {
+            "uk": "візьміть попередні висновки та свіжі аналізи крові й сечі.",
+            "ru": "возьмите предыдущие заключения и свежие анализы крови и мочи.",
+            "en": "bring earlier reports and recent blood and urine results."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить обстеження сечовидільної системи",
+          "ru": "Как проходит обследование мочевыделительной системы",
+          "en": "How the urinary system examination is done"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Уточнення скарг",
+              "ru": "Уточнение жалоб",
+              "en": "Reviewing your symptoms"
+            },
+            "description": {
+              "uk": "Лікар запитує про біль, сечовипускання, камені в минулому, операції та ліки, а також переглядає ваші аналізи.",
+              "ru": "Врач спрашивает о боли, мочеиспускании, камнях в прошлом, операциях и лекарствах, а также просматривает ваши анализы.",
+              "en": "The doctor asks about pain, urination, previous stones, operations and medicines, and looks through your test results."
+            }
+          },
+          {
+            "title": {
+              "uk": "Огляд сечового міхура",
+              "ru": "Осмотр мочевого пузыря",
+              "en": "Scanning the bladder"
+            },
+            "description": {
+              "uk": "Датчик розміщують над лобком. Поки міхур повний, лікар оцінює стінку, вміст, об'єм і ділянки, де в нього впадають сечоводи.",
+              "ru": "Датчик размещают над лобком. Пока пузырь полный, врач оценивает стенку, содержимое, объем и участки, где в него впадают мочеточники.",
+              "en": "The probe is placed just above the pubic bone. While the bladder is full, the doctor assesses its wall, contents, volume and the points where the ureters enter."
+            }
+          },
+          {
+            "title": {
+              "uk": "Огляд нирок",
+              "ru": "Осмотр почек",
+              "en": "Scanning the kidneys"
+            },
+            "description": {
+              "uk": "Ви лежите на спині й по черзі повертаєтеся на боки. Лікар просить затримати дихання, щоб нирка не рухалася, та вимірює її у двох площинах.",
+              "ru": "Вы лежите на спине и по очереди поворачиваетесь на бока. Врач просит задержать дыхание, чтобы почка не двигалась, и измеряет ее в двух плоскостях.",
+              "en": "You lie on your back and then on each side. The doctor asks you to hold your breath to keep the kidney still, and measures it in two planes."
+            }
+          },
+          {
+            "title": {
+              "uk": "Оцінка залишкової сечі",
+              "ru": "Оценка остаточной мочи",
+              "en": "Measuring residual urine"
+            },
+            "description": {
+              "uk": "За показаннями вас просять сходити до туалету, а потім повторно вимірюють об'єм міхура. Так перевіряють, чи повністю він спорожнюється.",
+              "ru": "По показаниям вас просят сходить в туалет, а затем повторно измеряют объем пузыря. Так проверяют, полностью ли он опорожняется.",
+              "en": "Where indicated, you are asked to use the toilet and the bladder is measured again. This checks whether it empties fully."
+            }
+          },
+          {
+            "title": {
+              "uk": "Результат",
+              "ru": "Результат",
+              "en": "Receiving the result"
+            },
+            "description": {
+              "uk": "Обстеження зазвичай займає 15–25 хвилин. Висновок лікаря ви отримуєте в день візиту й можете показати його терапевту чи урологу.",
+              "ru": "Обследование обычно занимает 15–25 минут. Заключение врача вы получаете в день визита и можете показать его терапевту или урологу.",
+              "en": "The examination usually takes 15–25 minutes. You receive the doctor's report the same day and can show it to a general physician or urologist."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що виявляє УЗД сечовидільної системи",
+          "ru": "Что выявляет УЗИ мочевыделительной системы",
+          "en": "What a urinary system ultrasound can detect"
+        },
+        "items": [
+          {
+            "uk": "**Камені в нирках і міхурі.** Їхню кількість, розташування та приблизний розмір.",
+            "ru": "**Камни в почках и пузыре.** Их количество, расположение и примерный размер.",
+            "en": "**Stones in the kidneys and bladder**, including their number, position and approximate size."
+          },
+          {
+            "uk": "**Розширення порожнин нирки (гідронефроз)** — ознаку того, що сечі щось заважає відтікати.",
+            "ru": "**Расширение полостей почки (гидронефроз)** — признак того, что моче что-то мешает оттекать.",
+            "en": "**Widening of the kidney spaces (hydronephrosis)**, a sign that something is hindering drainage."
+          },
+          {
+            "uk": "**Кісти.** Прості кісти часто трапляються після 50 років і здебільшого не потребують лікування.",
+            "ru": "**Кисты.** Простые кисты часто встречаются после 50 лет и в основном не требуют лечения.",
+            "en": "**Cysts.** Simple cysts are common after the age of 50 and mostly need no treatment."
+          },
+          {
+            "uk": "**Утворення нирок і сечового міхура**, які потребують подальшого уточнення.",
+            "ru": "**Образования почек и мочевого пузыря**, которые требуют дальнейшего уточнения.",
+            "en": "**Masses in the kidneys or bladder** that need further investigation."
+          },
+          {
+            "uk": "**Особливості розвитку:** подвоєння нирки, незвичне розташування, відсутність однієї нирки.",
+            "ru": "**Особенности развития:** удвоение почки, необычное расположение, отсутствие одной почки.",
+            "en": "**Variations in development**, such as a duplex kidney, an unusual position or a single kidney."
+          },
+          {
+            "uk": "**Зменшення нирок і стоншення паренхіми**, що бувають при тривалих хворобах.",
+            "ru": "**Уменьшение почек и истончение паренхимы**, которые бывают при длительных болезнях.",
+            "en": "**Small kidneys and thinned tissue**, which can accompany long-standing disease."
+          },
+          {
+            "uk": "**Потовщення стінки міхура та залишкову сечу** після сечовипускання.",
+            "ru": "**Утолщение стенки пузыря и остаточную мочу** после мочеиспускания.",
+            "en": "**A thickened bladder wall and residual urine** after voiding."
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Якщо УЗД показало камінь, пісок або кісту",
+          "ru": "Если УЗИ показало камень, песок или кисту",
+          "en": "If the scan shows a stone, 'sand' or a cyst"
+        },
+        "body": {
+          "uk": "**Камінь.** Подальші кроки залежать від розміру, розташування та симптомів. Дрібні камені часто виходять самостійно, більші можуть потребувати втручання. План визначає уролог, якому для точності може знадобитися КТ.\n\n**«Пісок» у нирках.** Так часто називають дрібні яскраві сигнали на екрані. Вони не завжди відповідають справжнім каменям, тому лікувати лише цей запис у висновку не варто. Важливі скарги та аналіз сечі.\n\n**Проста кіста.** Якщо вона має тонку стінку й рідкий вміст без перегородок, зазвичай достатньо спостереження або навіть воно не потрібне. Складну кісту уточнюють за допомогою КТ чи МРТ із контрастом.\n\n**Залишкова сеча.** Невелика кількість трапляється і в здорових людей, а результат залежить від того, наскільки переповненим був міхур. Якщо показник підвищений, вимірювання часто повторюють, перш ніж робити висновки.",
+          "ru": "**Камень.** Дальнейшие шаги зависят от размера, расположения и симптомов. Мелкие камни часто выходят самостоятельно, более крупные могут потребовать вмешательства. План определяет уролог, которому для точности может понадобиться КТ.\n\n**«Песок» в почках.** Так часто называют мелкие яркие сигналы на экране. Они не всегда соответствуют настоящим камням, поэтому лечить только эту запись в заключении не стоит. Важны жалобы и анализ мочи.\n\n**Простая киста.** Если у нее тонкая стенка и жидкое содержимое без перегородок, обычно достаточно наблюдения или даже оно не нужно. Сложную кисту уточняют с помощью КТ или МРТ с контрастом.\n\n**Остаточная моча.** Небольшое количество бывает и у здоровых людей, а результат зависит от того, насколько переполненным был пузырь. Если показатель повышен, измерение часто повторяют, прежде чем делать выводы.",
+          "en": "**A stone.** What follows depends on size, position and symptoms. Small stones often pass on their own, while larger ones may need a procedure. A urologist sets the plan and may ask for a CT scan for precision.\n\n**'Sand' in the kidneys.** This is a common name for tiny bright echoes on the screen. They do not always correspond to real stones, so this line in a report should not be treated on its own. Symptoms and a urine test matter more.\n\n**A simple cyst.** If it has a thin wall and clear fluid with no partitions, monitoring is usually enough and sometimes not even that is needed. A complex cyst is clarified with contrast CT or MRI.\n\n**Residual urine.** A small amount is found in healthy people too, and the result depends on how overfull the bladder was. If the figure is raised, the measurement is often repeated before conclusions are drawn."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "УЗД нирок, КТ та аналізи: що обрати",
+          "ru": "УЗИ почек, КТ и анализы: что выбрать",
+          "en": "Kidney scan, CT or lab tests: which to choose"
+        },
+        "intro": {
+          "uk": "Обстеження зазвичай починають з УЗД та аналізу сечі. Інші методи додають, коли залишаються запитання.",
+          "ru": "Обследование обычно начинают с УЗИ и анализа мочи. Другие методы добавляют, когда остаются вопросы.",
+          "en": "Investigation usually begins with an ultrasound and a urine test. Other methods are added when questions remain."
+        },
+        "uniqueHeading": {
+          "uk": "Що дає УЗД",
+          "ru": "Что дает УЗИ",
+          "en": "What ultrasound offers"
+        },
+        "unique": [
+          {
+            "uk": "Огляд нирок і міхура без опромінення та контрасту",
+            "ru": "Осмотр почек и пузыря без облучения и контраста",
+            "en": "A view of the kidneys and bladder without radiation or contrast"
+          },
+          {
+            "uk": "Можливість повторювати дослідження для контролю каменів і кіст",
+            "ru": "Возможность повторять исследование для контроля камней и кист",
+            "en": "Repeat scans to keep track of stones and cysts"
+          },
+          {
+            "uk": "Вимірювання залишкової сечі без катетера",
+            "ru": "Измерение остаточной мочи без катетера",
+            "en": "Residual urine measured without a catheter"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з іншими методами",
+          "ru": "Сравнение с другими методами",
+          "en": "Comparison with other methods"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "КТ без контрасту",
+              "ru": "КТ без контраста",
+              "en": "Non-contrast CT"
+            },
+            "theirs": {
+              "uk": "Найточніше показує камені, зокрема дрібні та в сечоводах, але дає променеве навантаження.",
+              "ru": "Точнее всего показывает камни, в том числе мелкие и в мочеточниках, но дает лучевую нагрузку.",
+              "en": "The most accurate test for stones, including small ones and those in the ureters, but it involves radiation."
+            },
+            "ours": {
+              "uk": "УЗД може не побачити камінь у кілька міліметрів, зате підходить для першого огляду, вагітних і регулярного контролю.",
+              "ru": "УЗИ может не увидеть камень в несколько миллиметров, зато подходит для первого осмотра, беременных и регулярного контроля.",
+              "en": "Ultrasound may miss a stone of a few millimetres but suits a first look, pregnancy and regular follow-up."
+            }
+          },
+          {
+            "name": {
+              "uk": "Аналізи сечі та крові",
+              "ru": "Анализы мочи и крови",
+              "en": "Urine and blood tests"
+            },
+            "theirs": {
+              "uk": "Показують запалення, білок, кров у сечі та фільтраційну функцію нирок.",
+              "ru": "Показывают воспаление, белок, кровь в моче и фильтрационную функцию почек.",
+              "en": "Reveal inflammation, protein or blood in the urine and how well the kidneys filter."
+            },
+            "ours": {
+              "uk": "УЗД пояснює можливу анатомічну причину цих змін, але не замінює аналізи.",
+              "ru": "УЗИ объясняет возможную анатомическую причину этих изменений, но не заменяет анализы.",
+              "en": "Ultrasound may explain the anatomical cause of such changes but does not replace the tests."
+            }
+          },
+          {
+            "name": {
+              "uk": "Цистоскопія",
+              "ru": "Цистоскопия",
+              "en": "Cystoscopy"
+            },
+            "theirs": {
+              "uk": "Уролог оглядає слизову міхура зсередини та може взяти біопсію.",
+              "ru": "Уролог осматривает слизистую пузыря изнутри и может взять биопсию.",
+              "en": "A urologist looks at the bladder lining from inside and can take a biopsy."
+            },
+            "ours": {
+              "uk": "УЗД неінвазивне, проте дрібні або плоскі утворення може не показати. При крові в сечі його буває недостатньо.",
+              "ru": "УЗИ неинвазивное, однако мелкие или плоские образования может не показать. При крови в моче его бывает недостаточно.",
+              "en": "Ultrasound is non-invasive but may not show small or flat growths. For blood in the urine it may not be enough."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Почати можна з консультації терапевта: він оцінить скарги, призначить аналізи та скаже, чи потрібен уролог або нефролог.",
+          "ru": "Начать можно с консультации терапевта: он оценит жалобы, назначит анализы и скажет, нужен ли уролог или нефролог.",
+          "en": "A general physician is a good place to start: they will assess your symptoms, order tests and advise whether you need a urologist or nephrologist."
+        }
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "**Потрібна термінова допомога**, якщо біль у боці поєднується з температурою чи ознобом, сеча не відходить, у ній є згустки крові або сильний біль не минає. Під час вагітності та з єдиною ниркою звертайтеся негайно навіть за одного із цих симптомів.",
+          "ru": "**Нужна срочная помощь**, если боль в боку сочетается с температурой или ознобом, моча не отходит, в ней есть сгустки крови или сильная боль не проходит. Во время беременности и с единственной почкой обращайтесь немедленно даже при одном из этих симптомов.",
+          "en": "**Seek urgent care** if pain in the side comes with a fever or chills, you cannot pass urine, there are blood clots in it, or severe pain does not ease. If you are pregnant or have a single kidney, get help immediately even with just one of these symptoms."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує УЗД нирок і сечового міхура в Дніпрі?",
+        "ru": "Сколько стоит УЗИ почек и мочевого пузыря в Днепре?",
+        "en": "How much does a kidney and bladder ultrasound cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "На вартість впливає обсяг обстеження: лише нирки, нирки разом із сечовим міхуром чи додаткове визначення залишкової сечі. Актуальні ціни дивіться на сторінці «Ціни» або уточніть під час запису.",
+        "ru": "На стоимость влияет объем обследования: только почки, почки вместе с мочевым пузырем или дополнительное определение остаточной мочи. Актуальные цены смотрите на странице «Цены» или уточните при записи.",
+        "en": "The cost reflects the scope of the examination: kidneys only, kidneys with the bladder, or an added residual urine measurement. See the Prices page for current prices, or ask when booking."
+      }
+    },
+    {
+      "question": {
+        "uk": "Скільки води пити перед УЗД нирок?",
+        "ru": "Сколько воды пить перед УЗИ почек?",
+        "en": "How much water should I drink before a kidney scan?"
+      },
+      "answer": {
+        "uk": "Близько 1 л негазованої води приблизно за годину до візиту, після чого не ходіть до туалету. Якщо вам обмежили рідину, цю пораду потрібно узгодити з лікарем.",
+        "ru": "Около 1 л негазированной воды примерно за час до визита, после чего не ходите в туалет. Если вам ограничили жидкость, этот совет нужно согласовать с врачом.",
+        "en": "About 1 litre of still water roughly an hour before your visit, and then do not go to the toilet. If your fluids are restricted, check with your doctor first."
+      }
+    },
+    {
+      "question": {
+        "uk": "Навіщо потрібен повний сечовий міхур?",
+        "ru": "Зачем нужен полный мочевой пузырь?",
+        "en": "Why does my bladder need to be full?"
+      },
+      "answer": {
+        "uk": "Порожній міхур спадається, і його стінку неможливо нормально оцінити. Наповнений розправляється, тож видно камені, потовщення та утворення.",
+        "ru": "Пустой пузырь спадается, и его стенку невозможно нормально оценить. Наполненный расправляется, поэтому видны камни, утолщения и образования.",
+        "en": "An empty bladder collapses and its wall cannot be assessed properly. When full it stretches out, so stones, thickening and growths can be seen."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи видно на УЗД усі камені?",
+        "ru": "Видны ли на УЗИ все камни?",
+        "en": "Does ultrasound show every stone?"
+      },
+      "answer": {
+        "uk": "Ні. Камені в кілька міліметрів і ті, що застрягли в сечоводі, можуть залишитися непоміченими. Якщо симптоми схожі на ниркову кольку, а УЗД без змін, лікар може призначити КТ.",
+        "ru": "Нет. Камни в несколько миллиметров и те, что застряли в мочеточнике, могут остаться незамеченными. Если симптомы похожи на почечную колику, а УЗИ без изменений, врач может назначить КТ.",
+        "en": "No. Stones of a few millimetres, and those lodged in a ureter, can go unseen. If symptoms suggest renal colic but the scan is clear, the doctor may arrange a CT scan."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна поєднати УЗД нирок з УЗД черевної порожнини?",
+        "ru": "Можно ли совместить УЗИ почек с УЗИ брюшной полости?",
+        "en": "Can I combine a kidney scan with an abdominal ultrasound?"
+      },
+      "answer": {
+        "uk": "Так, але підготовка різна: для живота не їдять 6–8 годин, для міхура п'ють воду. Скажіть про обидва дослідження під час запису, щоб правильно спланувати порядок.",
+        "ru": "Да, но подготовка разная: для живота не едят 6–8 часов, для пузыря пьют воду. Скажите об обоих исследованиях при записи, чтобы правильно спланировать порядок.",
+        "en": "Yes, but the preparation differs: no food for 6–8 hours for the abdomen, and water for the bladder. Mention both when booking so the order can be planned."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи оглядають передміхурову залозу під час цього УЗД?",
+        "ru": "Осматривают ли предстательную железу во время этого УЗИ?",
+        "en": "Is the prostate examined during this scan?"
+      },
+      "answer": {
+        "uk": "Це окреме дослідження. Чоловікам із частим або утрудненим сечовипусканням його можуть порадити додатково, тож розкажіть про ці скарги заздалегідь.",
+        "ru": "Это отдельное исследование. Мужчинам с частым или затрудненным мочеиспусканием его могут посоветовать дополнительно, поэтому расскажите об этих жалобах заранее.",
+        "en": "That is a separate examination. It may be advised as well for men with frequent or difficult urination, so mention these symptoms in advance."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна робити УЗД нирок вагітним?",
+        "ru": "Можно ли делать УЗИ почек беременным?",
+        "en": "Can I have a kidney ultrasound in pregnancy?"
+      },
+      "answer": {
+        "uk": "Так, ультразвук не дає променевого навантаження. Помірне розширення порожнин нирки під час вагітності буває фізіологічним, але при болю чи температурі потрібен огляд лікаря.",
+        "ru": "Да, ультразвук не дает лучевой нагрузки. Умеренное расширение полостей почки во время беременности бывает физиологическим, но при боли или температуре нужен осмотр врача.",
+        "en": "Yes, ultrasound involves no radiation. Mild widening of the kidney spaces can be a normal part of pregnancy, but pain or a fever needs medical assessment."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи потрібне направлення на УЗД нирок?",
+        "ru": "Нужно ли направление на УЗИ почек?",
+        "en": "Do I need a referral for a kidney scan?"
+      },
+      "answer": {
+        "uk": "Ні, у GENEVITY можна записатися самостійно, зокрема онлайн. Якщо направлення є, візьміть його: лікарю буде зрозуміліше, на що звернути увагу.",
+        "ru": "Нет, в GENEVITY можно записаться самостоятельно, в том числе онлайн. Если направление есть, возьмите его: врачу будет понятнее, на что обратить внимание.",
+        "en": "No, you can book directly with GENEVITY, including online. If you do have a referral, bring it, as it helps the doctor know what to focus on."
+      }
+    }
+  ]
+}

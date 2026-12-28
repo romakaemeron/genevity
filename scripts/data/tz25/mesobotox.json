@@ -1,0 +1,182 @@
+{
+  "slug": "mesobotox",
+  "related": [
+    "injectable-cosmetology/botulinum-therapy",
+    "injectable-cosmetology/biorevitalisation",
+    "injectable-cosmetology/contour-plasty"
+  ],
+  "h1": {"uk": "Мезоботокс у Дніпрі", "ru": "Мезоботокс в Днепре", "en": "Mesobotox in Dnipro"},
+  "title": {"uk": "Мезоботокс", "ru": "Мезоботокс", "en": "Mesobotox"},
+  "summary": {"uk": "Мезоботокс, або мікроботокс, — це поверхневе введення мікродоз ботулотоксину для гладкішої шкіри, менш помітних пор і корекції дрібних зморшок. У GENEVITY процедуру проводять на обличчі, обличчі та шиї або обличчі, шиї та декольте. Ефект тимчасовий і зазвичай зберігається кілька місяців.", "ru": "Мезоботокс, или микроботокс, — это поверхностное введение микродоз ботулотоксина для более гладкой кожи, менее заметных пор и коррекции мелких морщин. В GENEVITY процедуру проводят на лице, лице и шее или лице, шее и декольте. Эффект временный и обычно сохраняется несколько месяцев.", "en": "Mesobotox, also called microbotox, places microdoses of botulinum toxin superficially for smoother skin, less visible pores and softer fine wrinkles. At GENEVITY it is offered for the face, the face and neck, or the face, neck and décolleté. The effect is temporary and usually lasts a few months."},
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке мезоботокс для обличчя", "ru": "Что такое мезоботокс для лица", "en": "What mesobotox for the face is"},
+        "body": {"uk": "Мезоботокс — це техніка, за якої сильно розведений ботулотоксин типу А вводять у шкіру численними маленькими краплями. Класична ботулінотерапія спрямована на м'яз, який утворює зморшку. Мікроботокс працює поверхневіше: у шкірі та найближчих до неї м'язових волокнах.\n\nПрепарат тимчасово блокує передачу сигналу від нервових закінчень. Тому в зоні введення може зменшитися потовиділення, а в частини пацієнтів — і жирність шкіри. Рельєф виглядає рівнішим, пори — менш помітними, а міміка здебільшого зберігається.\n\n**Чесно про межі методу.** Пори не зникають і не «закриваються»: змінюється те, наскільки вони впадають в око. Мезоботокс не відновлює об'єм, не прибирає глибокі складки та не підтягує надлишок шкіри. Вираженість ефекту індивідуальна, а наукових даних про нього менше, ніж про класичні ін'єкції в мімічні м'язи.", "ru": "Мезоботокс — это техника, при которой сильно разведенный ботулотоксин типа А вводят в кожу множеством маленьких капель. Классическая ботулинотерапия направлена на мышцу, которая образует морщину. Микроботокс работает поверхностнее: в коже и ближайших к ней мышечных волокнах.\n\nПрепарат временно блокирует передачу сигнала от нервных окончаний. Поэтому в зоне введения может уменьшиться потоотделение, а у части пациентов — и жирность кожи. Рельеф выглядит ровнее, поры — менее заметными, а мимика в основном сохраняется.\n\n**Честно о пределах метода.** Поры не исчезают и не «закрываются»: меняется то, насколько они бросаются в глаза. Мезоботокс не восстанавливает объем, не убирает глубокие складки и не подтягивает избыток кожи. Выраженность эффекта индивидуальна, а научных данных о нем меньше, чем о классических инъекциях в мимические мышцы.", "en": "Mesobotox is a technique in which highly diluted botulinum toxin type A is placed in the skin as many tiny droplets. Conventional botulinum therapy targets the muscle that creates a wrinkle. Microbotox works closer to the surface, in the skin and the muscle fibres nearest to it.\n\nThe product temporarily blocks signals from nerve endings. Sweating in the treated area may therefore decrease and, in some patients, so may oiliness. The surface looks more even and pores less noticeable, while facial expression is largely preserved.\n\n**The limits of the method.** Pores do not vanish or 'close'; what changes is how much they catch the eye. Mesobotox does not restore volume, remove deep folds or lift excess skin. The degree of change varies, and there is less research on it than on conventional injections into the muscles of expression."},
+        "calloutBody": {"uk": "Мезоботокс — назва техніки введення, а не окремого препарату. У GENEVITY доступні три варіанти зон: обличчя; обличчя та шия; обличчя, шия та декольте.", "ru": "Мезоботокс — название техники введения, а не отдельного препарата. В GENEVITY доступны три варианта зон: лицо; лицо и шея; лицо, шея и декольте.", "en": "Mesobotox is the name of an injection technique, not a separate product. GENEVITY offers three treatment areas: face; face and neck; face, neck and décolleté."}
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Кому може підійти мікроботокс", "ru": "Кому может подойти микроботокс", "en": "Who microbotox may suit"},
+        "indications": [
+          {"uk": "помітні пори та нерівний рельєф шкіри;", "ru": "заметные поры и неровный рельеф кожи;", "en": "visible pores and uneven skin texture;"},
+          {"uk": "підвищена жирність шкіри обличчя, особливо в Т-зоні;", "ru": "повышенная жирность кожи лица, особенно в Т-зоне;", "en": "oily facial skin, especially in the T-zone;"},
+          {"uk": "дрібні поверхневі зморшки;", "ru": "мелкие поверхностные морщины;", "en": "fine, superficial wrinkles;"},
+          {"uk": "дрібна зморшкуватість шиї або зони декольте;", "ru": "мелкая морщинистость шеи или зоны декольте;", "en": "fine creasing of the neck or décolleté;"},
+          {"uk": "надмірне потовиділення на обличчі після оцінки лікарем;", "ru": "избыточное потоотделение на лице после оценки врачом;", "en": "excessive facial sweating, once assessed by a doctor;"},
+          {"uk": "бажання пом'якшити рельєф шкіри зі збереженням живої міміки.", "ru": "желание смягчить рельеф кожи с сохранением живой мимики.", "en": "a wish to soften skin texture while keeping natural expression."}
+        ],
+        "contraindicationsHeading": {"uk": "Протипоказання до мезоботоксу", "ru": "Противопоказания к мезоботоксу", "en": "Contraindications to mesobotox"},
+        "contraindications": [
+          {"uk": "вагітність і грудне вигодовування;", "ru": "беременность и грудное вскармливание;", "en": "pregnancy and breastfeeding;"},
+          {"uk": "міастенія гравіс, синдром Ламберта — Ітона та інші нервово-м'язові захворювання;", "ru": "миастения гравис, синдром Ламберта — Итона и другие нервно-мышечные заболевания;", "en": "myasthenia gravis, Lambert–Eaton syndrome and other neuromuscular disorders;"},
+          {"uk": "алергія на ботулотоксин або допоміжні речовини препарату, зокрема альбумін;", "ru": "аллергия на ботулотоксин или вспомогательные вещества препарата, в частности альбумин;", "en": "allergy to botulinum toxin or other ingredients of the product, including albumin;"},
+          {"uk": "інфекція, герпес, загострення акне чи дерматиту в зоні введення;", "ru": "инфекция, герпес, обострение акне или дерматита в зоне введения;", "en": "infection, a cold sore, or a flare of acne or dermatitis in the area;"},
+          {"uk": "утруднене ковтання чи дихання: особливо важливо для введення в шию;", "ru": "затрудненное глотание или дыхание: особенно важно при введении в шею;", "en": "difficulty swallowing or breathing, which matters especially for neck injections;"},
+          {"uk": "прийом аміноглікозидних антибіотиків, міорелаксантів або антикоагулянтів: можливість процедури оцінює лікар.", "ru": "прием аминогликозидных антибиотиков, миорелаксантов или антикоагулянтов: возможность процедуры оценивает врач.", "en": "use of aminoglycoside antibiotics, muscle relaxants or anticoagulants, where the doctor decides whether treatment is possible."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить процедура мезоботоксу", "ru": "Как проходит процедура мезоботокса", "en": "How mesobotox treatment is carried out"},
+        "steps": [
+          {
+            "title": {"uk": "Консультація", "ru": "Консультация", "en": "Consultation"},
+            "description": {"uk": "Лікар оцінює шкіру у спокої та під час міміки, уточнює стан здоров'я, ліки та дату попередніх ін'єкцій ботулотоксину.", "ru": "Врач оценивает кожу в покое и при мимике, уточняет состояние здоровья, лекарства и дату предыдущих инъекций ботулотоксина.", "en": "The doctor assesses your skin at rest and in movement and asks about your health, medicines and the date of any previous botulinum toxin."}
+          },
+          {
+            "title": {"uk": "Вибір зони та дози", "ru": "Выбор зоны и дозы", "en": "Choosing the area and dose"},
+            "description": {"uk": "Ви визначаєте, чи потрібне лише обличчя, чи також шия та декольте. Дозу враховують разом з іншими ін'єкціями ботулотоксину.", "ru": "Вы определяете, нужно ли только лицо или также шея и декольте. Дозу учитывают вместе с другими инъекциями ботулотоксина.", "en": "You decide whether to treat the face alone or the neck and décolleté too. The dose is counted together with any other botulinum toxin injections."}
+          },
+          {
+            "title": {"uk": "Підготовка шкіри", "ru": "Подготовка кожи", "en": "Preparing the skin"},
+            "description": {"uk": "Шкіру очищують від косметики та обробляють антисептиком. За потреби наносять анестезуючий крем.", "ru": "Кожу очищают от косметики и обрабатывают антисептиком. При необходимости наносят анестезирующий крем.", "en": "Make-up is removed and the skin is cleansed with antiseptic. A numbing cream is applied if needed."}
+          },
+          {
+            "title": {"uk": "Мікроін'єкції", "ru": "Микроинъекции", "en": "Microinjections"},
+            "description": {"uk": "Тонкою голкою лікар розподіляє мікродози на невеликій відстані одна від одної. На шкірі можуть з'явитися маленькі папули, які зазвичай зникають протягом кількох годин.", "ru": "Тонкой иглой врач распределяет микродозы на небольшом расстоянии друг от друга. На коже могут появиться маленькие папулы, которые обычно исчезают в течение нескольких часов.", "en": "Using a fine needle, the doctor places microdoses a short distance apart. Small bumps may appear on the skin and usually fade within a few hours."}
+          },
+          {
+            "title": {"uk": "Рекомендації та контроль", "ru": "Рекомендации и контроль", "en": "Advice and review"},
+            "description": {"uk": "Ви отримуєте правила догляду. Результат доречно оцінювати приблизно через два тижні, коли дія препарату розкриється.", "ru": "Вы получаете правила ухода. Результат уместно оценивать примерно через две недели, когда действие препарата раскроется.", "en": "You are given aftercare instructions. The result is best judged at about two weeks, once the product has taken full effect."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Коли з'являється ефект мікроботоксу і скільки він триває", "ru": "Когда появляется эффект микроботокса и сколько он длится", "en": "When microbotox takes effect and how long it lasts"},
+        "body": {"uk": "Перші зміни зазвичай помітні через 3–7 днів, а повніший результат — приблизно через два тижні. Спершу шкіра може здаватися більш матовою, згодом рельєф виглядає рівнішим.\n\nЕфект часто зберігається близько 2–4 місяців. На тривалість впливають доза, зона, активність сальних і потових залоз та індивідуальна чутливість. Поступово нервові закінчення відновлюють передачу сигналу, і шкіра повертається до звичного стану.\n\n**Чи потрібен курс?** Накопичувального курсу з кількох близьких процедур зазвичай не проводять. Повторити мезоботокс можна, коли дія завершується. Між введеннями ботулотоксину, як правило, витримують щонайменше близько трьох місяців: надто часті ін'єкції підвищують ризик утворення антитіл і зниження чутливості до препарату.", "ru": "Первые изменения обычно заметны через 3–7 дней, а более полный результат — примерно через две недели. Сначала кожа может казаться более матовой, затем рельеф выглядит ровнее.\n\nЭффект часто сохраняется около 2–4 месяцев. На длительность влияют доза, зона, активность сальных и потовых желез и индивидуальная чувствительность. Постепенно нервные окончания восстанавливают передачу сигнала, и кожа возвращается к обычному состоянию.\n\n**Нужен ли курс?** Накопительный курс из нескольких близких процедур обычно не проводят. Повторить мезоботокс можно, когда действие завершается. Между введениями ботулотоксина, как правило, выдерживают не менее трех месяцев: слишком частые инъекции повышают риск образования антител и снижения чувствительности к препарату.", "en": "The first changes are usually noticeable after 3–7 days, with a fuller result at about two weeks. Skin may look more matt at first, and then its texture appears more even.\n\nThe effect often lasts around 2–4 months. Duration depends on the dose, the area, the activity of the oil and sweat glands and individual sensitivity. Nerve endings gradually resume signalling and the skin returns to its usual state.\n\n**Is a course needed?** Several closely spaced sessions are not usually given. Mesobotox can be repeated once the effect wears off. As a rule, botulinum toxin treatments are kept at least about three months apart, because injecting too often raises the risk of antibodies and a weaker response."}
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Мезоботокс, класичний ботокс чи біоревіталізація", "ru": "Мезоботокс, классический ботокс или биоревитализация", "en": "Mesobotox, conventional botox or biorevitalisation"},
+        "intro": {"uk": "Ці ін'єкції часто плутають, хоча вони мають різні цілі. Правильний вибір залежить від того, що саме вас турбує: рельєф, міміка, сухість чи втрата об'єму.", "ru": "Эти инъекции часто путают, хотя у них разные цели. Правильный выбор зависит от того, что именно вас беспокоит: рельеф, мимика, сухость или потеря объема.", "en": "These injections are often confused, although their aims differ. The right choice depends on what concerns you: texture, expression lines, dryness or volume loss."},
+        "uniqueHeading": {"uk": "Особливості мезоботоксу", "ru": "Особенности мезоботокса", "en": "What characterises mesobotox"},
+        "unique": [
+          {"uk": "Поверхневе введення мікродоз по всій вибраній зоні", "ru": "Поверхностное введение микродоз по всей выбранной зоне", "en": "Superficial microdoses across the whole chosen area"},
+          {"uk": "Акцент на рельєфі, порах і жирності шкіри", "ru": "Акцент на рельефе, порах и жирности кожи", "en": "A focus on texture, pores and oiliness"},
+          {"uk": "М'який вплив на міміку за правильної техніки", "ru": "Мягкое влияние на мимику при правильной технике", "en": "A gentle influence on expression when placed correctly"},
+          {"uk": "Можливість охопити шию та декольте", "ru": "Возможность охватить шею и декольте", "en": "The option of including the neck and décolleté"}
+        ],
+        "comparisonHeading": {"uk": "Порівняння методів", "ru": "Сравнение методов", "en": "Comparing the methods"},
+        "alternatives": [
+          {
+            "name": {"uk": "Класична ботулінотерапія", "ru": "Классическая ботулинотерапия", "en": "Conventional botulinum therapy"},
+            "theirs": {"uk": "Розслаблює конкретні м'язи й краще підходить для зморшок лоба, міжбрів'я та навколо очей.", "ru": "Расслабляет конкретные мышцы и лучше подходит для морщин лба, межбровья и вокруг глаз.", "en": "Relaxes specific muscles and is better suited to lines on the forehead, between the brows and around the eyes."},
+            "ours": {"uk": "Мезоботокс діє поверхневіше й не замінює корекцію сильних мімічних м'язів.", "ru": "Мезоботокс действует поверхностнее и не заменяет коррекцию сильных мимических мышц.", "en": "Mesobotox acts closer to the surface and does not replace treatment of strong expression muscles."}
+          },
+          {
+            "name": {"uk": "Біоревіталізація", "ru": "Биоревитализация", "en": "Biorevitalisation"},
+            "theirs": {"uk": "Вводить у шкіру гіалуронову кислоту для зволоження; доречна за сухості та зневоднення.", "ru": "Вводит в кожу гиалуроновую кислоту для увлажнения; уместна при сухости и обезвоженности.", "en": "Delivers hyaluronic acid into the skin for hydration and suits dry, dehydrated skin."},
+            "ours": {"uk": "Мікроботокс не зволожує, а зменшує активність залоз. Для сухої шкіри він може бути не першим вибором.", "ru": "Микроботокс не увлажняет, а снижает активность желез. Для сухой кожи он может быть не первым выбором.", "en": "Microbotox does not hydrate; it reduces gland activity. It may not be the first choice for dry skin."}
+          },
+          {
+            "name": {"uk": "Контурна пластика", "ru": "Контурная пластика", "en": "Dermal fillers"},
+            "theirs": {"uk": "Заповнює складки та відновлює об'єм гіалуроновим гелем.", "ru": "Заполняет складки и восстанавливает объем гиалуроновым гелем.", "en": "Fill folds and restore volume with hyaluronic acid gel."},
+            "ours": {"uk": "Мезоботокс не додає об'єму, тому глибоких складок не усуває.", "ru": "Мезоботокс не добавляет объема, поэтому глубоких складок не устраняет.", "en": "Mesobotox adds no volume, so it does not remove deep folds."}
+          }
+        ],
+        "conclusion": {"uk": "Мезоботокс доречний, коли головне завдання — рельєф і жирність шкіри. Для виражених мімічних зморшок, сухості чи втрати об'єму лікар запропонує інший метод або їх послідовне поєднання.", "ru": "Мезоботокс уместен, когда главная задача — рельеф и жирность кожи. При выраженных мимических морщинах, сухости или потере объема врач предложит другой метод или их последовательное сочетание.", "en": "Mesobotox makes sense when texture and oiliness are the main concern. For marked expression lines, dryness or volume loss, the doctor will suggest another method or a staged combination."}
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Рекомендації після мезоботоксу", "ru": "Рекомендации после мезоботокса", "en": "Aftercare following mesobotox"},
+        "items": [
+          {"uk": "у день процедури не торкайтеся зони без потреби, не масажуйте та не розтирайте її;", "ru": "в день процедуры не трогайте зону без необходимости, не массируйте и не растирайте ее;", "en": "on the day, avoid touching the area unnecessarily and do not massage or rub it;"},
+          {"uk": "перші кілька годин не лягайте та не нахиляйтеся надовго;", "ru": "первые несколько часов не ложитесь и не наклоняйтесь надолго;", "en": "do not lie down or bend over for long during the first few hours;"},
+          {"uk": "декоративну косметику наносьте не раніше, ніж дозволить лікар;", "ru": "декоративную косметику наносите не раньше, чем разрешит врач;", "en": "wait until the doctor says you can apply make-up;"},
+          {"uk": "відкладіть інтенсивний спорт щонайменше на добу;", "ru": "отложите интенсивный спорт как минимум на сутки;", "en": "postpone strenuous exercise for at least 24 hours;"},
+          {"uk": "кілька днів уникайте сауни та гарячих ванн;", "ru": "несколько дней избегайте сауны и горячих ванн;", "en": "avoid saunas and hot baths for a few days;"},
+          {"uk": "користуйтеся сонцезахисним засобом і делікатним доглядом;", "ru": "пользуйтесь солнцезащитным средством и деликатным уходом;", "en": "use sun protection and gentle skincare;"},
+          {"uk": "пілінги, апаратні та інші ін'єкційні процедури узгоджуйте з лікарем.", "ru": "пилинги, аппаратные и другие инъекционные процедуры согласовывайте с врачом.", "en": "check with the doctor before peels, device-based treatments or other injections."}
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Можливі побічні ефекти мікроботоксу", "ru": "Возможные побочные эффекты микроботокса", "en": "Possible side effects of microbotox"},
+        "items": [
+          {"uk": "почервоніння, папули та незначний набряк у день процедури;", "ru": "покраснение, папулы и небольшой отек в день процедуры;", "en": "redness, small bumps and slight swelling on the day;"},
+          {"uk": "синці, які можуть зберігатися кілька днів;", "ru": "синяки, которые могут сохраняться несколько дней;", "en": "bruising that may last several days;"},
+          {"uk": "головний біль або відчуття стягнутості;", "ru": "головная боль или ощущение стянутости;", "en": "headache or a feeling of tightness;"},
+          {"uk": "сухість шкіри;", "ru": "сухость кожи;", "en": "dry skin;"},
+          {"uk": "тимчасова слабкість мімічних м'язів, асиметрія усмішки або опущення брови;", "ru": "временная слабость мимических мышц, асимметрия улыбки или опущение брови;", "en": "temporary weakness of facial muscles, an uneven smile or a lowered brow;"},
+          {"uk": "рідко після введення в шию — слабкість м'язів шиї чи утруднене ковтання.", "ru": "редко после введения в шею — слабость мышц шеи или затрудненное глотание.", "en": "rarely, after neck injections, neck weakness or difficulty swallowing."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {"uk": "Утруднене ковтання, мовлення чи дихання або загальна м'язова слабкість після введення ботулотоксину потребують негайної медичної допомоги. Такі реакції рідкісні, але можуть виникнути через години або навіть тижні після ін'єкцій: телефонуйте 103 або 112.", "ru": "Затрудненное глотание, речь или дыхание либо общая мышечная слабость после введения ботулотоксина требуют немедленной медицинской помощи. Такие реакции редки, но могут возникнуть через часы или даже недели после инъекций: звоните 103 или 112.", "en": "Difficulty swallowing, speaking or breathing, or general muscle weakness after botulinum toxin, needs immediate medical help. Such reactions are rare but can appear hours or even weeks after the injections: call 103 or 112."}
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує мезоботокс у Дніпрі?", "ru": "Сколько стоит мезоботокс в Днепре?", "en": "How much does mesobotox cost in Dnipro?"},
+      "answer": {"uk": "Вартість залежить від зони: обличчя, обличчя та шия або обличчя, шия та декольте. Актуальні ціни вказані на сторінці «Ціни»; потрібний варіант лікар допоможе визначити на консультації.", "ru": "Стоимость зависит от зоны: лицо, лицо и шея или лицо, шея и декольте. Актуальные цены указаны на странице «Цены»; нужный вариант врач поможет определить на консультации.", "en": "The cost depends on the area: face, face and neck, or face, neck and décolleté. Current prices are on the Prices page, and the doctor will help you choose the right option at the consultation."}
+    },
+    {
+      "question": {"uk": "Чим мезоботокс відрізняється від звичайного ботоксу?", "ru": "Чем мезоботокс отличается от обычного ботокса?", "en": "How is mesobotox different from regular botox?"},
+      "answer": {"uk": "Глибиною, розведенням і метою. Класичні ін'єкції розслаблюють окремі м'язи, а мікродози розподіляють поверхнево, щоб вплинути на рельєф, пори та жирність шкіри.", "ru": "Глубиной, разведением и целью. Классические инъекции расслабляют отдельные мышцы, а микродозы распределяют поверхностно, чтобы повлиять на рельеф, поры и жирность кожи.", "en": "In depth, dilution and purpose. Conventional injections relax individual muscles, while microdoses are spread superficially to influence texture, pores and oiliness."}
+    },
+    {
+      "question": {"uk": "Мезоботокс і мікроботокс — це одне й те саме?", "ru": "Мезоботокс и микроботокс — это одно и то же?", "en": "Are mesobotox and microbotox the same thing?"},
+      "answer": {"uk": "Здебільшого так: обидві назви описують поверхневе введення мікродоз ботулотоксину. Деталі техніки, розведення та глибина можуть різнитися.", "ru": "В основном да: оба названия описывают поверхностное введение микродоз ботулотоксина. Детали техники, разведение и глубина могут различаться.", "en": "Mostly, yes: both names describe superficial microdoses of botulinum toxin. Details of technique, dilution and depth can vary."}
+    },
+    {
+      "question": {"uk": "Чи справді мезоботокс звужує пори?", "ru": "Действительно ли мезоботокс сужает поры?", "en": "Does mesobotox really make pores smaller?"},
+      "answer": {"uk": "Пори можуть виглядати меншими, коли шкіра менш жирна, а рельєф рівніший. Ефект тимчасовий і в різних людей неоднаковий.", "ru": "Поры могут выглядеть меньше, когда кожа менее жирная, а рельеф ровнее. Эффект временный и у разных людей неодинаков.", "en": "Pores can look smaller when skin is less oily and its texture more even. The effect is temporary and differs from person to person."}
+    },
+    {
+      "question": {"uk": "Чи збережеться міміка після процедури?", "ru": "Сохранится ли мимика после процедуры?", "en": "Will I keep my facial expression?"},
+      "answer": {"uk": "Здебільшого так, адже препарат вводять поверхнево й малими дозами. Проте тимчасова слабкість окремих м'язів можлива, тому важливі доза та глибина введення.", "ru": "В основном да, ведь препарат вводят поверхностно и малыми дозами. Однако временная слабость отдельных мышц возможна, поэтому важны доза и глубина введения.", "en": "For the most part, yes, because the product is placed superficially in small doses. Temporary weakness of some muscles is still possible, so dose and depth matter."}
+    },
+    {
+      "question": {"uk": "Чи болісні мікроін'єкції?", "ru": "Болезненны ли микроинъекции?", "en": "Are the microinjections painful?"},
+      "answer": {"uk": "Ви відчуватимете серію коротких уколів. Чутливішими бувають зона навколо рота та шия; за потреби застосовують анестезуючий крем.", "ru": "Вы почувствуете серию коротких уколов. Более чувствительными бывают зона вокруг рта и шея; при необходимости применяют анестезирующий крем.", "en": "You will feel a series of brief pricks. The area around the mouth and the neck can be more sensitive, and a numbing cream is used if needed."}
+    },
+    {
+      "question": {"uk": "Чи можна поєднати мезоботокс із класичним ботоксом?", "ru": "Можно ли сочетать мезоботокс с классическим ботоксом?", "en": "Can mesobotox be combined with conventional botox?"},
+      "answer": {"uk": "Так, лікар може спланувати обидві техніки разом, враховуючи сумарну дозу. Якщо ін'єкції вже були, повідомте їхню дату, зони та назву препарату.", "ru": "Да, врач может спланировать обе техники вместе, учитывая суммарную дозу. Если инъекции уже были, сообщите их дату, зоны и название препарата.", "en": "Yes, the doctor can plan both techniques together, taking the total dose into account. If you have already had injections, share the date, areas and product name."}
+    },
+    {
+      "question": {"uk": "Чи можна робити мезоботокс улітку?", "ru": "Можно ли делать мезоботокс летом?", "en": "Can I have mesobotox in summer?"},
+      "answer": {"uk": "Так, пора року не є протипоказанням. У перші дні варто уникати перегріву та активного сонця, а сонцезахисний засіб потрібен постійно.", "ru": "Да, время года не является противопоказанием. В первые дни стоит избегать перегрева и активного солнца, а солнцезащитное средство нужно постоянно.", "en": "Yes, the season is not a contraindication. Avoid overheating and strong sun for the first few days, and use sun protection throughout."}
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+ "slug": "leg-vessel-doppler",
+ "related": [
+  "diagnostics/ultrasound",
+  "diagnostics/echocardiography",
+  "diagnostics/therapist",
+  "apparatus-cosmetology/pressotherapy"
+ ],
+ "h1": {"uk": "Доплерографія судин нижніх кінцівок у Дніпрі", "ru": "Допплерография сосудов нижних конечностей в Днепре", "en": "Lower Limb Doppler Ultrasound in Dnipro"},
+ "title": {"uk": "Доплерографія судин ніг", "ru": "Допплерография сосудов ног", "en": "Leg vessel Doppler ultrasound"},
+ "summary": {"uk": "Доплерографія судин нижніх кінцівок у GENEVITY — це УЗД вен і артерій ніг з оцінкою кровотоку. Воно допомагає виявити недостатність венозних клапанів, тромбоз і звуження артерій. Записатися можна без направлення, а висновок лікаря ви отримаєте в день обстеження.", "ru": "Допплерография сосудов нижних конечностей в GENEVITY — это УЗИ вен и артерий ног с оценкой кровотока. Оно помогает выявить недостаточность венозных клапанов, тромбоз и сужение артерий. Записаться можно без направления, а заключение врача вы получите в день обследования.", "en": "A lower limb Doppler ultrasound at GENEVITY examines the leg veins and arteries and the blood flow within them. It helps detect failing vein valves, thrombosis and narrowed arteries. No referral is needed, and you receive the doctor's report on the day of the exam."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що таке доплерографія судин нижніх кінцівок", "ru": "Что такое допплерография сосудов нижних конечностей", "en": "What a lower limb Doppler ultrasound is"},
+    "body": {"uk": "Доплерографія судин нижніх кінцівок — це УЗД вен і артерій ніг, яке показує і саму судину, і рух крові в ній. Ультразвукове зображення дає змогу побачити стінку та просвіт, а доплер — визначити напрямок і швидкість кровотоку.\n\n**Вени** повертають кров до серця. Лікар перевіряє їхню прохідність, шукає тромби та з'ясовує, чи утримують клапани кров від зворотного руху. Такий зворотний потік називають рефлюксом; саме він часто пов'язаний із варикозною хворобою.\n\n**Артерії** несуть кров до тканин. Тут важливо оцінити бляшки, звуження або закупорку та характер кровотоку нижче від них.\n\nСимптоми теж різняться. Венозні проблеми частіше дають важкість і набряки надвечір, артеріальні — біль у литках під час ходьби, який минає після зупинки. Проте самі відчуття не дають точної відповіді, тому потрібне обстеження.", "ru": "Допплерография сосудов нижних конечностей — это УЗИ вен и артерий ног, которое показывает и сам сосуд, и движение крови в нем. Ультразвуковое изображение позволяет увидеть стенку и просвет, а допплер — определить направление и скорость кровотока.\n\n**Вены** возвращают кровь к сердцу. Врач проверяет их проходимость, ищет тромбы и выясняет, удерживают ли клапаны кровь от обратного движения. Такой обратный ток называют рефлюксом; именно он часто связан с варикозной болезнью.\n\n**Артерии** несут кровь к тканям. Здесь важно оценить бляшки, сужение или закупорку и характер кровотока ниже них.\n\nСимптомы тоже различаются. Венозные проблемы чаще дают тяжесть и отеки к вечеру, артериальные — боль в икрах при ходьбе, которая проходит после остановки. Но сами ощущения не дают точного ответа, поэтому нужно обследование.", "en": "A lower limb Doppler ultrasound is a scan of the leg veins and arteries that shows both the vessel and the blood moving inside it. The ultrasound image reveals the wall and the channel, while Doppler measures the direction and speed of flow.\n\n**Veins** return blood to the heart. The doctor checks that they are open, looks for clots and sees whether the valves stop blood from falling back. This backward flow is called reflux and is often linked to varicose veins.\n\n**Arteries** carry blood to the tissues. Here the doctor looks for plaque, narrowing or blockage, and at the pattern of flow beyond them.\n\nSymptoms differ too. Vein problems more often cause heaviness and swelling by evening; arterial disease tends to cause calf pain on walking that eases with rest. Sensations alone cannot give a firm answer, which is why a scan is needed."},
+    "calloutBody": {"uk": "У GENEVITY обстежують і вени, і артерії ніг на апараті експертного класу GE LOGIQ E10. Направлення для запису не потрібне, висновок лікаря ви отримуєте в день обстеження.", "ru": "В GENEVITY обследуют и вены, и артерии ног на аппарате экспертного класса GE LOGIQ E10. Направление для записи не нужно, заключение врача вы получаете в день обследования.", "en": "At GENEVITY both leg veins and arteries are examined on an expert-class GE LOGIQ E10 machine. No referral is needed, and you receive the doctor's report on the day of the exam."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли варто зробити УЗД вен і артерій ніг", "ru": "Когда стоит сделать УЗИ вен и артерий ног", "en": "When to have your leg vessels scanned"},
+    "indications": [
+     {"uk": "важкість, розпирання або набряки ніг, які посилюються надвечір;", "ru": "тяжесть, распирание или отеки ног, которые усиливаются к вечеру;", "en": "heaviness, fullness or swelling that gets worse towards evening;"},
+     {"uk": "розширені, звивисті вени або помітна судинна сітка разом зі скаргами;", "ru": "расширенные, извитые вены или заметная сосудистая сетка вместе с жалобами;", "en": "enlarged, twisted veins, or thread veins accompanied by symptoms;"},
+     {"uk": "потемніння, ущільнення шкіри чи виразка на гомілці;", "ru": "потемнение, уплотнение кожи или язва на голени;", "en": "darkened or hardened skin, or an ulcer on the lower leg;"},
+     {"uk": "біль у литках під час ходьби, що змушує зупинятися;", "ru": "боль в икрах при ходьбе, которая заставляет останавливаться;", "en": "calf pain on walking that makes you stop;"},
+     {"uk": "холодна, бліда стопа або рани, які довго не загоюються;", "ru": "холодная, бледная стопа или раны, которые долго не заживают;", "en": "a cold, pale foot or wounds that are slow to heal;"},
+     {"uk": "перенесений тромбоз або контроль під час лікування;", "ru": "перенесенный тромбоз или контроль во время лечения;", "en": "a previous thrombosis, or monitoring during treatment;"},
+     {"uk": "цукровий діабет, куріння чи атеросклероз за наявності симптомів;", "ru": "сахарный диабет, курение или атеросклероз при наличии симптомов;", "en": "diabetes, smoking or atherosclerosis, together with symptoms;"},
+     {"uk": "планування лікування варикозу або операції за рекомендацією лікаря.", "ru": "планирование лечения варикоза или операции по рекомендации врача.", "en": "planning varicose vein treatment or surgery, on a doctor's advice."}
+    ],
+    "contraindicationsHeading": {"uk": "Підготовка до обстеження", "ru": "Подготовка к обследованию", "en": "Preparing for the scan"},
+    "contraindications": [
+     {"uk": "для огляду судин ніг дієта або голодування зазвичай не потрібні;", "ru": "для осмотра сосудов ног диета или голодание обычно не нужны;", "en": "no diet or fasting is usually needed for the leg vessels;"},
+     {"uk": "одягніть вільний одяг, який легко зняти, і зручну білизну;", "ru": "наденьте свободную одежду, которую легко снять, и удобное белье;", "en": "wear loose clothing that is easy to take off, and comfortable underwear;"},
+     {"uk": "компресійний трикотаж знімають перед оглядом; якщо носите його за призначенням, запитайте лікаря, коли саме це зробити;", "ru": "компрессионный трикотаж снимают перед осмотром; если носите его по назначению, спросите врача, когда именно это сделать;", "en": "compression stockings come off before the scan; if they were prescribed, ask your doctor when to remove them;"},
+     {"uk": "не наносьте на ноги крем або мазь у день візиту;", "ru": "не наносите на ноги крем или мазь в день визита;", "en": "do not apply cream or ointment to your legs that day;"},
+     {"uk": "не припиняйте самостійно антикоагулянти та інші призначені ліки;", "ru": "не прекращайте самостоятельно прием антикоагулянтов и других назначенных лекарств;", "en": "do not stop anticoagulants or other prescribed medicines on your own;"},
+     {"uk": "перед оцінкою артерій утримайтеся від куріння та навантаження, візьміть попередні висновки.", "ru": "перед оценкой артерий воздержитесь от курения и нагрузки, возьмите предыдущие заключения.", "en": "before an arterial scan, avoid smoking and exertion, and bring any earlier reports."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить доплерографія ніг", "ru": "Как проходит допплерография ног", "en": "What happens during the scan"},
+    "steps": [
+     {
+      "title": {"uk": "Уточнення скарг", "ru": "Уточнение жалоб", "en": "Discussing symptoms"},
+      "description": {"uk": "Лікар запитує, де і коли з'являється біль або набряк, чи були тромбози, операції, тривалі перельоти, які ліки ви приймаєте.", "ru": "Врач спрашивает, где и когда появляется боль или отек, были ли тромбозы, операции, длительные перелеты, какие лекарства вы принимаете.", "en": "The doctor asks where and when pain or swelling appears, about any clots, operations or long flights, and which medicines you take."}
+     },
+     {
+      "title": {"uk": "Огляд лежачи", "ru": "Осмотр лежа", "en": "Scanning while you lie down"},
+      "description": {"uk": "На шкіру наносять гель і ведуть датчиком від паху до стопи. Глибокі вени злегка стискають: здорова вена спадається, а за наявності тромбу це може не відбуватися.", "ru": "На кожу наносят гель и ведут датчиком от паха до стопы. Глубокие вены слегка сжимают: здоровая вена спадается, а при наличии тромба этого может не происходить.", "en": "Gel is applied and the probe moves from the groin to the foot. Deep veins are gently compressed: a healthy vein collapses, while one containing a clot may not."}
+     },
+     {
+      "title": {"uk": "Перевірка клапанів стоячи", "ru": "Проверка клапанов стоя", "en": "Checking the valves while you stand"},
+      "description": {"uk": "Для пошуку рефлюксу лікар може попросити встати. Він стискає литку або пропонує напружити живіт і стежить, чи не рухається кров назад.", "ru": "Для поиска рефлюкса врач может попросить встать. Он сжимает икру или предлагает напрячь живот и следит, не движется ли кровь назад.", "en": "To look for reflux, the doctor may ask you to stand. They squeeze the calf or ask you to bear down, and watch whether blood flows back."}
+     },
+     {
+      "title": {"uk": "Оцінка артерій", "ru": "Оценка артерий", "en": "Assessing the arteries"},
+      "description": {"uk": "Лікар оглядає артерії стегна, підколінної ділянки та гомілки, описує бляшки, вимірює швидкість кровотоку в місцях звуження.", "ru": "Врач осматривает артерии бедра, подколенной области и голени, описывает бляшки, измеряет скорость кровотока в местах сужения.", "en": "The doctor examines the arteries of the thigh, behind the knee and in the lower leg, describes any plaque and measures flow speed at narrowed points."}
+     },
+     {
+      "title": {"uk": "Висновок", "ru": "Заключение", "en": "The report"},
+      "description": {"uk": "У день обстеження ви отримуєте опис прохідності, клапанів і кровотоку. Лікар підкаже, до якого фахівця звернутися з результатом.", "ru": "В день обследования вы получаете описание проходимости, клапанов и кровотока. Врач подскажет, к какому специалисту обратиться с результатом.", "en": "On the day you receive a description of patency, valve function and flow. The doctor will tell you which specialist to take it to."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що може показати УЗД вен ніг", "ru": "Что может показать УЗИ вен ног", "en": "What a leg vein ultrasound can show"},
+    "body": {"uk": "Під час УЗД вен лікар оглядає глибоку систему, підшкірні вени та сполучення між ними.\n\n- **Прохідність.** Якщо просвіт вільний, вена легко стискається датчиком, а кровотік відповідає диханню та рухам.\n- **Тромбоз.** Видно розташування та протяжність тромбу, ознаки відновлення кровотоку. Дрібні вени гомілки оцінити складніше, тому інколи потрібен повторний огляд через кілька днів.\n- **Недостатність клапанів.** Лікар зазначає, де починається рефлюкс, як далеко поширюється і який діаметр має вена.\n\nЦі дані допомагають флебологу або судинному хірургу обрати тактику: спостереження, компресію, ліки чи втручання. Видимі судинні «зірочки» не завжди означають хворобу великих вен, а виражений рефлюкс інколи є без помітних вузлів.", "ru": "Во время УЗИ вен врач осматривает глубокую систему, подкожные вены и соединения между ними.\n\n- **Проходимость.** Если просвет свободен, вена легко сжимается датчиком, а кровоток соответствует дыханию и движениям.\n- **Тромбоз.** Видны расположение и протяженность тромба, признаки восстановления кровотока. Мелкие вены голени оценить сложнее, поэтому иногда нужен повторный осмотр через несколько дней.\n- **Недостаточность клапанов.** Врач отмечает, где начинается рефлюкс, как далеко распространяется и какой диаметр имеет вена.\n\nЭти данные помогают флебологу или сосудистому хирургу выбрать тактику: наблюдение, компрессию, лекарства или вмешательство. Видимые сосудистые «звездочки» не всегда означают болезнь крупных вен, а выраженный рефлюкс иногда бывает без заметных узлов.", "en": "During a vein scan the doctor looks at the deep system, the superficial veins and the connections between them.\n\n- **Patency.** In an open vein the walls press together easily under the probe, and flow changes with breathing and movement.\n- **Thrombosis.** The scan shows the position and length of a clot and any signs of returning flow. Small calf veins are harder to assess, so a repeat scan a few days later is sometimes needed.\n- **Valve failure.** The doctor records where reflux begins, how far it extends and the diameter of the vein.\n\nThese details help a phlebologist or vascular surgeon choose between observation, compression, medication and a procedure. Visible thread veins do not always mean disease in the larger veins, while marked reflux can exist without obvious varicose veins."}
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що показує УЗД артерій ніг", "ru": "Что показывает УЗИ артерий ног", "en": "What a leg artery ultrasound shows"},
+    "body": {"uk": "В артеріях лікар оцінює товщину та рівність стінки, наявність атеросклеротичних бляшок і ступінь звуження. У місці стенозу кров прискорюється, а нижче значного звуження форма доплерівської хвилі змінюється.\n\nУЗД часто доповнюють **кісточково-плечовим індексом** — співвідношенням тиску на гомілці та плечі. Значення до 0,9 зазвичай вказує на захворювання артерій ніг. При діабеті або хворобі нирок стінки можуть бути жорсткими, і показник буває хибно високим. Чи потрібне таке вимірювання у вашому випадку, скаже лікар.\n\nЗвуження артерій ніг нерідко поєднується з атеросклерозом інших судин. Тому варто обговорити з терапевтом тиск, холестерин, глюкозу та куріння.", "ru": "В артериях врач оценивает толщину и ровность стенки, наличие атеросклеротических бляшек и степень сужения. В месте стеноза кровь ускоряется, а ниже значительного сужения форма допплеровской волны меняется.\n\nУЗИ часто дополняют **лодыжечно-плечевым индексом** — соотношением давления на голени и плече. Значение до 0,9 обычно указывает на заболевание артерий ног. При диабете или болезни почек стенки могут быть жесткими, и показатель бывает ложно высоким. Нужно ли такое измерение в вашем случае, скажет врач.\n\nСужение артерий ног нередко сочетается с атеросклерозом других сосудов. Поэтому стоит обсудить с терапевтом давление, холестерин, глюкозу и курение.", "en": "In the arteries, the doctor assesses the thickness and smoothness of the wall, any atherosclerotic plaque and the degree of narrowing. Blood speeds up at a stenosis, and beyond a significant narrowing the shape of the Doppler wave changes.\n\nUltrasound is often complemented by the **ankle-brachial index**, which compares blood pressure at the ankle and arm. A value of 0.9 or below usually indicates arterial disease in the legs. In diabetes or kidney disease the walls can be stiff, giving a falsely high reading. A doctor can tell you whether you need this measurement.\n\nNarrowed leg arteries often go hand in hand with atherosclerosis elsewhere, so it is worth discussing blood pressure, cholesterol, glucose and smoking with a general physician."}
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {"uk": "Доплерографія та інші методи обстеження судин", "ru": "Допплерография и другие методы обследования сосудов", "en": "Doppler ultrasound and other vascular tests"},
+    "intro": {"uk": "УЗД зазвичай є першим інструментальним дослідженням судин ніг. Інші методи додають, коли результату недостатньо для рішення.", "ru": "УЗИ обычно является первым инструментальным исследованием сосудов ног. Другие методы добавляют, когда результата недостаточно для решения.", "en": "Ultrasound is usually the first imaging test for the leg vessels. Others are added when its result is not enough to guide a decision."},
+    "uniqueHeading": {"uk": "Переваги УЗД із доплером", "ru": "Преимущества УЗИ с допплером", "en": "Advantages of Doppler ultrasound"},
+    "unique": [
+     {"uk": "Без опромінення, проколів і контрасту", "ru": "Без облучения, проколов и контраста", "en": "No radiation, needles or contrast"},
+     {"uk": "Показує кровотік і роботу клапанів у реальному часі", "ru": "Показывает кровоток и работу клапанов в реальном времени", "en": "Shows flow and valve function in real time"},
+     {"uk": "Можна повторювати для контролю лікування", "ru": "Можно повторять для контроля лечения", "en": "Can be repeated to monitor treatment"}
+    ],
+    "comparisonHeading": {"uk": "Порівняння методів", "ru": "Сравнение методов", "en": "How the methods compare"},
+    "alternatives": [
+     {
+      "name": {"uk": "КТ- або МР-ангіографія", "ru": "КТ- или МР-ангиография", "en": "CT or MR angiography"},
+      "theirs": {"uk": "Показує артерії на всьому протязі, зокрема в тазі. Зазвичай потребує контрасту; КТ пов'язана з опроміненням.", "ru": "Показывает артерии на всем протяжении, в том числе в тазу. Обычно требует контраста; КТ связана с облучением.", "en": "Maps the arteries along their full length, including the pelvis. It usually needs contrast, and CT involves radiation."},
+      "ours": {"uk": "УЗД виконують раніше. Ангіографію призначають переважно для планування втручання.", "ru": "УЗИ выполняют раньше. Ангиографию назначают преимущественно для планирования вмешательства.", "en": "Ultrasound comes first. Angiography is mainly requested to plan a procedure."}
+     },
+     {
+      "name": {"uk": "Аналіз на D-димер", "ru": "Анализ на D-димер", "en": "D-dimer blood test"},
+      "theirs": {"uk": "Допомагає виключити тромбоз за низької ймовірності. Підвищується також при запаленні, вагітності, після операцій.", "ru": "Помогает исключить тромбоз при низкой вероятности. Повышается также при воспалении, беременности, после операций.", "en": "Helps rule out a clot when the probability is low. It also rises with inflammation, in pregnancy and after surgery."},
+      "ours": {"uk": "УЗД показує сам тромб і його розташування. Потрібну послідовність визначає лікар.", "ru": "УЗИ показывает сам тромб и его расположение. Нужную последовательность определяет врач.", "en": "Ultrasound shows the clot itself and where it is. A doctor decides the right order of tests."}
+     }
+    ],
+    "conclusion": {"uk": "Доплерографія відповідає на більшість запитань про вени ніг і доступну частину артерій. Набряк, значна вага, рани або кальциноз судин можуть обмежувати огляд, і тоді лікар порадить інший метод.", "ru": "Допплерография отвечает на большинство вопросов о венах ног и доступной части артерий. Отек, значительный вес, раны или кальциноз сосудов могут ограничивать осмотр, и тогда врач посоветует другой метод.", "en": "Doppler answers most questions about the leg veins and the accessible arteries. Swelling, higher body weight, wounds or calcified vessels can limit the view, in which case a doctor will suggest another method."}
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {"uk": "Раптовий набряк однієї ноги з болем, почервонінням або теплом може бути ознакою тромбозу: потрібна медична оцінка того самого дня. Не масажуйте ногу. Якщо виникли задишка, біль у грудях або нога раптово стала холодною, блідою чи оніміла, телефонуйте 103.", "ru": "Внезапный отек одной ноги с болью, покраснением или теплом может быть признаком тромбоза: нужна медицинская оценка в тот же день. Не массируйте ногу. Если появились одышка, боль в груди или нога внезапно стала холодной, бледной либо онемела, звоните 103.", "en": "Sudden swelling of one leg with pain, redness or warmth may be a sign of thrombosis and needs medical assessment the same day. Do not massage the leg. If you become breathless, have chest pain, or the leg suddenly turns cold, pale or numb, call 103."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує доплерографія судин нижніх кінцівок у Дніпрі?", "ru": "Сколько стоит допплерография сосудов нижних конечностей в Днепре?", "en": "How much does a lower limb Doppler ultrasound cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від того, які судини потрібно обстежити: вени, артерії чи обидві системи. Актуальні ціни є на сторінці «Ціни»; адміністратор допоможе обрати потрібний запис.", "ru": "Стоимость зависит от того, какие сосуды нужно обследовать: вены, артерии или обе системы. Актуальные цены есть на странице «Цены»; администратор поможет выбрать нужную запись.", "en": "It depends on which vessels need to be examined: veins, arteries or both. Current prices are on the Prices page, and our administrator can help you choose the right appointment."}
+  },
+  {
+   "question": {"uk": "Чим доплерографія відрізняється від звичайного УЗД вен?", "ru": "Чем допплерография отличается от обычного УЗИ вен?", "en": "How does Doppler differ from an ordinary vein ultrasound?"},
+   "answer": {"uk": "Звичайне зображення показує форму та просвіт судини, доплер — рух крові. Сучасне УЗД вен ніг поєднує обидва режими; це називають дуплексним скануванням.", "ru": "Обычное изображение показывает форму и просвет сосуда, допплер — движение крови. Современное УЗИ вен ног сочетает оба режима; это называют дуплексным сканированием.", "en": "A plain image shows the vessel's shape and channel; Doppler shows moving blood. A modern leg vein ultrasound combines the two, which is known as duplex scanning."}
+  },
+  {
+   "question": {"uk": "Що обстежувати: вени чи артерії?", "ru": "Что обследовать: вены или артерии?", "en": "Should I have my veins or arteries checked?"},
+   "answer": {"uk": "Набряки, важкість і варикоз частіше потребують огляду вен. Біль під час ходьби, холодні стопи та рани, що не загоюються, — артерій. Якщо картина змішана, лікар може порадити обстежити обидві системи.", "ru": "Отеки, тяжесть и варикоз чаще требуют осмотра вен. Боль при ходьбе, холодные стопы и незаживающие раны — артерий. Если картина смешанная, врач может посоветовать обследовать обе системы.", "en": "Swelling, heaviness and varicose veins usually point to the veins. Pain on walking, cold feet and wounds that do not heal point to the arteries. With mixed symptoms, a doctor may suggest checking both."}
+  },
+  {
+   "question": {"uk": "Чи потрібні направлення та спеціальна підготовка?", "ru": "Нужны ли направление и специальная подготовка?", "en": "Do I need a referral or special preparation?"},
+   "answer": {"uk": "Направлення для запису не потрібне. Їсти можна як зазвичай. Одягніть вільний одяг, візьміть попередні висновки та список ліків.", "ru": "Направление для записи не нужно. Есть можно как обычно. Наденьте свободную одежду, возьмите предыдущие заключения и список лекарств.", "en": "You can book without a referral and eat as usual. Wear loose clothing and bring earlier reports and a list of your medicines."}
+  },
+  {
+   "question": {"uk": "Чи боляче робити УЗД вен ніг?", "ru": "Больно ли делать УЗИ вен ног?", "en": "Is a leg vein ultrasound painful?"},
+   "answer": {"uk": "Зазвичай відчувається лише натискання датчика. Якщо нога набрякла або є запалення вени, дотик може бути болючим; скажіть про це, і лікар працюватиме обережніше.", "ru": "Обычно чувствуется только нажатие датчика. Если нога отекла или есть воспаление вены, прикосновение может быть болезненным; скажите об этом, и врач будет работать осторожнее.", "en": "Usually you feel only the pressure of the probe. If the leg is swollen or a vein is inflamed, it may be tender; say so and the doctor will be gentler."}
+  },
+  {
+   "question": {"uk": "Чи потрібна доплерографія перед пресотерапією?", "ru": "Нужна ли допплерография перед прессотерапией?", "en": "Do I need a Doppler scan before pressotherapy?"},
+   "answer": {"uk": "Не всім. Проте тромбоз є протипоказанням до пресотерапії, тому за набряку однієї ноги, болю, перенесеного тромбозу або вираженого варикозу спершу проконсультуйтеся з лікарем. Він вирішить, чи потрібне УЗД.", "ru": "Не всем. Однако тромбоз является противопоказанием к прессотерапии, поэтому при отеке одной ноги, боли, перенесенном тромбозе или выраженном варикозе сначала проконсультируйтесь с врачом. Он решит, нужно ли УЗИ.", "en": "Not everyone does. Thrombosis is a contraindication to pressotherapy, however, so if you have one swollen leg, pain, a previous clot or marked varicose veins, see a doctor first. They will decide whether a scan is needed."}
+  },
+  {
+   "question": {"uk": "Чи можна обстежувати вени під час вагітності?", "ru": "Можно ли обследовать вены во время беременности?", "en": "Can leg veins be scanned during pregnancy?"},
+   "answer": {"uk": "Так, метод не пов'язаний з опроміненням. Під час вагітності та після пологів ризик тромбозу вищий, тому про новий асиметричний набряк або біль у нозі потрібно повідомити лікаря одразу.", "ru": "Да, метод не связан с облучением. Во время беременности и после родов риск тромбоза выше, поэтому о новом асимметричном отеке или боли в ноге нужно сообщить врачу сразу.", "en": "Yes, the scan involves no radiation. The risk of thrombosis is higher in pregnancy and after birth, so report new one-sided swelling or leg pain to a doctor straight away."}
+  },
+  {
+   "question": {"uk": "До якого лікаря звернутися з висновком?", "ru": "К какому врачу обратиться с заключением?", "en": "Which doctor should I see with the report?"},
+   "answer": {"uk": "З варикозом і рефлюксом — до флеболога або судинного хірурга, зі звуженням артерій — до судинного хірурга. Якщо причина набряків неясна, почніть з терапевта: вони бувають пов'язані із серцем, нирками, щитоподібною залозою чи ліками.", "ru": "С варикозом и рефлюксом — к флебологу или сосудистому хирургу, с сужением артерий — к сосудистому хирургу. Если причина отеков неясна, начните с терапевта: они бывают связаны с сердцем, почками, щитовидной железой или лекарствами.", "en": "For varicose veins and reflux, a phlebologist or vascular surgeon; for narrowed arteries, a vascular surgeon. If the cause of swelling is unclear, start with a general physician, as it can be linked to the heart, kidneys, thyroid or medicines."}
+  }
+ ]
+}
