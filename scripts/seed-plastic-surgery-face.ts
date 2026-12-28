@@ -51,10 +51,19 @@ interface Page {
   /** Pages awaiting a clinician's review ship noindex so nothing unreviewed
    *  is indexed; clearing the flag in /admin publishes them. */
   seoNoindex?: boolean;
-  /** Sibling slugs for the "Related services" block, in order. */
+  /** Category slug when it differs from the file's `categorySlug` (ТЗ #25). */
+  category?: string;
+  /** "Related services" block, in order: a slug from the page's own category,
+   *  or `category/slug` for a page elsewhere. */
   related: string[];
+  /** `category/slug` of an existing service whose equipment cards this page
+   *  should show too; adds the equipment block. */
+  equipmentFrom?: string;
   /** Doctor slugs for the "Doctors" block; defaults to the two plastic surgeons. */
   doctors?: string[];
+  /** Not reviewed by a doctor yet: seed without the "medically reviewed by"
+   *  byline and date. The batch's publish script sets both on approval. */
+  reviewPending?: boolean;
   /** Medical-reviewer doctor slug; defaults to detsyk-dmytro. */
   reviewer?: string;
   beforeAfter?: BeforeAfter;
@@ -74,8 +83,22 @@ const TAIL_BLOCKS = ["beforeAfter", "doctors", "reviews", "relatedServices", "fa
 
 async function main(sql: postgres.TransactionSql) {
   console.log(`seeding ${FILE}`);
-  const [cat] = await sql`SELECT id FROM service_categories WHERE slug = ${content.categorySlug}`;
-  if (!cat) throw new Error(`category "${content.categorySlug}" not found`);
+  const catRows = await sql`SELECT id, slug FROM service_categories`;
+  const catId = new Map(catRows.map((c) => [c.slug as string, c.id as string]));
+  const catOf = (p: Page) => p.category ?? content.categorySlug;
+  for (const p of content.pages) {
+    if (!catId.has(catOf(p))) throw new Error(`category "${catOf(p)}" not found`);
+  }
+  /** Service id by `category/slug`. */
+  const findService = async (ref: string) => {
+    const [c, slug] = ref.split("/");
+    const [row] = await sql`
+      SELECT s.id FROM services s
+      JOIN service_categories c ON c.id = s.category_id
+      WHERE s.slug = ${slug} AND c.slug = ${c}
+    `;
+    return row?.id as string | undefined;
+  };
 
   // Default byline and doctors: the senior plastic surgeon reviews, both
   // plastic surgeons perform. A page may override either (ТЗ #21: the nasal
@@ -103,12 +126,13 @@ async function main(sql: postgres.TransactionSql) {
         seo_desc_uk, seo_desc_ru, seo_desc_en,
         sort_order, reviewer_doctor_id, last_reviewed_at, seo_noindex
       ) VALUES (
-        ${p.slug}, ${cat.id}, ${p.title.uk}, ${p.title.ru}, ${p.title.en},
+        ${p.slug}, ${catId.get(catOf(p))!}, ${p.title.uk}, ${p.title.ru}, ${p.title.en},
         ${p.h1.uk}, ${p.h1.ru}, ${p.h1.en},
         ${p.summary.uk}, ${p.summary.ru}, ${p.summary.en}, ${p.heroImage},
         ${p.seoTitle.uk}, ${p.seoTitle.ru}, ${p.seoTitle.en},
         ${p.seoDescription.uk}, ${p.seoDescription.ru}, ${p.seoDescription.en},
-        ${p.sortOrder}, ${doctorId.get(p.reviewer ?? "detsyk-dmytro")!}, now(), ${p.seoNoindex ?? false}
+        ${p.sortOrder}, ${p.reviewPending ? null : doctorId.get(p.reviewer ?? "detsyk-dmytro")!},
+        ${p.reviewPending ? null : new Date()}, ${p.seoNoindex ?? false}
       )
       ON CONFLICT (slug, category_id) DO UPDATE SET
         title_uk = EXCLUDED.title_uk, title_ru = EXCLUDED.title_ru, title_en = EXCLUDED.title_en,
@@ -124,7 +148,7 @@ async function main(sql: postgres.TransactionSql) {
         updated_at = now()
       RETURNING id
     `;
-    ids[p.slug] = row.id as string;
+    ids[`${catOf(p)}/${p.slug}`] = row.id as string;
 
     await sql`DELETE FROM content_sections WHERE owner_type = 'service' AND owner_id = ${row.id}`;
     await sql`DELETE FROM faq_items WHERE owner_type = 'service' AND owner_id = ${row.id}`;
@@ -161,6 +185,17 @@ async function main(sql: postgres.TransactionSql) {
       `;
     }
 
+    if (p.equipmentFrom) {
+      const sourceId = await findService(p.equipmentFrom);
+      if (!sourceId) throw new Error(`unknown equipmentFrom "${p.equipmentFrom}" for "${p.slug}"`);
+      await sql`DELETE FROM service_equipment WHERE service_id = ${row.id}`;
+      const copied = await sql`
+        INSERT INTO service_equipment (service_id, equipment_id, sort_order)
+        SELECT ${row.id}, equipment_id, sort_order FROM service_equipment WHERE service_id = ${sourceId}
+      `;
+      if (!copied.count) throw new Error(`"${p.equipmentFrom}" has no equipment to copy`);
+    }
+
     const ba = p.beforeAfter;
     if (ba) {
       for (let n = 1; n <= ba.count; n++) {
@@ -183,7 +218,7 @@ async function main(sql: postgres.TransactionSql) {
     }
 
     await sql`
-      UPDATE services SET block_order = ${sectionIds.concat(TAIL_BLOCKS)} WHERE id = ${row.id}
+      UPDATE services SET block_order = ${sectionIds.concat(p.equipmentFrom ? ["equipment"] : [], TAIL_BLOCKS)} WHERE id = ${row.id}
     `;
     console.log(
       `  ${p.slug.padEnd(16)} ${p.sections.length} sections, ${p.faq.length} FAQ` +
@@ -197,19 +232,12 @@ async function main(sql: postgres.TransactionSql) {
   // rather than assumed missing.
   for (const p of content.pages) {
     for (const [i, target] of (p.related ?? []).entries()) {
-      let targetId = ids[target];
-      if (!targetId) {
-        const [row] = await sql`
-          SELECT s.id FROM services s
-          JOIN service_categories c ON c.id = s.category_id
-          WHERE s.slug = ${target} AND c.slug = ${content.categorySlug}
-        `;
-        if (!row) throw new Error(`unknown related slug "${target}" for "${p.slug}"`);
-        targetId = row.id as string;
-      }
+      const ref = target.includes("/") ? target : `${catOf(p)}/${target}`;
+      const targetId = ids[ref] ?? (await findService(ref));
+      if (!targetId) throw new Error(`unknown related "${target}" for "${p.slug}"`);
       await sql`
         INSERT INTO service_related (service_id, related_service_id, sort_order)
-        VALUES (${ids[p.slug]}, ${targetId}, ${i})
+        VALUES (${ids[`${catOf(p)}/${p.slug}`]}, ${targetId}, ${i})
         ON CONFLICT DO NOTHING
       `;
     }

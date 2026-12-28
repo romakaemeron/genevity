@@ -1,0 +1,167 @@
+{
+ "slug": "echocardiography",
+ "related": [
+  "diagnostics/therapist",
+  "diagnostics/leg-vessel-doppler",
+  "longevity/check-up-40",
+  "diagnostics/ultrasound"
+ ],
+ "h1": {"uk": "Ехокардіографія в Дніпрі", "ru": "Эхокардиография в Днепре", "en": "Echocardiography in Dnipro"},
+ "title": {"uk": "Ехокардіографія (УЗД серця)", "ru": "Эхокардиография (УЗИ сердца)", "en": "Echocardiography (heart ultrasound)"},
+ "summary": {"uk": "Ехокардіографія в GENEVITY — це УЗД серця з доплером, яке дає змогу оцінити клапани, камери та роботу міокарда. Дослідження проводять через грудну клітку, без проколів і складної підготовки. Висновок лікаря ви отримуєте в день візиту.", "ru": "Эхокардиография в GENEVITY — это УЗИ сердца с допплером, которое позволяет оценить клапаны, камеры и работу миокарда. Исследование проводят через грудную клетку, без проколов и сложной подготовки. Заключение врача вы получаете в день визита.", "en": "Echocardiography at GENEVITY is a heart ultrasound with Doppler that assesses the valves, chambers and heart muscle. It is done through the chest wall, with no needles or complicated preparation. You receive the doctor's report on the day of your visit."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Що таке ехокардіографія", "ru": "Что такое эхокардиография", "en": "What echocardiography is"},
+    "body": {"uk": "Ехокардіографія, або УЗД серця, показує серце під час роботи: як скорочуються його стінки, відкриваються клапани та рухається кров. Датчик ставлять на грудну клітку, тому повна назва методу — трансторакальна ехокардіографія. Проколів, контрасту та рентгенівського випромінювання звичайне дослідження не передбачає.\n\nЛікар оцінює:\n- **камери серця** — розміри передсердь і шлуночків;\n- **міокард** — товщину стінок, їхній рух і скоротливість;\n- **клапани** — будову, повноту відкриття та змикання;\n- **перикард** — чи є рідина навколо серця;\n- **початковий відділ аорти** — його діаметр;\n- **кровотік** — напрямок і швидкість за допомогою доплера.\n\nОдин із головних показників — **фракція викиду лівого шлуночка**: частка крові, яку він виштовхує за одне скорочення. У дорослих вона зазвичай перевищує 50–55%, проте цифру завжди читають разом з іншими даними.", "ru": "Эхокардиография, или УЗИ сердца, показывает сердце во время работы: как сокращаются его стенки, открываются клапаны и движется кровь. Датчик ставят на грудную клетку, поэтому полное название метода — трансторакальная эхокардиография. Проколов, контраста и рентгеновского излучения обычное исследование не предусматривает.\n\nВрач оценивает:\n- **камеры сердца** — размеры предсердий и желудочков;\n- **миокард** — толщину стенок, их движение и сократимость;\n- **клапаны** — строение, полноту открытия и смыкания;\n- **перикард** — есть ли жидкость вокруг сердца;\n- **начальный отдел аорты** — его диаметр;\n- **кровоток** — направление и скорость с помощью допплера.\n\nОдин из главных показателей — **фракция выброса левого желудочка**: доля крови, которую он выталкивает за одно сокращение. У взрослых она обычно превышает 50–55%, но цифру всегда читают вместе с другими данными.", "en": "Echocardiography, or a heart ultrasound, shows the heart at work: how its walls contract, how the valves open and how blood moves through it. The probe is placed on the chest, which is why the full name is transthoracic echocardiography. A standard scan involves no needles, contrast or X-rays.\n\nThe doctor assesses:\n- **the chambers**: the size of the atria and ventricles;\n- **the heart muscle**: wall thickness, movement and pumping strength;\n- **the valves**: their structure and how fully they open and close;\n- **the pericardium**: whether there is fluid around the heart;\n- **the first part of the aorta**: its diameter;\n- **blood flow**: its direction and speed, using Doppler.\n\nOne key figure is the **left ventricular ejection fraction**, the share of blood pumped out with each beat. In adults it is usually above 50–55%, but it is always read together with the other findings."},
+    "calloutBody": {"uk": "У GENEVITY ехокардіографію виконують з доплером на апараті експертного класу GE LOGIQ E10. Записатися можна без направлення, а висновок лікаря ви отримуєте в день візиту.", "ru": "В GENEVITY эхокардиографию выполняют с допплером на аппарате экспертного класса GE LOGIQ E10. Записаться можно без направления, а заключение врача вы получаете в день визита.", "en": "At GENEVITY echocardiography is performed with Doppler on an expert-class GE LOGIQ E10 machine. You can book without a referral, and the doctor's report is ready on the day of your visit."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли варто зробити УЗД серця", "ru": "Когда стоит сделать УЗИ сердца", "en": "When a heart ultrasound is useful"},
+    "indications": [
+     {"uk": "задишка під час звичного навантаження або в положенні лежачи;", "ru": "одышка при привычной нагрузке или в положении лежа;", "en": "breathlessness on usual exertion or when lying flat;"},
+     {"uk": "набряки ніг, швидка втома, зниження витривалості;", "ru": "отеки ног, быстрая утомляемость, снижение выносливости;", "en": "swollen legs, tiring easily or reduced stamina;"},
+     {"uk": "шум у серці, який почув лікар;", "ru": "шум в сердце, который услышал врач;", "en": "a heart murmur heard by a doctor;"},
+     {"uk": "тривалий підвищений артеріальний тиск;", "ru": "длительно повышенное артериальное давление;", "en": "long-standing high blood pressure;"},
+     {"uk": "зміни на ЕКГ, перебої серцебиття, непритомність;", "ru": "изменения на ЭКГ, перебои сердцебиения, обмороки;", "en": "ECG changes, palpitations or fainting;"},
+     {"uk": "перенесений інфаркт, міокардит, вада клапана або операція на серці;", "ru": "перенесенный инфаркт, миокардит, порок клапана или операция на сердце;", "en": "a previous heart attack, myocarditis, valve disease or heart surgery;"},
+     {"uk": "кардіоміопатія або розширення аорти в близьких родичів;", "ru": "кардиомиопатия или расширение аорты у близких родственников;", "en": "cardiomyopathy or an enlarged aorta in close relatives;"},
+     {"uk": "оцінка серця перед операцією чи лікуванням, яке може на нього впливати, за рекомендацією лікаря.", "ru": "оценка сердца перед операцией или лечением, которое может на него влиять, по рекомендации врача.", "en": "assessment before surgery or a treatment that may affect the heart, on a doctor's advice."}
+    ],
+    "contraindicationsHeading": {"uk": "Підготовка до ехокардіографії", "ru": "Подготовка к эхокардиографии", "en": "Preparing for echocardiography"},
+    "contraindications": [
+     {"uk": "спеціальна підготовка не потрібна: можна їсти й пити як зазвичай, без переїдання;", "ru": "специальная подготовка не нужна: можно есть и пить как обычно, без переедания;", "en": "no special preparation is needed; eat and drink as usual, avoiding a heavy meal;"},
+     {"uk": "призначені ліки приймайте за звичним графіком, якщо лікар не сказав інакше;", "ru": "назначенные лекарства принимайте по обычному графику, если врач не сказал иначе;", "en": "take prescribed medicines as usual unless your doctor has said otherwise;"},
+     {"uk": "утримайтеся від міцної кави, енергетиків, куріння та інтенсивного тренування безпосередньо перед візитом;", "ru": "воздержитесь от крепкого кофе, энергетиков, курения и интенсивной тренировки непосредственно перед визитом;", "en": "avoid strong coffee, energy drinks, smoking and hard exercise just before the visit;"},
+     {"uk": "одягніть верх, який легко зняти: грудну клітку потрібно буде звільнити від одягу;", "ru": "наденьте верх, который легко снять: грудную клетку нужно будет освободить от одежды;", "en": "wear a top that is easy to remove, as your chest will need to be uncovered;"},
+     {"uk": "візьміть попередні висновки ехокардіографії, ЕКГ, виписки та список ліків;", "ru": "возьмите предыдущие заключения эхокардиографии, ЭКГ, выписки и список лекарств;", "en": "bring earlier echo reports, ECGs, discharge letters and a list of your medicines;"},
+     {"uk": "прийдіть трохи раніше, щоб пульс і тиск повернулися до спокійного рівня.", "ru": "придите немного раньше, чтобы пульс и давление вернулись к спокойному уровню.", "en": "arrive a little early so that your pulse and blood pressure can settle."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить УЗД серця", "ru": "Как проходит УЗИ сердца", "en": "What happens during the scan"},
+    "steps": [
+     {
+      "title": {"uk": "Скарги та документи", "ru": "Жалобы и документы", "en": "Symptoms and records"},
+      "description": {"uk": "Лікар уточнює скарги, перенесені хвороби, ліки та причину обстеження. Зріст і вага теж важливі: з ними співвідносять розміри камер.", "ru": "Врач уточняет жалобы, перенесенные болезни, лекарства и причину обследования. Рост и вес тоже важны: с ними соотносят размеры камер.", "en": "The doctor asks about symptoms, past illness, medicines and the reason for the scan. Height and weight matter too, as chamber size is judged against them."}
+     },
+     {
+      "title": {"uk": "Положення тіла", "ru": "Положение тела", "en": "Getting into position"},
+      "description": {"uk": "Ви лягаєте на лівий бік або на спину. На лівому боці серце ближче до грудної стінки, і зображення зазвичай краще.", "ru": "Вы ложитесь на левый бок или на спину. На левом боку сердце ближе к грудной стенке, и изображение обычно лучше.", "en": "You lie on your left side or your back. On the left side the heart sits closer to the chest wall, which usually improves the picture."}
+     },
+     {
+      "title": {"uk": "Огляд із різних точок", "ru": "Осмотр из разных точек", "en": "Views from several angles"},
+      "description": {"uk": "На шкіру наносять гель і ставлять датчик між ребрами, під ребрами та біля шиї. Можливе помірне натискання; інколи просять затримати дихання.", "ru": "На кожу наносят гель и ставят датчик между ребрами, под ребрами и у шеи. Возможно умеренное надавливание; иногда просят задержать дыхание.", "en": "Gel is applied and the probe is placed between the ribs, below them and near the neck. You may feel moderate pressure and be asked to hold your breath briefly."}
+     },
+     {
+      "title": {"uk": "Доплерівська оцінка", "ru": "Допплеровская оценка", "en": "Doppler assessment"},
+      "description": {"uk": "Лікар вимірює швидкість крові через клапани та бачить зворотний потік. Звуки, які ви чуєте, — це перетворений сигнал кровотоку.", "ru": "Врач измеряет скорость крови через клапаны и видит обратный ток. Звуки, которые вы слышите, — это преобразованный сигнал кровотока.", "en": "The doctor measures how fast blood passes through the valves and looks for leaks. The sounds you hear are the blood-flow signal converted into audio."}
+     },
+     {
+      "title": {"uk": "Розрахунки та висновок", "ru": "Расчеты и заключение", "en": "Calculations and report"},
+      "description": {"uk": "Після вимірювань лікар формує письмовий висновок. Ви отримуєте його в день візиту й можете поставити запитання про побачене.", "ru": "После измерений врач составляет письменное заключение. Вы получаете его в день визита и можете задать вопросы об увиденном.", "en": "Once the measurements are complete, the doctor writes the report. You receive it on the day and can ask about what was seen."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Навіщо під час ехокардіографії потрібен доплер", "ru": "Зачем при эхокардиографии нужен допплер", "en": "Why Doppler is part of the scan"},
+    "body": {"uk": "Звичайне ультразвукове зображення показує будову серця. Доплер додає інформацію про рух крові: куди вона тече, з якою швидкістю і чи не повертається назад.\n\nЦе дає змогу оцінити:\n- **стеноз** — звуження клапана, через яке кров проходить із вищою швидкістю;\n- **регургітацію** — зворотний потік через нещільно зімкнений клапан;\n- наповнення лівого шлуночка між скороченнями;\n- орієнтовний тиск у легеневій артерії;\n- патологічні сполучення між камерами, якщо вони доступні для огляду.\n\nФраза «мінімальна регургітація» у висновку часто лякає без потреби. Незначний зворотний потік на окремих клапанах трапляється і в здорових людей. Чи має він клінічне значення, визначає лікар, враховуючи його ступінь, будову клапана та розміри камер.", "ru": "Обычное ультразвуковое изображение показывает строение сердца. Допплер добавляет информацию о движении крови: куда она течет, с какой скоростью и не возвращается ли назад.\n\nЭто позволяет оценить:\n- **стеноз** — сужение клапана, через которое кровь проходит с более высокой скоростью;\n- **регургитацию** — обратный ток через неплотно сомкнутый клапан;\n- наполнение левого желудочка между сокращениями;\n- ориентировочное давление в легочной артерии;\n- патологические сообщения между камерами, если они доступны для осмотра.\n\nФраза «минимальная регургитация» в заключении часто пугает без необходимости. Незначительный обратный ток на отдельных клапанах встречается и у здоровых людей. Имеет ли он клиническое значение, определяет врач с учетом его степени, строения клапана и размеров камер.", "en": "A standard ultrasound image shows the structure of the heart. Doppler adds information about moving blood: where it flows, how fast, and whether any of it leaks back.\n\nThis helps to assess:\n- **stenosis**, a narrowed valve that blood passes through at higher speed;\n- **regurgitation**, backward flow through a valve that does not close tightly;\n- how the left ventricle fills between beats;\n- the estimated pressure in the pulmonary artery;\n- abnormal connections between chambers, where they can be seen.\n\nThe words \"trivial regurgitation\" in a report often cause needless worry. A slight leak at some valves is also found in healthy people. Whether it matters is for a doctor to judge from its degree, the valve's structure and the size of the chambers."}
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {"uk": "УЗД серця, ЕКГ та інші обстеження", "ru": "УЗИ сердца, ЭКГ и другие обследования", "en": "Heart ultrasound, ECG and other tests"},
+    "intro": {"uk": "Кожен метод відповідає на своє запитання, тому один не завжди замінює інший.", "ru": "Каждый метод отвечает на свой вопрос, поэтому один не всегда заменяет другой.", "en": "Each test answers a different question, so one does not always replace another."},
+    "uniqueHeading": {"uk": "Що показує ехокардіографія", "ru": "Что показывает эхокардиография", "en": "What echocardiography shows"},
+    "unique": [
+     {"uk": "Будову та рух клапанів у реальному часі", "ru": "Строение и движение клапанов в реальном времени", "en": "The structure and movement of the valves in real time"},
+     {"uk": "Розміри камер, товщину стінок і фракцію викиду", "ru": "Размеры камер, толщину стенок и фракцию выброса", "en": "Chamber size, wall thickness and ejection fraction"},
+     {"uk": "Кровотік у серці та рідину в перикарді", "ru": "Кровоток в сердце и жидкость в перикарде", "en": "Blood flow within the heart and fluid around it"}
+    ],
+    "comparisonHeading": {"uk": "Порівняння з іншими методами", "ru": "Сравнение с другими методами", "en": "Compared with other methods"},
+    "alternatives": [
+     {
+      "name": {"uk": "Електрокардіографія (ЕКГ)", "ru": "Электрокардиография (ЭКГ)", "en": "Electrocardiogram (ECG)"},
+      "theirs": {"uk": "Записує електричну активність: ритм, провідність, ознаки ішемії на момент запису.", "ru": "Записывает электрическую активность: ритм, проводимость, признаки ишемии на момент записи.", "en": "Records electrical activity: rhythm, conduction and signs of ischaemia at that moment."},
+      "ours": {"uk": "Ехокардіографія показує механічну роботу серця. Часто потрібні обидва дослідження.", "ru": "Эхокардиография показывает механическую работу сердца. Часто нужны оба исследования.", "en": "Echocardiography shows the heart's mechanical work. Both tests are often needed."}
+     },
+     {
+      "name": {"uk": "Холтерівське моніторування", "ru": "Холтеровское мониторирование", "en": "Holter monitoring"},
+      "theirs": {"uk": "Записує ЕКГ протягом доби або довше, щоб зафіксувати непостійні порушення ритму.", "ru": "Записывает ЭКГ в течение суток или дольше, чтобы зафиксировать непостоянные нарушения ритма.", "en": "Records the ECG for 24 hours or longer to capture intermittent rhythm problems."},
+      "ours": {"uk": "УЗД не шукає епізоди аритмії, але допомагає з'ясувати, чи є для неї структурна причина.", "ru": "УЗИ не ищет эпизоды аритмии, но помогает выяснить, есть ли для нее структурная причина.", "en": "Ultrasound does not capture arrhythmia episodes, but it can help show whether there is a structural cause."}
+     },
+     {
+      "name": {"uk": "КТ-коронарографія або стрес-тести", "ru": "КТ-коронарография или стресс-тесты", "en": "CT coronary angiography or stress tests"},
+      "theirs": {"uk": "Оцінюють звуження коронарних артерій або реакцію серця на навантаження.", "ru": "Оценивают сужение коронарных артерий или реакцию сердца на нагрузку.", "en": "Assess narrowing of the coronary arteries or the heart's response to exertion."},
+      "ours": {"uk": "Звичайна ехокардіографія у спокої не виключає звуження коронарних артерій.", "ru": "Обычная эхокардиография в покое не исключает сужение коронарных артерий.", "en": "A normal resting echo does not rule out coronary artery narrowing."}
+     },
+     {
+      "name": {"uk": "Черезстравохідна ехокардіографія", "ru": "Чреспищеводная эхокардиография", "en": "Transoesophageal echocardiography"},
+      "theirs": {"uk": "Датчик вводять у стравохід, щоб детальніше побачити клапани та передсердя. Потребує підготовки й проводиться за показаннями.", "ru": "Датчик вводят в пищевод, чтобы подробнее увидеть клапаны и предсердия. Требует подготовки и проводится по показаниям.", "en": "A probe is passed into the oesophagus for a closer view of the valves and atria. It needs preparation and a specific indication."},
+      "ours": {"uk": "Трансторакальне дослідження зазвичай виконують першим.", "ru": "Трансторакальное исследование обычно выполняют первым.", "en": "The transthoracic scan is usually done first."}
+     }
+    ],
+    "conclusion": {"uk": "УЗД серця доречне, коли потрібно оцінити клапани, камери та роботу міокарда. Якщо скарги вказують на аритмію або проблему з коронарними артеріями, лікар порадить додаткові обстеження.", "ru": "УЗИ сердца уместно, когда нужно оценить клапаны, камеры и работу миокарда. Если жалобы указывают на аритмию или проблему с коронарными артериями, врач посоветует дополнительные обследования.", "en": "A heart ultrasound is appropriate for assessing the valves, chambers and heart muscle. If symptoms point to an arrhythmia or a coronary problem, a doctor will advise further tests."}
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Як читати висновок і що впливає на точність", "ru": "Как читать заключение и что влияет на точность", "en": "Reading the report and what affects accuracy"},
+    "body": {"uk": "У висновку поруч із показниками зазвичай наводять орієнтовні межі норми. Вони залежать від статі, зросту, ваги та способу вимірювання. Невелике відхилення однієї цифри ще не є діагнозом, а нормальна фракція викиду не завжди виключає серцеву недостатність.\n\nНа якість зображення впливають:\n- особливості грудної клітки та надмірна вага;\n- хвороби легень, через які повітря перекриває огляд;\n- аритмія або дуже частий пульс під час дослідження;\n- неможливість лежати на боці.\n\nЯкщо частину структур видно погано, лікар зазначає це у висновку. Для порівняння в динаміці бажано мати всі попередні протоколи: різниця в кілька відсотків фракції викиду може бути похибкою вимірювання.\n\nІз результатом варто звернутися до терапевта або кардіолога. Він зіставить УЗД з тиском, ЕКГ, аналізами та вашим самопочуттям.", "ru": "В заключении рядом с показателями обычно приводят ориентировочные границы нормы. Они зависят от пола, роста, веса и способа измерения. Небольшое отклонение одной цифры еще не диагноз, а нормальная фракция выброса не всегда исключает сердечную недостаточность.\n\nНа качество изображения влияют:\n- особенности грудной клетки и избыточный вес;\n- болезни легких, при которых воздух перекрывает обзор;\n- аритмия или очень частый пульс во время исследования;\n- невозможность лежать на боку.\n\nЕсли часть структур видна плохо, врач отмечает это в заключении. Для сравнения в динамике желательно иметь все предыдущие протоколы: разница в несколько процентов фракции выброса может быть погрешностью измерения.\n\nС результатом стоит обратиться к терапевту или кардиологу. Он сопоставит УЗИ с давлением, ЭКГ, анализами и вашим самочувствием.", "en": "Reports usually list reference ranges beside each measurement. These vary with sex, height, weight and measuring technique. One slightly unusual figure is not a diagnosis, and a normal ejection fraction does not always rule out heart failure.\n\nImage quality can be affected by:\n- the shape of the chest and excess weight;\n- lung disease, where air blocks the view;\n- an irregular or very fast pulse during the scan;\n- being unable to lie on your side.\n\nIf some structures are hard to see, the doctor notes this in the report. Keep all earlier reports for comparison: a difference of a few percentage points in ejection fraction may simply be measurement variation.\n\nTake the result to a general physician or cardiologist, who will read it alongside your blood pressure, ECG, blood tests and symptoms."}
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "warning",
+    "body": {"uk": "Біль або стискання у грудях, що не минає, раптова сильна задишка, непритомність, слабкість в одній половині тіла чи порушення мовлення потребують негайного виклику 103. Планова ехокардіографія в таких випадках не замінює екстреної допомоги.", "ru": "Не проходящая боль или сдавливание в груди, внезапная сильная одышка, обморок, слабость в одной половине тела или нарушение речи требуют немедленного вызова 103. Плановая эхокардиография в таких случаях не заменяет экстренную помощь.", "en": "Persistent chest pain or tightness, sudden severe breathlessness, fainting, weakness on one side of the body or slurred speech mean you should call 103 immediately. A planned echocardiogram is no substitute for emergency care."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує ехокардіографія в Дніпрі?", "ru": "Сколько стоит эхокардиография в Днепре?", "en": "How much does echocardiography cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від обсягу дослідження та від того, чи поєднуєте ви його з іншими обстеженнями. Актуальну ціну УЗД серця з доплером дивіться на сторінці «Ціни» або уточніть в адміністратора.", "ru": "Стоимость зависит от объема исследования и от того, сочетаете ли вы его с другими обследованиями. Актуальную цену УЗИ сердца с допплером смотрите на странице «Цены» или уточните у администратора.", "en": "It depends on the scope of the scan and whether you combine it with other tests. See the Prices page for the current price of a heart ultrasound with Doppler, or ask our administrator."}
+  },
+  {
+   "question": {"uk": "Ехокардіографія та УЗД серця — це одне й те саме?", "ru": "Эхокардиография и УЗИ сердца — это одно и то же?", "en": "Are echocardiography and heart ultrasound the same thing?"},
+   "answer": {"uk": "Так. Ехокардіографія — медична назва ультразвукового дослідження серця. Її також скорочують до «ЕхоКГ». Не плутайте з ЕКГ, яка записує електричні сигнали.", "ru": "Да. Эхокардиография — медицинское название ультразвукового исследования сердца. Ее также сокращают до «ЭхоКГ». Не путайте с ЭКГ, которая записывает электрические сигналы.", "en": "Yes. Echocardiography is the medical name for an ultrasound of the heart, often shortened to \"echo\". It is different from an ECG, which records electrical signals."}
+  },
+  {
+   "question": {"uk": "Чи потрібне направлення?", "ru": "Нужно ли направление?", "en": "Do I need a referral?"},
+   "answer": {"uk": "Для запису в GENEVITY направлення не потрібне. Якщо обстеження призначив кардіолог, візьміть його рекомендації, щоб лікар УЗД відповів на конкретне запитання.", "ru": "Для записи в GENEVITY направление не нужно. Если обследование назначил кардиолог, возьмите его рекомендации, чтобы врач УЗИ ответил на конкретный вопрос.", "en": "No referral is needed to book at GENEVITY. If a cardiologist asked for the scan, bring their notes so that the scanning doctor can answer the specific question."}
+  },
+  {
+   "question": {"uk": "Чи можна їсти перед УЗД серця?", "ru": "Можно ли есть перед УЗИ сердца?", "en": "Can I eat before a heart ultrasound?"},
+   "answer": {"uk": "Так, трансторакальне дослідження не проводять натще. Достатньо легкого прийому їжі. Голодування потрібне перед черезстравохідною ехокардіографією, але це інша процедура.", "ru": "Да, трансторакальное исследование не требует голодания. Достаточно легкого приема пищи. Голодать нужно перед чреспищеводной эхокардиографией, но это другая процедура.", "en": "Yes, a transthoracic scan does not require fasting. A light meal is fine. Fasting applies to transoesophageal echocardiography, which is a different procedure."}
+  },
+  {
+   "question": {"uk": "Чи покаже ехокардіографія звуження судин серця?", "ru": "Покажет ли эхокардиография сужение сосудов сердца?", "en": "Will an echo show narrowed heart arteries?"},
+   "answer": {"uk": "Безпосередньо — ні. Вона може виявити непрямі ознаки, наприклад порушення руху ділянки міокарда. За підозри на ішемічну хворобу лікар призначає стрес-тест, КТ-коронарографію або інше дослідження.", "ru": "Напрямую — нет. Она может выявить косвенные признаки, например нарушение движения участка миокарда. При подозрении на ишемическую болезнь врач назначает стресс-тест, КТ-коронарографию или другое исследование.", "en": "Not directly. It can reveal indirect signs, such as a section of heart muscle that moves poorly. If coronary disease is suspected, a doctor will arrange a stress test, CT coronary angiography or another investigation."}
+  },
+  {
+   "question": {"uk": "Чи шкідливе УЗД серця і чи можна його робити вагітним?", "ru": "Вредно ли УЗИ сердца и можно ли его делать беременным?", "en": "Is the scan harmful, and can it be done in pregnancy?"},
+   "answer": {"uk": "Метод не використовує іонізуючого випромінювання, а його шкідливих наслідків при діагностичному застосуванні не встановлено. Вагітним ехокардіографію проводять, коли є показання: задишка, шум у серці, відома вада.", "ru": "Метод не использует ионизирующее излучение, а вредных последствий при диагностическом применении не установлено. Беременным эхокардиографию проводят при наличии показаний: одышка, шум в сердце, известный порок.", "en": "It uses no ionising radiation, and no harmful effects have been established from diagnostic use. In pregnancy it is done when there is a reason, such as breathlessness, a murmur or known heart disease."}
+  },
+  {
+   "question": {"uk": "Чи треба робити УЗД серця, якщо нічого не турбує?", "ru": "Нужно ли делать УЗИ сердца, если ничего не беспокоит?", "en": "Should I have a heart ultrasound if I feel well?"},
+   "answer": {"uk": "Усім поспіль без скарг його не рекомендують. Воно може бути корисним за тривалої гіпертензії, шуму в серці, змін на ЕКГ або спадкових хвороб серця в родині. Доцільність визначить терапевт чи кардіолог.", "ru": "Всем подряд без жалоб его не рекомендуют. Оно может быть полезным при длительной гипертензии, шуме в сердце, изменениях на ЭКГ или наследственных болезнях сердца в семье. Целесообразность определит терапевт или кардиолог.", "en": "It is not recommended for everyone without symptoms. It can be useful with long-standing hypertension, a murmur, ECG changes or inherited heart disease in the family. A general physician or cardiologist can advise."}
+  },
+  {
+   "question": {"uk": "Як часто повторювати ехокардіографію?", "ru": "Как часто повторять эхокардиографию?", "en": "How often should the scan be repeated?"},
+   "answer": {"uk": "Це залежить від причини. При вадах клапанів, кардіоміопатії чи серцевій недостатності графік складає кардіолог. Якщо результат нормальний і скарг немає, регулярні повторення зазвичай не потрібні.", "ru": "Это зависит от причины. При пороках клапанов, кардиомиопатии или сердечной недостаточности график составляет кардиолог. Если результат нормальный и жалоб нет, регулярные повторения обычно не нужны.", "en": "That depends on the reason. With valve disease, cardiomyopathy or heart failure, a cardiologist sets the schedule. If the result is normal and you have no symptoms, routine repeats are not usually needed."}
+  }
+ ]
+}

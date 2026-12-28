@@ -1,0 +1,483 @@
+{
+  "slug": "breast-ultrasound",
+  "related": [
+    "diagnostics/ultrasound",
+    "gynaecology/gynaecology",
+    "diagnostics/pelvic-ultrasound",
+    "longevity/check-up-40"
+  ],
+  "h1": {
+    "uk": "УЗД молочних залоз у Дніпрі",
+    "ru": "УЗИ молочных желез в Днепре",
+    "en": "Breast Ultrasound in Dnipro"
+  },
+  "title": {
+    "uk": "УЗД молочних залоз",
+    "ru": "УЗИ молочных желез",
+    "en": "Breast ultrasound"
+  },
+  "summary": {
+    "uk": "УЗД молочних залоз у GENEVITY — обстеження грудей без іонізувального випромінювання, яке допомагає оцінити тканини, кісти, ущільнення та пахвові лімфатичні вузли. Його проводять на апараті експертного класу GE LOGIQ E10, записатися можна без направлення. Висновок лікаря готовий у день візиту.",
+    "ru": "УЗИ молочных желез в GENEVITY — обследование груди без ионизирующего излучения, которое помогает оценить ткани, кисты, уплотнения и подмышечные лимфатические узлы. Его проводят на аппарате экспертного класса GE LOGIQ E10, записаться можно без направления. Заключение врача готово в день визита.",
+    "en": "A breast ultrasound at GENEVITY examines the breasts without ionising radiation, helping to assess tissue, cysts, lumps and the lymph nodes in the armpits. It is performed on an expert-class GE LOGIQ E10 system and no referral is needed. The doctor's report is ready on the day of your visit."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке УЗД молочних залоз",
+          "ru": "Что такое УЗИ молочных желез",
+          "en": "What a breast ultrasound is"
+        },
+        "body": {
+          "uk": "УЗД молочних залоз, або УЗД грудей, показує внутрішню будову залози в реальному часі. На екрані лікар розрізняє шкіру, жирову та залозисту тканину, протоки, а також утворення, які не завжди вдається намацати.\n\nНайкраще метод відповідає на запитання «що це за ущільнення?». Ультразвук добре відрізняє кісту з рідиною від щільного утворення. Він також інформативний при щільній залозистій тканині, характерній для молодших жінок, коли мамограму читати складніше.\n\nОбстеження безпечне в тому сенсі, що не створює променевого навантаження. Його можна робити під час вагітності та лактації й повторювати для контролю.\n\nВодночас **УЗД не замінює мамографію**. Мікрокальцинати, які бувають раннім проявом раку, ультразвук показує гірше. Тому після 40 років, а при підвищеному ризику й раніше, план обстеження варто узгодити з лікарем: часто два методи потрібні разом.",
+          "ru": "УЗИ молочных желез, или УЗИ груди, показывает внутреннее строение железы в реальном времени. На экране врач различает кожу, жировую и железистую ткань, протоки, а также образования, которые не всегда удается прощупать.\n\nЛучше всего метод отвечает на вопрос «что это за уплотнение?». Ультразвук хорошо отличает кисту с жидкостью от плотного образования. Он также информативен при плотной железистой ткани, характерной для молодых женщин, когда маммограмму читать сложнее.\n\nОбследование безопасно в том смысле, что не создает лучевой нагрузки. Его можно делать во время беременности и лактации и повторять для контроля.\n\nВместе с тем **УЗИ не заменяет маммографию**. Микрокальцинаты, которые бывают ранним проявлением рака, ультразвук показывает хуже. Поэтому после 40 лет, а при повышенном риске и раньше, план обследования стоит согласовать с врачом: часто два метода нужны вместе.",
+          "en": "A breast ultrasound, or mammary gland scan, shows the internal structure of the breast in real time. On screen the doctor can tell apart skin, fat, glandular tissue and ducts, and can see changes that cannot always be felt.\n\nThe method is at its best when the question is 'what is this lump?'. Ultrasound is good at separating a fluid-filled cyst from a solid lump. It is also informative in dense glandular tissue, common in younger women, where a mammogram is harder to read.\n\nThe examination is safe in the sense that it involves no radiation dose. It can be done during pregnancy and breastfeeding and repeated for follow-up.\n\nAt the same time, **ultrasound does not replace mammography**. It is less able to show microcalcifications, which can be an early sign of cancer. From the age of 40, or earlier if your risk is raised, it is worth agreeing a plan with your doctor, as both methods are often needed."
+        },
+        "calloutBody": {
+          "uk": "Більшість ущільнень у грудях, особливо в молодих жінок, виявляються доброякісними. Але кожне нове ущільнення варто показати лікарю, а не чекати, що воно мине саме.",
+          "ru": "Большинство уплотнений в груди, особенно у молодых женщин, оказываются доброкачественными. Но каждое новое уплотнение стоит показать врачу, а не ждать, что оно пройдет само.",
+          "en": "Most breast lumps, especially in younger women, turn out to be benign. Even so, any new lump should be shown to a doctor rather than left to see if it goes away."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Коли потрібне УЗД грудей",
+          "ru": "Когда нужно УЗИ груди",
+          "en": "When a breast scan is needed"
+        },
+        "indications": [
+          {
+            "uk": "ущільнення в грудях або під пахвою, яке ви помітили самі чи виявив лікар;",
+            "ru": "уплотнение в груди или под мышкой, которое вы заметили сами или обнаружил врач;",
+            "en": "a lump in the breast or armpit found by you or your doctor;"
+          },
+          {
+            "uk": "біль в одній ділянці грудей, що не пов'язаний із циклом;",
+            "ru": "боль в одном участке груди, не связанная с циклом;",
+            "en": "pain in one spot of the breast that does not follow your cycle;"
+          },
+          {
+            "uk": "виділення із соска, його втягнення, зміни шкіри чи форми грудей;",
+            "ru": "выделения из соска, его втяжение, изменения кожи или формы груди;",
+            "en": "nipple discharge, a nipple turning inwards, or changes in skin or breast shape;"
+          },
+          {
+            "uk": "уточнення змін, знайдених на мамографії, та щільна тканина грудей;",
+            "ru": "уточнение изменений, найденных на маммографии, и плотная ткань груди;",
+            "en": "clarifying a finding on a mammogram, or dense breast tissue;"
+          },
+          {
+            "uk": "контроль відомих кіст, фіброаденоми чи інших доброякісних змін;",
+            "ru": "контроль известных кист, фиброаденомы или других доброкачественных изменений;",
+            "en": "follow-up of known cysts, a fibroadenoma or other benign changes;"
+          },
+          {
+            "uk": "запалення чи болюче ущільнення під час годування грудьми;",
+            "ru": "воспаление или болезненное уплотнение во время кормления грудью;",
+            "en": "inflammation or a painful lump while breastfeeding;"
+          },
+          {
+            "uk": "оцінка тканин за наявності імплантів;",
+            "ru": "оценка тканей при наличии имплантов;",
+            "en": "assessing breast tissue when implants are present;"
+          },
+          {
+            "uk": "збільшення або ущільнення грудної залози в чоловіків.",
+            "ru": "увеличение или уплотнение грудной железы у мужчин.",
+            "en": "enlargement or a lump in the male breast."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Підготовка до УЗД молочних залоз",
+          "ru": "Подготовка к УЗИ молочных желез",
+          "en": "Preparing for a breast ultrasound"
+        },
+        "contraindications": [
+          {
+            "uk": "планове обстеження зручніше робити приблизно на 5–12-й день циклу, рахуючи від першого дня менструації;",
+            "ru": "плановое обследование удобнее делать примерно на 5–12-й день цикла, считая от первого дня менструации;",
+            "en": "a routine scan is best timed for around days 5–12 of the cycle, counting from the first day of your period;"
+          },
+          {
+            "uk": "після менопаузи, під час вагітності та лактації день не має значення;",
+            "ru": "после менопаузы, во время беременности и лактации день не имеет значения;",
+            "en": "after the menopause, in pregnancy and while breastfeeding, any day will do;"
+          },
+          {
+            "uk": "нове ущільнення, виділення чи запалення не потребують очікування «правильного» дня;",
+            "ru": "новое уплотнение, выделения или воспаление не требуют ожидания «правильного» дня;",
+            "en": "with a new lump, discharge or inflammation, do not wait for the 'right' day;"
+          },
+          {
+            "uk": "дієта чи голодування не потрібні;",
+            "ru": "диета или голодание не нужны;",
+            "en": "no diet or fasting is required;"
+          },
+          {
+            "uk": "у день візиту не наносьте на груди та під пахви крем, олію чи тальк;",
+            "ru": "в день визита не наносите на грудь и подмышки крем, масло или тальк;",
+            "en": "avoid cream, oil or talc on the breasts and underarms that day;"
+          },
+          {
+            "uk": "якщо годуєте, прикладіть дитину або зцідіть молоко незадовго до обстеження.",
+            "ru": "если кормите, приложите ребенка или сцедите молоко незадолго до обследования.",
+            "en": "if you are breastfeeding, feed or express shortly before the scan."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить обстеження грудей",
+          "ru": "Как проходит обследование груди",
+          "en": "How the breast examination works"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "З'ясування скарг",
+              "ru": "Выяснение жалоб",
+              "en": "Talking through your concerns"
+            },
+            "description": {
+              "uk": "Лікар уточнює, що вас турбує, день циклу, прийом гормональних препаратів, операції та випадки раку грудей чи яєчників у родині.",
+              "ru": "Врач уточняет, что вас беспокоит, день цикла, прием гормональных препаратов, операции и случаи рака груди или яичников в семье.",
+              "en": "The doctor asks what has brought you in, the day of your cycle, any hormonal medicines or surgery, and whether breast or ovarian cancer runs in the family."
+            }
+          },
+          {
+            "title": {
+              "uk": "Підготовка в кабінеті",
+              "ru": "Подготовка в кабинете",
+              "en": "Getting ready"
+            },
+            "description": {
+              "uk": "Ви роздягаєтеся до пояса, лягаєте на спину й заводите руку за голову. Так тканина розподіляється рівномірніше та краще видна.",
+              "ru": "Вы раздеваетесь до пояса, ложитесь на спину и заводите руку за голову. Так ткань распределяется равномернее и лучше видна.",
+              "en": "You undress to the waist, lie on your back and place an arm behind your head. This spreads the tissue more evenly and makes it easier to see."
+            }
+          },
+          {
+            "title": {
+              "uk": "Огляд обох залоз",
+              "ru": "Осмотр обеих желез",
+              "en": "Scanning both breasts"
+            },
+            "description": {
+              "uk": "Після нанесення гелю лікар послідовно оглядає всі ділянки обох залоз і зону за соском. Покажіть місце, де відчуваєте ущільнення чи біль: його перевірять окремо.",
+              "ru": "После нанесения геля врач последовательно осматривает все участки обеих желез и зону за соском. Покажите место, где чувствуете уплотнение или боль: его проверят отдельно.",
+              "en": "Once the gel is on, the doctor works through every area of both breasts and the tissue behind the nipple. Point out where you feel a lump or pain so it can be checked separately."
+            }
+          },
+          {
+            "title": {
+              "uk": "Пахвові ділянки",
+              "ru": "Подмышечные области",
+              "en": "Checking the armpits"
+            },
+            "description": {
+              "uk": "Лікар оглядає лімфатичні вузли під пахвами. Усе дослідження зазвичай триває 15–30 хвилин, довше, якщо потрібно виміряти кілька утворень.",
+              "ru": "Врач осматривает лимфатические узлы под мышками. Все исследование обычно длится 15–30 минут, дольше, если нужно измерить несколько образований.",
+              "en": "The lymph nodes under the arms are examined. The whole scan usually lasts 15–30 minutes, or longer if several findings need measuring."
+            }
+          },
+          {
+            "title": {
+              "uk": "Пояснення результату",
+              "ru": "Объяснение результата",
+              "en": "Going over the result"
+            },
+            "description": {
+              "uk": "У день візиту ви отримуєте висновок з описом змін і рекомендацією щодо подальших дій: планового контролю, мамографії або консультації фахівця.",
+              "ru": "В день визита вы получаете заключение с описанием изменений и рекомендацией о дальнейших действиях: плановом контроле, маммографии или консультации специалиста.",
+              "en": "On the day of your visit you receive a report describing any changes and recommending what to do next: routine follow-up, a mammogram or a specialist consultation."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що можна побачити на УЗД молочних залоз",
+          "ru": "Что можно увидеть на УЗИ молочных желез",
+          "en": "What a breast ultrasound can show"
+        },
+        "items": [
+          {
+            "uk": "**Кісти** — порожнини з рідиною. Прості кісти доброякісні й часто не потребують лікування.",
+            "ru": "**Кисты** — полости с жидкостью. Простые кисты доброкачественные и часто не требуют лечения.",
+            "en": "**Cysts**, which are pockets of fluid. Simple cysts are benign and often need no treatment."
+          },
+          {
+            "uk": "**Фіброаденоми** — щільні доброякісні утворення, які частіше трапляються в молодих жінок.",
+            "ru": "**Фиброаденомы** — плотные доброкачественные образования, которые чаще встречаются у молодых женщин.",
+            "en": "**Fibroadenomas**, solid benign lumps seen more often in younger women."
+          },
+          {
+            "uk": "**Фіброзно-кістозні зміни** — поширений варіант будови тканини, який може супроводжуватися болючістю перед менструацією.",
+            "ru": "**Фиброзно-кистозные изменения** — распространенный вариант строения ткани, который может сопровождаться болезненностью перед менструацией.",
+            "en": "**Fibrocystic changes**, a common tissue pattern that may come with tenderness before a period."
+          },
+          {
+            "uk": "**Розширені протоки** та утворення в їхньому просвіті.",
+            "ru": "**Расширенные протоки** и образования в их просвете.",
+            "en": "**Widened ducts** and growths within them."
+          },
+          {
+            "uk": "**Ознаки маститу чи абсцесу**, зокрема в період лактації.",
+            "ru": "**Признаки мастита или абсцесса**, в том числе в период лактации.",
+            "en": "**Signs of mastitis or an abscess**, including during breastfeeding."
+          },
+          {
+            "uk": "**Підозрілі утворення** з нерівними контурами чи іншими ознаками, що потребують біопсії.",
+            "ru": "**Подозрительные образования** с неровными контурами или другими признаками, требующими биопсии.",
+            "en": "**Suspicious lumps** with irregular margins or other features that call for a biopsy."
+          },
+          {
+            "uk": "**Змінені пахвові лімфатичні вузли**, які можуть реагувати і на звичайну інфекцію.",
+            "ru": "**Измененные подмышечные лимфатические узлы**, которые могут реагировать и на обычную инфекцию.",
+            "en": "**Altered lymph nodes in the armpit**, which can also react to an ordinary infection."
+          }
+        ]
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "УЗД грудей чи мамографія: що обрати",
+          "ru": "УЗИ груди или маммография: что выбрать",
+          "en": "Breast ultrasound or mammogram: which to choose"
+        },
+        "intro": {
+          "uk": "Ці методи не конкурують. Вони бачать різне, тому вибір залежить від віку, скарг і щільності тканини.",
+          "ru": "Эти методы не конкурируют. Они видят разное, поэтому выбор зависит от возраста, жалоб и плотности ткани.",
+          "en": "These methods are not rivals. They see different things, so the choice depends on age, symptoms and breast density."
+        },
+        "uniqueHeading": {
+          "uk": "Коли УЗД особливо корисне",
+          "ru": "Когда УЗИ особенно полезно",
+          "en": "When ultrasound is especially useful"
+        },
+        "unique": [
+          {
+            "uk": "Вік до 40 років і щільна залозиста тканина",
+            "ru": "Возраст до 40 лет и плотная железистая ткань",
+            "en": "Under the age of 40, and with dense glandular tissue"
+          },
+          {
+            "uk": "Вагітність або годування грудьми",
+            "ru": "Беременность или кормление грудью",
+            "en": "Pregnancy or breastfeeding"
+          },
+          {
+            "uk": "Потреба відрізнити кісту від щільного утворення",
+            "ru": "Необходимость отличить кисту от плотного образования",
+            "en": "Telling a cyst from a solid lump"
+          },
+          {
+            "uk": "Уточнення знахідки на мамограмі",
+            "ru": "Уточнение находки на маммограмме",
+            "en": "Clarifying a finding on a mammogram"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння з іншими методами",
+          "ru": "Сравнение с другими методами",
+          "en": "Compared with other methods"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Мамографія",
+              "ru": "Маммография",
+              "en": "Mammography"
+            },
+            "theirs": {
+              "uk": "Рентгенівський метод із доведеною користю для скринінгу в старших вікових групах. Добре показує мікрокальцинати, використовує невелику дозу випромінювання.",
+              "ru": "Рентгеновский метод с доказанной пользой для скрининга в старших возрастных группах. Хорошо показывает микрокальцинаты, использует небольшую дозу излучения.",
+              "en": "An X-ray method with proven value for screening in older age groups. It shows microcalcifications well and uses a small dose of radiation."
+            },
+            "ours": {
+              "uk": "УЗД доповнює мамографію при щільній тканині та уточнює природу утворення, але не замінює її в скринінгу.",
+              "ru": "УЗИ дополняет маммографию при плотной ткани и уточняет природу образования, но не заменяет ее в скрининге.",
+              "en": "Ultrasound adds information in dense tissue and clarifies the nature of a lump, but does not replace mammography for screening."
+            }
+          },
+          {
+            "name": {
+              "uk": "МРТ молочних залоз",
+              "ru": "МРТ молочных желез",
+              "en": "Breast MRI"
+            },
+            "theirs": {
+              "uk": "Дуже чутливий метод, зазвичай із контрастом. Його призначають при високому спадковому ризику та для складних клінічних запитань.",
+              "ru": "Очень чувствительный метод, обычно с контрастом. Его назначают при высоком наследственном риске и для сложных клинических вопросов.",
+              "en": "A very sensitive test, usually with contrast, used for high inherited risk and complex clinical questions."
+            },
+            "ours": {
+              "uk": "УЗД простіше й доступніше, контраст не потрібен, але воно не замінює МРТ за показаннями.",
+              "ru": "УЗИ проще и доступнее, контраст не нужен, но оно не заменяет МРТ по показаниям.",
+              "en": "Ultrasound is simpler, more accessible and needs no contrast, but is no substitute where MRI is indicated."
+            }
+          },
+          {
+            "name": {
+              "uk": "Біопсія",
+              "ru": "Биопсия",
+              "en": "Biopsy"
+            },
+            "theirs": {
+              "uk": "Дає зразок тканини та дозволяє встановити діагноз.",
+              "ru": "Дает образец ткани и позволяет установить диагноз.",
+              "en": "Provides a tissue sample and allows a diagnosis to be made."
+            },
+            "ours": {
+              "uk": "УЗД допомагає визначити, чи потрібна біопсія, але саме діагнозу раку не ставить.",
+              "ru": "УЗИ помогает определить, нужна ли биопсия, но само диагноз рака не ставит.",
+              "en": "Ultrasound helps determine whether a biopsy is needed but cannot itself diagnose cancer."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Самоспостереження теж корисне: знати звичний вигляд і відчуття своїх грудей важливо, щоб вчасно помітити зміни. Проте воно не замінює обстеження.",
+          "ru": "Самонаблюдение тоже полезно: знать привычный вид и ощущение своей груди важно, чтобы вовремя заметить изменения. Однако оно не заменяет обследование.",
+          "en": "Being breast-aware helps too: knowing how your breasts normally look and feel makes changes easier to notice. It does not, however, replace an examination."
+        }
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Як читати висновок: категорії BI-RADS",
+          "ru": "Как читать заключение: категории BI-RADS",
+          "en": "Reading the report: BI-RADS categories"
+        },
+        "body": {
+          "uk": "Результати обстеження грудей часто узагальнюють за шкалою BI-RADS. Вона показує, наскільки знахідка потребує уваги та що робити далі:\n\n- **0** — даних недостатньо, потрібне додаткове дослідження;\n- **1–2** — змін немає або вони доброякісні, достатньо планового контролю;\n- **3** — зміни, найімовірніше, доброякісні; зазвичай радять повторний огляд приблизно через пів року;\n- **4–5** — є підозрілі ознаки, рекомендована біопсія;\n- **6** — діагноз раку вже підтверджений раніше.\n\nКатегорія 4 не означає, що рак є: багато таких утворень після біопсії виявляються доброякісними. Вона означає, що здогадок недостатньо й потрібен зразок тканини. Із категоріями 4–5 звертайтеся до мамолога чи онколога, не відкладаючи.",
+          "ru": "Результаты обследования груди часто обобщают по шкале BI-RADS. Она показывает, насколько находка требует внимания и что делать дальше:\n\n- **0** — данных недостаточно, нужно дополнительное исследование;\n- **1–2** — изменений нет или они доброкачественные, достаточно планового контроля;\n- **3** — изменения, вероятнее всего, доброкачественные; обычно советуют повторный осмотр примерно через полгода;\n- **4–5** — есть подозрительные признаки, рекомендована биопсия;\n- **6** — диагноз рака уже подтвержден ранее.\n\nКатегория 4 не означает, что рак есть: многие такие образования после биопсии оказываются доброкачественными. Она означает, что догадок недостаточно и нужен образец ткани. С категориями 4–5 обращайтесь к маммологу или онкологу, не откладывая.",
+          "en": "Breast imaging results are often summarised using the BI-RADS scale, which shows how much attention a finding needs and what should happen next:\n\n- **0**: not enough information, further imaging is needed;\n- **1–2**: no changes, or benign ones, and routine follow-up is enough;\n- **3**: probably benign, with a repeat scan usually advised in about six months;\n- **4–5**: suspicious features, biopsy recommended;\n- **6**: cancer already confirmed by an earlier biopsy.\n\nCategory 4 does not mean cancer is present: many such lumps prove benign on biopsy. It means that guesswork is not enough and a tissue sample is needed. With category 4 or 5, see a breast specialist or oncologist without delay."
+        }
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "**Не чекайте планового візиту**, якщо з'явилося нове ущільнення, кров'янисті виділення із соска, втягнення шкіри чи соска, почервоніння або вигляд «апельсинової кірки». Ці зміни не завжди означають рак, але потребують огляду лікаря найближчими днями, навіть якщо попереднє УЗД було без змін.",
+          "ru": "**Не ждите планового визита**, если появилось новое уплотнение, кровянистые выделения из соска, втяжение кожи или соска, покраснение или вид «апельсиновой корки». Эти изменения не всегда означают рак, но требуют осмотра врача в ближайшие дни, даже если предыдущее УЗИ было без изменений.",
+          "en": "**Do not wait for a routine appointment** if you notice a new lump, blood-stained nipple discharge, puckering of the skin or nipple, redness, or skin that looks like orange peel. These changes do not always mean cancer, but a doctor should see them within days, even if your last scan was clear."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує УЗД молочних залоз у Дніпрі?",
+        "ru": "Сколько стоит УЗИ молочных желез в Днепре?",
+        "en": "How much does a breast ultrasound cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Ціна залежить від обсягу обстеження та додаткових послуг, наприклад консультації гінеколога чи інших УЗД того ж дня. Поточну вартість дивіться на сторінці «Ціни».",
+        "ru": "Цена зависит от объема обследования и дополнительных услуг, например консультации гинеколога или других УЗИ в тот же день. Текущую стоимость смотрите на странице «Цены».",
+        "en": "The price depends on the scope of the examination and any extras, such as a gynaecology consultation or other scans the same day. See the Prices page for current figures."
+      }
+    },
+    {
+      "question": {
+        "uk": "На який день циклу робити УЗД грудей?",
+        "ru": "На какой день цикла делать УЗИ груди?",
+        "en": "Which day of the cycle is best for a breast scan?"
+      },
+      "answer": {
+        "uk": "Орієнтовно на 5–12-й день від початку менструації: груди менш набряклі та чутливі. Якщо цикл нерегулярний або з'явився тривожний симптом, приходьте в будь-який день.",
+        "ru": "Ориентировочно на 5–12-й день от начала менструации: грудь менее отечная и чувствительная. Если цикл нерегулярный или появился тревожный симптом, приходите в любой день.",
+        "en": "Roughly days 5–12 from the start of your period, when the breasts are less swollen and tender. If your cycle is irregular or you have a worrying symptom, come on any day."
+      }
+    },
+    {
+      "question": {
+        "uk": "З якого віку потрібна мамографія, а не лише УЗД?",
+        "ru": "С какого возраста нужна маммография, а не только УЗИ?",
+        "en": "At what age do I need a mammogram as well as an ultrasound?"
+      },
+      "answer": {
+        "uk": "Різні рекомендації радять починати скринінгову мамографію з 40, 45 або 50 років. За спадкового ризику обстеження починають раніше й часто з МРТ. Свій графік узгодьте з лікарем.",
+        "ru": "Разные рекомендации советуют начинать скрининговую маммографию с 40, 45 или 50 лет. При наследственном риске обследование начинают раньше и часто с МРТ. Свой график согласуйте с врачом.",
+        "en": "Guidelines vary, recommending that screening mammography start at 40, 45 or 50. With inherited risk, screening begins earlier and often includes MRI. Agree your own schedule with a doctor."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна робити УЗД з імплантами?",
+        "ru": "Можно ли делать УЗИ с имплантами?",
+        "en": "Can I have a scan if I have breast implants?"
+      },
+      "answer": {
+        "uk": "Так, датчик не пошкоджує імпланти. УЗД показує тканини довкола та деякі ознаки розриву оболонки, але для точної оцінки імпланта може знадобитися МРТ.",
+        "ru": "Да, датчик не повреждает импланты. УЗИ показывает ткани вокруг и некоторые признаки разрыва оболочки, но для точной оценки импланта может понадобиться МРТ.",
+        "en": "Yes, the probe does not damage implants. The scan shows the surrounding tissue and some signs of rupture, though MRI may be needed to assess the implant precisely."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи роблять УЗД молочних залоз під час годування?",
+        "ru": "Делают ли УЗИ молочных желез во время кормления?",
+        "en": "Is breast ultrasound possible while breastfeeding?"
+      },
+      "answer": {
+        "uk": "Так. На молоко й дитину воно не впливає, припиняти годування не потрібно. При болю, почервонінні та температурі зверніться до лікаря якнайшвидше.",
+        "ru": "Да. На молоко и ребенка оно не влияет, прекращать кормление не нужно. При боли, покраснении и температуре обратитесь к врачу как можно скорее.",
+        "en": "Yes. It does not affect your milk or your baby, and there is no need to stop feeding. With pain, redness and a temperature, see a doctor as soon as you can."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи боляче робити УЗД грудей?",
+        "ru": "Больно ли делать УЗИ груди?",
+        "en": "Is a breast ultrasound painful?"
+      },
+      "answer": {
+        "uk": "Як правило, ні: груди не стискають, відчувається лише рух датчика. Якщо є запалення або груди чутливі перед менструацією, натиск може бути неприємним.",
+        "ru": "Как правило, нет: грудь не сжимают, ощущается только движение датчика. Если есть воспаление или грудь чувствительна перед менструацией, давление может быть неприятным.",
+        "en": "As a rule, no. The breast is not compressed and you only feel the probe moving. If there is inflammation or premenstrual tenderness, the pressure may be uncomfortable."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи потрібне направлення та коли буде результат?",
+        "ru": "Нужно ли направление и когда будет результат?",
+        "en": "Do I need a referral, and when will I get the result?"
+      },
+      "answer": {
+        "uk": "Направлення не потрібне, запис доступний онлайн. Висновок лікаря ви отримаєте в день візиту.",
+        "ru": "Направление не нужно, запись доступна онлайн. Заключение врача вы получите в день визита.",
+        "en": "No referral is needed and you can book online. You will have the doctor's report on the day of your visit."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи роблять таке обстеження чоловікам?",
+        "ru": "Делают ли такое обследование мужчинам?",
+        "en": "Can men have this examination?"
+      },
+      "answer": {
+        "uk": "Так. Збільшення чи ущільнення грудної залози в чоловіків часто пов'язане з гінекомастією, але рак грудей у них теж можливий, хоч і трапляється рідко. Нове ущільнення потрібно перевірити.",
+        "ru": "Да. Увеличение или уплотнение грудной железы у мужчин часто связано с гинекомастией, но рак груди у них тоже возможен, хотя и встречается редко. Новое уплотнение нужно проверить.",
+        "en": "Yes. Enlargement or a lump in a man's breast is often gynaecomastia, but breast cancer can occur in men too, although it is rare. A new lump should be checked."
+      }
+    }
+  ]
+}

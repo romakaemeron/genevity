@@ -1,0 +1,177 @@
+{
+ "slug": "medical-pedicure",
+ "related": [
+  "diagnostics/dermatologist",
+  "diagnostics/endocrinologist",
+  "diagnostics/leg-vessel-doppler"
+ ],
+ "h1": {"uk": "Медичний педикюр у Дніпрі", "ru": "Медицинский педикюр в Днепре", "en": "Medical Pedicure in Dnipro"},
+ "title": {"uk": "Медичний педикюр", "ru": "Медицинский педикюр", "en": "Medical pedicure"},
+ "summary": {"uk": "Медичний педикюр у GENEVITY — апаратна подологічна обробка стоп і нігтів, яку виконує подолог. Її обирають при мозолях, тріщинах, потовщених чи врослих нігтях, грибкових змінах, а також для догляду за стопами при цукровому діабеті. Якщо проблема потребує діагностики або лікування, до неї залучають лікаря.", "ru": "Медицинский педикюр в GENEVITY — аппаратная подологическая обработка стоп и ногтей, которую выполняет подолог. Ее выбирают при мозолях, трещинах, утолщенных или вросших ногтях, грибковых изменениях, а также для ухода за стопами при сахарном диабете. Если проблема требует диагностики или лечения, к ней привлекают врача.", "en": "Medical pedicure at GENEVITY is device-based treatment of the feet and nails carried out by a podiatrist. People choose it for corns, cracked heels, thickened or ingrown nails, fungal changes and foot care in diabetes. If the problem needs diagnosis or medical treatment, a doctor is involved."},
+ "sections": [
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Подологічна обробка стоп: що це таке", "ru": "Подологическая обработка стоп: что это такое", "en": "What podiatric foot care involves"},
+    "body": {"uk": "Медичний педикюр — це догляд за стопами, у якому головне не колір лаку, а стан шкіри та нігтів. Подолог оглядає стопи, шукає причину дискомфорту й апаратом з різними насадками знімає рівно стільки ороговілого шару, скільки потрібно.\n\nМозоль чи натоптиш — реакція шкіри на тиск і тертя. Якщо просто зрізати ороговіння, а взуття чи навантаження лишити тими самими, воно повернеться. Тому подолог дивиться не тільки на саму ділянку, а й на форму стопи, спосіб підрізання нігтів і сліди стирання на взутті.\n\nОбробка апаратом дає змогу працювати поступово, шар за шаром, без леза. Це важливо для тонкої або пошкодженої шкіри, потовщених нігтів і стоп зі зниженою чутливістю. Зазвичай тривалого розпарювання не потрібно: на сухій шкірі межа між ороговінням і здоровою тканиною видніша.\n\nПодологічна обробка полегшує симптоми й допомагає запобігати ускладненням. Вона **не замінює лікування** грибкової інфекції, діабету, судинних хвороб чи деформації стопи — цим займаються лікарі відповідного профілю.", "ru": "Медицинский педикюр — это уход за стопами, в котором главное не цвет лака, а состояние кожи и ногтей. Подолог осматривает стопы, ищет причину дискомфорта и аппаратом с разными насадками снимает ровно столько ороговевшего слоя, сколько нужно.\n\nМозоль или натоптыш — реакция кожи на давление и трение. Если просто срезать ороговение, а обувь или нагрузку оставить прежними, оно вернется. Поэтому подолог смотрит не только на сам участок, но и на форму стопы, способ подрезания ногтей и следы стирания на обуви.\n\nОбработка аппаратом позволяет работать постепенно, слой за слоем, без лезвия. Это важно для тонкой или поврежденной кожи, утолщенных ногтей и стоп со сниженной чувствительностью. Обычно длительное распаривание не требуется: на сухой коже граница между ороговением и здоровой тканью виднее.\n\nПодологическая обработка облегчает симптомы и помогает предотвращать осложнения. Она **не заменяет лечение** грибковой инфекции, диабета, сосудистых болезней или деформации стопы — этим занимаются врачи соответствующего профиля.", "en": "A medical pedicure is foot care in which the condition of the skin and nails matters, not the polish. The podiatrist examines your feet, looks for the source of discomfort and uses a device with different attachments to remove only as much hardened skin as necessary.\n\nA corn or callus is the skin's response to pressure and friction. If you simply cut it away while the shoes or the load stay the same, it returns. So the podiatrist looks beyond the spot itself, at the shape of your foot, how you trim your nails and where your shoes wear down.\n\nWorking with a device means going gradually, layer by layer, without a blade. This matters for thin or damaged skin, thickened nails and feet with reduced sensation. Long soaking is not usually needed, since the edge between hard skin and healthy tissue is easier to see when dry.\n\nPodiatric care relieves symptoms and helps prevent complications. It **does not replace treatment** for fungal infection, diabetes, vascular disease or foot deformity, which belongs with the relevant doctors."},
+    "calloutBody": {"uk": "Перед візитом не зрізайте мозолі й не підпилюйте уражені нігті: подологу потрібно побачити їх у звичному стані. Лак і гель-покриття краще зняти, бо під ними не видно змін нігтя.", "ru": "Перед визитом не срезайте мозоли и не подпиливайте пораженные ногти: подологу нужно увидеть их в обычном состоянии. Лак и гель-покрытие лучше снять, так как под ними не видно изменений ногтя.", "en": "Before your visit, do not cut calluses or file affected nails: the podiatrist needs to see them as they are. Remove polish and gel if you can, because they hide changes in the nail."}
+   }
+  },
+  {
+   "type": "indicationsContraindications",
+   "data": {
+    "indicationsHeading": {"uk": "Коли звернутися до подолога", "ru": "Когда обратиться к подологу", "en": "When to see a podiatrist"},
+    "indications": [
+     {"uk": "натоптиші, сухі мозолі, зокрема зі стрижнем;", "ru": "натоптыши, сухие мозоли, в том числе со стержнем;", "en": "calluses and corns, including those with a hard core;"},
+     {"uk": "гіперкератоз і тріщини на п'ятах;", "ru": "гиперкератоз и трещины на пятках;", "en": "hyperkeratosis and cracked heels;"},
+     {"uk": "врослий ніготь на ранній стадії або схильність до вростання;", "ru": "вросший ноготь на ранней стадии или склонность к врастанию;", "en": "an early ingrown nail, or a tendency to them;"},
+     {"uk": "потовщені, деформовані нігті, які важко підстригти;", "ru": "утолщенные, деформированные ногти, которые трудно подстричь;", "en": "thick or misshapen nails that are hard to cut;"},
+     {"uk": "грибкові зміни нігтів — як доповнення до призначень лікаря;", "ru": "грибковые изменения ногтей — как дополнение к назначениям врача;", "en": "fungal nail changes, alongside treatment prescribed by a doctor;"},
+     {"uk": "профілактичний догляд за стопами при цукровому діабеті;", "ru": "профилактический уход за стопами при сахарном диабете;", "en": "preventive foot care in diabetes;"},
+     {"uk": "труднощі із самостійним доглядом через вік, вагітність або обмежену рухливість.", "ru": "трудности с самостоятельным уходом из-за возраста, беременности или ограниченной подвижности.", "en": "difficulty caring for your own feet because of age, pregnancy or limited mobility."}
+    ],
+    "contraindicationsHeading": {"uk": "Коли спочатку потрібен лікар", "ru": "Когда сначала нужен врач", "en": "When you need a doctor first"},
+    "contraindications": [
+     {"uk": "гнійне запалення, наростаючий набряк або почервоніння, що поширюється;", "ru": "гнойное воспаление, нарастающий отек или распространяющееся покраснение;", "en": "pus, increasing swelling or spreading redness;"},
+     {"uk": "виразка, відкрита рана, почорніння тканин;", "ru": "язва, открытая рана, почернение тканей;", "en": "an ulcer, open wound or blackened tissue;"},
+     {"uk": "свіжа травма, підозра на перелом;", "ru": "свежая травма, подозрение на перелом;", "en": "a recent injury or suspected fracture;"},
+     {"uk": "тяжке порушення кровообігу в ногах;", "ru": "тяжелое нарушение кровообращения в ногах;", "en": "severely impaired circulation in the legs;"},
+     {"uk": "темна смуга або пляма під нігтем без зрозумілої причини — потрібен дерматолог;", "ru": "темная полоса или пятно под ногтем без понятной причины — нужен дерматолог;", "en": "an unexplained dark streak or patch under a nail, which needs a dermatologist;"},
+     {"uk": "висока температура або гостре інфекційне захворювання;", "ru": "высокая температура или острое инфекционное заболевание;", "en": "high temperature or acute infectious illness;"},
+     {"uk": "загострення псоріазу, екземи чи іншого дерматозу на стопах.", "ru": "обострение псориаза, экземы или другого дерматоза на стопах.", "en": "a flare of psoriasis, eczema or another skin condition on the feet."}
+    ]
+   }
+  },
+  {
+   "type": "steps",
+   "data": {
+    "heading": {"uk": "Як проходить медичний педикюр", "ru": "Как проходит медицинский педикюр", "en": "What happens during a medical pedicure"},
+    "steps": [
+     {
+      "title": {"uk": "Розпитування та огляд", "ru": "Опрос и осмотр", "en": "Questions and examination"},
+      "description": {"uk": "Подолог запитує про скарги, діабет, проблеми із судинами, алергію та ліки, що розріджують кров. Потім оглядає шкіру, нігті та міжпальцеві проміжки.", "ru": "Подолог спрашивает о жалобах, диабете, проблемах с сосудами, аллергии и лекарствах, разжижающих кровь. Затем осматривает кожу, ногти и межпальцевые промежутки.", "en": "The podiatrist asks about symptoms, diabetes, circulation problems, allergies and blood-thinning medicines, then checks the skin, nails and spaces between the toes."}
+     },
+     {
+      "title": {"uk": "Антисептична обробка", "ru": "Антисептическая обработка", "en": "Antiseptic preparation"},
+      "description": {"uk": "Шкіру очищують антисептиком. За потреби на щільні ділянки наносять засіб, який розм'якшує ороговіння.", "ru": "Кожу очищают антисептиком. При необходимости на плотные участки наносят средство, размягчающее ороговение.", "en": "The skin is cleaned with antiseptic. If needed, a softening product is applied to dense areas."}
+     },
+     {
+      "title": {"uk": "Робота з нігтями", "ru": "Работа с ногтями", "en": "Nail care"},
+      "description": {"uk": "Нігті вкорочують, зменшують їхню товщину, очищують бічні валики. Край формують так, щоб він не впивався у шкіру.", "ru": "Ногти укорачивают, уменьшают их толщину, очищают боковые валики. Край формируют так, чтобы он не впивался в кожу.", "en": "Nails are shortened and thinned, and the side folds cleaned. The edge is shaped so that it does not dig into the skin."}
+     },
+     {
+      "title": {"uk": "Обробка стоп", "ru": "Обработка стоп", "en": "Skin care"},
+      "description": {"uk": "Насадками різної зернистості знімають натоптиші, обробляють мозолі та краї тріщин. Здоровий захисний шар шкіри зберігають.", "ru": "Насадками разной зернистости снимают натоптыши, обрабатывают мозоли и края трещин. Здоровый защитный слой кожи сохраняют.", "en": "Attachments of different grades reduce calluses and treat corns and the edges of cracks. The healthy protective layer is left in place."}
+     },
+     {
+      "title": {"uk": "Догляд і рекомендації", "ru": "Уход и рекомендации", "en": "Finishing and advice"},
+      "description": {"uk": "Наносять засіб відповідно до стану шкіри. Подолог пояснює, як доглядати за стопами вдома, що змінити у взутті та чи потрібна консультація лікаря.", "ru": "Наносят средство в соответствии с состоянием кожи. Подолог объясняет, как ухаживать за стопами дома, что изменить в обуви и нужна ли консультация врача.", "en": "A product suited to your skin is applied. The podiatrist explains home care, what to change in your footwear and whether you should see a doctor."}
+     }
+    ]
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Врослий ніготь, грибок, гіперкератоз: що може подолог", "ru": "Вросший ноготь, грибок, гиперкератоз: что может подолог", "en": "Ingrown nails, fungus and hard skin: what a podiatrist can do"},
+    "body": {"uk": "**Врослий ніготь.** На ранній стадії, коли є біль від тиску, але немає гною, подолог обробляє край нігтя й зменшує тиск на валик. Також покаже, як підстригати ніготь: прямо, не вирізаючи кутів. Якщо запалення виражене або вростання постійно повертається, може знадобитися хірург.\n\n**Грибкові зміни.** Потовщений жовтий ніготь не завжди означає грибок: схожий вигляд дають травма та псоріаз. Тому перед лікуванням діагноз бажано підтвердити лабораторно, а препарати призначає лікар. Подолог зменшує товщину ураженої пластини, щоб ніготь не тиснув, а місцевим засобам було легше діяти. Ніготь великого пальця оновлюється приблизно за 12–18 місяців, тож швидких змін чекати не варто.\n\n**Гіперкератоз і тріщини.** Після обробки ходити зазвичай стає легше відразу. Щоб ефект тримався, потрібні щоденний крем, зокрема із сечовиною, і взуття без зайвого тиску.\n\n**Мозоль чи бородавка.** Їх легко сплутати. Бородавку спричиняє вірус, вона часто болить при стисканні з боків і має темні цятки. У разі сумніву потрібен огляд дерматолога.", "ru": "**Вросший ноготь.** На ранней стадии, когда есть боль от давления, но нет гноя, подолог обрабатывает край ногтя и уменьшает давление на валик. Также покажет, как подстригать ноготь: прямо, не вырезая углы. Если воспаление выражено или врастание постоянно возвращается, может понадобиться хирург.\n\n**Грибковые изменения.** Утолщенный желтый ноготь не всегда означает грибок: похожий вид дают травма и псориаз. Поэтому перед лечением диагноз желательно подтвердить лабораторно, а препараты назначает врач. Подолог уменьшает толщину пораженной пластины, чтобы ноготь не давил, а местным средствам было легче действовать. Ноготь большого пальца обновляется примерно за 12–18 месяцев, поэтому быстрых изменений ждать не стоит.\n\n**Гиперкератоз и трещины.** После обработки ходить обычно становится легче сразу. Чтобы эффект держался, нужны ежедневный крем, в том числе с мочевиной, и обувь без лишнего давления.\n\n**Мозоль или бородавка.** Их легко спутать. Бородавку вызывает вирус, она часто болит при сжатии с боков и имеет темные точки. При сомнении нужен осмотр дерматолога.", "en": "**Ingrown nails.** At an early stage, when it hurts under pressure but there is no pus, the podiatrist treats the nail edge and relieves the pressure on the fold. You will also be shown how to trim the nail: straight across, without cutting into the corners. If inflammation is marked or the nail keeps growing in, a surgeon may be needed.\n\n**Fungal changes.** A thick yellow nail is not always fungal; injury and psoriasis can look similar. Ideally the diagnosis is confirmed by a laboratory test before treatment, and a doctor prescribes the medicine. The podiatrist thins the affected nail so that it stops pressing and topical products can work more easily. A big toenail takes roughly 12–18 months to grow out, so do not expect quick changes.\n\n**Hyperkeratosis and cracks.** Walking usually feels easier straight away. To keep it that way you need daily cream, for example with urea, and shoes that do not press.\n\n**Corn or wart?** They are easily confused. A wart is caused by a virus, often hurts when squeezed from the sides and contains dark dots. If in doubt, see a dermatologist."}
+   }
+  },
+  {
+   "type": "richText",
+   "data": {
+    "heading": {"uk": "Догляд за стопами при цукровому діабеті", "ru": "Уход за стопами при сахарном диабете", "en": "Foot care in diabetes"},
+    "body": {"uk": "Діабет може знижувати чутливість стоп і погіршувати кровообіг. Людина не помічає натертості чи дрібного порізу, а рана загоюється повільно. Тому навіть звичайний натоптиш вартий уваги: під ним інколи формується виразка.\n\nПодологічна обробка допомагає вчасно прибрати ділянки тиску, акуратно вкоротити нігті та помітити зміни. Перед візитом обов'язково скажіть про діабет, попередні виразки й оніміння.\n\n**Щодня вдома:**\n\n- оглядайте стопи, зокрема підошви та проміжки між пальцями;\n- мийте їх теплою, не гарячою водою й ретельно витирайте;\n- наносьте крем, але не між пальцями;\n- перевіряйте взуття зсередини, не ходіть босоніж;\n- не зрізайте мозолі й не користуйтеся кислотними пластирами.\n\nРана, пухир, почервоніння, зміна кольору або температури стопи при діабеті — привід звернутися до лікаря **того самого дня**, навіть якщо не болить. Педикюр не замінює регулярного огляду стоп лікарем і контролю рівня глюкози.", "ru": "Диабет может снижать чувствительность стоп и ухудшать кровообращение. Человек не замечает потертости или мелкого пореза, а рана заживает медленно. Поэтому даже обычный натоптыш заслуживает внимания: под ним иногда формируется язва.\n\nПодологическая обработка помогает вовремя убрать участки давления, аккуратно укоротить ногти и заметить изменения. Перед визитом обязательно скажите о диабете, прежних язвах и онемении.\n\n**Ежедневно дома:**\n\n- осматривайте стопы, в том числе подошвы и промежутки между пальцами;\n- мойте их теплой, не горячей водой и тщательно вытирайте;\n- наносите крем, но не между пальцами;\n- проверяйте обувь изнутри, не ходите босиком;\n- не срезайте мозоли и не пользуйтесь кислотными пластырями.\n\nРана, волдырь, покраснение, изменение цвета или температуры стопы при диабете — повод обратиться к врачу **в тот же день**, даже если не болит. Педикюр не заменяет регулярный осмотр стоп врачом и контроль уровня глюкозы.", "en": "Diabetes can dull sensation in the feet and impair circulation. A blister or small cut goes unnoticed, and wounds heal slowly. Even an ordinary callus deserves attention, because an ulcer can sometimes form beneath it.\n\nPodiatric care helps to remove pressure points in good time, shorten nails carefully and spot changes. Before your visit, be sure to mention your diabetes, any previous ulcers and any numbness.\n\n**Every day at home:**\n\n- check your feet, including the soles and between the toes;\n- wash them in warm, not hot, water and dry them thoroughly;\n- apply cream, but not between the toes;\n- feel inside your shoes before putting them on, and do not walk barefoot;\n- do not cut calluses or use acid corn plasters.\n\nIf you have diabetes, a wound, blister, redness or change in the colour or temperature of a foot means seeing a doctor **the same day**, even if it does not hurt. A pedicure does not replace regular medical foot checks or blood glucose control."}
+   }
+  },
+  {
+   "type": "alternatives",
+   "data": {
+    "heading": {"uk": "Медичний педикюр чи звичайний: у чому різниця", "ru": "Медицинский педикюр или обычный: в чем разница", "en": "Medical or regular pedicure: the difference"},
+    "intro": {"uk": "Якщо стопи здорові, косметичного догляду може бути достатньо. Подолог потрібен там, де є біль, зміни нігтів або ризик ускладнень.", "ru": "Если стопы здоровы, косметического ухода может быть достаточно. Подолог нужен там, где есть боль, изменения ногтей или риск осложнений.", "en": "If your feet are healthy, a cosmetic pedicure may be all you need. A podiatrist is for pain, nail changes or a risk of complications."},
+    "uniqueHeading": {"uk": "Особливості подологічної обробки", "ru": "Особенности подологической обработки", "en": "What sets podiatric care apart"},
+    "unique": [
+     {"uk": "Огляд стоп перед початком роботи", "ru": "Осмотр стоп перед началом работы", "en": "Your feet are examined before work begins"},
+     {"uk": "Поступова апаратна обробка без леза", "ru": "Постепенная аппаратная обработка без лезвия", "en": "Gradual device-based treatment without a blade"},
+     {"uk": "Увага до причини: тиску, взуття, форми нігтя", "ru": "Внимание к причине: давлению, обуви, форме ногтя", "en": "Attention to causes: pressure, footwear, nail shape"},
+     {"uk": "Скерування до лікаря, якщо виявлено тривожні ознаки", "ru": "Направление к врачу, если выявлены тревожные признаки", "en": "Referral to a doctor if warning signs are found"}
+    ],
+    "comparisonHeading": {"uk": "Порівняння з іншими варіантами", "ru": "Сравнение с другими вариантами", "en": "Compared with other options"},
+    "alternatives": [
+     {
+      "name": {"uk": "Косметичний педикюр", "ru": "Косметический педикюр", "en": "Cosmetic pedicure"},
+      "theirs": {"uk": "Доглядає за зовнішнім виглядом здорових нігтів і шкіри, часто включає покриття.", "ru": "Ухаживает за внешним видом здоровых ногтей и кожи, часто включает покрытие.", "en": "Looks after the appearance of healthy nails and skin, often with polish."},
+      "ours": {"uk": "Медичний педикюр зосереджений на проблемних нігтях, ороговінні та профілактиці ускладнень.", "ru": "Медицинский педикюр сосредоточен на проблемных ногтях, ороговении и профилактике осложнений.", "en": "A medical pedicure focuses on problem nails, hard skin and preventing complications."}
+     },
+     {
+      "name": {"uk": "Догляд удома", "ru": "Уход дома", "en": "Care at home"},
+      "theirs": {"uk": "Крем, пемза й правильне підстригання потрібні всім. Леза та кислотні засоби легко травмують шкіру.", "ru": "Крем, пемза и правильное подстригание нужны всем. Лезвия и кислотные средства легко травмируют кожу.", "en": "Cream, a pumice stone and correct trimming are useful for everyone. Blades and acid products easily damage the skin."},
+      "ours": {"uk": "Подолог працює з тим, що вдома складно або небезпечно: стрижневими мозолями, товстими чи врослими нігтями.", "ru": "Подолог работает с тем, что дома сложно или опасно: стержневыми мозолями, толстыми или вросшими ногтями.", "en": "The podiatrist handles what is difficult or risky at home: hard-core corns and thick or ingrown nails."}
+     },
+     {
+      "name": {"uk": "Лікування у лікаря", "ru": "Лечение у врача", "en": "Treatment by a doctor"},
+      "theirs": {"uk": "Дерматолог підтверджує грибок і призначає препарати, хірург лікує гнійні ускладнення, ендокринолог веде діабет.", "ru": "Дерматолог подтверждает грибок и назначает препараты, хирург лечит гнойные осложнения, эндокринолог ведет диабет.", "en": "A dermatologist confirms fungal infection and prescribes medicine, a surgeon treats infected complications and an endocrinologist manages diabetes."},
+      "ours": {"uk": "Подологічний догляд доповнює це лікування, але не ставить діагноз замість лікаря.", "ru": "Подологический уход дополняет это лечение, но не ставит диагноз вместо врача.", "en": "Podiatric care supports this treatment but does not take the place of a medical diagnosis."}
+     }
+    ],
+    "conclusion": {"uk": "Орієнтуйтеся на стан стоп. Для здорових нігтів вистачить звичайного догляду, а біль, потовщення, вростання чи діабет — підстава записатися до подолога.", "ru": "Ориентируйтесь на состояние стоп. Для здоровых ногтей хватит обычного ухода, а боль, утолщение, врастание или диабет — основание записаться к подологу.", "en": "Let the condition of your feet decide. Healthy nails need only regular care; pain, thickening, ingrowing or diabetes are good reasons to book a podiatrist."}
+   }
+  },
+  {
+   "type": "bullets",
+   "data": {
+    "heading": {"uk": "Догляд після медичного педикюру", "ru": "Уход после медицинского педикюра", "en": "Aftercare following a medical pedicure"},
+    "items": [
+     {"uk": "щодня зволожувати стопи; при сухості часто радять крем із сечовиною;", "ru": "ежедневно увлажнять стопы; при сухости часто советуют крем с мочевиной;", "en": "moisturise your feet daily; urea cream is often advised for dry skin;"},
+     {"uk": "добре висушувати шкіру між пальцями;", "ru": "хорошо высушивать кожу между пальцами;", "en": "dry thoroughly between the toes;"},
+     {"uk": "підстригати нігті прямо й не надто коротко;", "ru": "подстригать ногти прямо и не слишком коротко;", "en": "cut nails straight across and not too short;"},
+     {"uk": "обирати взуття з достатнім місцем для пальців, чергувати пари й міняти шкарпетки щодня;", "ru": "выбирать обувь с достаточным местом для пальцев, чередовать пары и менять носки ежедневно;", "en": "choose shoes with room for the toes, alternate pairs and change socks every day;"},
+     {"uk": "у басейні та роздягальні користуватися власними капцями;", "ru": "в бассейне и раздевалке пользоваться собственными тапочками;", "en": "wear your own flip-flops at the pool and in changing rooms;"},
+     {"uk": "при грибкових змінах завершити курс, який призначив лікар, та обробити взуття;", "ru": "при грибковых изменениях завершить курс, назначенный врачом, и обработать обувь;", "en": "for fungal changes, finish the prescribed course and disinfect your shoes;"},
+     {"uk": "звернутися по допомогу, якщо після процедури з'явилися наростаючий біль, почервоніння або виділення.", "ru": "обратиться за помощью, если после процедуры появились нарастающая боль, покраснение или выделения.", "en": "seek help if increasing pain, redness or discharge develops afterwards."}
+    ]
+   }
+  },
+  {
+   "type": "callout",
+   "data": {
+    "tone": "info",
+    "body": {"uk": "Записуючись на медичний педикюр, повідомте про діабет, порушення кровообігу, прийом препаратів, що розріджують кров, та алергію. Візьміть взуття, у якому ходите найчастіше: сліди стирання підкажуть подологу, де виникає тиск.", "ru": "Записываясь на медицинский педикюр, сообщите о диабете, нарушениях кровообращения, приеме препаратов, разжижающих кровь, и аллергии. Возьмите обувь, в которой ходите чаще всего: следы стирания подскажут подологу, где возникает давление.", "en": "When booking a medical pedicure, mention diabetes, circulation problems, blood-thinning medicines and allergies. Bring the shoes you wear most: the wear pattern shows the podiatrist where the pressure falls."}
+   }
+  }
+ ],
+ "faq": [
+  {
+   "question": {"uk": "Скільки коштує медичний педикюр у Дніпрі?", "ru": "Сколько стоит медицинский педикюр в Днепре?", "en": "How much does a medical pedicure cost in Dnipro?"},
+   "answer": {"uk": "Вартість залежить від стану стоп і нігтів та обсягу роботи: догляд за здоровими нігтями й обробка потовщених або врослих потребують різного часу. Актуальні ціни є на сторінці «Ціни».", "ru": "Стоимость зависит от состояния стоп и ногтей и объема работы: уход за здоровыми ногтями и обработка утолщенных или вросших требуют разного времени. Актуальные цены есть на странице «Цены».", "en": "The cost depends on the condition of your feet and nails and the amount of work, as thickened or ingrown nails take more time than healthy ones. Current prices are on the Prices page."}
+  },
+  {
+   "question": {"uk": "Чи боляче робити медичний педикюр?", "ru": "Больно ли делать медицинский педикюр?", "en": "Does a medical pedicure hurt?"},
+   "answer": {"uk": "Обробка ороговілої шкіри зазвичай безболісна: відчуваються вібрація та легке тепло. Врослий ніготь або глибока тріщина можуть бути чутливими. Скажіть про дискомфорт, щоб подолог змінив насадку чи темп.", "ru": "Обработка ороговевшей кожи обычно безболезненна: ощущаются вибрация и легкое тепло. Вросший ноготь или глубокая трещина могут быть чувствительными. Скажите о дискомфорте, чтобы подолог изменил насадку или темп.", "en": "Treating hard skin is usually painless; you feel vibration and slight warmth. An ingrown nail or deep crack can be tender. Mention any discomfort so the podiatrist can change the attachment or pace."}
+  },
+  {
+   "question": {"uk": "Як часто потрібно робити медичний педикюр?", "ru": "Как часто нужно делать медицинский педикюр?", "en": "How often should I have one?"},
+   "answer": {"uk": "Орієнтовно раз на 4–8 тижнів, але це залежить від швидкості росту нігтів, ороговіння та супутніх захворювань. При врослому нігті чи діабеті графік узгоджують індивідуально.", "ru": "Ориентировочно раз в 4–8 недель, но это зависит от скорости роста ногтей, ороговения и сопутствующих заболеваний. При вросшем ногте или диабете график согласуют индивидуально.", "en": "Roughly every 4–8 weeks, depending on how fast your nails and hard skin grow and on any health conditions. With an ingrown nail or diabetes, the schedule is agreed individually."}
+  },
+  {
+   "question": {"uk": "Чи вилікує медичний педикюр грибок нігтів?", "ru": "Вылечит ли медицинский педикюр грибок ногтей?", "en": "Will it cure a fungal nail infection?"},
+   "answer": {"uk": "Сам по собі — ні. Обробка зменшує товщину нігтя й полегшує догляд, але для лікування потрібні протигрибкові препарати, які призначає лікар після підтвердження діагнозу.", "ru": "Сам по себе — нет. Обработка уменьшает толщину ногтя и облегчает уход, но для лечения нужны противогрибковые препараты, которые назначает врач после подтверждения диагноза.", "en": "Not on its own. It thins the nail and makes care easier, but treatment requires antifungal medicine prescribed by a doctor once the diagnosis is confirmed."}
+  },
+  {
+   "question": {"uk": "Чи можна робити педикюр при цукровому діабеті?", "ru": "Можно ли делать педикюр при сахарном диабете?", "en": "Can I have a pedicure if I have diabetes?"},
+   "answer": {"uk": "Так, дбайлива апаратна обробка доречна, якщо немає виразки, рани або гострого запалення. Обов'язково повідомте подологу про діагноз. За наявності рани спершу потрібен лікар.", "ru": "Да, бережная аппаратная обработка уместна, если нет язвы, раны или острого воспаления. Обязательно сообщите подологу о диагнозе. При наличии раны сначала нужен врач.", "en": "Yes, careful device-based treatment is appropriate if there is no ulcer, wound or acute inflammation. Always tell the podiatrist about your diagnosis. If you have a wound, see a doctor first."}
+  },
+  {
+   "question": {"uk": "Чи може подолог допомогти з врослим нігтем?", "ru": "Может ли подолог помочь с вросшим ногтем?", "en": "Can a podiatrist help with an ingrown nail?"},
+   "answer": {"uk": "На ранній стадії часто так: подолог обробляє край і зменшує тиск на шкіру. Якщо є гній, сильний набряк або вростання повторюється, потрібна консультація хірурга.", "ru": "На ранней стадии часто да: подолог обрабатывает край и уменьшает давление на кожу. Если есть гной, сильный отек или врастание повторяется, нужна консультация хирурга.", "en": "At an early stage, often yes: the podiatrist treats the edge and relieves the pressure on the skin. If there is pus, marked swelling or the nail keeps growing in, you need to see a surgeon."}
+  },
+  {
+   "question": {"uk": "Чи можна покрити нігті лаком після процедури?", "ru": "Можно ли покрыть ногти лаком после процедуры?", "en": "Can I wear nail polish afterwards?"},
+   "answer": {"uk": "Якщо нігті здорові, зазвичай так. При грибкових змінах, відшаруванні чи запаленні з декоративним покриттям краще зачекати: воно приховує зміни й заважає місцевому лікуванню.", "ru": "Если ногти здоровы, обычно да. При грибковых изменениях, отслоении или воспалении с декоративным покрытием лучше подождать: оно скрывает изменения и мешает местному лечению.", "en": "If your nails are healthy, usually yes. With fungal changes, nail lifting or inflammation it is better to wait, as polish hides changes and interferes with topical treatment."}
+  },
+  {
+   "question": {"uk": "Чи підходить медичний педикюр під час вагітності?", "ru": "Подходит ли медицинский педикюр при беременности?", "en": "Is it suitable during pregnancy?"},
+   "answer": {"uk": "Зазвичай так, особливо коли самостійно доглядати за стопами незручно. Попередьте про термін, щоб підібрати зручне положення та засоби. Раптові сильні набряки спершу обговоріть з акушером-гінекологом.", "ru": "Обычно да, особенно когда самостоятельно ухаживать за стопами неудобно. Предупредите о сроке, чтобы подобрать удобное положение и средства. Внезапные сильные отеки сначала обсудите с акушером-гинекологом.", "en": "Usually yes, especially when reaching your own feet becomes awkward. Tell us how far along you are so that a comfortable position and suitable products can be chosen. Discuss sudden, marked swelling with your obstetrician-gynaecologist first."}
+  }
+ ]
+}

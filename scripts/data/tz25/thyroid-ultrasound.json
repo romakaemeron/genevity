@@ -1,0 +1,495 @@
+{
+  "slug": "thyroid-ultrasound",
+  "related": [
+    "diagnostics/endocrinologist",
+    "diagnostics/ultrasound",
+    "diagnostics/therapist",
+    "longevity/check-up-40"
+  ],
+  "h1": {
+    "uk": "УЗД щитоподібної залози в Дніпрі",
+    "ru": "УЗИ щитовидной железы в Днепре",
+    "en": "Thyroid Ultrasound in Dnipro"
+  },
+  "title": {
+    "uk": "УЗД щитоподібної залози",
+    "ru": "УЗИ щитовидной железы",
+    "en": "Thyroid ultrasound"
+  },
+  "summary": {
+    "uk": "УЗД щитоподібної залози в GENEVITY показує розміри, структуру та кровотік залози, а також вузли й стан лімфатичних вузлів шиї. Дослідження проводять на апараті експертного класу GE LOGIQ E10, спеціальна підготовка не потрібна. Висновок лікаря ви отримуєте в день обстеження.",
+    "ru": "УЗИ щитовидной железы в GENEVITY показывает размеры, структуру и кровоток железы, а также узлы и состояние лимфатических узлов шеи. Исследование проводят на аппарате экспертного класса GE LOGIQ E10, специальная подготовка не нужна. Заключение врача вы получаете в день обследования.",
+    "en": "A thyroid ultrasound at GENEVITY shows the size, structure and blood flow of the gland, along with any nodules and the condition of the lymph nodes in the neck. It is carried out on an expert-class GE LOGIQ E10 system and needs no special preparation. You receive the doctor's report on the day of the exam."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке УЗД щитоподібної залози",
+          "ru": "Что такое УЗИ щитовидной железы",
+          "en": "What a thyroid ultrasound is"
+        },
+        "body": {
+          "uk": "УЗД щитоподібної залози, або УЗД щитовидки, — це огляд залози за допомогою ультразвукових хвиль. Вона лежить на передній поверхні шиї, неглибоко під шкірою, тому датчик високої частоти дає детальне зображення: видно утворення розміром у кілька міліметрів.\n\nЛікар вимірює кожну частку й перешийок, обчислює об'єм залози, оцінює однорідність тканини та її кровопостачання. Якщо є вузли, описує розмір, форму, контури, структуру та наявність кальцинатів. Окремо оглядає лімфатичні вузли шиї.\n\nУ методу є межа, про яку варто знати заздалегідь. **УЗД показує будову залози, а не її роботу.** Залоза може виглядати звичайно, коли рівень гормонів змінений, і навпаки: вузол нерідко не впливає на гормони. Тому результат дослідження зазвичай розглядають разом з аналізом на ТТГ, а за потреби й на вільний Т4 та антитіла.",
+          "ru": "УЗИ щитовидной железы, или УЗИ щитовидки, — это осмотр железы с помощью ультразвуковых волн. Она расположена на передней поверхности шеи, неглубоко под кожей, поэтому датчик высокой частоты дает детальное изображение: видны образования размером в несколько миллиметров.\n\nВрач измеряет каждую долю и перешеек, вычисляет объем железы, оценивает однородность ткани и ее кровоснабжение. Если есть узлы, описывает размер, форму, контуры, структуру и наличие кальцинатов. Отдельно осматривает лимфатические узлы шеи.\n\nУ метода есть граница, о которой стоит знать заранее. **УЗИ показывает строение железы, а не ее работу.** Железа может выглядеть обычно, когда уровень гормонов изменен, и наоборот: узел нередко не влияет на гормоны. Поэтому результат исследования обычно рассматривают вместе с анализом на ТТГ, а при необходимости и на свободный Т4 и антитела.",
+          "en": "A thyroid ultrasound, or thyroid gland scan, uses sound waves to examine the gland. The thyroid sits at the front of the neck, just beneath the skin, so a high-frequency probe can produce a detailed picture and show features only a few millimetres across.\n\nThe doctor measures each lobe and the isthmus, calculates the volume of the gland, and assesses how uniform the tissue is and how blood flows through it. If there are nodules, their size, shape, margins, composition and any calcifications are described. The lymph nodes of the neck are examined as well.\n\nThe method has one limit worth knowing in advance. **Ultrasound shows how the gland is built, not how it works.** A thyroid can look normal when hormone levels are not, and a nodule often has no effect on hormones at all. That is why the scan is usually read alongside a TSH blood test and, where needed, free T4 and antibodies."
+        },
+        "calloutBody": {
+          "uk": "У GENEVITY на УЗД щитоподібної залози можна записатися без направлення. У центрі є власна клінічна лабораторія, тож аналізи на гормони можна здати тут само.",
+          "ru": "В GENEVITY на УЗИ щитовидной железы можно записаться без направления. В центре есть собственная клиническая лаборатория, поэтому анализы на гормоны можно сдать здесь же.",
+          "en": "You can book a thyroid ultrasound at GENEVITY without a referral. The centre has its own clinical laboratory, so hormone tests can be done in the same place."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Коли варто зробити УЗД щитовидки",
+          "ru": "Когда стоит сделать УЗИ щитовидки",
+          "en": "When a thyroid scan is worth having"
+        },
+        "indications": [
+          {
+            "uk": "ущільнення, припухлість або видиме збільшення на передній поверхні шиї;",
+            "ru": "уплотнение, припухлость или видимое увеличение на передней поверхности шеи;",
+            "en": "a lump, swelling or visible enlargement at the front of the neck;"
+          },
+          {
+            "uk": "відчуття стискання чи клубка в горлі, утруднене ковтання, тривала захриплість;",
+            "ru": "ощущение сдавления или кома в горле, затрудненное глотание, длительная охриплость;",
+            "en": "a feeling of pressure or a lump in the throat, difficulty swallowing, or lasting hoarseness;"
+          },
+          {
+            "uk": "відхилення в аналізах на ТТГ, Т4 або антитіла;",
+            "ru": "отклонения в анализах на ТТГ, Т4 или антитела;",
+            "en": "abnormal TSH, T4 or thyroid antibody results;"
+          },
+          {
+            "uk": "контроль уже відомого вузла, зоба чи автоімунного тиреоїдиту;",
+            "ru": "контроль уже известного узла, зоба или аутоиммунного тиреоидита;",
+            "en": "follow-up of a known nodule, goitre or autoimmune thyroiditis;"
+          },
+          {
+            "uk": "рак щитоподібної залози в близьких родичів або опромінення ділянки шиї в минулому;",
+            "ru": "рак щитовидной железы у близких родственников или облучение области шеи в прошлом;",
+            "en": "thyroid cancer in a close relative, or past radiation to the neck;"
+          },
+          {
+            "uk": "спостереження після операції на щитоподібній залозі;",
+            "ru": "наблюдение после операции на щитовидной железе;",
+            "en": "follow-up after thyroid surgery;"
+          },
+          {
+            "uk": "випадкова знахідка в ділянці залози на КТ, МРТ чи УЗД судин шиї.",
+            "ru": "случайная находка в области железы на КТ, МРТ или УЗИ сосудов шеи.",
+            "en": "an incidental finding in the gland on CT, MRI or a neck vessel scan."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Підготовка до дослідження",
+          "ru": "Подготовка к исследованию",
+          "en": "Preparing for the scan"
+        },
+        "contraindications": [
+          {
+            "uk": "спеціальна підготовка не потрібна: можна їсти, пити й приймати звичні ліки;",
+            "ru": "специальная подготовка не нужна: можно есть, пить и принимать привычные лекарства;",
+            "en": "no special preparation is needed: eat, drink and take your usual medicines as normal;"
+          },
+          {
+            "uk": "день менструального циклу для цього дослідження значення не має;",
+            "ru": "день менструального цикла для этого исследования значения не имеет;",
+            "en": "the day of your menstrual cycle does not matter for this scan;"
+          },
+          {
+            "uk": "одягніть речі, що легко відкривають шию, і зніміть ланцюжки та кольє;",
+            "ru": "наденьте вещи, которые легко открывают шею, и снимите цепочки и колье;",
+            "en": "wear something that leaves the neck easy to reach, and take off necklaces;"
+          },
+          {
+            "uk": "візьміть попередні висновки УЗД, результати аналізів і біопсії, якщо вони є;",
+            "ru": "возьмите предыдущие заключения УЗИ, результаты анализов и биопсии, если они есть;",
+            "en": "bring earlier scan reports, blood results and biopsy findings if you have them;"
+          },
+          {
+            "uk": "якщо на шиї є рана, свіжий шов чи запалення шкіри, повідомте про це під час запису.",
+            "ru": "если на шее есть рана, свежий шов или воспаление кожи, сообщите об этом при записи.",
+            "en": "if you have a wound, recent stitches or inflamed skin on the neck, mention it when booking."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить УЗД щитоподібної залози",
+          "ru": "Как проходит УЗИ щитовидной железы",
+          "en": "What happens during a thyroid ultrasound"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Коротка розмова",
+              "ru": "Короткая беседа",
+              "en": "A short conversation"
+            },
+            "description": {
+              "uk": "Лікар запитує про скарги, ліки, аналізи та захворювання щитоподібної залози в родині. Якщо ви вже робили УЗД, переглядає попередні розміри.",
+              "ru": "Врач спрашивает о жалобах, лекарствах, анализах и заболеваниях щитовидной железы в семье. Если вы уже делали УЗИ, просматривает прежние размеры.",
+              "en": "The doctor asks about symptoms, medicines, blood tests and thyroid disease in the family. If you have been scanned before, the earlier measurements are reviewed."
+            }
+          },
+          {
+            "title": {
+              "uk": "Положення лежачи",
+              "ru": "Положение лежа",
+              "en": "Getting into position"
+            },
+            "description": {
+              "uk": "Ви лягаєте на спину та злегка закидаєте голову. Якщо вам важко лежати так через біль у шиї чи запаморочення, скажіть: положення змінять.",
+              "ru": "Вы ложитесь на спину и слегка запрокидываете голову. Если вам трудно так лежать из-за боли в шее или головокружения, скажите: положение изменят.",
+              "en": "You lie on your back with your head tilted slightly backwards. If neck pain or dizziness makes this difficult, say so and the position will be adjusted."
+            }
+          },
+          {
+            "title": {
+              "uk": "Огляд залози та шиї",
+              "ru": "Осмотр железы и шеи",
+              "en": "Scanning the gland and neck"
+            },
+            "description": {
+              "uk": "На шкіру наносять гель, і лікар м'яко веде датчиком по шиї. Він оглядає обидві частки, перешийок і лімфатичні вузли, може попросити вас ковтнути. Зазвичай це займає 10–20 хвилин.",
+              "ru": "На кожу наносят гель, и врач мягко ведет датчиком по шее. Он осматривает обе доли, перешеек и лимфатические узлы, может попросить вас сглотнуть. Обычно это занимает 10–20 минут.",
+              "en": "Gel is applied and the doctor moves the probe gently across the neck, looking at both lobes, the isthmus and the lymph nodes. You may be asked to swallow. This generally takes 10–20 minutes."
+            }
+          },
+          {
+            "title": {
+              "uk": "Оцінка кровотоку",
+              "ru": "Оценка кровотока",
+              "en": "Checking blood flow"
+            },
+            "description": {
+              "uk": "У доплерівському режимі видно, як кров рухається тканиною залози й довкола вузлів. Це додаткова ознака, яку оцінюють разом з іншими.",
+              "ru": "В допплеровском режиме видно, как кровь движется в ткани железы и вокруг узлов. Это дополнительный признак, который оценивают вместе с другими.",
+              "en": "Doppler mode shows how blood moves through the gland and around any nodules. It is a supporting sign, read together with the others."
+            }
+          },
+          {
+            "title": {
+              "uk": "Висновок",
+              "ru": "Заключение",
+              "en": "Your report"
+            },
+            "description": {
+              "uk": "Лікар пояснює, що побачив, і готує висновок у день обстеження. З ним можна звернутися до ендокринолога, який визначить подальші кроки.",
+              "ru": "Врач объясняет, что увидел, и готовит заключение в день обследования. С ним можно обратиться к эндокринологу, который определит дальнейшие шаги.",
+              "en": "The doctor explains the findings and prepares the report the same day. You can take it to an endocrinologist, who will decide on any next steps."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Що показує УЗД щитоподібної залози",
+          "ru": "Что показывает УЗИ щитовидной железы",
+          "en": "What a thyroid ultrasound shows"
+        },
+        "items": [
+          {
+            "uk": "**Розташування, розміри та об'єм.** Орієнтовна верхня межа об'єму для дорослих — близько 18 мл у жінок і 25 мл у чоловіків.",
+            "ru": "**Расположение, размеры и объем.** Ориентировочная верхняя граница объема для взрослых — около 18 мл у женщин и 25 мл у мужчин.",
+            "en": "**Position, size and volume.** The approximate upper limit for adults is about 18 ml in women and 25 ml in men."
+          },
+          {
+            "uk": "**Структура тканини.** Неоднорідність і знижена ехогенність можуть супроводжувати автоімунний тиреоїдит, але діагноз підтверджують аналізами.",
+            "ru": "**Структура ткани.** Неоднородность и сниженная эхогенность могут сопровождать аутоиммунный тиреоидит, но диагноз подтверждают анализами.",
+            "en": "**Tissue structure.** A patchy, darker texture can accompany autoimmune thyroiditis, though the diagnosis is confirmed with blood tests."
+          },
+          {
+            "uk": "**Вузли та кісти.** Лікар описує кількість, розміри, контури, вміст і кальцинати.",
+            "ru": "**Узлы и кисты.** Врач описывает количество, размеры, контуры, содержимое и кальцинаты.",
+            "en": "**Nodules and cysts.** Their number, size, margins, contents and calcifications are recorded."
+          },
+          {
+            "uk": "**Кровотік.** Його посилення буває при запаленні та підвищеній активності залози.",
+            "ru": "**Кровоток.** Его усиление бывает при воспалении и повышенной активности железы.",
+            "en": "**Blood flow.** It may be increased when the gland is inflamed or overactive."
+          },
+          {
+            "uk": "**Лімфатичні вузли шиї.** Важливі їхня форма, структура та розмір.",
+            "ru": "**Лимфатические узлы шеи.** Важны их форма, структура и размер.",
+            "en": "**Lymph nodes in the neck.** Their shape, structure and size all matter."
+          },
+          {
+            "uk": "**Збільшені прищитоподібні залози.** Незмінені зазвичай не видно, а збільшену інколи вдається побачити.",
+            "ru": "**Увеличенные паращитовидные железы.** Неизмененные обычно не видны, а увеличенную иногда удается увидеть.",
+            "en": "**Enlarged parathyroid glands.** Normal ones are usually not visible, but an enlarged gland can sometimes be seen."
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Якщо УЗД виявило вузол: що означає TI-RADS",
+          "ru": "Если УЗИ выявило узел: что означает TI-RADS",
+          "en": "If the scan finds a nodule: what TI-RADS means"
+        },
+        "body": {
+          "uk": "Вузли щитоподібної залози трапляються часто, особливо в жінок і з віком. Більшість із них доброякісні. Сам факт, що вузол знайшли, ще не означає хворобу, яку потрібно лікувати.\n\nЩоб описати вузол однаково для всіх лікарів, використовують шкалу TI-RADS. Вона враховує склад, ехогенність, форму, контури та кальцинати. Що вища категорія, то більше підстав для уваги. **Категорія — це оцінка ймовірності, а не діагноз.**\n\nДалі можливі кілька шляхів:\n- вузол із низьким ризиком не потребує втручання, достатньо контролю через визначений лікарем час;\n- за певного поєднання ознак і розміру лікар рекомендує тонкоголкову аспіраційну біопсію;\n- якщо знижений ТТГ, може знадобитися сцинтиграфія, щоб перевірити активність вузла.\n\nРішення ухвалює ендокринолог з урахуванням аналізів, історії хвороби та ваших побажань.",
+          "ru": "Узлы щитовидной железы встречаются часто, особенно у женщин и с возрастом. Большинство из них доброкачественные. Сам факт, что узел нашли, еще не означает болезнь, которую нужно лечить.\n\nЧтобы описать узел одинаково для всех врачей, используют шкалу TI-RADS. Она учитывает состав, эхогенность, форму, контуры и кальцинаты. Чем выше категория, тем больше оснований для внимания. **Категория — это оценка вероятности, а не диагноз.**\n\nДальше возможны несколько путей:\n- узел с низким риском не требует вмешательства, достаточно контроля через определенное врачом время;\n- при определенном сочетании признаков и размера врач рекомендует тонкоигольную аспирационную биопсию;\n- если снижен ТТГ, может понадобиться сцинтиграфия, чтобы проверить активность узла.\n\nРешение принимает эндокринолог с учетом анализов, истории болезни и ваших пожеланий.",
+          "en": "Thyroid nodules are common, particularly in women and with increasing age, and most are benign. Finding one does not by itself mean there is a disease to treat.\n\nThe TI-RADS scale lets doctors describe a nodule in the same terms. It takes into account composition, brightness on the scan, shape, margins and calcifications. The higher the category, the more attention the nodule deserves. **The category is an estimate of probability, not a diagnosis.**\n\nSeveral routes may follow:\n- a low-risk nodule needs no intervention, only a repeat scan after an interval set by the doctor;\n- a certain combination of features and size may lead the doctor to recommend fine-needle aspiration biopsy;\n- if TSH is low, a radionuclide scan may be needed to check whether the nodule is active.\n\nAn endocrinologist makes the decision in light of your blood tests, medical history and preferences."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "УЗД щитовидки та інші методи обстеження",
+          "ru": "УЗИ щитовидки и другие методы обследования",
+          "en": "Thyroid ultrasound and other tests"
+        },
+        "intro": {
+          "uk": "Кожен метод відповідає на своє запитання. УЗД зазвичай обирають першим, коли потрібно побачити будову залози.",
+          "ru": "Каждый метод отвечает на свой вопрос. УЗИ обычно выбирают первым, когда нужно увидеть строение железы.",
+          "en": "Each test answers a different question. Ultrasound is usually the first choice when the structure of the gland needs to be seen."
+        },
+        "uniqueHeading": {
+          "uk": "Сильні сторони УЗД",
+          "ru": "Сильные стороны УЗИ",
+          "en": "Strengths of ultrasound"
+        },
+        "unique": [
+          {
+            "uk": "Без іонізувального випромінювання, тож дослідження можна повторювати",
+            "ru": "Без ионизирующего излучения, поэтому исследование можно повторять",
+            "en": "No ionising radiation, so the scan can be repeated"
+          },
+          {
+            "uk": "Підходить під час вагітності та годування грудьми",
+            "ru": "Подходит во время беременности и кормления грудью",
+            "en": "Suitable in pregnancy and while breastfeeding"
+          },
+          {
+            "uk": "Дає змогу порівнювати розміри вузла в динаміці",
+            "ru": "Позволяет сравнивать размеры узла в динамике",
+            "en": "Allows a nodule's size to be compared over time"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Порівняння методів",
+          "ru": "Сравнение методов",
+          "en": "How the methods compare"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "Аналізи на гормони",
+              "ru": "Анализы на гормоны",
+              "en": "Hormone blood tests"
+            },
+            "theirs": {
+              "uk": "Показують, чи достатньо гормонів виробляє залоза.",
+              "ru": "Показывают, достаточно ли гормонов вырабатывает железа.",
+              "en": "Show whether the gland is producing the right amount of hormone."
+            },
+            "ours": {
+              "uk": "УЗД показує будову. Методи доповнюють, а не замінюють один одного.",
+              "ru": "УЗИ показывает строение. Методы дополняют, а не заменяют друг друга.",
+              "en": "Ultrasound shows structure. The two complement rather than replace each other."
+            }
+          },
+          {
+            "name": {
+              "uk": "Тонкоголкова біопсія",
+              "ru": "Тонкоигольная биопсия",
+              "en": "Fine-needle biopsy"
+            },
+            "theirs": {
+              "uk": "Дає клітини для цитологічного дослідження та уточнює природу вузла.",
+              "ru": "Дает клетки для цитологического исследования и уточняет природу узла.",
+              "en": "Provides cells for cytology and clarifies the nature of a nodule."
+            },
+            "ours": {
+              "uk": "УЗД допомагає вирішити, чи потрібна біопсія та якого саме вузла.",
+              "ru": "УЗИ помогает решить, нужна ли биопсия и какого именно узла.",
+              "en": "Ultrasound helps decide whether a biopsy is needed, and of which nodule."
+            }
+          },
+          {
+            "name": {
+              "uk": "Сцинтиграфія",
+              "ru": "Сцинтиграфия",
+              "en": "Radionuclide scan"
+            },
+            "theirs": {
+              "uk": "Показує, наскільки активно тканина накопичує радіофармпрепарат.",
+              "ru": "Показывает, насколько активно ткань накапливает радиофармпрепарат.",
+              "en": "Shows how actively the tissue takes up a radioactive tracer."
+            },
+            "ours": {
+              "uk": "УЗД точніше описує розмір і структуру, але активність вузла не визначає.",
+              "ru": "УЗИ точнее описывает размер и структуру, но активность узла не определяет.",
+              "en": "Ultrasound describes size and structure better but cannot measure activity."
+            }
+          },
+          {
+            "name": {
+              "uk": "КТ або МРТ шиї",
+              "ru": "КТ или МРТ шеи",
+              "en": "CT or MRI of the neck"
+            },
+            "theirs": {
+              "uk": "Корисні при великому зобі, що опускається за грудину.",
+              "ru": "Полезны при большом зобе, который опускается за грудину.",
+              "en": "Useful for a large goitre that extends behind the breastbone."
+            },
+            "ours": {
+              "uk": "УЗД докладніше показує саму залозу, але не бачить ділянок за кісткою.",
+              "ru": "УЗИ подробнее показывает саму железу, но не видит участков за костью.",
+              "en": "Ultrasound shows the gland itself in more detail but cannot see behind bone."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "Які дослідження потрібні саме вам, вирішує лікар. Часто достатньо УЗД та аналізу на ТТГ.",
+          "ru": "Какие исследования нужны именно вам, решает врач. Часто достаточно УЗИ и анализа на ТТГ.",
+          "en": "Your doctor will decide which tests you need. Often an ultrasound and a TSH test are enough."
+        }
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Як часто робити УЗД щитоподібної залози",
+          "ru": "Как часто делать УЗИ щитовидной железы",
+          "en": "How often to have a thyroid ultrasound"
+        },
+        "body": {
+          "uk": "Єдиного графіка для всіх немає. Якщо скарг, змін в аналізах і чинників ризику немає, регулярне УЗД щитовидки «про всяк випадок» міжнародні рекомендації не підтримують: воно часто виявляє дрібні вузли, які ніколи б не зашкодили.\n\nПри відомих вузлах інтервал залежить від їхніх ознак. Для одних достатньо контролю раз на один-два роки або рідше, інші перевіряють раніше. Після операції графік складає лікар, який вас спостерігає.\n\nДля порівняння важливі точні розміри, тому зберігайте всі висновки. Невелика різниця в 1–2 мм часто пояснюється похибкою вимірювання, а не ростом вузла.",
+          "ru": "Единого графика для всех нет. Если жалоб, изменений в анализах и факторов риска нет, регулярное УЗИ щитовидки «на всякий случай» международные рекомендации не поддерживают: оно часто выявляет мелкие узлы, которые никогда бы не навредили.\n\nПри известных узлах интервал зависит от их признаков. Для одних достаточно контроля раз в один-два года или реже, другие проверяют раньше. После операции график составляет врач, который вас наблюдает.\n\nДля сравнения важны точные размеры, поэтому храните все заключения. Небольшая разница в 1–2 мм часто объясняется погрешностью измерения, а не ростом узла.",
+          "en": "There is no single schedule for everyone. For people with no symptoms, normal blood tests and no risk factors, international guidance does not support routine 'just in case' thyroid scans, because they often reveal tiny nodules that would never have caused harm.\n\nWith known nodules, the interval depends on their features. Some need checking every one to two years or less often, others sooner. After surgery, the doctor looking after you sets the schedule.\n\nExact measurements matter for comparison, so keep all your reports. A small difference of 1–2 mm is often measurement variation rather than growth."
+        }
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "**Зверніться до лікаря невідкладно**, якщо припухлість на шиї швидко збільшується, стало важко дихати чи ковтати. Захриплість, що триває понад три тижні, також потребує огляду. УЗД у таких випадках є лише частиною обстеження.",
+          "ru": "**Обратитесь к врачу безотлагательно**, если припухлость на шее быстро увеличивается, стало трудно дышать или глотать. Охриплость, которая длится более трех недель, также требует осмотра. УЗИ в таких случаях — лишь часть обследования.",
+          "en": "**Seek medical help promptly** if a swelling in the neck is growing quickly or breathing or swallowing has become difficult. Hoarseness lasting more than three weeks also needs to be examined. In these situations an ultrasound is only part of the assessment."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує УЗД щитоподібної залози в Дніпрі?",
+        "ru": "Сколько стоит УЗИ щитовидной железы в Днепре?",
+        "en": "How much does a thyroid ultrasound cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість залежить від обсягу дослідження та від того, чи поєднуєте ви його з іншими УЗД, аналізами або консультацією ендокринолога. Актуальні ціни опубліковані на сторінці «Ціни».",
+        "ru": "Стоимость зависит от объема исследования и от того, сочетаете ли вы его с другими УЗИ, анализами или консультацией эндокринолога. Актуальные цены опубликованы на странице «Цены».",
+        "en": "The cost depends on the scope of the scan and whether you combine it with other scans, blood tests or an endocrinology consultation. Current prices are listed on the Prices page."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи потрібно готуватися до УЗД щитовидки?",
+        "ru": "Нужно ли готовиться к УЗИ щитовидки?",
+        "en": "Do I need to prepare for a thyroid scan?"
+      },
+      "answer": {
+        "uk": "Ні. Голодувати чи пити воду заздалегідь не потрібно, ліки приймайте як завжди. Якщо того ж дня здаєте кров, уточніть правила підготовки саме до аналізів.",
+        "ru": "Нет. Голодать или пить воду заранее не нужно, лекарства принимайте как обычно. Если в тот же день сдаете кровь, уточните правила подготовки именно к анализам.",
+        "en": "No. There is no need to fast or drink water beforehand, and you can take your medicines as usual. If you are having blood taken the same day, check the instructions for those tests."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи може УЗД визначити рак щитоподібної залози?",
+        "ru": "Может ли УЗИ определить рак щитовидной железы?",
+        "en": "Can an ultrasound detect thyroid cancer?"
+      },
+      "answer": {
+        "uk": "УЗД виявляє ознаки, які підвищують або знижують імовірність злоякісного процесу, але остаточного діагнозу не ставить. Природу підозрілого вузла уточнюють за допомогою біопсії, а в окремих випадках після операції.",
+        "ru": "УЗИ выявляет признаки, которые повышают или снижают вероятность злокачественного процесса, но окончательного диагноза не ставит. Природу подозрительного узла уточняют с помощью биопсии, а в отдельных случаях после операции.",
+        "en": "It can show features that make cancer more or less likely, but it does not give a final diagnosis. A suspicious nodule is clarified by biopsy and, in some cases, only after surgery."
+      }
+    },
+    {
+      "question": {
+        "uk": "Що робити спочатку: УЗД чи аналізи?",
+        "ru": "Что делать сначала: УЗИ или анализы?",
+        "en": "Which comes first, the scan or blood tests?"
+      },
+      "answer": {
+        "uk": "Порядок не впливає на результат. Якщо турбує ущільнення на шиї, логічно почати з УЗД. Якщо є втома, зміни ваги чи серцебиття, часто починають із ТТГ, а потрібність УЗД визначає лікар.",
+        "ru": "Порядок не влияет на результат. Если беспокоит уплотнение на шее, логично начать с УЗИ. Если есть усталость, изменения веса или сердцебиение, часто начинают с ТТГ, а необходимость УЗИ определяет врач.",
+        "en": "The order does not affect the results. With a lump in the neck, it makes sense to start with the scan. With tiredness, weight change or palpitations, TSH often comes first and the doctor decides whether a scan is needed."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна робити УЗД щитоподібної залози під час вагітності?",
+        "ru": "Можно ли делать УЗИ щитовидной железы во время беременности?",
+        "en": "Can I have a thyroid ultrasound while pregnant?"
+      },
+      "answer": {
+        "uk": "Так. Метод не використовує іонізувального випромінювання, тому його застосовують на будь-якому терміні, коли для цього є показання.",
+        "ru": "Да. Метод не использует ионизирующее излучение, поэтому его применяют на любом сроке, когда для этого есть показания.",
+        "en": "Yes. It uses no ionising radiation and can be done at any stage of pregnancy when there is a medical reason for it."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи боляче під час дослідження?",
+        "ru": "Больно ли во время исследования?",
+        "en": "Does the scan hurt?"
+      },
+      "answer": {
+        "uk": "Зазвичай ні. Ви відчуваєте гель і легкий натиск датчика. При запаленні залози дотик може бути чутливим, тож попередьте лікаря.",
+        "ru": "Обычно нет. Вы ощущаете гель и легкое давление датчика. При воспалении железы прикосновение может быть чувствительным, поэтому предупредите врача.",
+        "en": "Usually not. You will feel the gel and light pressure from the probe. If the gland is inflamed the area may be tender, so let the doctor know."
+      }
+    },
+    {
+      "question": {
+        "uk": "Коли буде готовий висновок?",
+        "ru": "Когда будет готово заключение?",
+        "en": "When will the report be ready?"
+      },
+      "answer": {
+        "uk": "Висновок лікаря ви отримуєте в день обстеження. У ньому вказані розміри та об'єм залози, опис структури, вузлів і лімфатичних вузлів шиї.",
+        "ru": "Заключение врача вы получаете в день обследования. В нем указаны размеры и объем железы, описание структуры, узлов и лимфатических узлов шеи.",
+        "en": "You receive the doctor's report on the day of the exam. It covers the size and volume of the gland, its structure, any nodules and the lymph nodes in the neck."
+      }
+    },
+    {
+      "question": {
+        "uk": "До якого лікаря йти з результатом?",
+        "ru": "К какому врачу идти с результатом?",
+        "en": "Which doctor should I see with the result?"
+      },
+      "answer": {
+        "uk": "До ендокринолога. Він зіставить висновок зі скаргами й аналізами та скаже, чи потрібні лікування, біопсія або лише спостереження.",
+        "ru": "К эндокринологу. Он сопоставит заключение с жалобами и анализами и скажет, нужны ли лечение, биопсия или только наблюдение.",
+        "en": "An endocrinologist, who will weigh the report against your symptoms and blood tests and advise whether you need treatment, a biopsy or simply monitoring."
+      }
+    }
+  ]
+}

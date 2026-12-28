@@ -1,0 +1,171 @@
+{
+  "slug": "pressotherapy",
+  "related": [
+    "longevity/lymphatic-drainage-massage",
+    "diagnostics/leg-vessel-doppler",
+    "apparatus-cosmetology/body",
+    "apparatus-cosmetology/exion-body"
+  ],
+  "h1": {"uk": "Пресотерапія в Дніпрі", "ru": "Прессотерапия в Днепре", "en": "Pressotherapy in Dnipro"},
+  "title": {"uk": "Пресотерапія", "ru": "Прессотерапия", "en": "Pressotherapy"},
+  "summary": {"uk": "Пресотерапія в GENEVITY — це апаратний лімфодренаж: манжети з повітряними камерами послідовно стискають і відпускають тканини. Процедуру обирають, щоб зменшити схильність до набряків і відчуття важкості в ногах. Вона не лікує причину набряку й не є методом схуднення, тому перед курсом важливо виключити протипоказання.", "ru": "Прессотерапия в GENEVITY — это аппаратный лимфодренаж: манжеты с воздушными камерами последовательно сжимают и отпускают ткани. Процедуру выбирают, чтобы уменьшить склонность к отекам и ощущение тяжести в ногах. Она не лечит причину отека и не является методом похудения, поэтому перед курсом важно исключить противопоказания.", "en": "Pressotherapy at GENEVITY is device-based lymphatic drainage: cuffs with air chambers compress and release the tissue in sequence. People choose it to ease a tendency to swelling and the feeling of heavy legs. It does not treat the cause of swelling and is not a weight-loss method, so contraindications should be ruled out before a course."},
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке пресотерапія та апаратний лімфодренаж", "ru": "Что такое прессотерапия и аппаратный лимфодренаж", "en": "What pressotherapy and device lymphatic drainage are"},
+        "body": {"uk": "Пресотерапія — це дозоване стискання тіла повітрям. На вибрану зону одягають манжету, розділену на камери. Апарат наповнює їх по черзі, зазвичай від віддалених ділянок до центру тіла, а потім знижує тиск.\n\nТака хвиля підтримує природний рух венозної крові та лімфи. У лімфатичної системи немає власного «насоса» на зразок серця: рідину просувають скорочення судин, дихання та робота м'язів. Коли ви довго сидите чи стоїте, ця підтримка слабшає, і надвечір ноги можуть набрякати.\n\n**Чого чекати від процедури:** відчуття легкості, меншої напруженості та тимчасового зменшення набряку. Обхват ноги може дещо зменшитися завдяки переміщенню рідини, але не через втрату жиру.", "ru": "Прессотерапия — это дозированное сжатие тела воздухом. На выбранную зону надевают манжету, разделенную на камеры. Аппарат наполняет их по очереди, обычно от удаленных участков к центру тела, а затем снижает давление.\n\nТакая волна поддерживает естественное движение венозной крови и лимфы. У лимфатической системы нет собственного «насоса» вроде сердца: жидкость продвигают сокращения сосудов, дыхание и работа мышц. Когда вы долго сидите или стоите, эта поддержка слабеет, и к вечеру ноги могут отекать.\n\n**Чего ждать от процедуры:** ощущения легкости, меньшей напряженности и временного уменьшения отека. Обхват ноги может немного уменьшиться благодаря перемещению жидкости, но не из-за потери жира.", "en": "Pressotherapy is controlled compression of the body with air. A cuff divided into chambers is placed around the chosen area. The device fills the chambers in turn, usually from the furthest point towards the centre of the body, and then releases the pressure.\n\nThis wave supports the natural movement of venous blood and lymph. The lymphatic system has no central pump like the heart: fluid is moved by contractions of the vessels, breathing and muscle activity. When you sit or stand for long periods, that support weakens and your legs may swell by evening.\n\n**What to expect:** a feeling of lightness, less tension and a temporary reduction in swelling. Leg circumference may decrease slightly because fluid has shifted, not because fat has been lost."},
+        "calloutBody": {"uk": "Набряк — це ознака, а не діагноз. Він може бути пов'язаний із тривалим сидінням, венами, серцем, нирками, щитоподібною залозою чи ліками. Якщо набряки з'явилися нещодавно або повторюються без зрозумілої причини, спершу зверніться до лікаря.", "ru": "Отек — это признак, а не диагноз. Он может быть связан с длительным сидением, венами, сердцем, почками, щитовидной железой или лекарствами. Если отеки появились недавно или повторяются без понятной причины, сначала обратитесь к врачу.", "en": "Swelling is a sign, not a diagnosis. It may be linked to prolonged sitting, the veins, heart, kidneys, thyroid or medication. If swelling is new or keeps returning without a clear reason, see a doctor first."}
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли може бути доречною пресотерапія", "ru": "Когда может быть уместна прессотерапия", "en": "When pressotherapy may be appropriate"},
+        "indications": [
+          {"uk": "важкість і втома в ногах після сидячої чи стоячої роботи;", "ru": "тяжесть и усталость в ногах после сидячей или стоячей работы;", "en": "heavy, tired legs after a day of sitting or standing;"},
+          {"uk": "схильність до невеликих набряків надвечір;", "ru": "склонность к небольшим отекам к вечеру;", "en": "a tendency to mild swelling towards evening;"},
+          {"uk": "відчуття набряклості після перельоту чи довгої поїздки, якщо ознак тромбозу немає;", "ru": "ощущение отечности после перелета или долгой поездки, если признаков тромбоза нет;", "en": "puffiness after a flight or long journey, provided there are no signs of thrombosis;"},
+          {"uk": "відновлення після фізичних навантажень;", "ru": "восстановление после физических нагрузок;", "en": "recovery after physical exercise;"},
+          {"uk": "доповнення до догляду за тілом, зокрема за целюліту;", "ru": "дополнение к уходу за телом, в том числе при целлюлите;", "en": "as part of a body care programme, including for cellulite;"},
+          {"uk": "хронічний венозний або лімфатичний набряк — лише за рекомендацією лікаря в межах загального плану.", "ru": "хронический венозный или лимфатический отек — только по рекомендации врача в рамках общего плана.", "en": "chronic venous or lymphatic swelling, only on a doctor's recommendation and within an overall plan."}
+        ],
+        "contraindicationsHeading": {"uk": "Протипоказання до пресотерапії", "ru": "Противопоказания к прессотерапии", "en": "Contraindications to pressotherapy"},
+        "contraindications": [
+          {"uk": "гострий тромбоз глибоких вен, тромбофлебіт, тромбоемболія легеневої артерії або підозра на них;", "ru": "острый тромбоз глубоких вен, тромбофлебит, тромбоэмболия легочной артерии или подозрение на них;", "en": "acute deep vein thrombosis, thrombophlebitis or pulmonary embolism, whether confirmed or suspected;"},
+          {"uk": "декомпенсована серцева недостатність, набряк легень;", "ru": "декомпенсированная сердечная недостаточность, отек легких;", "en": "decompensated heart failure or pulmonary oedema;"},
+          {"uk": "тяжке захворювання артерій кінцівок;", "ru": "тяжелое заболевание артерий конечностей;", "en": "severe arterial disease of the limbs;"},
+          {"uk": "бешиха, інша гостра інфекція, відкриті рани чи дерматит у зоні;", "ru": "рожа, другая острая инфекция, открытые раны или дерматит в зоне;", "en": "erysipelas, another acute infection, open wounds or dermatitis in the area;"},
+          {"uk": "активне онкологічне захворювання без погодження з лікарем;", "ru": "активное онкологическое заболевание без согласования с врачом;", "en": "active cancer without the treating doctor's approval;"},
+          {"uk": "виражена ниркова недостатність або неконтрольована артеріальна гіпертензія;", "ru": "выраженная почечная недостаточность или неконтролируемая артериальная гипертензия;", "en": "severe kidney failure or uncontrolled high blood pressure;"},
+          {"uk": "виражене порушення чутливості, нещодавній перелом чи операція в зоні — до дозволу лікаря;", "ru": "выраженное нарушение чувствительности, недавний перелом или операция в зоне — до разрешения врача;", "en": "marked loss of sensation, or a recent fracture or surgery in the area, until a doctor gives approval;"},
+          {"uk": "вагітність: можливість процедури визначає лікар, а живіт не стискають.", "ru": "беременность: возможность процедуры определяет врач, а живот не сжимают.", "en": "pregnancy: a doctor decides whether treatment is possible, and the abdomen is not compressed."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить сеанс пресотерапії", "ru": "Как проходит сеанс прессотерапии", "en": "How a pressotherapy session is carried out"},
+        "steps": [
+          {
+            "title": {"uk": "Опитування перед сеансом", "ru": "Опрос перед сеансом", "en": "Questions before the session"},
+            "description": {"uk": "Фахівець запитує про вени, серце, тиск, ліки, вагітність і характер набряків. За підозрілих ознак сеанс відкладають і радять обстеження.", "ru": "Специалист спрашивает о венах, сердце, давлении, лекарствах, беременности и характере отеков. При подозрительных признаках сеанс откладывают и советуют обследование.", "en": "The specialist asks about your veins, heart, blood pressure, medicines, pregnancy and the pattern of swelling. If anything raises concern, the session is postponed and tests are advised."}
+          },
+          {
+            "title": {"uk": "Вибір зони та тиску", "ru": "Выбор зоны и давления", "en": "Choosing the area and pressure"},
+            "description": {"uk": "Зону визначають за вашим запитом. Тиск добирають індивідуально: сильніше стискання не означає кращий результат.", "ru": "Зону определяют по вашему запросу. Давление подбирают индивидуально: более сильное сжатие не означает лучший результат.", "en": "The area is chosen according to your needs. Pressure is set individually, because stronger compression does not mean a better result."}
+          },
+          {
+            "title": {"uk": "Одягання манжет", "ru": "Надевание манжет", "en": "Fitting the cuffs"},
+            "description": {"uk": "Ви лягаєте у зручне положення, знімаєте прикраси, а манжети розміщують поверх тонкого одягу або захисного шару без складок.", "ru": "Вы ложитесь в удобное положение, снимаете украшения, а манжеты размещают поверх тонкой одежды или защитного слоя без складок.", "en": "You lie down comfortably and remove any jewellery, and the cuffs are placed over thin clothing or a protective layer without creases."}
+          },
+          {
+            "title": {"uk": "Послідовна компресія", "ru": "Последовательная компрессия", "en": "Sequential compression"},
+            "description": {"uk": "Камери по черзі наповнюються повітрям і розслабляються. Ви відчуваєте ритмічне стискання; болю, оніміння чи поколювання бути не повинно.", "ru": "Камеры по очереди наполняются воздухом и расслабляются. Вы чувствуете ритмичное сжатие; боли, онемения или покалывания быть не должно.", "en": "The chambers fill with air and relax in turn. You feel rhythmic squeezing; there should be no pain, numbness or tingling."}
+          },
+          {
+            "title": {"uk": "Завершення", "ru": "Завершение", "en": "Finishing"},
+            "description": {"uk": "Манжети знімають, оглядають шкіру та дають кілька хвилин, щоб спокійно підвестися. Після цього можна повертатися до звичних справ.", "ru": "Манжеты снимают, осматривают кожу и дают несколько минут, чтобы спокойно подняться. После этого можно возвращаться к обычным делам.", "en": "The cuffs are removed, your skin is checked and you have a few minutes to get up slowly. You can then return to your usual activities."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Скільки процедур потрібно і як довго триває ефект", "ru": "Сколько процедур нужно и как долго длится эффект", "en": "How many sessions are needed and how long the effect lasts"},
+        "body": {"uk": "Легкість у ногах багато хто відчуває вже після першого сеансу. Проте цей ефект часто короткочасний: якщо звичний режим не змінюється, рідина знову накопичується.\n\nПроцедури нерідко проводять курсом, а кількість та інтервали визначають за вашою реакцією. Єдиної схеми для всіх немає. Якщо після кількох візитів набряк не змінюється або посилюється, продовжувати курс без обстеження недоцільно.\n\n**Підтримати результат допомагають прості звички:**\n- перерви на ходьбу кожну годину-дві;\n- рухи стопами під час сидіння;\n- кілька хвилин відпочинку з піднятими ногами;\n- компресійний трикотаж, якщо його призначив лікар.", "ru": "Легкость в ногах многие чувствуют уже после первого сеанса. Однако этот эффект часто кратковременный: если привычный режим не меняется, жидкость снова накапливается.\n\nПроцедуры нередко проводят курсом, а количество и интервалы определяют по вашей реакции. Единой схемы для всех нет. Если после нескольких визитов отек не меняется или усиливается, продолжать курс без обследования нецелесообразно.\n\n**Поддержать результат помогают простые привычки:**\n- перерывы на ходьбу каждые час-два;\n- движения стопами во время сидения;\n- несколько минут отдыха с поднятыми ногами;\n- компрессионный трикотаж, если его назначил врач.", "en": "Many people notice lighter legs after the first session. The effect is often short-lived, however: if daily habits stay the same, fluid builds up again.\n\nSessions are often given as a course, with the number and spacing guided by your response. There is no single schedule for everyone. If swelling does not change or gets worse after a few visits, continuing without investigation makes little sense.\n\n**Simple habits help to maintain the result:**\n- walking breaks every hour or two;\n- moving your feet while sitting;\n- a few minutes' rest with your legs raised;\n- compression hosiery, if a doctor has prescribed it."}
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "Пресотерапія чи ручний лімфодренажний масаж", "ru": "Прессотерапия или ручной лимфодренажный массаж", "en": "Pressotherapy or manual lymphatic drainage massage"},
+        "intro": {"uk": "Апаратний і ручний лімфодренаж мають схожу мету, але різну техніку. Для частини пацієнтів важливішим за обидва методи є компресійний трикотаж або лікування вен.", "ru": "Аппаратный и ручной лимфодренаж имеют похожую цель, но разную технику. Для части пациентов важнее обоих методов компрессионный трикотаж или лечение вен.", "en": "Device-based and manual lymphatic drainage share a similar aim but differ in technique. For some patients, compression hosiery or vein treatment matters more than either."},
+        "uniqueHeading": {"uk": "Особливості пресотерапії", "ru": "Особенности прессотерапии", "en": "What characterises pressotherapy"},
+        "unique": [
+          {"uk": "Рівномірне, ритмічне стискання із заданим тиском", "ru": "Равномерное, ритмичное сжатие с заданным давлением", "en": "Even, rhythmic compression at a set pressure"},
+          {"uk": "Одночасний вплив на всю вибрану зону", "ru": "Одновременное воздействие на всю выбранную зону", "en": "The whole chosen area is treated together"},
+          {"uk": "Без ін'єкцій, розрізів і періоду відновлення", "ru": "Без инъекций, разрезов и периода восстановления", "en": "No injections, incisions or downtime"},
+          {"uk": "Можливість спокійно полежати під час сеансу", "ru": "Возможность спокойно полежать во время сеанса", "en": "You can lie back and rest during the session"}
+        ],
+        "comparisonHeading": {"uk": "Порівняння з іншими методами", "ru": "Сравнение с другими методами", "en": "Compared with other methods"},
+        "alternatives": [
+          {
+            "name": {"uk": "Ручний лімфодренажний масаж", "ru": "Ручной лимфодренажный массаж", "en": "Manual lymphatic drainage massage"},
+            "theirs": {"uk": "Фахівець працює м'якими рухами й змінює техніку відповідно до стану тканин. Можна приділити увагу складним для манжети ділянкам.", "ru": "Специалист работает мягкими движениями и меняет технику в зависимости от состояния тканей. Можно уделить внимание сложным для манжеты участкам.", "en": "The specialist uses gentle strokes and adapts the technique to the tissue. Areas that are awkward for a cuff can be given attention."},
+            "ours": {"uk": "Апарат забезпечує стабільний ритм, але не відчуває тканини так, як руки.", "ru": "Аппарат обеспечивает стабильный ритм, но не чувствует ткани так, как руки.", "en": "The device keeps a steady rhythm but cannot feel the tissue as hands do."}
+          },
+          {
+            "name": {"uk": "Компресійний трикотаж", "ru": "Компрессионный трикотаж", "en": "Compression hosiery"},
+            "theirs": {"uk": "Підтримує вени протягом дня; клас і розмір добирають за рекомендацією лікаря.", "ru": "Поддерживает вены в течение дня; класс и размер подбирают по рекомендации врача.", "en": "Supports the veins throughout the day; the class and size are chosen on medical advice."},
+            "ours": {"uk": "Сеанс дає короткочасний вплив і не замінює щоденної компресії, якщо вона призначена.", "ru": "Сеанс дает кратковременное воздействие и не заменяет ежедневной компрессии, если она назначена.", "en": "A session acts for a short time and does not replace daily compression where it is prescribed."}
+          },
+          {
+            "name": {"uk": "Апаратна корекція контурів тіла", "ru": "Аппаратная коррекция контуров тела", "en": "Device-based body contouring"},
+            "theirs": {"uk": "Спрямована на жирову тканину, м'язи або пружність шкіри.", "ru": "Направлена на жировую ткань, мышцы или упругость кожи.", "en": "Targets fat, muscle or skin firmness."},
+            "ours": {"uk": "Пресотерапія впливає на рух рідини й не зменшує жирових відкладень.", "ru": "Прессотерапия влияет на движение жидкости и не уменьшает жировых отложений.", "en": "Pressotherapy influences fluid movement and does not reduce fat deposits."}
+          }
+        ],
+        "conclusion": {"uk": "Якщо вас турбує важкість у ногах без ознак хвороби, пресотерапія може бути зручним способом полегшити стан. За варикозу, постійних набряків або болю варто почати з консультації лікаря та доплерографії судин ніг.", "ru": "Если вас беспокоит тяжесть в ногах без признаков болезни, прессотерапия может быть удобным способом облегчить состояние. При варикозе, постоянных отеках или боли стоит начать с консультации врача и допплерографии сосудов ног.", "en": "If your legs feel heavy but there are no signs of disease, pressotherapy can be a convenient way to ease the feeling. With varicose veins, constant swelling or pain, start with a doctor's consultation and a leg Doppler ultrasound."}
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Підготовка до пресотерапії та догляд після неї", "ru": "Подготовка к прессотерапии и уход после нее", "en": "Preparing for pressotherapy and aftercare"},
+        "items": [
+          {"uk": "не плануйте сеанс одразу після щільної їжі;", "ru": "не планируйте сеанс сразу после плотной еды;", "en": "do not book a session straight after a heavy meal;"},
+          {"uk": "одягніть зручний тонкий одяг без грубих швів у зоні манжети;", "ru": "наденьте удобную тонкую одежду без грубых швов в зоне манжеты;", "en": "wear comfortable, thin clothing without thick seams under the cuff;"},
+          {"uk": "повідомте про нові симптоми, ліки та результати обстеження вен;", "ru": "сообщите о новых симптомах, лекарствах и результатах обследования вен;", "en": "mention new symptoms, medicines and any vein scan results;"},
+          {"uk": "одразу скажіть фахівцю про біль, оніміння або задишку під час сеансу;", "ru": "сразу скажите специалисту о боли, онемении или одышке во время сеанса;", "en": "tell the specialist at once about pain, numbness or breathlessness during the session;"},
+          {"uk": "після процедури підводьтеся повільно: можливе легке запаморочення;", "ru": "после процедуры поднимайтесь медленно: возможно легкое головокружение;", "en": "get up slowly afterwards, as you may feel slightly dizzy;"},
+          {"uk": "пийте воду за відчуттям спраги, якщо лікар не обмежив рідину;", "ru": "пейте воду по ощущению жажды, если врач не ограничил жидкость;", "en": "drink water when thirsty, unless a doctor has restricted your fluids;"},
+          {"uk": "за можливості прогуляйтеся того самого дня.", "ru": "по возможности прогуляйтесь в тот же день.", "en": "take a walk the same day if you can."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {"uk": "Раптовий набряк однієї ноги, біль у литці, почервоніння або місцеве потепління можуть бути ознаками тромбозу. У такому разі пресотерапію робити не можна: терміново зверніться до лікаря. За раптової задишки, болю в грудях чи кровохаркання телефонуйте 103 або 112.", "ru": "Внезапный отек одной ноги, боль в икре, покраснение или местное потепление могут быть признаками тромбоза. В таком случае прессотерапию делать нельзя: срочно обратитесь к врачу. При внезапной одышке, боли в груди или кровохарканье звоните 103 или 112.", "en": "Sudden swelling of one leg, calf pain, redness or local warmth can be signs of thrombosis. Pressotherapy must not be done in this case: seek medical help urgently. For sudden breathlessness, chest pain or coughing up blood, call 103 or 112."}
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує пресотерапія в Дніпрі?", "ru": "Сколько стоит прессотерапия в Днепре?", "en": "How much does pressotherapy cost in Dnipro?"},
+      "answer": {"uk": "Вартість визначають за зону, тому підсумок залежить від кількості зон і процедур. Актуальні ціни вказані на сторінці «Ціни».", "ru": "Стоимость определяют за зону, поэтому итог зависит от количества зон и процедур. Актуальные цены указаны на странице «Цены».", "en": "The price is per area, so the total depends on how many areas and sessions you have. Current prices are on the Prices page."}
+    },
+    {
+      "question": {"uk": "Чи допомагає пресотерапія від набряків ніг?", "ru": "Помогает ли прессотерапия от отеков ног?", "en": "Does pressotherapy help with swollen legs?"},
+      "answer": {"uk": "Вона може тимчасово зменшити набряк і важкість, пов'язані з тривалим сидінням або стоянням. Якщо причина у венах, серці, нирках чи ліках, потрібне лікування за призначенням лікаря.", "ru": "Она может временно уменьшить отек и тяжесть, связанные с длительным сидением или стоянием. Если причина в венах, сердце, почках или лекарствах, нужно лечение по назначению врача.", "en": "It can temporarily ease swelling and heaviness caused by long periods of sitting or standing. If the cause lies in the veins, heart, kidneys or medication, you need treatment from a doctor."}
+    },
+    {
+      "question": {"uk": "Чи можна схуднути за допомогою пресотерапії?", "ru": "Можно ли похудеть с помощью прессотерапии?", "en": "Can pressotherapy help me lose weight?"},
+      "answer": {"uk": "Ні. Обхвати можуть тимчасово змінитися через переміщення рідини, але кількість жирової тканини залишається тією самою.", "ru": "Нет. Обхваты могут временно измениться из-за перемещения жидкости, но количество жировой ткани остается прежним.", "en": "No. Measurements may change temporarily as fluid shifts, but the amount of fat stays the same."}
+    },
+    {
+      "question": {"uk": "Чи можна робити пресотерапію при варикозі?", "ru": "Можно ли делать прессотерапию при варикозе?", "en": "Can I have pressotherapy with varicose veins?"},
+      "answer": {"uk": "Іноді так, але лише після оцінки вен лікарем. Доплерографія допомагає виключити тромбоз і зрозуміти, чи безпечна компресія у вашому випадку.", "ru": "Иногда да, но только после оценки вен врачом. Допплерография помогает исключить тромбоз и понять, безопасна ли компрессия в вашем случае.", "en": "Sometimes, but only after a doctor has assessed your veins. A Doppler scan helps to rule out thrombosis and show whether compression is safe in your case."}
+    },
+    {
+      "question": {"uk": "Що відчуваєш під час процедури?", "ru": "Что чувствуешь во время процедуры?", "en": "What does a session feel like?"},
+      "answer": {"uk": "Ритмічне стискання, що змінюється розслабленням. Багато хто описує його як приємне; якщо манжета тисне надто сильно, фахівець зменшить тиск.", "ru": "Ритмичное сжатие, которое сменяется расслаблением. Многие описывают его как приятное; если манжета давит слишком сильно, специалист уменьшит давление.", "en": "Rhythmic squeezing followed by release. Many people find it pleasant, and the specialist will lower the pressure if the cuff feels too tight."}
+    },
+    {
+      "question": {"uk": "Як часто можна проходити пресотерапію?", "ru": "Как часто можно проходить прессотерапию?", "en": "How often can I have pressotherapy?"},
+      "answer": {"uk": "Частоту визначають індивідуально з огляду на мету, самопочуття та реакцію на перший сеанс. За хронічного набряку графік має погодити лікар.", "ru": "Частоту определяют индивидуально с учетом цели, самочувствия и реакции на первый сеанс. При хроническом отеке график должен согласовать врач.", "en": "Frequency is set individually, based on your aim, how you feel and your response to the first session. For chronic swelling, a doctor should agree the schedule."}
+    },
+    {
+      "question": {"uk": "Чи лікує пресотерапія лімфедему?", "ru": "Лечит ли прессотерапия лимфедему?", "en": "Does pressotherapy treat lymphoedema?"},
+      "answer": {"uk": "Самостійно — ні. Пневматичну компресію інколи додають до комплексної терапії, яка охоплює компресію, вправи та догляд за шкірою, але рішення ухвалює профільний лікар.", "ru": "Самостоятельно — нет. Пневматическую компрессию иногда добавляют к комплексной терапии, которая включает компрессию, упражнения и уход за кожей, но решение принимает профильный врач.", "en": "Not on its own. Pneumatic compression is sometimes added to combined care that includes compression garments, exercise and skin care, but a specialist doctor makes that decision."}
+    },
+    {
+      "question": {"uk": "Чи можна робити процедуру під час менструації?", "ru": "Можно ли делать процедуру во время менструации?", "en": "Can I have a session during my period?"},
+      "answer": {"uk": "Менструація зазвичай не є протипоказанням для зони ніг. Компресію живота краще відкласти, якщо є біль або рясні виділення.", "ru": "Менструация обычно не является противопоказанием для зоны ног. Компрессию живота лучше отложить, если есть боль или обильные выделения.", "en": "A period is not usually a contraindication for the legs. Abdominal compression is best postponed if you have pain or heavy bleeding."}
+    }
+  ]
+}

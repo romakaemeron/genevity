@@ -1,0 +1,473 @@
+{
+  "slug": "abdominal-ultrasound",
+  "related": [
+    "diagnostics/gastroenterologist",
+    "diagnostics/ultrasound",
+    "diagnostics/kidney-bladder-ultrasound",
+    "longevity/check-up-40"
+  ],
+  "h1": {
+    "uk": "УЗД черевної порожнини в Дніпрі",
+    "ru": "УЗИ брюшной полости в Днепре",
+    "en": "Abdominal Ultrasound in Dnipro"
+  },
+  "title": {
+    "uk": "УЗД черевної порожнини",
+    "ru": "УЗИ брюшной полости",
+    "en": "Abdominal ultrasound"
+  },
+  "summary": {
+    "uk": "УЗД черевної порожнини в GENEVITY — обстеження печінки, жовчного міхура, жовчних проток, підшлункової залози та селезінки на апараті експертного класу GE LOGIQ E10. Дослідження роблять натще після короткої підготовки. Висновок ви отримуєте в день візиту, направлення не потрібне.",
+    "ru": "УЗИ брюшной полости в GENEVITY — обследование печени, желчного пузыря, желчных протоков, поджелудочной железы и селезенки на аппарате экспертного класса GE LOGIQ E10. Исследование делают натощак после короткой подготовки. Заключение вы получаете в день визита, направление не нужно.",
+    "en": "An abdominal ultrasound at GENEVITY examines the liver, gallbladder, bile ducts, pancreas and spleen using an expert-class GE LOGIQ E10 system. It is done on an empty stomach after some simple preparation. You receive the report on the day of your visit and no referral is needed."
+  },
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Що таке УЗД органів черевної порожнини",
+          "ru": "Что такое УЗИ органов брюшной полости",
+          "en": "What an abdominal organs scan is"
+        },
+        "body": {
+          "uk": "УЗД черевної порожнини — це дослідження органів верхньої частини живота ультразвуком. За один візит лікар оглядає печінку, жовчний міхур і протоки, підшлункову залозу та селезінку, а також великі судини поруч із ними.\n\nЦе дослідження часто призначають першим при болю в животі, важкості в правому підребер'ї чи змінених печінкових пробах. Воно особливо добре показує камені в жовчному міхурі. Також видно жирові зміни печінки, розширення проток, кісти та інші утворення.\n\nТочність залежить від умов. Ультразвук погано проходить крізь газ, тому переповнений кишківник може закрити частину підшлункової залози. Заважає і товстий шар жирової тканини. Саме тому підготовка тут важливіша, ніж при багатьох інших УЗД.\n\n**Шлунок і кишківник цей метод докладно не оцінює.** Гастрит, виразку, поліпи товстої кишки шукають за допомогою ендоскопії, а не УЗД.",
+          "ru": "УЗИ брюшной полости — это исследование органов верхней части живота ультразвуком. За один визит врач осматривает печень, желчный пузырь и протоки, поджелудочную железу и селезенку, а также крупные сосуды рядом с ними.\n\nЭто исследование часто назначают первым при боли в животе, тяжести в правом подреберье или измененных печеночных пробах. Оно особенно хорошо показывает камни в желчном пузыре. Также видны жировые изменения печени, расширение протоков, кисты и другие образования.\n\nТочность зависит от условий. Ультразвук плохо проходит сквозь газ, поэтому переполненный кишечник может закрыть часть поджелудочной железы. Мешает и толстый слой жировой ткани. Именно поэтому подготовка здесь важнее, чем при многих других УЗИ.\n\n**Желудок и кишечник этот метод подробно не оценивает.** Гастрит, язву, полипы толстой кишки ищут с помощью эндоскопии, а не УЗИ.",
+          "en": "An abdominal ultrasound uses sound waves to examine the organs of the upper abdomen. In one visit the doctor looks at the liver, the gallbladder and bile ducts, the pancreas and the spleen, along with the large vessels beside them.\n\nIt is often the first test for abdominal pain, heaviness under the right ribs or abnormal liver blood tests. It is particularly good at showing gallstones, and can also reveal fatty change in the liver, widened ducts, cysts and other lesions.\n\nAccuracy depends on conditions. Sound waves travel poorly through gas, so a bloated bowel can hide part of the pancreas. A thick layer of fatty tissue also gets in the way. This is why preparation matters more here than for many other scans.\n\n**The method does not assess the stomach and bowel in detail.** Gastritis, ulcers and colon polyps are looked for with endoscopy rather than ultrasound."
+        },
+        "calloutBody": {
+          "uk": "Нирки й сечовий міхур — окреме дослідження з іншою підготовкою. Якщо плануєте обидва в один день, скажіть про це під час запису, щоб адміністратор пояснив, як поєднати голодування та питний режим.",
+          "ru": "Почки и мочевой пузырь — отдельное исследование с другой подготовкой. Если планируете оба в один день, скажите об этом при записи, чтобы администратор объяснил, как совместить голодание и питьевой режим.",
+          "en": "The kidneys and bladder are a separate scan with different preparation. If you plan to have both on one day, mention it when booking so that the team can explain how to combine fasting with drinking water."
+        }
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {
+          "uk": "Коли призначають УЗД черевної порожнини",
+          "ru": "Когда назначают УЗИ брюшной полости",
+          "en": "When an abdominal ultrasound is advised"
+        },
+        "indications": [
+          {
+            "uk": "біль або важкість у верхній частині живота чи правому підребер'ї;",
+            "ru": "боль или тяжесть в верхней части живота или правом подреберье;",
+            "en": "pain or heaviness in the upper abdomen or under the right ribs;"
+          },
+          {
+            "uk": "тривала нудота, гіркота в роті, здуття, дискомфорт після жирної їжі;",
+            "ru": "длительная тошнота, горечь во рту, вздутие, дискомфорт после жирной еды;",
+            "en": "persistent nausea, a bitter taste, bloating or discomfort after fatty food;"
+          },
+          {
+            "uk": "підвищені АЛТ, АСТ, ГГТ, білірубін або інші зміни в аналізах;",
+            "ru": "повышенные АЛТ, АСТ, ГГТ, билирубин или другие изменения в анализах;",
+            "en": "raised ALT, AST, GGT or bilirubin, or other abnormal blood results;"
+          },
+          {
+            "uk": "пожовтіння шкіри чи очей, потемніння сечі;",
+            "ru": "пожелтение кожи или глаз, потемнение мочи;",
+            "en": "yellowing of the skin or eyes, or dark urine;"
+          },
+          {
+            "uk": "ожиріння, діабет 2 типу чи інші чинники ризику жирової хвороби печінки;",
+            "ru": "ожирение, диабет 2 типа или другие факторы риска жировой болезни печени;",
+            "en": "obesity, type 2 diabetes or other risk factors for fatty liver disease;"
+          },
+          {
+            "uk": "контроль каменів і поліпів жовчного міхура, кіст, гемангіом;",
+            "ru": "контроль камней и полипов желчного пузыря, кист, гемангиом;",
+            "en": "follow-up of gallstones, gallbladder polyps, cysts or haemangiomas;"
+          },
+          {
+            "uk": "хронічний гепатит, цироз або панкреатит під наглядом лікаря;",
+            "ru": "хронический гепатит, цирроз или панкреатит под наблюдением врача;",
+            "en": "chronic hepatitis, cirrhosis or pancreatitis under medical supervision;"
+          },
+          {
+            "uk": "збільшення печінки чи селезінки, виявлене під час огляду.",
+            "ru": "увеличение печени или селезенки, выявленное при осмотре.",
+            "en": "an enlarged liver or spleen found on examination."
+          }
+        ],
+        "contraindicationsHeading": {
+          "uk": "Як підготуватися до УЗД",
+          "ru": "Как подготовиться к УЗИ",
+          "en": "How to prepare"
+        },
+        "contraindications": [
+          {
+            "uk": "за 3 дні приберіть продукти, що посилюють газоутворення: бобові, капусту, чорний хліб, свіже молоко, газовані напої, сирі овочі та фрукти;",
+            "ru": "за 3 дня уберите продукты, которые усиливают газообразование: бобовые, капусту, черный хлеб, свежее молоко, газированные напитки, сырые овощи и фрукты;",
+            "en": "for 3 days, avoid foods that cause gas: pulses, cabbage, rye bread, fresh milk, fizzy drinks, raw vegetables and fruit;"
+          },
+          {
+            "uk": "не їжте 6–8 годин до дослідження; найзручніше записатися на ранок;",
+            "ru": "не ешьте 6–8 часов до исследования; удобнее всего записаться на утро;",
+            "en": "do not eat for 6–8 hours beforehand; a morning appointment is easiest;"
+          },
+          {
+            "uk": "не паліть і не жуйте гумку перед УЗД: разом зі слиною ви ковтаєте повітря;",
+            "ru": "не курите и не жуйте жевательную резинку перед УЗИ: вместе со слюной вы глотаете воздух;",
+            "en": "do not smoke or chew gum before the scan, as you swallow air along with saliva;"
+          },
+          {
+            "uk": "регулярні ліки самостійно не скасовуйте, запитайте лікаря, як їх прийняти;",
+            "ru": "регулярные лекарства самостоятельно не отменяйте, спросите врача, как их принять;",
+            "en": "do not stop regular medicines on your own; ask your doctor how to take them;"
+          },
+          {
+            "uk": "якщо у вас діабет і ви приймаєте цукрознижувальні препарати чи інсулін, узгодьте голодування з лікарем;",
+            "ru": "если у вас диабет и вы принимаете сахароснижающие препараты или инсулин, согласуйте голодание с врачом;",
+            "en": "if you have diabetes and use glucose-lowering medicines or insulin, agree the fasting plan with your doctor;"
+          },
+          {
+            "uk": "УЗД краще зробити до гастроскопії, колоноскопії чи рентгену з барієм, а не одразу після них.",
+            "ru": "УЗИ лучше сделать до гастроскопии, колоноскопии или рентгена с барием, а не сразу после них.",
+            "en": "have the ultrasound before, not straight after, a gastroscopy, colonoscopy or barium X-ray."
+          }
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {
+          "uk": "Як проходить УЗД черевної порожнини",
+          "ru": "Как проходит УЗИ брюшной полости",
+          "en": "What happens during an abdominal ultrasound"
+        },
+        "steps": [
+          {
+            "title": {
+              "uk": "Перевірка підготовки",
+              "ru": "Проверка подготовки",
+              "en": "Checking your preparation"
+            },
+            "description": {
+              "uk": "Лікар запитує, коли ви востаннє їли, що турбує, які були операції. Важливо сказати, якщо жовчний міхур видалено.",
+              "ru": "Врач спрашивает, когда вы последний раз ели, что беспокоит, какие были операции. Важно сказать, если желчный пузырь удален.",
+              "en": "The doctor asks when you last ate, what is troubling you and about past operations. Do mention it if your gallbladder has been removed."
+            }
+          },
+          {
+            "title": {
+              "uk": "Початок огляду",
+              "ru": "Начало осмотра",
+              "en": "Starting the scan"
+            },
+            "description": {
+              "uk": "Ви лягаєте на спину та звільняєте живіт від одягу. На шкіру наносять гель, який забезпечує контакт із датчиком.",
+              "ru": "Вы ложитесь на спину и освобождаете живот от одежды. На кожу наносят гель, который обеспечивает контакт с датчиком.",
+              "en": "You lie on your back with your abdomen uncovered. Gel is applied to give the probe good contact with the skin."
+            }
+          },
+          {
+            "title": {
+              "uk": "Дослідження органів",
+              "ru": "Исследование органов",
+              "en": "Examining the organs"
+            },
+            "description": {
+              "uk": "Лікар просить глибоко вдихнути й затримати дихання: так печінка та селезінка виходять з-під ребер. Іноді треба повернутися на бік, щоб перевірити, чи рухаються камені. Зазвичай огляд триває 15–30 хвилин.",
+              "ru": "Врач просит глубоко вдохнуть и задержать дыхание: так печень и селезенка выходят из-под ребер. Иногда нужно повернуться на бок, чтобы проверить, двигаются ли камни. Обычно осмотр длится 15–30 минут.",
+              "en": "You are asked to breathe in deeply and hold, which brings the liver and spleen out from under the ribs. You may need to turn on your side to see whether stones move. The scan generally takes 15–30 minutes."
+            }
+          },
+          {
+            "title": {
+              "uk": "Вимірювання",
+              "ru": "Измерения",
+              "en": "Taking measurements"
+            },
+            "description": {
+              "uk": "Фіксують розміри органів, товщину стінки жовчного міхура, ширину проток. За потреби оцінюють кровотік у судинах.",
+              "ru": "Фиксируют размеры органов, толщину стенки желчного пузыря, ширину протоков. При необходимости оценивают кровоток в сосудах.",
+              "en": "Organ size, gallbladder wall thickness and duct width are recorded. Blood flow in the vessels is assessed where needed."
+            }
+          },
+          {
+            "title": {
+              "uk": "Висновок у день візиту",
+              "ru": "Заключение в день визита",
+              "en": "Same-day report"
+            },
+            "description": {
+              "uk": "Лікар пояснює результат і видає висновок. Після дослідження можна одразу поїсти та повернутися до звичних справ.",
+              "ru": "Врач объясняет результат и выдает заключение. После исследования можно сразу поесть и вернуться к обычным делам.",
+              "en": "The doctor explains the result and gives you the report. You can eat and carry on with your day straight away."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {
+          "uk": "Які органи оглядають і що оцінюють",
+          "ru": "Какие органы осматривают и что оценивают",
+          "en": "Which organs are examined and what is assessed"
+        },
+        "items": [
+          {
+            "uk": "**Печінка:** розміри, контури, структура, ознаки жирової хвороби, кісти, гемангіоми та інші вогнища.",
+            "ru": "**Печень:** размеры, контуры, структура, признаки жировой болезни, кисты, гемангиомы и другие очаги.",
+            "en": "**Liver:** size, outline, texture, signs of fatty liver disease, cysts, haemangiomas and other lesions."
+          },
+          {
+            "uk": "**Жовчний міхур:** форма, стінка, камені, осад, поліпи, ознаки запалення.",
+            "ru": "**Желчный пузырь:** форма, стенка, камни, осадок, полипы, признаки воспаления.",
+            "en": "**Gallbladder:** shape, wall, stones, sludge, polyps and signs of inflammation."
+          },
+          {
+            "uk": "**Жовчні протоки:** ширина та непрямі ознаки перешкоди відтоку жовчі. Дрібний камінь у протоці УЗД може не показати.",
+            "ru": "**Желчные протоки:** ширина и косвенные признаки препятствия оттоку желчи. Мелкий камень в протоке УЗИ может не показать.",
+            "en": "**Bile ducts:** width and indirect signs of blocked bile flow. A small stone in a duct may be missed."
+          },
+          {
+            "uk": "**Підшлункова залоза:** розміри, структура, протока, кісти чи утворення в доступних для огляду відділах.",
+            "ru": "**Поджелудочная железа:** размеры, структура, проток, кисты или образования в доступных для осмотра отделах.",
+            "en": "**Pancreas:** size, texture, duct, and cysts or masses in the parts that can be seen."
+          },
+          {
+            "uk": "**Селезінка:** розмір і структура. Її збільшення може бути пов'язане з інфекціями, хворобами печінки чи крові.",
+            "ru": "**Селезенка:** размер и структура. Ее увеличение может быть связано с инфекциями, болезнями печени или крови.",
+            "en": "**Spleen:** size and texture. Enlargement may be linked to infection, liver disease or blood disorders."
+          },
+          {
+            "uk": "**Судини та вільна рідина:** ворітна вена, черевна аорта, наявність рідини в животі.",
+            "ru": "**Сосуды и свободная жидкость:** воротная вена, брюшная аорта, наличие жидкости в животе.",
+            "en": "**Vessels and free fluid:** the portal vein, the abdominal aorta and any fluid in the abdomen."
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {
+          "uk": "Часті знахідки та що вони означають",
+          "ru": "Частые находки и что они означают",
+          "en": "Common findings and what they mean"
+        },
+        "body": {
+          "uk": "**Жирова хвороба печінки.** На УЗД печінка виглядає світлішою, ніж зазвичай. Початкові зміни метод може не помітити, а ступінь фіброзу звичайне УЗД не визначає. Далі потрібні аналізи, оцінка метаболічних чинників і, можливо, еластографія.\n\n**Камені в жовчному міхурі.** Якщо вони не викликають симптомів, часто достатньо спостереження. Напади болю після їжі — привід обговорити лікування з гастроентерологом і хірургом.\n\n**Поліпи жовчного міхура.** Дрібні здебільшого доброякісні. Тактика залежить від розміру, росту та чинників ризику; за розміру 10 мм і більше зазвичай радять консультацію хірурга.\n\n**«Дифузні зміни підшлункової залози».** Це опис вигляду тканини, а не діагноз панкреатиту. Такі зміни бувають із віком, при зайвій вазі та діабеті. Значення їм надають лише разом зі скаргами й аналізами.",
+          "ru": "**Жировая болезнь печени.** На УЗИ печень выглядит светлее, чем обычно. Начальные изменения метод может не заметить, а степень фиброза обычное УЗИ не определяет. Дальше нужны анализы, оценка метаболических факторов и, возможно, эластография.\n\n**Камни в желчном пузыре.** Если они не вызывают симптомов, часто достаточно наблюдения. Приступы боли после еды — повод обсудить лечение с гастроэнтерологом и хирургом.\n\n**Полипы желчного пузыря.** Мелкие в основном доброкачественные. Тактика зависит от размера, роста и факторов риска; при размере 10 мм и более обычно советуют консультацию хирурга.\n\n**«Диффузные изменения поджелудочной железы».** Это описание вида ткани, а не диагноз панкреатита. Такие изменения бывают с возрастом, при лишнем весе и диабете. Значение им придают только вместе с жалобами и анализами.",
+          "en": "**Fatty liver disease.** The liver looks brighter than usual on the scan. Early change may not be visible, and a standard ultrasound cannot grade scarring. Blood tests, a review of metabolic risk factors and possibly elastography come next.\n\n**Gallstones.** If they cause no symptoms, monitoring is often enough. Attacks of pain after eating are a reason to discuss treatment with a gastroenterologist and a surgeon.\n\n**Gallbladder polyps.** Small ones are mostly benign. Management depends on size, growth and risk factors; at 10 mm or more, a surgical opinion is usually advised.\n\n**'Diffuse changes in the pancreas'.** This describes how the tissue looks and is not a diagnosis of pancreatitis. Such changes occur with age, excess weight and diabetes, and matter only when read together with symptoms and blood tests."
+        }
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {
+          "uk": "УЗД органів черевної порожнини та інші обстеження",
+          "ru": "УЗИ органов брюшной полости и другие обследования",
+          "en": "Abdominal organs scan and other tests"
+        },
+        "intro": {
+          "uk": "УЗД зазвичай дає відправну точку. Залежно від скарг і результату лікар може додати інший метод.",
+          "ru": "УЗИ обычно дает отправную точку. В зависимости от жалоб и результата врач может добавить другой метод.",
+          "en": "Ultrasound usually provides the starting point. Depending on symptoms and findings, the doctor may add another test."
+        },
+        "uniqueHeading": {
+          "uk": "Переваги УЗД на першому етапі",
+          "ru": "Преимущества УЗИ на первом этапе",
+          "en": "Why ultrasound comes first"
+        },
+        "unique": [
+          {
+            "uk": "Кілька органів за одне дослідження",
+            "ru": "Несколько органов за одно исследование",
+            "en": "Several organs in a single scan"
+          },
+          {
+            "uk": "Немає променевого навантаження та введення контрасту",
+            "ru": "Нет лучевой нагрузки и введения контраста",
+            "en": "No radiation dose and no contrast injection"
+          },
+          {
+            "uk": "Висока інформативність щодо каменів жовчного міхура",
+            "ru": "Высокая информативность в отношении камней желчного пузыря",
+            "en": "Highly informative for gallbladder stones"
+          }
+        ],
+        "comparisonHeading": {
+          "uk": "Коли потрібен інший метод",
+          "ru": "Когда нужен другой метод",
+          "en": "When another test is needed"
+        },
+        "alternatives": [
+          {
+            "name": {
+              "uk": "КТ або МРТ живота",
+              "ru": "КТ или МРТ живота",
+              "en": "CT or MRI of the abdomen"
+            },
+            "theirs": {
+              "uk": "Уточнюють природу утворень, краще показують підшлункову залозу. МРТ проток (МРХПГ) допомагає знайти камені в них.",
+              "ru": "Уточняют природу образований, лучше показывают поджелудочную железу. МРТ протоков (МРХПГ) помогает найти камни в них.",
+              "en": "Clarify the nature of lesions and show the pancreas better. MRI of the ducts (MRCP) helps find stones there."
+            },
+            "ours": {
+              "uk": "УЗД виконують раніше, і нерідко його достатньо. Якщо картина неясна, воно підказує, що саме уточнювати.",
+              "ru": "УЗИ выполняют раньше, и нередко его достаточно. Если картина неясна, оно подсказывает, что именно уточнять.",
+              "en": "Ultrasound is done earlier and is often sufficient. If the picture is unclear, it points to what needs clarifying."
+            }
+          },
+          {
+            "name": {
+              "uk": "Гастроскопія та колоноскопія",
+              "ru": "Гастроскопия и колоноскопия",
+              "en": "Gastroscopy and colonoscopy"
+            },
+            "theirs": {
+              "uk": "Дають змогу побачити слизову шлунка й кишківника та взяти біопсію.",
+              "ru": "Позволяют увидеть слизистую желудка и кишечника и взять биопсию.",
+              "en": "Allow the lining of the stomach and bowel to be seen and biopsied."
+            },
+            "ours": {
+              "uk": "УЗД оцінює печінку, жовчний міхур, підшлункову залозу та селезінку, а не слизову.",
+              "ru": "УЗИ оценивает печень, желчный пузырь, поджелудочную железу и селезенку, а не слизистую.",
+              "en": "Ultrasound assesses the liver, gallbladder, pancreas and spleen, not the gut lining."
+            }
+          },
+          {
+            "name": {
+              "uk": "Аналізи крові",
+              "ru": "Анализы крови",
+              "en": "Blood tests"
+            },
+            "theirs": {
+              "uk": "Показують роботу печінки та підшлункової залози, ознаки запалення.",
+              "ru": "Показывают работу печени и поджелудочной железы, признаки воспаления.",
+              "en": "Show how the liver and pancreas are working and signs of inflammation."
+            },
+            "ours": {
+              "uk": "УЗД показує будову органів. Нормальна картина не виключає змін в аналізах.",
+              "ru": "УЗИ показывает строение органов. Нормальная картина не исключает изменений в анализах.",
+              "en": "Ultrasound shows structure. A normal scan does not rule out abnormal blood results."
+            }
+          }
+        ],
+        "conclusion": {
+          "uk": "З висновком УЗД зверніться до гастроентеролога: він зіставить знахідки зі скаргами та вирішить, чи потрібне щось іще. Аналізи можна здати у власній лабораторії центру.",
+          "ru": "С заключением УЗИ обратитесь к гастроэнтерологу: он сопоставит находки с жалобами и решит, нужно ли что-то еще. Анализы можно сдать в собственной лаборатории центра.",
+          "en": "Take the report to a gastroenterologist, who will match the findings to your symptoms and decide whether anything else is needed. Blood tests can be done in the centre's own laboratory."
+        }
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "warning",
+        "body": {
+          "uk": "**Телефонуйте 103**, якщо біль у животі раптовий і сильний, живіт твердий, є блювання кров'ю, чорний кал або непритомність. Біль із температурою чи пожовтінням шкіри також потребує термінового огляду. У таких станах не чекайте планового УЗД.",
+          "ru": "**Звоните 103**, если боль в животе внезапная и сильная, живот твердый, есть рвота кровью, черный стул или обморок. Боль с температурой или пожелтением кожи также требует срочного осмотра. В таких состояниях не ждите планового УЗИ.",
+          "en": "**Call 103** if abdominal pain is sudden and severe, the abdomen is rigid, or there is vomiting of blood, black stools or fainting. Pain with a fever or yellowing skin also needs urgent assessment. Do not wait for a planned ultrasound in these situations."
+        }
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {
+        "uk": "Скільки коштує УЗД черевної порожнини в Дніпрі?",
+        "ru": "Сколько стоит УЗИ брюшной полости в Днепре?",
+        "en": "How much does an abdominal ultrasound cost in Dnipro?"
+      },
+      "answer": {
+        "uk": "Вартість визначає перелік органів, які потрібно оглянути, та поєднання з іншими дослідженнями, наприклад УЗД нирок. Чинні ціни наведені на сторінці «Ціни».",
+        "ru": "Стоимость определяет перечень органов, которые нужно осмотреть, и сочетание с другими исследованиями, например УЗИ почек. Действующие цены приведены на странице «Цены».",
+        "en": "The cost is determined by which organs need examining and whether you add other scans, such as the kidneys. Up-to-date figures are on the Prices page."
+      }
+    },
+    {
+      "question": {
+        "uk": "Що входить в УЗД органів черевної порожнини?",
+        "ru": "Что входит в УЗИ органов брюшной полости?",
+        "en": "What does an abdominal organs scan include?"
+      },
+      "answer": {
+        "uk": "Печінка, жовчний міхур, жовчні протоки, підшлункова залоза та селезінка. Нирки, сечовий міхур та органи малого тазу досліджують окремо.",
+        "ru": "Печень, желчный пузырь, желчные протоки, поджелудочная железа и селезенка. Почки, мочевой пузырь и органы малого таза исследуют отдельно.",
+        "en": "The liver, gallbladder, bile ducts, pancreas and spleen. The kidneys, bladder and pelvic organs are examined separately."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чому УЗД роблять натще?",
+        "ru": "Почему УЗИ делают натощак?",
+        "en": "Why does the scan have to be done fasting?"
+      },
+      "answer": {
+        "uk": "Після їжі жовчний міхур скорочується, і дрібні камені чи поліпи легко пропустити. Крім того, їжа та газ у шлунку закривають підшлункову залозу.",
+        "ru": "После еды желчный пузырь сокращается, и мелкие камни или полипы легко пропустить. Кроме того, еда и газ в желудке закрывают поджелудочную железу.",
+        "en": "The gallbladder contracts after a meal, making small stones or polyps easy to miss. Food and gas in the stomach also hide the pancreas."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи можна пити воду перед УЗД живота?",
+        "ru": "Можно ли пить воду перед УЗИ живота?",
+        "en": "Can I drink water before the scan?"
+      },
+      "answer": {
+        "uk": "Кілька ковтків негазованої води, щоб запити ліки, зазвичай не заважають. Каву, чай із цукром, молоко та газовані напої залиште на час після дослідження.",
+        "ru": "Несколько глотков негазированной воды, чтобы запить лекарства, обычно не мешают. Кофе, чай с сахаром, молоко и газированные напитки оставьте на время после исследования.",
+        "en": "A few sips of still water to take medicines are usually fine. Leave coffee, sweetened tea, milk and fizzy drinks until afterwards."
+      }
+    },
+    {
+      "question": {
+        "uk": "Що буде, якщо я не підготувався?",
+        "ru": "Что будет, если я не подготовился?",
+        "en": "What if I have not prepared?"
+      },
+      "answer": {
+        "uk": "Частину органів може бути видно погано, і дослідження доведеться повторити. Якщо ви випадково поїли, зателефонуйте: ймовірно, візит краще перенести. При гострому болю УЗД роблять і без підготовки.",
+        "ru": "Часть органов может быть видна плохо, и исследование придется повторить. Если вы случайно поели, позвоните: вероятно, визит лучше перенести. При острой боли УЗИ делают и без подготовки.",
+        "en": "Some organs may be hard to see and the scan may have to be repeated. If you have eaten by mistake, call us, as it may be better to rebook. For acute pain, ultrasound is done without preparation."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи покаже УЗД гастрит або виразку?",
+        "ru": "Покажет ли УЗИ гастрит или язву?",
+        "en": "Will an ultrasound show gastritis or an ulcer?"
+      },
+      "answer": {
+        "uk": "Ні, для цього потрібна гастроскопія. УЗД допомагає перевірити інші причини болю у верхній частині живота, зокрема жовчнокам'яну хворобу.",
+        "ru": "Нет, для этого нужна гастроскопия. УЗИ помогает проверить другие причины боли в верхней части живота, в том числе желчнокаменную болезнь.",
+        "en": "No, a gastroscopy is needed for that. Ultrasound helps check other causes of upper abdominal pain, including gallstones."
+      }
+    },
+    {
+      "question": {
+        "uk": "Як часто потрібно робити УЗД печінки та жовчного міхура?",
+        "ru": "Как часто нужно делать УЗИ печени и желчного пузыря?",
+        "en": "How often should the liver and gallbladder be scanned?"
+      },
+      "answer": {
+        "uk": "Залежить від причини. При цирозі контроль зазвичай потрібен кожні 6 місяців, при поліпах чи інших змінах інтервал визначає лікар. Без скарг і ризиків обов'язкового графіка немає.",
+        "ru": "Зависит от причины. При циррозе контроль обычно нужен каждые 6 месяцев, при полипах или других изменениях интервал определяет врач. Без жалоб и рисков обязательного графика нет.",
+        "en": "It depends on the reason. Cirrhosis usually calls for a scan every 6 months, while for polyps or other changes the doctor sets the interval. Without symptoms or risk factors there is no fixed schedule."
+      }
+    },
+    {
+      "question": {
+        "uk": "Чи безпечне це дослідження під час вагітності?",
+        "ru": "Безопасно ли это исследование во время беременности?",
+        "en": "Is the scan safe during pregnancy?"
+      },
+      "answer": {
+        "uk": "Так, його застосовують за показаннями на будь-якому терміні. Про вагітність скажіть під час запису: тривале голодування може бути небажаним, тож підготовку варто узгодити.",
+        "ru": "Да, его применяют по показаниям на любом сроке. О беременности скажите при записи: длительное голодание может быть нежелательным, поэтому подготовку стоит согласовать.",
+        "en": "Yes, it is used at any stage when there is a medical reason. Tell us you are pregnant when booking, as prolonged fasting may not be advisable and preparation should be agreed."
+      }
+    }
+  ]
+}

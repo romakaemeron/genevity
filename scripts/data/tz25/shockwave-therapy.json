@@ -1,0 +1,185 @@
+{
+  "slug": "shockwave-therapy",
+  "related": [
+    "apparatus-cosmetology/body",
+    "apparatus-cosmetology/emsculpt-neo",
+    "diagnostics/neurologist",
+    "apparatus-cosmetology/pressotherapy"
+  ],
+  "h1": {"uk": "Ударно-хвильова терапія в Дніпрі", "ru": "Ударно-волновая терапия в Днепре", "en": "Shockwave Therapy in Dnipro"},
+  "title": {"uk": "Ударно-хвильова терапія", "ru": "Ударно-волновая терапия", "en": "Shockwave therapy"},
+  "summary": {"uk": "Ударно-хвильова терапія (УХТ) у GENEVITY — апаратна процедура, під час якої сфокусовані акустичні імпульси спрямовують у вибрану зону тіла. Метод не потребує ін'єкцій і зазвичай не вимагає періоду відновлення. Чи підходить УХТ саме вам, фахівець визначає на консультації після уточнення діагнозу та протипоказань.", "ru": "Ударно-волновая терапия (УВТ) в GENEVITY — аппаратная процедура, при которой сфокусированные акустические импульсы направляют в выбранную зону тела. Метод не требует инъекций и обычно обходится без периода восстановления. Подходит ли УВТ именно вам, специалист определяет на консультации после уточнения диагноза и противопоказаний.", "en": "Shockwave therapy (ESWT) at GENEVITY is a device-based procedure that directs focused acoustic pulses into a chosen area of the body. It involves no injections and usually no downtime. Whether ESWT is right for you is decided at a consultation, once your diagnosis and any contraindications are clear."},
+  "sections": [
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Що таке сфокусована ударно-хвильова терапія", "ru": "Что такое сфокусированная ударно-волновая терапия", "en": "What focused shockwave therapy is"},
+        "body": {"uk": "Ударно-хвильова терапія використовує короткі акустичні імпульси високого тиску. Попри назву, це не електричний струм: ідеться про механічну хвилю, яка проходить крізь шкіру за допомогою контактного гелю.\n\nУ GENEVITY застосовують сфокусовану УХТ. Енергія такої хвилі концентрується на певній глибині, а не розсіюється від поверхні, як під час радіальної терапії. Це дає змогу працювати з конкретною точкою, наприклад місцем прикріплення сухожилля.\n\nВважають, що механічний вплив стимулює місцевий кровообіг і процеси відновлення тканин, а також змінює сприйняття болю. Точні механізми ще вивчають. УХТ не «розбиває» кісткові шпори й не усуває причину перевантаження, тому її часто поєднують із вправами та зміною навантаження.", "ru": "Ударно-волновая терапия использует короткие акустические импульсы высокого давления. Несмотря на название, это не электрический ток: речь о механической волне, которая проходит через кожу с помощью контактного геля.\n\nВ GENEVITY применяют сфокусированную УВТ. Энергия такой волны концентрируется на определенной глубине, а не рассеивается от поверхности, как при радиальной терапии. Это позволяет работать с конкретной точкой, например местом прикрепления сухожилия.\n\nСчитается, что механическое воздействие стимулирует местное кровообращение и процессы восстановления тканей, а также меняет восприятие боли. Точные механизмы еще изучают. УВТ не «разбивает» костные шпоры и не устраняет причину перегрузки, поэтому ее часто сочетают с упражнениями и изменением нагрузки.", "en": "Shockwave therapy uses short, high-pressure acoustic pulses. Despite the name, no electric current is involved: it is a mechanical wave that passes through the skin with the help of a contact gel.\n\nGENEVITY uses focused ESWT. The energy of a focused wave is concentrated at a certain depth, rather than spreading out from the surface as in radial therapy. This makes it possible to work on a specific point, such as the place where a tendon attaches.\n\nThe mechanical effect is thought to stimulate local circulation and tissue repair and to alter the perception of pain. The exact mechanisms are still being studied. ESWT does not 'smash' bone spurs or remove the cause of overload, so it is often combined with exercises and changes in activity."},
+        "calloutBody": {"uk": "Біль — це симптом, а не показання до апарата. Якщо причина дискомфорту невідома, спершу потрібна діагностика: від неї залежить, чи буде УХТ доречною.", "ru": "Боль — это симптом, а не показание к аппарату. Если причина дискомфорта неизвестна, сначала нужна диагностика: от нее зависит, будет ли УВТ уместной.", "en": "Pain is a symptom, not a reason in itself to use a device. If the cause of your discomfort is unknown, diagnosis comes first, because it determines whether ESWT is appropriate."}
+      }
+    },
+    {
+      "type": "indicationsContraindications",
+      "data": {
+        "indicationsHeading": {"uk": "Коли розглядають ударно-хвильову терапію", "ru": "Когда рассматривают ударно-волновую терапию", "en": "When shockwave therapy may be considered"},
+        "indications": [
+          {"uk": "тривалий біль у п'яті через ураження підошовної фасції;", "ru": "длительная боль в пятке из-за поражения подошвенной фасции;", "en": "persistent heel pain caused by plantar fasciopathy;"},
+          {"uk": "хронічна тендинопатія ахіллового сухожилля;", "ru": "хроническая тендинопатия ахиллова сухожилия;", "en": "chronic Achilles tendinopathy;"},
+          {"uk": "кальцифікуюча тендинопатія плеча;", "ru": "кальцифицирующая тендинопатия плеча;", "en": "calcific tendinopathy of the shoulder;"},
+          {"uk": "біль у ділянці зовнішнього надвиростка — «лікоть тенісиста»;", "ru": "боль в области наружного надмыщелка — «локоть теннисиста»;", "en": "pain on the outer side of the elbow, known as tennis elbow;"},
+          {"uk": "біль збоку стегна, пов'язаний із сухожиллями сідничних м'язів;", "ru": "боль сбоку бедра, связанная с сухожилиями ягодичных мышц;", "en": "pain on the outer hip related to the gluteal tendons;"},
+          {"uk": "м'язові тригерні точки як доповнення до основного лікування;", "ru": "мышечные триггерные точки как дополнение к основному лечению;", "en": "muscular trigger points, alongside the main treatment;"},
+          {"uk": "нерівності шкіри за целюліту — після оцінки зони та обговорення обмежень методу.", "ru": "неровности кожи при целлюлите — после оценки зоны и обсуждения ограничений метода.", "en": "skin dimpling due to cellulite, after assessment and a discussion of the method's limits."}
+        ],
+        "contraindicationsHeading": {"uk": "Протипоказання до УХТ", "ru": "Противопоказания к УВТ", "en": "Contraindications to ESWT"},
+        "contraindications": [
+          {"uk": "вагітність;", "ru": "беременность;", "en": "pregnancy;"},
+          {"uk": "злоякісне новоутворення в зоні впливу; за онкологічного захворювання в анамнезі потрібне погодження лікаря;", "ru": "злокачественное новообразование в зоне воздействия; при онкологическом заболевании в анамнезе нужно согласование врача;", "en": "a malignant tumour in the treatment area; a history of cancer calls for your doctor's approval;"},
+          {"uk": "порушення згортання крові або прийом антикоагулянтів — без рішення лікаря;", "ru": "нарушения свертывания крови или прием антикоагулянтов — без решения врача;", "en": "a clotting disorder or anticoagulant treatment, unless a doctor has cleared it;"},
+          {"uk": "тромбоз у ділянці процедури;", "ru": "тромбоз в области процедуры;", "en": "thrombosis in the treatment area;"},
+          {"uk": "гостра інфекція, рана або запалення шкіри в зоні;", "ru": "острая инфекция, рана или воспаление кожи в зоне;", "en": "acute infection, an open wound or skin inflammation in the area;"},
+          {"uk": "відкриті зони росту кісток у дітей і підлітків, якщо вони потрапляють у поле впливу;", "ru": "открытые зоны роста костей у детей и подростков, если они попадают в поле воздействия;", "en": "open growth plates in children and adolescents if they lie in the treatment field;"},
+          {"uk": "проєкція легень, головного чи спинного мозку в полі сфокусованої хвилі;", "ru": "проекция легких, головного или спинного мозга в поле сфокусированной волны;", "en": "lung, brain or spinal cord tissue in the path of the focused wave;"},
+          {"uk": "нещодавня ін'єкція кортикостероїду в цю зону, розрив сухожилля або кардіостимулятор: рішення ухвалює лікар.", "ru": "недавняя инъекция кортикостероида в эту зону, разрыв сухожилия или кардиостимулятор: решение принимает врач.", "en": "a recent corticosteroid injection in the area, a tendon rupture or a pacemaker, where a doctor must decide."}
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "data": {
+        "heading": {"uk": "Як проходить процедура УХТ", "ru": "Как проходит процедура УВТ", "en": "How an ESWT session is carried out"},
+        "steps": [
+          {
+            "title": {"uk": "Консультація фахівця", "ru": "Консультация специалиста", "en": "Specialist consultation"},
+            "description": {"uk": "Фахівець розпитує про симптоми, навантаження, ліки та попереднє лікування. Візьміть результати УЗД, рентгена чи МРТ, якщо вони є.", "ru": "Специалист расспрашивает о симптомах, нагрузке, лекарствах и предыдущем лечении. Возьмите результаты УЗИ, рентгена или МРТ, если они есть.", "en": "The specialist asks about your symptoms, activity, medicines and previous treatment. Bring any ultrasound, X-ray or MRI results you have."}
+          },
+          {
+            "title": {"uk": "Визначення зони", "ru": "Определение зоны", "en": "Locating the area"},
+            "description": {"uk": "Зону уточнюють оглядом і натисканням, орієнтуючись на ваші відчуття та дані обстеження. Одночасно перевіряють протипоказання.", "ru": "Зону уточняют осмотром и нажатием, ориентируясь на ваши ощущения и данные обследования. Одновременно проверяют противопоказания.", "en": "The area is pinpointed by examination and pressure, guided by what you feel and by any scans. Contraindications are checked at the same time."}
+          },
+          {
+            "title": {"uk": "Підготовка", "ru": "Подготовка", "en": "Preparation"},
+            "description": {"uk": "Ви займаєте зручне положення, а на шкіру наносять гель, який допомагає хвилі пройти в тканини.", "ru": "Вы занимаете удобное положение, а на кожу наносят гель, который помогает волне пройти в ткани.", "en": "You are helped into a comfortable position and gel is applied to the skin so that the wave can pass into the tissue."}
+          },
+          {
+            "title": {"uk": "Подання імпульсів", "ru": "Подача импульсов", "en": "Delivering the pulses"},
+            "description": {"uk": "Аплікатор притискають до зони й починають із нижчої інтенсивності. Можливі постукування та короткочасний біль; силу впливу коригують за вашими відчуттями.", "ru": "Аппликатор прижимают к зоне и начинают с более низкой интенсивности. Возможны постукивание и кратковременная боль; силу воздействия корректируют по вашим ощущениям.", "en": "The applicator is held against the area, starting at a lower intensity. You may feel tapping and brief pain, and the strength is adjusted according to what you feel."}
+          },
+          {
+            "title": {"uk": "План після сеансу", "ru": "План после сеанса", "en": "Plan after the session"},
+            "description": {"uk": "Фахівець пояснює, як дозувати навантаження, і визначає дату наступного візиту. За відсутності змін план переглядають, а не просто продовжують курс.", "ru": "Специалист объясняет, как дозировать нагрузку, и определяет дату следующего визита. При отсутствии изменений план пересматривают, а не просто продолжают курс.", "en": "The specialist explains how to manage activity and sets the next visit. If nothing changes, the plan is reviewed rather than simply extended."}
+          }
+        ]
+      }
+    },
+    {
+      "type": "richText",
+      "data": {
+        "heading": {"uk": "Скільки сеансів УХТ потрібно та коли оцінюють ефект", "ru": "Сколько сеансов УВТ нужно и когда оценивают эффект", "en": "How many ESWT sessions are needed and when results are assessed"},
+        "body": {"uk": "За уражень сухожиль часто планують близько 3–6 сеансів з інтервалом приблизно в тиждень. Це загальний орієнтир, а не готове призначення: кількість залежить від діагнозу, зони, тривалості симптомів і вашої реакції.\n\nПолегшення рідко буває миттєвим. Тканини відновлюються поступово, тому результат зазвичай оцінюють протягом 6–12 тижнів після курсу. У перші дні чутливість зони може навіть тимчасово посилитися.\n\n**Що впливає на результат:**\n- точність діагнозу;\n- корекція навантаження та взуття;\n- регулярність лікувальних вправ;\n- супутні захворювання.\n\nЧастина пацієнтів не відчуває достатнього покращення. У такому разі потрібно переглянути діагноз і тактику разом із лікарем.\n\n**Щодо целюліту** дані скромніші: можливе тимчасове згладжування рельєфу, але не зникнення целюліту чи зменшення ваги.", "ru": "При поражениях сухожилий часто планируют около 3–6 сеансов с интервалом примерно в неделю. Это общий ориентир, а не готовое назначение: количество зависит от диагноза, зоны, длительности симптомов и вашей реакции.\n\nОблегчение редко бывает мгновенным. Ткани восстанавливаются постепенно, поэтому результат обычно оценивают в течение 6–12 недель после курса. В первые дни чувствительность зоны может даже временно усилиться.\n\n**Что влияет на результат:**\n- точность диагноза;\n- коррекция нагрузки и обуви;\n- регулярность лечебных упражнений;\n- сопутствующие заболевания.\n\nЧасть пациентов не ощущает достаточного улучшения. В таком случае нужно пересмотреть диагноз и тактику вместе с врачом.\n\n**О целлюлите** данные скромнее: возможно временное сглаживание рельефа, но не исчезновение целлюлита или снижение веса.", "en": "For tendon problems, around 3–6 sessions about a week apart are often planned. This is a general guide, not a prescription: the number depends on the diagnosis, the area, how long you have had symptoms and how you respond.\n\nRelief is rarely instant. Tissue recovers gradually, so the result is usually assessed over the 6–12 weeks after a course. In the first few days, the area may even become temporarily more sensitive.\n\n**What influences the result:**\n- an accurate diagnosis;\n- adjusting activity and footwear;\n- doing therapeutic exercises regularly;\n- other health conditions.\n\nSome patients do not improve enough. In that case the diagnosis and approach should be reviewed with a doctor.\n\n**For cellulite**, the evidence is more modest: skin texture may be temporarily smoother, but cellulite does not disappear and weight does not change."}
+      }
+    },
+    {
+      "type": "alternatives",
+      "data": {
+        "heading": {"uk": "УХТ та інші методи: що обрати", "ru": "УВТ и другие методы: что выбрать", "en": "ESWT and other methods: how to choose"},
+        "intro": {"uk": "Ударно-хвильова терапія не є заміною всім іншим підходам. Найчастіше її розглядають, коли базові заходи не дали достатнього ефекту.", "ru": "Ударно-волновая терапия не заменяет все остальные подходы. Чаще всего ее рассматривают, когда базовые меры не дали достаточного эффекта.", "en": "Shockwave therapy does not replace every other approach. It is most often considered when basic measures have not helped enough."},
+        "uniqueHeading": {"uk": "Особливості сфокусованої УХТ", "ru": "Особенности сфокусированной УВТ", "en": "What characterises focused ESWT"},
+        "unique": [
+          {"uk": "Апаратний вплив без ін'єкцій і розрізів", "ru": "Аппаратное воздействие без инъекций и разрезов", "en": "A device-based approach with no injections or incisions"},
+          {"uk": "Концентрація енергії на заданій глибині", "ru": "Концентрация энергии на заданной глубине", "en": "Energy concentrated at a set depth"},
+          {"uk": "Звичайні повсякденні справи зазвичай можливі того самого дня", "ru": "Обычные повседневные дела, как правило, возможны в тот же день", "en": "Everyday activities are usually possible the same day"},
+          {"uk": "Поєднання з вправами та реабілітацією", "ru": "Сочетание с упражнениями и реабилитацией", "en": "Can be combined with exercise and rehabilitation"}
+        ],
+        "comparisonHeading": {"uk": "Порівняння підходів", "ru": "Сравнение подходов", "en": "Comparing the approaches"},
+        "alternatives": [
+          {
+            "name": {"uk": "Лікувальні вправи", "ru": "Лечебные упражнения", "en": "Therapeutic exercise"},
+            "theirs": {"uk": "Основа лікування багатьох тендинопатій: поступово підвищують витривалість сухожилля. Потребують часу та регулярності.", "ru": "Основа лечения многих тендинопатий: постепенно повышают выносливость сухожилия. Требуют времени и регулярности.", "en": "The foundation of care for many tendon problems, gradually building the tendon's capacity. It takes time and consistency."},
+            "ours": {"uk": "УХТ може доповнити вправи, але не замінює їх.", "ru": "УВТ может дополнить упражнения, но не заменяет их.", "en": "ESWT can complement exercise but does not replace it."}
+          },
+          {
+            "name": {"uk": "Ін'єкції кортикостероїдів", "ru": "Инъекции кортикостероидов", "en": "Corticosteroid injections"},
+            "theirs": {"uk": "Можуть швидше зменшити біль, проте ефект нерідко короткочасний, а для сухожиль існують ризики.", "ru": "Могут быстрее уменьшить боль, однако эффект нередко кратковременный, а для сухожилий существуют риски.", "en": "May ease pain sooner, but the effect is often short-lived and there are risks for tendons."},
+            "ours": {"uk": "УХТ не передбачає введення препаратів, однак діє повільніше.", "ru": "УВТ не предполагает введения препаратов, но действует медленнее.", "en": "ESWT involves no medication, but works more slowly."}
+          },
+          {
+            "name": {"uk": "Радіальна терапія", "ru": "Радиальная терапия", "en": "Radial therapy"},
+            "theirs": {"uk": "Хвиля розходиться від поверхні й охоплює ширшу, менш глибоку ділянку.", "ru": "Волна расходится от поверхности и охватывает более широкую, менее глубокую область.", "en": "The wave spreads out from the surface and covers a wider, shallower area."},
+            "ours": {"uk": "Сфокусована хвиля дає змогу прицільніше впливати на глибше розташовану точку.", "ru": "Сфокусированная волна позволяет прицельнее воздействовать на более глубокую точку.", "en": "A focused wave allows more targeted work on a deeper point."}
+          }
+        ],
+        "conclusion": {"uk": "Вибір методу залежить від діагнозу. За розриву сухожилля, перелому, стиснення нерва чи запального захворювання суглобів потрібен інший план, який складає профільний лікар.", "ru": "Выбор метода зависит от диагноза. При разрыве сухожилия, переломе, сдавлении нерва или воспалительном заболевании суставов нужен другой план, который составляет профильный врач.", "en": "The choice depends on the diagnosis. A tendon rupture, fracture, compressed nerve or inflammatory joint disease needs a different plan, drawn up by the relevant doctor."}
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Рекомендації після ударно-хвильової терапії", "ru": "Рекомендации после ударно-волновой терапии", "en": "Aftercare following shockwave therapy"},
+        "items": [
+          {"uk": "поверніться до звичних справ, але на 1–2 доби зменште навантаження на оброблену зону;", "ru": "вернитесь к обычным делам, но на 1–2 суток уменьшите нагрузку на обработанную зону;", "en": "return to everyday activities, but reduce the load on the treated area for 1–2 days;"},
+          {"uk": "відкладіть біг, стрибки та силові вправи на термін, який назве фахівець;", "ru": "отложите бег, прыжки и силовые упражнения на срок, который назовет специалист;", "en": "postpone running, jumping and strength training for as long as the specialist advises;"},
+          {"uk": "не прогрівайте та не масажуйте болючу ділянку без рекомендації;", "ru": "не прогревайте и не массируйте болезненную область без рекомендации;", "en": "do not heat or massage the sore area unless advised to;"},
+          {"uk": "узгодьте прийом знеболювальних і протизапальних засобів;", "ru": "согласуйте прием обезболивающих и противовоспалительных средств;", "en": "check before taking painkillers or anti-inflammatory medicines;"},
+          {"uk": "виконуйте призначені вправи в рекомендованому темпі;", "ru": "выполняйте назначенные упражнения в рекомендованном темпе;", "en": "do any prescribed exercises at the recommended pace;"},
+          {"uk": "повідомте фахівцю, якщо біль помітно посилюється або не минає.", "ru": "сообщите специалисту, если боль заметно усиливается или не проходит.", "en": "tell the specialist if pain clearly worsens or does not settle."}
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "data": {
+        "heading": {"uk": "Можливі побічні ефекти УХТ", "ru": "Возможные побочные эффекты УВТ", "en": "Possible side effects of ESWT"},
+        "items": [
+          {"uk": "біль або дискомфорт під час подання імпульсів;", "ru": "боль или дискомфорт во время подачи импульсов;", "en": "pain or discomfort while the pulses are delivered;"},
+          {"uk": "тимчасове почервоніння та набряк;", "ru": "временное покраснение и отек;", "en": "temporary redness and swelling;"},
+          {"uk": "невеликі синці чи точкові крововиливи;", "ru": "небольшие синяки или точечные кровоизлияния;", "en": "minor bruising or pinpoint bleeding under the skin;"},
+          {"uk": "болючість зони протягом кількох днів;", "ru": "болезненность зоны в течение нескольких дней;", "en": "tenderness in the area for several days;"},
+          {"uk": "тимчасове оніміння або поколювання;", "ru": "временное онемение или покалывание;", "en": "temporary numbness or tingling;"},
+          {"uk": "дуже рідко — ушкодження сухожилля, особливо якщо воно вже було ослаблене.", "ru": "очень редко — повреждение сухожилия, особенно если оно уже было ослаблено.", "en": "very rarely, tendon damage, particularly if the tendon was already weakened."}
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "data": {
+        "tone": "info",
+        "body": {"uk": "Перед УХТ зверніться до лікаря, якщо біль з'явився після травми, супроводжується температурою, значним набряком, онімінням чи слабкістю або не дає спати вночі. Такі ознаки потребують обстеження, а не апаратної процедури.", "ru": "Перед УВТ обратитесь к врачу, если боль появилась после травмы, сопровождается температурой, значительным отеком, онемением или слабостью либо не дает спать ночью. Такие признаки требуют обследования, а не аппаратной процедуры.", "en": "See a doctor before considering ESWT if pain began after an injury, comes with fever, marked swelling, numbness or weakness, or keeps you awake at night. These signs call for investigation, not a device-based procedure."}
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": {"uk": "Скільки коштує ударно-хвильова терапія в Дніпрі?", "ru": "Сколько стоит ударно-волновая терапия в Днепре?", "en": "How much does shockwave therapy cost in Dnipro?"},
+      "answer": {"uk": "Вартість розраховують за зону, тому загальна сума залежить від кількості зон і сеансів. Актуальні ціни вказані на сторінці «Ціни».", "ru": "Стоимость рассчитывают за зону, поэтому общая сумма зависит от количества зон и сеансов. Актуальные цены указаны на странице «Цены».", "en": "The price is per area, so the total depends on the number of areas and sessions. Current prices are on the Prices page."}
+    },
+    {
+      "question": {"uk": "Чи боляче робити УХТ?", "ru": "Больно ли делать УВТ?", "en": "Is ESWT painful?"},
+      "answer": {"uk": "Можливий помітний дискомфорт, особливо над болючою точкою. Інтенсивність підвищують поступово та зменшують, якщо відчуття надто сильні.", "ru": "Возможен заметный дискомфорт, особенно над болезненной точкой. Интенсивность повышают постепенно и снижают, если ощущения слишком сильные.", "en": "It can be noticeably uncomfortable, especially over a sore spot. Intensity is increased gradually and lowered if it feels too strong."}
+    },
+    {
+      "question": {"uk": "Чи потрібен період відновлення після УХТ?", "ru": "Нужен ли период восстановления после УВТ?", "en": "Is there any downtime after ESWT?"},
+      "answer": {"uk": "Зазвичай ні: ви можете йти додому одразу. Водночас інтенсивне навантаження на зону варто тимчасово обмежити.", "ru": "Обычно нет: вы можете идти домой сразу. При этом интенсивную нагрузку на зону стоит временно ограничить.", "en": "Usually not: you can go home straight away. Strenuous loading of the treated area should still be limited for a short time."}
+    },
+    {
+      "question": {"uk": "Чим УХТ відрізняється від ультразвукової терапії?", "ru": "Чем УВТ отличается от ультразвуковой терапии?", "en": "How does ESWT differ from therapeutic ultrasound?"},
+      "answer": {"uk": "УХТ — це окремі короткі імпульси високого тиску, а терапевтичний ультразвук подає безперервні або пульсові коливання високої частоти. Це різні методи з різними показаннями.", "ru": "УВТ — это отдельные короткие импульсы высокого давления, а терапевтический ультразвук подает непрерывные или импульсные колебания высокой частоты. Это разные методы с разными показаниями.", "en": "ESWT delivers separate, short, high-pressure pulses, while therapeutic ultrasound uses continuous or pulsed high-frequency vibration. They are different methods with different uses."}
+    },
+    {
+      "question": {"uk": "Чи зникне п'яткова шпора після УХТ?", "ru": "Исчезнет ли пяточная шпора после УВТ?", "en": "Will ESWT remove a heel spur?"},
+      "answer": {"uk": "Зазвичай ні. Мета процедури — зменшити біль, пов'язаний із підошовною фасцією. Сам кістковий виріст може залишитися й не спричиняти симптомів.", "ru": "Обычно нет. Цель процедуры — уменьшить боль, связанную с подошвенной фасцией. Сам костный вырост может остаться и не вызывать симптомов.", "en": "Usually not. The aim is to reduce pain linked to the plantar fascia. The bony spur itself may remain without causing symptoms."}
+    },
+    {
+      "question": {"uk": "Чи допомагає ударно-хвильова терапія від целюліту?", "ru": "Помогает ли ударно-волновая терапия от целлюлита?", "en": "Does shockwave therapy help with cellulite?"},
+      "answer": {"uk": "Рельєф шкіри може стати рівнішим, але ефект помірний, тимчасовий і різний у різних людей. Процедура не спалює жир і не замінює контроль ваги.", "ru": "Рельеф кожи может стать ровнее, но эффект умеренный, временный и разный у разных людей. Процедура не сжигает жир и не заменяет контроль веса.", "en": "Skin may look smoother, but the effect is moderate, temporary and variable. The procedure does not burn fat or replace weight management."}
+    },
+    {
+      "question": {"uk": "Чи потрібне направлення або обстеження?", "ru": "Нужны ли направление или обследование?", "en": "Do I need a referral or tests?"},
+      "answer": {"uk": "Почніть із консультації фахівця. Якщо діагноз не встановлено або є тривожні симптоми, перед УХТ знадобиться огляд лікаря та, можливо, візуалізація.", "ru": "Начните с консультации специалиста. Если диагноз не установлен или есть тревожные симптомы, перед УВТ понадобится осмотр врача и, возможно, визуализация.", "en": "Start with a specialist consultation. If you have no diagnosis or have worrying symptoms, you will need to see a doctor, and possibly have imaging, before ESWT."}
+    },
+    {
+      "question": {"uk": "Чи можна поєднувати УХТ з тренуваннями?", "ru": "Можно ли сочетать УВТ с тренировками?", "en": "Can I keep training during a course of ESWT?"},
+      "answer": {"uk": "Часто так, але навантаження на проблемну зону треба змінити. Допустимий обсяг тренувань визначають за діагнозом і реакцією на сеанси.", "ru": "Часто да, но нагрузку на проблемную зону нужно изменить. Допустимый объем тренировок определяют по диагнозу и реакции на сеансы.", "en": "Often yes, but the load on the affected area needs adjusting. How much you can do depends on the diagnosis and your response to the sessions."}
+    }
+  ]
+}
