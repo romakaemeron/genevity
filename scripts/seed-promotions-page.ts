@@ -32,9 +32,18 @@ async function main() {
 
   const keys = ["home", "crumb", "until", "book", "details", "empty", "services"] as const;
   const labels = Object.fromEntries(keys.map((k) => [k, { uk: c.ua[k], ru: c.ru[k], en: c.en[k] }]));
-  const texts = await sql`
-    UPDATE ui_strings SET data = jsonb_set(data, '{promotionsPage}', ${sql.json(labels)})
-    WHERE id = 1 AND NOT data ? 'promotionsPage' RETURNING id`;
+  // `data` may hold the tree or the tree as a JSON string; the reader accepts both, and it is
+  // written back the way it was. md5 guards against an admin saving texts in between.
+  const [row] = await sql`SELECT data, jsonb_typeof(data) AS kind, md5(data::text) AS hash FROM ui_strings WHERE id = 1`;
+  const tree = (typeof row.data === "string" ? JSON.parse(row.data) : row.data) as Record<string, unknown>;
+  let texts: unknown[] = [];
+  if (!tree.promotionsPage) {
+    const json = JSON.stringify({ ...tree, promotionsPage: labels });
+    texts = row.kind === "string"
+      ? await sql`UPDATE ui_strings SET data = to_jsonb(${json}::text) WHERE id = 1 AND md5(data::text) = ${row.hash} RETURNING id`
+      : await sql`UPDATE ui_strings SET data = (${json}::text)::jsonb WHERE id = 1 AND md5(data::text) = ${row.hash} RETURNING id`;
+    if (!texts.length) throw new Error("ui_strings changed meanwhile, run again");
+  }
   console.log(texts.length ? "✓ labels" : "↷ labels exist");
 
   // Poster artwork is 4:5 with text on it; the homepage card would crop it, so it stays off there.
