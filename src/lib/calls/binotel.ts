@@ -11,6 +11,12 @@ export class BinotelError extends Error {
   }
 }
 
+/** Error 106 says how long to wait: "Requests are too frequent. You can do this request after 9 sec." */
+export function retryAfterMs(message: unknown): number {
+  const m = typeof message === "string" ? /after (\d+) sec/i.exec(message) : null;
+  return m ? Math.min(Number(m[1]) + 1, 30) * 1000 : 0;
+}
+
 type Sleeper = (ms: number) => Promise<void>;
 const realSleep: Sleeper = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -49,11 +55,13 @@ async function request(endpoint: string, params: Record<string, unknown>, sleep:
   if (!key || !secret) throw new BinotelError("BINOTEL_API_KEY / BINOTEL_API_SECRET not set");
 
   let lastErr: BinotelError = new BinotelError("unknown");
+  let askedToWait = 0;
   for (let attempt = 0; attempt < TRIES; attempt++) {
-    if (attempt > 0) await sleep(2000 * 2 ** (attempt - 1)); // 2s, 4s
+    if (attempt > 0) await sleep(Math.max(2000 * 2 ** (attempt - 1), askedToWait)); // 2s, 4s, or as long as Binotel asks
     const wait = lastRequestAt + MIN_SPACING_MS - Date.now();
     if (wait > 0) await sleep(wait);
     lastRequestAt = Date.now();
+    askedToWait = 0;
     try {
       const res = await fetch(`${BASE}/${endpoint}.json`, {
         method: "POST",
@@ -66,6 +74,7 @@ async function request(endpoint: string, params: Record<string, unknown>, sleep:
       }
       const body = (await res.json()) as Record<string, unknown>;
       if (body.status !== "success") {
+        askedToWait = retryAfterMs(body.message);
         lastErr = new BinotelError(`Binotel ${endpoint} error`, body.code === undefined ? undefined : String(body.code));
         continue;
       }
