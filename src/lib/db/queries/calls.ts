@@ -29,6 +29,13 @@ export async function getSyncState(line: string): Promise<Date | null> {
   return v ? new Date(v as string) : null;
 }
 
+/** Start of the oldest stored call of a line; everything between it and the sync cursor has been imported. */
+export async function getOldestCallStart(line: string): Promise<Date | null> {
+  const rows = await sql`SELECT min(started_at) AS oldest FROM calls WHERE line = ${line}`;
+  const v = rows[0]?.oldest;
+  return v ? new Date(v as string) : null;
+}
+
 export async function setSyncState(line: string, at: Date): Promise<void> {
   await sql`
     INSERT INTO call_sync_state (line, last_synced_at) VALUES (${line}, ${at.toISOString()})

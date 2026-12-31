@@ -1,6 +1,6 @@
 import { listCallsForLine, BinotelError } from "./binotel";
 import { getCallsSettings, type CallsSettings } from "./settings";
-import { getSyncState, setSyncState, upsertCall } from "@/lib/db/queries/calls";
+import { getOldestCallStart, getSyncState, setSyncState, upsertCall } from "@/lib/db/queries/calls";
 import type { BinotelCall } from "./types";
 
 const HOUR = 3_600_000;
@@ -77,13 +77,24 @@ async function importWindow(
   return { fetched, inserted, queued };
 }
 
-/** Manual import of an explicit window for all lines. Never moves the sync cursor, so regular sync leaves no gap. */
+/**
+ * Manual import of an explicit window for all lines. Never moves the sync cursor, so regular sync leaves no gap.
+ * The part regular sync has already covered is not asked for again: Binotel throttles (error 106) hard.
+ */
 export async function importRange(
   from: Date, to: Date, sleep: (ms: number) => Promise<void> = realSleep,
 ): Promise<{ inserted: number }> {
   const settings = await getCallsSettings();
   let inserted = 0;
-  for (const line of settings.lines) inserted += (await importWindow(line, from, to, settings, sleep)).inserted;
+  for (const line of settings.lines) {
+    const [cursor, oldest] = await Promise.all([getSyncState(line), getOldestCallStart(line)]);
+    let start = from;
+    if (cursor && oldest && oldest <= from) {
+      const covered = computeSyncWindow(cursor, to).start; // the same 2 h overlap as regular sync
+      if (covered > start) start = covered;
+    }
+    if (start < to) inserted += (await importWindow(line, start, to, settings, sleep)).inserted;
+  }
   return { inserted };
 }
 
