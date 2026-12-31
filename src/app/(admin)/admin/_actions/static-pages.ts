@@ -13,7 +13,7 @@ import { logChange } from "@/lib/audit";
 // all assume they exist. Refuse to delete or rename them even if the UI is bypassed.
 const PROTECTED_SLUGS = new Set([
   "home", "about", "contacts", "doctors", "prices",
-  "stationary", "laboratory", "services",
+  "stationary", "laboratory", "services", "promotions",
 ]);
 
 export async function saveStaticPage(_prevState: any, formData: FormData) {

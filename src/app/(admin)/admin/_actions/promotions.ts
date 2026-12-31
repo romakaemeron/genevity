@@ -2,10 +2,10 @@
 
 /** ТЗ #16 §1.2 — server actions behind the "Акції" editor. */
 
-import { revalidatePath } from "next/cache";
 import { requireSession } from "./auth";
 import { processAndUploadImage } from "./upload";
 import { logChange } from "@/lib/audit";
+import { revalidateWholeSite } from "@/lib/revalidate-site";
 import { adminSavePromotions, type PromotionInput } from "@/lib/db/queries/promotions";
 
 export async function uploadPromotionImage(formData: FormData): Promise<{ url: string }> {
@@ -19,12 +19,13 @@ export async function uploadPromotionImage(formData: FormData): Promise<{ url: s
 export async function savePromotions(items: PromotionInput[]): Promise<{ ok: true }> {
   await requireSession();
   await adminSavePromotions(items);
-  for (const p of ["/", "/ru", "/en"]) revalidatePath(p);
+  // Offers appear on /promotions, the homepage and inside blog articles.
+  revalidateWholeSite();
   await logChange({
     action: "update",
     entityType: "promotions",
-    entityId: "homepage",
-    entityLabel: "Акції на головній",
+    entityId: "site",
+    entityLabel: "Акції",
     after: { promotions: items.length },
   });
   return { ok: true };

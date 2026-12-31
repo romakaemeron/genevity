@@ -77,7 +77,7 @@ export default async function HomePage({
     getReviewsSummary(),
     getMediaMentions(locale),
     getBeforeAfterCases(HOMEPAGE_BEFORE_AFTER_KEY, locale),
-    getPromotions(locale),
+    getPromotions(locale, { homeOnly: true }),
     getHomepageCta(locale),
   ]);
 
