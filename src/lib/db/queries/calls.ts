@@ -74,12 +74,19 @@ export async function getCallById(id: string): Promise<CallRow | null> {
   return rows[0] ? rowToCall(rows[0]) : null;
 }
 
-/** Atomically takes the newest queued call (concurrent crons never get the same row). */
-export async function claimNextCall(excludeIds: string[] = []): Promise<CallRow | null> {
+/** Atomically takes the newest queued call, optionally only within [from, to) (concurrent runs never get the same row). */
+export async function claimNextCall(
+  excludeIds: string[] = [],
+  range?: { from: Date; to: Date },
+): Promise<CallRow | null> {
+  const from = range ? range.from.toISOString() : null;
+  const to = range ? range.to.toISOString() : null;
   const rows = await sql`
     UPDATE calls SET status = 'transcribing', attempts = attempts + 1, updated_at = now()
     WHERE id = (
       SELECT id FROM calls WHERE status = 'queued' AND attempts < 3 AND id <> ALL(${excludeIds}::uuid[])
+        AND (${from}::timestamptz IS NULL OR started_at >= ${from}::timestamptz)
+        AND (${to}::timestamptz IS NULL OR started_at < ${to}::timestamptz)
       ORDER BY started_at DESC LIMIT 1 FOR UPDATE SKIP LOCKED
     )
     RETURNING *`;
@@ -186,6 +193,36 @@ export async function failCall(callId: string, error: string): Promise<void> {
     UPDATE calls SET status = CASE WHEN attempts < 3 THEN 'queued' ELSE 'failed' END,
       error = ${error.slice(0, 500)}, updated_at = now()
     WHERE id = ${callId}`;
+}
+
+/**
+ * The AI provider is out of credits: the call itself is fine, so it goes back to the queue and
+ * the attempt taken by claimNextCall is given back.
+ */
+export async function returnCallToQueue(callId: string, error: string): Promise<void> {
+  await sql`
+    UPDATE calls SET status = 'queued', attempts = GREATEST(attempts - 1, 0),
+      error = ${error.slice(0, 500)}, updated_at = now()
+    WHERE id = ${callId}`;
+}
+
+/** Calls in [from, to) that a period run would analyse: queued ones plus failed ones (retried). */
+export async function countPendingCalls(range: { from: Date; to: Date }): Promise<number> {
+  const rows = await sql`
+    SELECT count(*)::int AS n FROM calls
+    WHERE status IN ('queued', 'failed')
+      AND started_at >= ${range.from.toISOString()} AND started_at < ${range.to.toISOString()}`;
+  return Number(rows[0]?.n ?? 0);
+}
+
+/** Gives failed (and exhausted) calls in [from, to) a fresh set of attempts. Analysed calls are never touched. */
+export async function requeueFailedCalls(range: { from: Date; to: Date }): Promise<number> {
+  const rows = await sql`
+    UPDATE calls SET status = 'queued', attempts = 0, error = NULL, updated_at = now()
+    WHERE (status = 'failed' OR (status = 'queued' AND attempts >= 3))
+      AND started_at >= ${range.from.toISOString()} AND started_at < ${range.to.toISOString()}
+    RETURNING id`;
+  return rows.length;
 }
 
 /**

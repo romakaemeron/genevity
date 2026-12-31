@@ -3,13 +3,14 @@ import { z } from "zod";
 import { revalidatePath } from "next/cache";
 import { requireCallsAccess } from "@/lib/auth/calls-access";
 import { logChange } from "@/lib/audit";
-import { syncLines } from "@/lib/calls/sync";
-import { processQueue } from "@/lib/calls/pipeline";
+import { importRange, syncLines } from "@/lib/calls/sync";
+import { processCall, processQueue } from "@/lib/calls/pipeline";
 import { callsSettingsSchema, getCallsSettings, saveCallsSettings, type CallsSettings } from "@/lib/calls/settings";
 import { criterionInputSchema, type CriterionInput } from "@/lib/calls/criteria";
 import { periodRange } from "@/lib/calls/metrics";
 import {
-  analysisBelongsToCall, clearCallReview, removeLineAssignment, removeShift, removeShiftOverride, requeueCalls, setOperatorActive,
+  analysisBelongsToCall, claimNextCall, clearCallReview, countPendingCalls, releaseStuckCalls, removeLineAssignment, removeShift,
+  removeShiftOverride, requeueCalls, requeueFailedCalls, setOperatorActive,
   updateCallOperator, upsertCallFeedback, upsertCriterion, upsertLineAssignment, upsertOperator, upsertShift,
   upsertShiftOverride,
 } from "@/lib/db/queries/calls";
@@ -28,6 +29,7 @@ export type ReanalyzeResult = { ok: true; queued: number } | { ok: false; error:
 /** One manual sync analyses at most this many calls (~60 s each); the page segment allows 300 s. */
 const SYNC_PROCESS_LIMIT = 3;
 const SYNC_BUDGET_MS = 280_000;
+const OUT_OF_CREDITS = "Закінчився баланс OpenAI або ElevenLabs. Поповніть його — дзвінки залишаються в черзі.";
 
 const uuid = z.string().regex(/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i, "Невірний ідентифікатор");
 const ymd = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Дата у форматі РРРР-ММ-ДД");
@@ -71,7 +73,9 @@ export async function syncNow(): Promise<SyncResult> {
   let processed = 0;
   let failed = 0;
   try {
-    ({ processed, failed } = await processQueue(SYNC_PROCESS_LIMIT, deadline));
+    const q = await processQueue(SYNC_PROCESS_LIMIT, deadline);
+    ({ processed, failed } = q);
+    if (q.blocked) error = error ?? OUT_OF_CREDITS;
   } catch (e) {
     console.error("[calls] manual queue run failed:", e instanceof Error ? e.message : "unknown");
     error = error ?? "Не вдалося обробити чергу.";
@@ -79,6 +83,77 @@ export async function syncNow(): Promise<SyncResult> {
   await logChange({ action: "update", entityType: "calls_sync", entityLabel: "Синхронізація", after: { inserted, processed, failed } });
   revalidate();
   return error ? { ok: false, inserted, processed, failed, error } : { ok: true, inserted, processed, failed };
+}
+
+/* ── Pull a period (last day / week / month) ──
+ * The browser drives it in short requests: pullImport per day → pullEstimate → (user confirms the cost)
+ * → pullStart → pullAnalyzeNext until "none". No single request can hit the 300 s limit on the whole period. */
+
+const PULL_MAX_MS = 32 * 86_400_000;
+const PULL_CHUNK_MAX_MS = 86_400_000;
+/** Average seen on production (Dec 2026): ~$0.14 OpenAI per call plus transcription. */
+const COST_PER_CALL_USD = 0.15;
+
+const rangeSchema = z
+  .object({ from: z.iso.datetime(), to: z.iso.datetime() })
+  .transform((v) => ({ from: new Date(v.from), to: new Date(v.to) }))
+  .refine((v) => v.from < v.to && v.to.getTime() - v.from.getTime() <= PULL_MAX_MS, { message: "Невірний період" });
+const chunkSchema = rangeSchema.refine((v) => v.to.getTime() - v.from.getTime() <= PULL_CHUNK_MAX_MS, { message: "Невірний період" });
+const analyzeNextSchema = z.object({ excludeIds: z.array(uuid).max(2000) });
+
+export type PullRange = { from: string; to: string };
+export type PullImportResult = { ok: true; inserted: number } | { ok: false; error: string };
+export type PullEstimateResult = { ok: true; count: number; costUsd: number } | { ok: false; error: string };
+export type PullAnalyzeResult =
+  | { ok: true; result: "done" | "skipped" | "failed" | "blocked"; callId: string }
+  | { ok: true; result: "none" }
+  | { ok: false; error: string };
+
+export async function pullImport(input: PullRange): Promise<PullImportResult> {
+  await requireCallsAccess();
+  const parsed = chunkSchema.safeParse(input);
+  if (!parsed.success) return { ok: false, error: firstError(parsed.error) };
+  return guarded(async () => {
+    const { inserted } = await importRange(parsed.data.from, parsed.data.to);
+    return { ok: true as const, inserted };
+  }, "Binotel не відповів. Спробуйте пізніше.");
+}
+
+export async function pullEstimate(input: PullRange): Promise<PullEstimateResult> {
+  await requireCallsAccess();
+  const parsed = rangeSchema.safeParse(input);
+  if (!parsed.success) return { ok: false, error: firstError(parsed.error) };
+  return guarded(async () => {
+    const count = await countPendingCalls(parsed.data);
+    return { ok: true as const, count, costUsd: count * COST_PER_CALL_USD };
+  }, "Не вдалося порахувати дзвінки");
+}
+
+/** The user confirmed the cost: failed calls of the period get fresh attempts. */
+export async function pullStart(input: PullRange): Promise<ActionResult> {
+  await requireCallsAccess();
+  const parsed = rangeSchema.safeParse(input);
+  if (!parsed.success) return { ok: false, error: firstError(parsed.error) };
+  return guarded(async () => {
+    await releaseStuckCalls();
+    const requeued = await requeueFailedCalls(parsed.data);
+    await logChange({ action: "update", entityType: "calls_sync", entityLabel: "Аналіз за період", after: { ...input, requeued } });
+    return { ok: true as const };
+  }, "Не вдалося почати аналіз");
+}
+
+/** Analyses exactly one queued call of the period. */
+export async function pullAnalyzeNext(input: PullRange & { excludeIds: string[] }): Promise<PullAnalyzeResult> {
+  await requireCallsAccess();
+  const range = rangeSchema.safeParse(input);
+  if (!range.success) return { ok: false, error: firstError(range.error) };
+  const rest = analyzeNextSchema.safeParse(input);
+  if (!rest.success) return { ok: false, error: firstError(rest.error) };
+  return guarded(async () => {
+    const call = await claimNextCall(rest.data.excludeIds, range.data);
+    if (!call) return { ok: true as const, result: "none" as const };
+    return { ok: true as const, result: await processCall(call), callId: call.id };
+  }, "Не вдалося проаналізувати дзвінок");
 }
 
 /* ── Re-analysis ── */
@@ -320,6 +395,10 @@ const callInput = z.object({ callId: z.string() });
  */
 export const callsActionHandlers = {
   syncNow: () => syncNow(),
+  pullImport: (i: unknown) => pullImport(i as PullRange),
+  pullEstimate: (i: unknown) => pullEstimate(i as PullRange),
+  pullStart: (i: unknown) => pullStart(i as PullRange),
+  pullAnalyzeNext: (i: unknown) => pullAnalyzeNext(i as PullRange & { excludeIds: string[] }),
   reanalyze: (i: unknown) => reanalyze(z.object({ callId: z.string().optional(), from: z.string().optional(), to: z.string().optional() }).parse(i)),
   setCallOperator: (i: unknown) => {
     const v = z.object({ callId: z.string(), operatorId: z.string().nullable() }).parse(i);
@@ -349,6 +428,10 @@ export type CallsActionName = keyof typeof callsActionHandlers;
 /** Typed request/response shapes for the client helper. */
 export interface CallsActionMap {
   syncNow: { input: Record<string, never>; result: SyncResult };
+  pullImport: { input: PullRange; result: PullImportResult };
+  pullEstimate: { input: PullRange; result: PullEstimateResult };
+  pullStart: { input: PullRange; result: ActionResult };
+  pullAnalyzeNext: { input: PullRange & { excludeIds: string[] }; result: PullAnalyzeResult };
   reanalyze: { input: { callId?: string; from?: string; to?: string }; result: ReanalyzeResult };
   setCallOperator: { input: { callId: string; operatorId: string | null }; result: ActionResult };
   confirmReview: { input: { callId: string }; result: ActionResult };

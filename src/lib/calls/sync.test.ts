@@ -10,7 +10,7 @@ vi.mock("@/lib/db/queries/calls", () => ({
 }));
 vi.mock("@/lib/db/client", () => ({ sql: vi.fn(async () => []) }));
 
-import { computeSyncWindow, shouldAnalyze, syncLines } from "./sync";
+import { computeSyncWindow, importRange, shouldAnalyze, syncLines } from "./sync";
 import { listCallsForLine, BinotelError } from "./binotel";
 import { getCallsSettings } from "./settings";
 import { getSyncState, setSyncState, upsertCall } from "@/lib/db/queries/calls";
@@ -82,5 +82,22 @@ describe("syncLines", () => {
     expect(r).toEqual([{ line: "701", fetched: 2, inserted: 2, queued: 1 }]);
     expect(upsertCall).toHaveBeenCalledWith(expect.objectContaining({ generalCallId: "b" }), "skipped", "коротший за мінімум");
     expect(setSyncState).toHaveBeenCalledWith("701", now);
+  });
+});
+
+describe("importRange", () => {
+  it("imports only the given window and never moves the sync cursor", async () => {
+    vi.clearAllMocks();
+    vi.mocked(getCallsSettings).mockResolvedValue({ lines: ["701"], ...s, autoPoll: false });
+    vi.mocked(listCallsForLine).mockReset().mockResolvedValue([call()]);
+    vi.mocked(upsertCall).mockResolvedValueOnce(true).mockResolvedValueOnce(false);
+    const from = new Date("2026-12-01T00:00:00Z");
+    const to = new Date("2026-12-02T00:00:00Z");
+    expect(await importRange(from, to, async () => {})).toEqual({ inserted: 1 });
+    const windows = vi.mocked(listCallsForLine).mock.calls;
+    expect(windows).toHaveLength(2);
+    expect(windows[0][1]).toEqual(from);
+    expect(windows[1][2]).toEqual(to);
+    expect(setSyncState).not.toHaveBeenCalled();
   });
 });
