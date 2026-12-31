@@ -52,3 +52,12 @@ describe("listCallsForLine", () => {
     expect(r[0].line).toBe("701");
   });
 });
+
+describe("retryAfterMs", () => {
+  it("reads the wait Binotel asks for, capped at 30 s", async () => {
+    const { retryAfterMs } = await import("./binotel");
+    expect(retryAfterMs("Requests are too frequent. You can do this request after 9 sec.")).toBe(10_000);
+    expect(retryAfterMs("... after 600 sec")).toBe(30_000);
+    expect(retryAfterMs(undefined)).toBe(0);
+  });
+});
