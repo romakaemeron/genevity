@@ -36,6 +36,10 @@ const q = vi.hoisted(() => ({
   removeShiftOverride: vi.fn(async () => true),
   upsertCriterion: vi.fn(async () => {}),
   requeueCalls: vi.fn(async () => 2),
+  claimNextCall: vi.fn(async (): Promise<{ id: string } | null> => ({ id: "22222222-2222-4222-8222-222222222222" })),
+  countPendingCalls: vi.fn(async () => 40),
+  releaseStuckCalls: vi.fn(async () => 0),
+  requeueFailedCalls: vi.fn(async () => 5),
 }));
 vi.mock("@/lib/db/queries/calls", () => q);
 
@@ -45,16 +49,19 @@ const st = vi.hoisted(() => ({
 }));
 vi.mock("@/lib/calls/settings", async (orig) => ({ ...(await orig<typeof import("@/lib/calls/settings")>()), ...st }));
 
-const sync = vi.hoisted(() => ({ syncLines: vi.fn(async () => [{ line: "701", fetched: 3, inserted: 2, queued: 1 }]) }));
+const sync = vi.hoisted(() => ({ importRange: vi.fn(async () => ({ inserted: 7 })), syncLines: vi.fn(async () => [{ line: "701", fetched: 3, inserted: 2, queued: 1 }]) }));
 vi.mock("@/lib/calls/sync", () => sync);
-const pipe = vi.hoisted(() => ({ processQueue: vi.fn(async () => ({ processed: 1, failed: 0 })) }));
+const pipe = vi.hoisted(() => ({ processQueue: vi.fn(async (): Promise<{ processed: number; failed: number; blocked?: true }> => ({ processed: 1, failed: 0 })),
+  processCall: vi.fn(async () => "done"),
+}));
 vi.mock("@/lib/calls/pipeline", () => pipe);
 
 import {
-  archiveOperator, confirmReview, deleteLineAssignment, deleteShift, deleteShiftOverride, reanalyze, saveCallsSettingsAction, saveCriterion, saveLineAssignment, saveOperator,
+  archiveOperator, confirmReview, deleteLineAssignment, deleteShift, deleteShiftOverride, pullAnalyzeNext, pullEstimate, pullImport, pullStart, reanalyze, saveCallsSettingsAction, saveCriterion, saveLineAssignment, saveOperator,
   saveShift, saveShiftOverride, setCallOperator, syncNow, voteOnJudgement,
 } from "./admin-actions";
 
+const DAY = { from: "2026-12-30T10:00:00.000Z", to: "2026-12-31T10:00:00.000Z" };
 const CALL = "22222222-2222-4222-8222-222222222222";
 const OP = "33333333-3333-4333-8333-333333333333";
 const AN = "44444444-4444-4444-8444-444444444444";
@@ -71,10 +78,14 @@ describe("role guard", () => {
     expect(q.updateCallOperator).not.toHaveBeenCalled();
   });
 
-  it.each(["support", "marketing", "frontdesk", "nonsense"])("rejects %s on every one of the 15 actions", async (role) => {
+  it.each(["support", "marketing", "frontdesk", "nonsense"])("rejects %s on every one of the 19 actions", async (role) => {
     currentSession = { ...session, role };
     const all: (() => Promise<unknown>)[] = [
       () => syncNow(),
+      () => pullImport(DAY),
+      () => pullEstimate(DAY),
+      () => pullStart(DAY),
+      () => pullAnalyzeNext({ ...DAY, excludeIds: [] }),
       () => reanalyze({ callId: CALL }),
       () => setCallOperator(CALL, OP),
       () => confirmReview(CALL),
@@ -90,7 +101,7 @@ describe("role guard", () => {
       () => saveCriterion({ key: "greeting", title: "x", kind: "judged", sortOrder: 1, active: true, weights: {} }),
       () => saveCallsSettingsAction({ lines: ["701"], minSeconds: 30, analyzeDirections: ["in"], autoPoll: true }),
     ];
-    expect(all).toHaveLength(15);
+    expect(all).toHaveLength(19);
     for (const run of all) await expect(run()).rejects.toThrow("Forbidden");
     for (const fn of Object.values(q)) expect(fn).not.toHaveBeenCalled();
     expect(sync.syncLines).not.toHaveBeenCalled();
@@ -218,6 +229,37 @@ describe("syncNow", () => {
     expect(r.ok).toBe(false);
     expect(r.error).toBeTruthy();
     expect(pipe.processQueue).toHaveBeenCalled();
+  });
+});
+
+describe("pull a period", () => {
+  const MONTH = { from: "2026-12-01T10:00:00.000Z", to: "2026-12-31T10:00:00.000Z" };
+  it("imports at most one day per request", async () => {
+    expect(await pullImport(DAY)).toEqual({ ok: true, inserted: 7 });
+    expect((await pullImport(MONTH)).ok).toBe(false);
+    expect(sync.importRange).toHaveBeenCalledTimes(1);
+  });
+  it("estimates without analysing or re-queueing anything", async () => {
+    expect(await pullEstimate(MONTH)).toEqual({ ok: true, count: 40, costUsd: 6 });
+    expect(q.requeueFailedCalls).not.toHaveBeenCalled();
+    expect(pipe.processCall).not.toHaveBeenCalled();
+  });
+  it("rejects a reversed or too long period", async () => {
+    expect((await pullEstimate({ from: DAY.to, to: DAY.from })).ok).toBe(false);
+    expect((await pullStart({ from: "2020-01-01T00:00:00.000Z", to: DAY.to })).ok).toBe(false);
+    expect(q.requeueFailedCalls).not.toHaveBeenCalled();
+  });
+  it("analyses one call inside the period, then reports none", async () => {
+    expect(await pullAnalyzeNext({ ...DAY, excludeIds: [OP] })).toEqual({ ok: true, result: "done", callId: CALL });
+    expect(q.claimNextCall).toHaveBeenCalledWith([OP], { from: new Date(DAY.from), to: new Date(DAY.to) });
+    q.claimNextCall.mockResolvedValueOnce(null);
+    expect(await pullAnalyzeNext({ ...DAY, excludeIds: [] })).toEqual({ ok: true, result: "none" });
+  });
+  it("syncNow reports an empty AI balance", async () => {
+    pipe.processQueue.mockResolvedValueOnce({ processed: 0, failed: 0, blocked: true });
+    const r = await syncNow();
+    expect(r.ok).toBe(false);
+    expect(r.error).toContain("баланс");
   });
 });
 

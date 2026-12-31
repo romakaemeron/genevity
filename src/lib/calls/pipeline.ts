@@ -8,13 +8,18 @@ import { resolveOperator } from "./attribution";
 import { notifyRedFlag } from "./notify";
 import {
   claimNextCall, failCall, finishCall, getTranscript, loadAttributionContext, saveAnalysis, saveTranscript,
-  setCallStatus, skipCall, type CallRow,
+  returnCallToQueue, setCallStatus, skipCall, type CallRow,
 } from "@/lib/db/queries/calls";
 
 /** Analysis usually takes 25-55 s, but 1.5-6.5 min calls have exceeded 80 s (batch import 2026-12-07). */
 const ANALYSIS_TIMEOUT_MS = 150_000;
 /** Do not start another call with less than this before the deadline: transcription + a worst-case analysis. */
 const MIN_MARGIN_MS = 200_000;
+
+/** OpenAI / ElevenLabs balance or quota is used up: every further call would fail the same way. */
+export function isOutOfCredits(message: string): boolean {
+  return /no credits remaining|insufficient_quota|exceeded your current quota|quota_exceeded|exceeds your quota/i.test(message);
+}
 
 /** Recordings are not copied anywhere: the mp3 goes from Binotel into memory and straight to transcription. */
 async function downloadRecord(call: CallRow): Promise<ArrayBuffer> {
@@ -29,7 +34,7 @@ async function downloadRecord(call: CallRow): Promise<ArrayBuffer> {
   return res.arrayBuffer();
 }
 
-export async function processCall(call: CallRow): Promise<"done" | "skipped" | "failed"> {
+export async function processCall(call: CallRow): Promise<"done" | "skipped" | "failed" | "blocked"> {
   try {
     let transcript: Transcription | null = await getTranscript(call.id);
     if (!transcript) {
@@ -99,17 +104,20 @@ export async function processCall(call: CallRow): Promise<"done" | "skipped" | "
     const cause = e instanceof Error && e.cause instanceof Error ? ` (${e.cause.message})` : "";
     const msg = (e instanceof Error ? e.message : "unknown error") + cause;
     console.error(`[calls] processing failed for ${call.id}:`, msg);
+    const blocked = isOutOfCredits(msg);
     try {
-      await failCall(call.id, msg);
+      await (blocked ? returnCallToQueue(call.id, msg) : failCall(call.id, msg));
     } catch (e2) {
       console.error("[calls] failCall failed", e2 instanceof Error ? e2.message : "unknown");
     }
-    return "failed";
+    return blocked ? "blocked" : "failed";
   }
 }
 
-/** Processes queued calls one by one; stops when `limit` is reached or the deadline is near. */
-export async function processQueue(limit: number, deadlineMs: number): Promise<{ processed: number; failed: number }> {
+/** Processes queued calls one by one; stops when `limit` is reached, the deadline is near or AI credits ran out (`blocked`). */
+export async function processQueue(
+  limit: number, deadlineMs: number,
+): Promise<{ processed: number; failed: number; blocked?: true }> {
   let processed = 0;
   let failed = 0;
   const failedIds: string[] = [];
@@ -119,6 +127,7 @@ export async function processQueue(limit: number, deadlineMs: number): Promise<{
     const call = await claimNextCall(failedIds);
     if (!call) break;
     const r = await processCall(call);
+    if (r === "blocked") return { processed, failed, blocked: true };
     if (r === "failed") {
       failed++;
       failedIds.push(call.id);
