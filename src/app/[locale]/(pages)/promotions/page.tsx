@@ -1,6 +1,6 @@
-import { setRequestLocale } from "next-intl/server";
+import { getMessages, setRequestLocale } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
-import { getStaticPage, getStaticPageSeo, getUiStringsData } from "@/lib/db/queries";
+import { getStaticPage, getStaticPageSeo } from "@/lib/db/queries";
 import { getPromotions } from "@/lib/db/queries/promotions";
 import { generatePageMetadata } from "@/lib/seo";
 import MegaMenuHeader from "@/components/layout/MegaMenuHeader";
@@ -30,13 +30,13 @@ export async function generateMetadata({ params }: Params) {
 export default async function Page({ params }: Params) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const [page, promotions, ui] = await Promise.all([
+  const [page, promotions, messages] = await Promise.all([
     getStaticPage(locale, "promotions"),
     getPromotions(locale),
-    getUiStringsData(locale),
+    getMessages({ locale }),
   ]);
   // Labels are edited at /admin/pages/promotions; the built-in copy is the fallback.
-  const texts = (ui as unknown as Record<string, unknown>).promotionsPage as Record<string, string> | undefined;
+  const texts = (messages as Record<string, unknown>).promotionsPage as Record<string, string> | undefined;
 
   return (
     <>
