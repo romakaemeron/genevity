@@ -8,6 +8,7 @@ import { toast } from "sonner";
 import NativeButton from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 import { callsAction } from "./calls-action";
+import PullPeriod from "./pull-period";
 import { useAdminLocale } from "../../_i18n/context";
 
 const TABS = [
@@ -66,7 +67,8 @@ export default function CallsNav() {
           );
         })}
       </nav>
-      <div className="pb-3">
+      <div className="flex flex-wrap items-center gap-2 pb-3">
+        <PullPeriod />
         <NativeButton type="button" variant="neutral" size="sm" onClick={sync} disabled={pending} title={s.syncHint}>
           <span className="inline-flex items-center gap-2" aria-live="polite">
             <RefreshCw size={14} className={cn(pending && "animate-spin")} aria-hidden />

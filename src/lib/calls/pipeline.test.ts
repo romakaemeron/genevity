@@ -16,7 +16,7 @@ vi.mock("@/lib/db/queries/calls", () => ({
     assignments: [], shifts: [], overrides: [],
   })),
   saveAnalysis: vi.fn(async () => ({ isFirst: true })), saveTranscript: vi.fn(),
-  setCallStatus: vi.fn(), skipCall: vi.fn(),
+  setCallStatus: vi.fn(), skipCall: vi.fn(), returnCallToQueue: vi.fn(),
 }));
 
 import { processCall, processQueue } from "./pipeline";
@@ -148,6 +148,15 @@ describe("processQueue", () => {
     const r = await processQueue(5, Date.now() + 280_000);
     expect(r).toEqual({ processed: 0, failed: 1 });
     expect(vi.mocked(q.claimNextCall).mock.calls[1][0]).toEqual(["a"]);
+  });
+
+  it("out of AI credits: stops at once and the call keeps its attempts", async () => {
+    vi.mocked(q.claimNextCall).mockResolvedValue(call());
+    vi.mocked(analyzeTranscript).mockRejectedValueOnce(new Error("Failed after 3 attempts. Last error: You have no credits remaining."));
+    expect(await processQueue(5, Date.now() + 280_000)).toEqual({ processed: 0, failed: 0, blocked: true });
+    expect(q.claimNextCall).toHaveBeenCalledTimes(1);
+    expect(q.returnCallToQueue).toHaveBeenCalledTimes(1);
+    expect(q.failCall).not.toHaveBeenCalled();
   });
 
   it("respects the limit", async () => {

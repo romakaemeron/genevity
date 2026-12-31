@@ -57,6 +57,36 @@ async function fetchSlice(line: string, w: { start: Date; stop: Date }, sleep: (
   }
 }
 
+/** Fetches one line for [start, stop) and stores calls we do not have yet. Known calls are left as they are. */
+async function importWindow(
+  line: string, start: Date, stop: Date, settings: CallsSettings, sleep: (ms: number) => Promise<void>,
+): Promise<{ fetched: number; inserted: number; queued: number }> {
+  let fetched = 0, inserted = 0, queued = 0;
+  for (const w of slices(start, stop)) {
+    const calls = await fetchSlice(line, w, sleep);
+    fetched += calls.length;
+    for (const c of calls) {
+      const analyze = shouldAnalyze(c, settings);
+      const isNew = await upsertCall(c, analyze ? "queued" : "skipped", analyze ? null : skipReason(c, settings));
+      if (isNew) {
+        inserted++;
+        if (analyze) queued++;
+      }
+    }
+  }
+  return { fetched, inserted, queued };
+}
+
+/** Manual import of an explicit window for all lines. Never moves the sync cursor, so regular sync leaves no gap. */
+export async function importRange(
+  from: Date, to: Date, sleep: (ms: number) => Promise<void> = realSleep,
+): Promise<{ inserted: number }> {
+  const settings = await getCallsSettings();
+  let inserted = 0;
+  for (const line of settings.lines) inserted += (await importWindow(line, from, to, settings, sleep)).inserted;
+  return { inserted };
+}
+
 export async function syncLines(
   now: Date = new Date(),
   sleep: (ms: number) => Promise<void> = realSleep,
@@ -65,21 +95,9 @@ export async function syncLines(
   const results: { line: string; fetched: number; inserted: number; queued: number }[] = [];
   for (const line of settings.lines) {
     const { start, stop } = computeSyncWindow(await getSyncState(line), now);
-    let fetched = 0, inserted = 0, queued = 0;
-    for (const w of slices(start, stop)) {
-      const calls = await fetchSlice(line, w, sleep);
-      fetched += calls.length;
-      for (const c of calls) {
-        const analyze = shouldAnalyze(c, settings);
-        const isNew = await upsertCall(c, analyze ? "queued" : "skipped", analyze ? null : skipReason(c, settings));
-        if (isNew) {
-          inserted++;
-          if (analyze) queued++;
-        }
-      }
-    }
+    const counts = await importWindow(line, start, stop, settings, sleep);
     await setSyncState(line, stop);
-    results.push({ line, fetched, inserted, queued });
+    results.push({ line, ...counts });
   }
   return results;
 }
