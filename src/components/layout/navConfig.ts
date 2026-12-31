@@ -60,6 +60,7 @@ const R = {
   home: "/",
   about: "/about",
   prices: "/prices",
+  promotions: "/promotions",
   services: "/services",
   stationary: "/stationary",
   laboratory: "/laboratory",
@@ -697,6 +698,7 @@ export const serviceCategoriesForFooter: NavCategory[] = [
 export const infoLinksForFooter: NavLeaf[] = [
   { key: "about", label: L("Про центр", "О центре", "About"), href: R.about },
   { key: "prices", label: L("Ціни", "Цены", "Prices"), href: R.prices },
+  { key: "promotions", label: L("Акції", "Акции", "Offers"), href: R.promotions },
   { key: "stationary", label: L("Стаціонар", "Стационар", "Stationary"), href: R.stationary },
   { key: "lab", label: L("Лабораторія", "Лаборатория", "Laboratory"), href: R.laboratory },
   { key: "doctors", label: L("Лікарі", "Врачи", "Doctors"), href: R.doctors },

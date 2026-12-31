@@ -85,6 +85,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Media/press mentions
   entries.push(...localeUrls("/media"));
 
+  // Offers
+  entries.push(...localeUrls("/promotions"));
+
   // Equipment certificates hub
   entries.push(...localeUrls("/certificates"));
 

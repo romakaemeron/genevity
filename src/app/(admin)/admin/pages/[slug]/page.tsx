@@ -26,6 +26,7 @@ export default async function EditStaticPagePage({ params }: { params: Promise<{
     contacts: "contactsPage",
     doctors: "doctorsPage",
     prices: "pricesPage",
+    promotions: "promotionsPage",
   };
   const textNamespace = textNamespaceMap[slug] || null;
   const galleryOwnerKey: string | null = ["stationary", "about", "laboratory"].includes(slug) ? slug : null;

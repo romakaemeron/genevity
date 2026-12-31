@@ -96,9 +96,9 @@ export async function GET() {
         WHERE b.is_published = true AND b.before_url <> '' AND b.after_url <> ''
         ORDER BY b.sort_order
       `,
-      // ТЗ #16 §1.2 — promotion card images live on the homepage.
+      // Offer images live on /promotions, and on the homepage for those shown there.
       sql`
-        SELECT image_url, title_uk FROM promotions
+        SELECT image_url, title_uk, show_on_home FROM promotions
         WHERE is_published = true AND image_url IS NOT NULL AND image_url <> ''
           AND (valid_until IS NULL OR valid_until >= CURRENT_DATE)
         ORDER BY sort_order
@@ -156,13 +156,13 @@ export async function GET() {
     if (pageUrl !== `${BASE}/`) beforeAfterByPage.set(pageUrl, target);
   }
 
-  // — Promotion card images (homepage)
-  for (const p of promotionRows) {
-    homepageImages.push({
-      url: p.image_url as string,
-      title: (p.title_uk as string) || "GENEVITY — акція",
-    });
-  }
+  // — Promotion card images (homepage + /promotions)
+  const promotionImages = promotionRows.map((p) => ({
+    url: p.image_url as string,
+    title: (p.title_uk as string) || "GENEVITY — акція",
+  }));
+  promotionRows.forEach((p, i) => { if (p.show_on_home) homepageImages.push(promotionImages[i]); });
+  if (promotionImages.length > 0) blocks.push(urlBlock(`${BASE}/promotions`, promotionImages));
 
   blocks.push(urlBlock(`${BASE}/`, homepageImages));
 
